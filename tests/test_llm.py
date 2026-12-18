@@ -301,7 +301,11 @@ class LLMServiceTests(unittest.TestCase):
             state = StateStore.load(project.cfg.path("state"))
             route = "https://api.groq.com/openai/v1/chat/completions"
             session = FakePostSession({route: [
-                FakeJSONResponse(429, {"error": {"message": "Rate limit reached. Please try again in 2.5s."}}),
+                FakeJSONResponse(429, {"error": {"message": (
+                    "Rate limit reached for model `openai/gpt-oss-120b` in organization "
+                    "`org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute "
+                    "(TPM): Limit 8000, Used 7759, Requested 3984. Please try again in 28.0724s."
+                )}}),
                 groq_reply({"ok": True}),
             ]})
             service = LLMService(project.cfg, state, now=NOW, session=session)
@@ -310,7 +314,8 @@ class LLMServiceTests(unittest.TestCase):
             self.assertEqual(result.provider, "groq")
             self.assertEqual(result.data, {"ok": True})
             self.assertEqual(len(session.calls), 2)
-            sleep.assert_called_once_with(3.0)
+            sleep.assert_called_once()
+            self.assertAlmostEqual(sleep.call_args.args[0], 28.5724)
             self.assertEqual(state.quota_used("groq", service.day), 1)
             self.assertNotIn("groq", service._blocked_for_run)
             self.assertEqual(service.provider_status()[0]["blocked_for_run"], False)

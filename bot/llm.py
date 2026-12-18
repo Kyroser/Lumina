@@ -327,8 +327,9 @@ class LLMService:
 
         if status >= 400:
             error_text = _error_text(response, body)
-            # Never include the query string / token in messages.
-            raise LLMError(f"{name}: HTTP {status}: {truncate(error_text, 220)}")
+            # Never include the query string / token in messages. Keep enough of the
+            # error text for retry-after hints (Groq's 429 can exceed 220 chars).
+            raise LLMError(f"{name}: HTTP {status}: {truncate(error_text, 400)}")
         if body is None:
             raise LLMError(f"{name}: response was not JSON")
         try:
