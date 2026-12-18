@@ -340,19 +340,32 @@ llm:
       token_env: GEMINI_API_KEY
       model: gemini-3.8-flash          # verify current free-tier model name in Google AI docs
       api_base: https://generativelanguage.googleapis.com/v1beta
+      timeout_seconds: 25              # fail fast so Groq fallback does not wait a minute
       daily_limit: 200                 # conservative Lumina cap, not a claim about Google's exact quota
     - name: groq
       enabled: true
       token_env: GROQ_API_KEY
       model: openai/gpt-oss-120b       # verify current model names / limits in Groq docs
       api_base: https://api.groq.com/openai/v1
+      timeout_seconds: 60
       daily_limit: 500                 # conservative Lumina cap
   temperature: 0.7
-  max_output_tokens: 2000
+  max_output_tokens: 1000              # fits Groq's 8000 TPM free-tier limit with two requests/min
   timeout_seconds: 60
   max_requests_per_run: 8              # includes rejected drafts + rewrites
+  rate_limit_retries: 2                # honor Groq's "try again in Xs" on HTTP 429
+  rate_limit_max_wait_seconds: 75      # longer waits skip the provider for this run
+  circuit_breaker_after: 2             # skip a repeatedly failing provider for the rest of the run
   cache_enabled: true                  # identical prompt -> cached in state.json (30 days)
-  system_prompt_max_chars: 16000       # personas are truncated in prompt, never logged as secrets
+  system_prompt_max_chars: 6000        # persona core rules without the long examples (saves Groq TPM)
+
+writer:
+  max_posts_per_run: 3                 # daily totals still capped by content.posts_per_day
+  lead_minutes: 15                     # earliest slot after the current time
+  slot_round_minutes: 5
+  source_excerpt_chars: 600            # max source text passed to the LLM (keeps Groq TPM usage low)
+  recent_titles_in_prompt: 4           # recent titles shown to the writer to avoid repeats
+  recent_excerpt_chars: 160
 
 sources:
   enabled: true
@@ -471,13 +484,6 @@ sources:
       language: en
       weight: 0.7
       enabled: false
-  max_posts_per_run: 3                 # daily totals still capped by content.posts_per_day
-  lead_minutes: 15                     # earliest slot after the current time
-  slot_round_minutes: 5
-  source_excerpt_chars: 4000           # max source text passed to the LLM
-  recent_titles_in_prompt: 8           # recent titles shown to the writer to avoid repeats
-  recent_excerpt_chars: 160
-
 media:
   enabled: true                        # render brand cards when Playwright is available
   required: false                      # true => variants wait in needs_image if rendering fails

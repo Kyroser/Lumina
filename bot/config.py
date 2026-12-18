@@ -211,11 +211,14 @@ DEFAULTS: dict[str, Any] = {
     "llm": {
         "providers": [],
         "temperature": 0.7,
-        "max_output_tokens": 2000,
+        "max_output_tokens": 1000,
         "timeout_seconds": 60,
         "max_requests_per_run": 8,
+        "rate_limit_retries": 2,
+        "rate_limit_max_wait_seconds": 75,
+        "circuit_breaker_after": 2,
         "cache_enabled": True,
-        "system_prompt_max_chars": 16000,
+        "system_prompt_max_chars": 6000,
     },
     "sources": {
         "enabled": False,
@@ -233,8 +236,8 @@ DEFAULTS: dict[str, Any] = {
         "max_posts_per_run": 3,
         "lead_minutes": 15,
         "slot_round_minutes": 5,
-        "source_excerpt_chars": 4000,
-        "recent_titles_in_prompt": 8,
+        "source_excerpt_chars": 600,
+        "recent_titles_in_prompt": 4,
         "recent_excerpt_chars": 160,
     },
     "media": {

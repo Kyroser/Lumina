@@ -20,6 +20,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Any
@@ -52,6 +53,25 @@ class LLMResult:
 # ---------------------------------------------------------------------------
 _FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```\s*$", re.IGNORECASE)
 _TRAILING_COMMA_RE = re.compile(r",(\s*[}\]])")
+
+
+_RATE_LIMIT_PATTERNS = (
+    re.compile(r"try again in\s*([0-9]+(?:\.[0-9]+)?)\s*s", re.IGNORECASE),
+    re.compile(r"retry[- ]after[:= ]+\s*([0-9]+(?:\.[0-9]+)?)\s*s?", re.IGNORECASE),
+)
+
+
+def _retry_after_seconds(message: str) -> float | None:
+    """Extract a retry delay from common 429 messages (Groq says 'try again in 46.2s')."""
+    text = str(message or "")
+    for pattern in _RATE_LIMIT_PATTERNS:
+        match = pattern.search(text)
+        if match:
+            try:
+                return max(0.0, float(match.group(1)))
+            except (TypeError, ValueError):
+                continue
+    return None
 
 
 def extract_json_object(text: str) -> dict[str, Any]:
@@ -92,6 +112,11 @@ def _provider_settings(raw: dict[str, Any]) -> dict[str, Any]:
         daily_limit = max(0, int(raw.get("daily_limit", 0) or 0))
     except (TypeError, ValueError):
         daily_limit = 0
+    timeout_raw = raw.get("timeout_seconds")
+    try:
+        timeout_seconds = max(1.0, float(timeout_raw)) if timeout_raw not in (None, "") else 0.0
+    except (TypeError, ValueError):
+        timeout_seconds = 0.0
     return {
         "name": name,
         "enabled": bool(raw.get("enabled", True)),
@@ -99,6 +124,7 @@ def _provider_settings(raw: dict[str, Any]) -> dict[str, Any]:
         "model": str(raw.get("model") or "").strip(),
         "api_base": api_base,
         "daily_limit": daily_limit,
+        "timeout_seconds": timeout_seconds,
     }
 
 
@@ -189,6 +215,9 @@ class LLMService:
         self.timeout = max(1.0, cfg.get_float("llm.timeout_seconds", 60))
         self.max_requests = max(0, cfg.get_int("llm.max_requests_per_run", 8))
         self.cache_enabled = cfg.get_bool("llm.cache_enabled", True)
+        self.rate_limit_retries = max(0, cfg.get_int("llm.rate_limit_retries", 2))
+        self.rate_limit_max_wait = max(0.0, cfg.get_float("llm.rate_limit_max_wait_seconds", 75))
+        self.circuit_breaker_after = max(1, cfg.get_int("llm.circuit_breaker_after", 2))
         self.requests_this_run = 0
         self.providers = [
             _provider_settings(item)
@@ -197,6 +226,7 @@ class LLMService:
         ]
         self._blocked_for_run: set[str] = set()
         self._quota_noted: set[str] = set()
+        self._failure_counts: dict[str, int] = {}
 
     # -- introspection ----------------------------------------------------
     def provider_status(self) -> list[dict[str, Any]]:
@@ -248,8 +278,9 @@ class LLMService:
                 payload["reasoning_effort"] = "low"
 
         def _send(body_payload: dict[str, Any]) -> Any:
+            timeout = float(provider.get("timeout_seconds") or 0) or self.timeout
             try:
-                return requester.post(url, json=body_payload, timeout=self.timeout, **request_kwargs)
+                return requester.post(url, json=body_payload, timeout=timeout, **request_kwargs)
             except requests.RequestException as exc:
                 raise LLMError(f"{name}: network error ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
             except Exception as exc:  # noqa: BLE001 - injected clients/tests, never crash pipeline
@@ -347,24 +378,56 @@ class LLMService:
                 raise LLMError("dry-run: live LLM requests are disabled (use dry-run offline drafts)")
 
             self.requests_this_run += 1
-            try:
-                text = self._request_text(provider, token, system, user)
-            except LLMError as exc:
+            text = ""
+            failure: LLMError | None = None
+            for retry_index in range(self.rate_limit_retries + 1):
+                try:
+                    text = self._request_text(provider, token, system, user)
+                    failure = None
+                    break
+                except LLMError as exc:
+                    failure = exc
+                    error_str = str(exc)
+                    if "HTTP 429" in error_str and retry_index < self.rate_limit_retries:
+                        wait = _retry_after_seconds(error_str)
+                        if wait is not None and wait <= self.rate_limit_max_wait:
+                            log.warning(
+                                "LLM provider %s rate limited; waiting %.1fs (retry %d/%d)",
+                                name, wait + 0.5, retry_index + 1, self.rate_limit_retries,
+                            )
+                            time.sleep(wait + 0.5)
+                            continue
+                    break
+            if failure is not None:
                 # Count the attempted request against the daily cap anyway.
                 self.state.quota_consume(name, self.day)
-                self._event("request_failed", str(exc), name)
-                errors.append(str(exc))
-                log.warning("LLM provider %s failed: %s", name, exc)
-                if "HTTP 429" in str(exc):
+                self._event("request_failed", str(failure), name)
+                errors.append(str(failure))
+                log.warning("LLM provider %s failed: %s", name, failure)
+                if "HTTP 429" in str(failure):
                     self._blocked_for_run.add(name)
+                else:
+                    fails = self._failure_counts.get(name, 0) + 1
+                    self._failure_counts[name] = fails
+                    if fails >= self.circuit_breaker_after:
+                        self._blocked_for_run.add(name)
+                        log.warning(
+                            "LLM provider %s skipped for the rest of this run after %d failures",
+                            name, fails,
+                        )
                 continue
 
+            self._failure_counts[name] = 0
             self.state.quota_consume(name, self.day)
             try:
                 data = extract_json_object(text)
             except LLMError as exc:
                 self._event("invalid_json", str(exc), name)
                 errors.append(f"{name}: {exc}")
+                fails = self._failure_counts.get(name, 0) + 1
+                self._failure_counts[name] = fails
+                if fails >= self.circuit_breaker_after:
+                    self._blocked_for_run.add(name)
                 continue
             if self.cache_enabled:
                 cache[cache_key] = {

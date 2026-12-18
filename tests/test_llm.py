@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import requests
 
@@ -287,6 +288,127 @@ class LLMServiceTests(unittest.TestCase):
             self.assertEqual(len(groq_calls), 3)
             self.assertEqual(state.quota_used("gemini", service.day), 2)
             self.assertEqual(state.quota_used("groq", service.day), 3)
+
+    def test_429_honors_retry_after_and_succeeds_without_blocking(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, env(GROQ_API_KEY="q"):
+            project = llm_project(tmp, extra={"llm": {
+                "providers": [
+                    {"name": "groq", "enabled": True, "token_env": "GROQ_API_KEY", "model": "openai/gpt-oss-120b", "daily_limit": 3},
+                ],
+                "rate_limit_retries": 1,
+                "rate_limit_max_wait_seconds": 75,
+            }})
+            state = StateStore.load(project.cfg.path("state"))
+            route = "https://api.groq.com/openai/v1/chat/completions"
+            session = FakePostSession({route: [
+                FakeJSONResponse(429, {"error": {"message": "Rate limit reached. Please try again in 2.5s."}}),
+                groq_reply({"ok": True}),
+            ]})
+            service = LLMService(project.cfg, state, now=NOW, session=session)
+            with patch("bot.llm.time.sleep") as sleep:
+                result = service.generate_json("s", "u")
+            self.assertEqual(result.provider, "groq")
+            self.assertEqual(result.data, {"ok": True})
+            self.assertEqual(len(session.calls), 2)
+            sleep.assert_called_once_with(3.0)
+            self.assertEqual(state.quota_used("groq", service.day), 1)
+            self.assertNotIn("groq", service._blocked_for_run)
+            self.assertEqual(service.provider_status()[0]["blocked_for_run"], False)
+
+    def test_429_long_wait_skips_provider_and_falls_back(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, env(GEMINI_API_KEY="g", GROQ_API_KEY="q"):
+            project = llm_project(tmp, extra={"llm": {"rate_limit_max_wait_seconds": 75}})
+            state = StateStore.load(project.cfg.path("state"))
+            route_gemini = "https://generativelanguage.googleapis.com/v1beta/models/gemini-test:generateContent"
+            route_groq = "https://api.groq.com/openai/v1/chat/completions"
+            session = FakePostSession({
+                route_gemini: FakeJSONResponse(429, {"error": {"message": "Rate limit reached. Please try again in 120s."}}),
+                route_groq: groq_reply({"fallback": True}),
+            })
+            service = LLMService(project.cfg, state, now=NOW, session=session)
+            with patch("bot.llm.time.sleep") as sleep:
+                result = service.generate_json("s", "u")
+            self.assertEqual(result.provider, "groq")
+            self.assertEqual(result.data, {"fallback": True})
+            self.assertEqual(len(session.calls), 2)
+            sleep.assert_not_called()
+            self.assertIn("gemini", service._blocked_for_run)
+            self.assertEqual(state.quota_used("gemini", service.day), 1)
+            self.assertEqual(state.quota_used("groq", service.day), 1)
+
+    def test_429_retries_exhausted_blocks_provider_for_run(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, env(GROQ_API_KEY="q"):
+            project = llm_project(tmp, extra={"llm": {
+                "providers": [
+                    {"name": "groq", "enabled": True, "token_env": "GROQ_API_KEY", "model": "openai/gpt-oss-120b", "daily_limit": 3},
+                ],
+                "rate_limit_retries": 1,
+                "rate_limit_max_wait_seconds": 75,
+            }})
+            state = StateStore.load(project.cfg.path("state"))
+            route = "https://api.groq.com/openai/v1/chat/completions"
+            limited = FakeJSONResponse(429, {"error": {"message": "Rate limit reached. Please try again in 1s."}})
+            session = FakePostSession({route: [limited, limited]})
+            service = LLMService(project.cfg, state, now=NOW, session=session)
+            with patch("bot.llm.time.sleep") as sleep:
+                with self.assertRaises(LLMError) as ctx:
+                    service.generate_json("s", "u")
+            self.assertIn("HTTP 429", str(ctx.exception))
+            self.assertEqual(len(session.calls), 2)
+            sleep.assert_called_once_with(1.5)
+            self.assertIn("groq", service._blocked_for_run)
+            self.assertEqual(state.quota_used("groq", service.day), 1)
+
+    def test_circuit_breaker_skips_repeatedly_failing_provider(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, env(GEMINI_API_KEY="g", GROQ_API_KEY="q"):
+            project = llm_project(tmp, extra={"llm": {
+                "providers": [
+                    {"name": "gemini", "enabled": True, "token_env": "GEMINI_API_KEY", "model": "gemini-test", "daily_limit": 10},
+                    {"name": "groq", "enabled": True, "token_env": "GROQ_API_KEY", "model": "groq-test", "daily_limit": 10},
+                ],
+                "max_requests_per_run": 10,
+                "circuit_breaker_after": 2,
+            }})
+            state = StateStore.load(project.cfg.path("state"))
+            route_gemini = "https://generativelanguage.googleapis.com/v1beta/models/gemini-test:generateContent"
+            route_groq = "https://api.groq.com/openai/v1/chat/completions"
+            session = FakePostSession({
+                route_gemini: [
+                    FakeJSONResponse(503, {"error": {"message": "high demand"}}),
+                    FakeJSONResponse(503, {"error": {"message": "high demand"}}),
+                ],
+                route_groq: [groq_reply({"n": 1}), groq_reply({"n": 2}), groq_reply({"n": 3})],
+            })
+            service = LLMService(project.cfg, state, now=NOW, session=session)
+            for i in range(1, 4):
+                self.assertEqual(service.generate_json("s", f"u{i}").data, {"n": i})
+            gemini_calls = [call for call in session.calls if "gemini" in call["url"]]
+            groq_calls = [call for call in session.calls if "groq" in call["url"]]
+            self.assertEqual(len(gemini_calls), 2)
+            self.assertEqual(len(groq_calls), 3)
+            self.assertIn("gemini", service._blocked_for_run)
+            self.assertEqual(state.quota_used("gemini", service.day), 2)
+            self.assertEqual(state.quota_used("groq", service.day), 3)
+
+    def test_per_provider_timeout_override(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, env(GEMINI_API_KEY="g", GROQ_API_KEY="q"):
+            project = llm_project(tmp, extra={"llm": {"providers": [
+                {"name": "gemini", "enabled": True, "token_env": "GEMINI_API_KEY", "model": "gemini-test", "daily_limit": 3, "timeout_seconds": 12},
+                {"name": "groq", "enabled": True, "token_env": "GROQ_API_KEY", "model": "groq-test", "daily_limit": 3, "timeout_seconds": 34},
+            ]}})
+            state = StateStore.load(project.cfg.path("state"))
+            route_gemini = "https://generativelanguage.googleapis.com/v1beta/models/gemini-test:generateContent"
+            route_groq = "https://api.groq.com/openai/v1/chat/completions"
+            session = FakePostSession({
+                route_gemini: [gemini_reply({"ok": 1}), FakeJSONResponse(503, {"error": {"message": "overloaded"}})],
+                route_groq: groq_reply({"ok": 2}),
+            })
+            service = LLMService(project.cfg, state, now=NOW, session=session)
+            self.assertEqual(service.generate_json("s", "u1").provider, "gemini")
+            self.assertEqual(service.generate_json("s", "u2").provider, "groq")
+            self.assertEqual(session.calls[0]["timeout"], 12.0)
+            self.assertEqual(session.calls[1]["timeout"], 12.0)
+            self.assertEqual(session.calls[2]["timeout"], 34.0)
 
     def test_network_error_and_malformed_provider_body(self) -> None:
         with tempfile.TemporaryDirectory() as tmp, env(GEMINI_API_KEY="g", GROQ_API_KEY="q"):

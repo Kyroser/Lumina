@@ -263,7 +263,7 @@ def _tools_context(cfg: Config, kb: ToolsKB, now: datetime) -> str:
         status = f"verified_access={tool.get('access_iran')}" if access_ok else ("fresh_but_access_unverified" if fresh else "UNVERIFIED")
         rows.append(
             f"- id={tool.get('id')} | name={tool.get('name')} | fa={tool.get('name_fa')} | "
-            f"what={truncate(normalize_ws(tool.get('what')), 160)} | status={status}"
+            f"what={truncate(normalize_ws(tool.get('what')), 100)} | status={status}"
         )
     return "\n".join(rows)
 
