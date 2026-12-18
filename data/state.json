@@ -1,16 +1,22 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T20:43:45+00:00",
+  "updated_at": "2026-12-18T20:49:26+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-18T18:08:19+00:00",
-  "last_collect_at": "2026-12-18T20:42:50+00:00",
+  "last_collect_at": "2026-12-18T20:47:17+00:00",
   "last_healthcheck_at": "2026-12-18T18:08:19+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
     "openai:73dd2a7b88": "2026-12-18T20:42:50+00:00",
-    "url:73dd2a7b88": "2026-12-18T20:42:50+00:00"
+    "url:73dd2a7b88": "2026-12-18T20:42:50+00:00",
+    "openai:7937d54a3b": "2026-12-18T20:47:17+00:00",
+    "url:7937d54a3b": "2026-12-18T20:47:17+00:00",
+    "huggingface:e86c773126": "2026-12-18T20:47:17+00:00",
+    "url:e86c773126": "2026-12-18T20:47:17+00:00",
+    "techcrunch-ai:d714817ae2": "2026-12-18T20:47:17+00:00",
+    "url:d714817ae2": "2026-12-18T20:47:17+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -18,8 +24,8 @@
       "groq": 6
     },
     "2026-12-19": {
-      "gemini": 4,
-      "groq": 9
+      "gemini": 6,
+      "groq": 15
     }
   },
   "llm_cache": {
@@ -423,6 +429,317 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-18T20:42:50+00:00"
+    },
+    "3b945f61c8dca9b00948140295616dd64edde13f": {
+      "data": {
+        "title": "نسخه‌ی رایگان یا پرداختی: چه زمانی کدوم گزینه بهتره؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو سطح استفاده داره: نسخهٔ رایگان با محدودیت روزانه و دسترسی به مدل‌های پایه، و پلن پرداختی که سرعت بالاتر، دسترسی به مدل‌های پیشرفته و اولویت در پردازش رو فراهم می‌کنه."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسی می‌تونه با نسخهٔ رایگان کار خودش رو راه‌اندازی کنه؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجو یا فریلنسر که فقط برای ایده‌پردازی، نوشتن متن کوتاه یا پرسش‌وپاسخ ساده نیاز دارد؛",
+              "کارمندانی که روزانه چند بار از هوش مصنوعی برای خلاصه‌سازی ایمیل یا تولید محتوا استفاده می‌کنند؛",
+              "کسانی که محدودیت هزینه دارند و می‌تونند صبر کنند تا محدودیت‌های روزانه‌اش برطرف شود."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی به پلن پرداختی نیاز دارید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پروژه‌های بزرگ یا تیمی که نیاز به پردازش مداوم و بدون وقفه دارد؛",
+              "کارهایی که به مدل‌های پیشرفته (مثلاً GPT‑4) برای دقت و خلاقیت بالاتر نیاز دارند؛",
+              "کاربرانی که می‌خواهند اولویت در صف پردازش داشته باشند و زمان انتظار را به حداقل برسانند."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در نهایت، اگر هدف‌تون فقط تست ایده یا کارهای روزمره است، نسخهٔ رایگان کافیه. اما برای کارهای حرفه‌ای، مداوم یا نیاز به قابلیت‌های پیشرفته، سرمایه‌گذاری روی پلن پرداختی می‌تونه بهره‌وری شما رو به‌طور قابل توجهی بالا بده."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#قیمت‌گذاری",
+          "#ابزارهای_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": "قیمت و جزئیات پلن‌های پرداختی چت‌جی‌پی‌تی در این زمان تأیید نشده؛ لطفاً قبل از تصمیم‌گیری آخرین اطلاعات را بررسی کنید."
+      },
+      "text": "{\"title\":\"نسخه‌ی رایگان یا پرداختی: چه زمانی کدوم گزینه بهتره؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی دو سطح استفاده داره: نسخهٔ رایگان با محدودیت روزانه و دسترسی به مدل‌های پایه، و پلن پرداختی که سرعت بالاتر، دسترسی به مدل‌های پیشرفته و اولویت در پردازش رو فراهم می‌کنه.\"},{\"kind\":\"heading\",\"text\":\"چه کسی می‌تونه با نسخهٔ رایگان کار خودش رو راه‌اندازی کنه؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجو یا فریلنسر که فقط برای ایده‌پردازی، نوشتن متن کوتاه یا پرسش‌وپاسخ ساده نیاز دارد؛\",\"کارمندانی که روزانه چند بار از هوش مصنوعی برای خلاصه‌سازی ایمیل یا تولید محتوا استفاده می‌کنند؛\",\"کسانی که محدودیت هزینه دارند و می‌تونند صبر کنند تا محدودیت‌های روزانه‌اش برطرف شود.\"]},{\"kind\":\"heading\",\"text\":\"چه زمانی به پلن پرداختی نیاز دارید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"پروژه‌های بزرگ یا تیمی که نیاز به پردازش مداوم و بدون وقفه دارد؛\",\"کارهایی که به مدل‌های پیشرفته (مثلاً GPT‑4) برای دقت و خلاقیت بالاتر نیاز دارند؛\",\"کاربرانی که می‌خواهند اولویت در صف پردازش داشته باشند و زمان انتظار را به حداقل برسانند.\"]},{\"kind\":\"paragraph\",\"text\":\"در نهایت، اگر هدف‌تون فقط تست ایده یا کارهای روزمره است، نسخهٔ رایگان کافیه. اما برای کارهای حرفه‌ای، مداوم یا نیاز به قابلیت‌های پیشرفته، سرمایه‌گذاری روی پلن پرداختی می‌تونه بهره‌وری شما رو به‌طور قابل توجهی بالا بده.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#قیمت‌گذاری\",\"#ابزارهای_دیجیتال\"],\"cta\":null,\"editorial_note\":\"قیمت و جزئیات پلن‌های پرداختی چت‌جی‌پی‌تی در این زمان تأیید نشده؛ لطفاً قبل از تصمیم‌گیری آخرین اطلاعات را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    "928c1cec76dfa13fc0747166cc0e98db80e207be": {
+      "data": {
+        "title": "نسخهٔ رایگان یا پرداختی: چه موقع کدومش مناسب‌تره؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو حالت اصلی داره: نسخهٔ رایگان که برای کارهای ساده و محدود مناسب است و پلن پرداختی که برای نیازهای حرفه‌ای‌تر و مداوم در نظر گرفته می‌شه."
+          },
+          {
+            "kind": "heading",
+            "text": "کی می‌تونه با نسخهٔ رایگان کارش رو پیش ببره؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجو یا فریلنسر که فقط برای ایده‌پردازی یا نوشتن متن کوتاه استفاده می‌کنه؛",
+              "کارمندانی که گاهی برای خلاصه‌سازی ایمیل یا تولید محتوای کوتاه نیاز دارند؛",
+              "کسانی که محدودیت هزینه دارند و می‌تونند صبر کنند تا محدودیت‌های روزانه رفع بشه."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "کی به پلن پرداختی نیاز پیدا می‌کنه؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پروژه‌های بزرگ یا تیمی که نیاز به پردازش مداوم و بدون وقفه دارند؛",
+              "کارهایی که به مدل‌های پیشرفته‌تر برای دقت و خلاقیت بالاتر نیاز دارند؛",
+              "کاربرانی که می‌خواهند در صف پردازش اولویت داشته باشند."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر هدف‌تان فقط تست ایده یا کارهای روزمره است، نسخهٔ رایگان کافی است. برای کارهای حرفه‌ای، مداوم یا نیاز به قابلیت‌های پیشرفته، می‌توانید پلن پرداختی را بررسی کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#قیمتگذاری"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دقیق دربارهٔ قیمت و ویژگی‌های پلن‌های پرداختی چت‌جی‌پی‌تی در این زمان تأیید نشده؛ لطفاً قبل از تصمیم‌گیری آخرین وضعیت را بررسی کنید."
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان یا پرداختی: چه موقع کدومش مناسب‌تره؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی دو حالت اصلی داره: نسخهٔ رایگان که برای کارهای ساده و محدود مناسب است و پلن پرداختی که برای نیازهای حرفه‌ای‌تر و مداوم در نظر گرفته می‌شه.\"},{\"kind\":\"heading\",\"text\":\"کی می‌تونه با نسخهٔ رایگان کارش رو پیش ببره؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجو یا فریلنسر که فقط برای ایده‌پردازی یا نوشتن متن کوتاه استفاده می‌کنه؛\",\"کارمندانی که گاهی برای خلاصه‌سازی ایمیل یا تولید محتوای کوتاه نیاز دارند؛\",\"کسانی که محدودیت هزینه دارند و می‌تونند صبر کنند تا محدودیت‌های روزانه رفع بشه.\"]},{\"kind\":\"heading\",\"text\":\"کی به پلن پرداختی نیاز پیدا می‌کنه؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"پروژه‌های بزرگ یا تیمی که نیاز به پردازش مداوم و بدون وقفه دارند؛\",\"کارهایی که به مدل‌های پیشرفته‌تر برای دقت و خلاقیت بالاتر نیاز دارند؛\",\"کاربرانی که می‌خواهند در صف پردازش اولویت داشته باشند.\"]},{\"kind\":\"paragraph\",\"text\":\"اگر هدف‌تان فقط تست ایده یا کارهای روزمره است، نسخهٔ رایگان کافی است. برای کارهای حرفه‌ای، مداوم یا نیاز به قابلیت‌های پیشرفته، می‌توانید پلن پرداختی را بررسی کنید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#قیمتگذاری\"],\"cta\":null,\"editorial_note\":\"اطلاعات دقیق دربارهٔ قیمت و ویژگی‌های پلن‌های پرداختی چت‌جی‌پی‌تی در این زمان تأیید نشده؛ لطفاً قبل از تصمیم‌گیری آخرین وضعیت را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    "a05d1946cbbbfd49d425af3b66b30014b4b3ed44": {
+      "data": {
+        "title": "سرمایه‌گذاری روی استارتاپ هوش مصنوعی: چرا فقط پول کافی نیست؟",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "news_funding_meaning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "سرمایه‌گذاری بزرگ در یک استارتاپ هوش مصنوعی می‌تواند نشان‌دهندهٔ اطمینان سرمایه‌گذاران باشد، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول یا موفقیت طولانی‌مدت نیست."
+          },
+          {
+            "kind": "paragraph",
+            "text": "یک نکتهٔ مهم این است که موفقیت واقعی در این حوزه به توانایی تیم در پیگیری نظارت انسانی بر خروجی‌های مدل‌ها بستگی دارد. OpenAI به‌طور مستمر نظارت انسانی روی تصمیمات هوش مصنوعی را اندازه‌گیری می‌کند تا از انحراف یا خطای مدل‌ها جلوگیری کند."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "بررسی شفافیت فرآیندهای توسعه؛ آیا تیم مستندات واضح دارد؟",
+              "ارزیابی مکانیزم‌های نظارت انسانی؛ آیا خطاهای مدل به‌سرعت شناسایی می‌شود؟",
+              "پایش پیشرفت پس از دریافت سرمایه؛ چه معیارهای عملکردی برای محصول تعریف شده‌اند؟"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+            "attribution": "OpenAI"
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#سرمایه_گذاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"سرمایه‌گذاری روی استارتاپ هوش مصنوعی: چرا فقط پول کافی نیست؟\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"news_funding_meaning\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"سرمایه‌گذاری بزرگ در یک استارتاپ هوش مصنوعی می‌تواند نشان‌دهندهٔ اطمینان سرمایه‌گذاران باشد، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول یا موفقیت طولانی‌مدت نیست.\"},{\"kind\":\"paragraph\",\"text\":\"یک نکتهٔ مهم این است که موفقیت واقعی در این حوزه به توانایی تیم در پیگیری نظارت انسانی بر خروجی‌های مدل‌ها بستگی دارد. OpenAI به‌طور مستمر نظارت انسانی روی تصمیمات هوش مصنوعی را اندازه‌گیری می‌کند تا از انحراف یا خطای مدل‌ها جلوگیری کند.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"بررسی شفافیت فرآیندهای توسعه؛ آیا تیم مستندات واضح دارد؟\",\"ارزیابی مکانیزم‌های نظارت انسانی؛ آیا خطاهای مدل به‌سرعت شناسایی می‌شود؟\",\"پایش پیشرفت پس از دریافت سرمایه؛ چه معیارهای عملکردی برای محصول تعریف شده‌اند؟\"]},{\"kind\":\"quote\",\"text\":\"OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\",\"attribution\":\"OpenAI\"}],\"facts\":[{\"claim\":\"OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#سرمایه_گذاری\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    "f0936e11bc90242f9d3d42994215e855aac188ab": {
+      "data": {
+        "title": "سرمایه‌گذاری روی استارتاپ هوش مصنوعی: چرا فقط پول کافی نیست؟",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "news_funding_meaning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "سرمایه‌گذاری بزرگ در یک استارتاپ هوش مصنوعی می‌تواند نشان‌دهندهٔ اعتماد سرمایه‌گذاران باشد، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول یا موفقیت بلندمدت نیست."
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای ارزیابی واقعی باید به توانایی تیم در پیگیری نظارت انسانی بر خروجی‌های مدل‌ها توجه کرد؛ این کار خطر انحراف و خطای مدل را کاهش می‌دهد."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "شفافیت فرآیندهای توسعه و مستندات واضح",
+              "مکانیزم‌های نظارت انسانی و شناسایی سریع خطاها",
+              "پایش پیشرفت پس از دریافت سرمایه با معیارهای عملکردی مشخص"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "OpenAI continuously measures human oversight in AI research.",
+            "attribution": "OpenAI"
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI continuously measures human oversight in AI research.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#سرمایه_گذاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"سرمایه‌گذاری روی استارتاپ هوش مصنوعی: چرا فقط پول کافی نیست؟\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"news_funding_meaning\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"سرمایه‌گذاری بزرگ در یک استارتاپ هوش مصنوعی می‌تواند نشان‌دهندهٔ اعتماد سرمایه‌گذاران باشد، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول یا موفقیت بلندمدت نیست.\"},{\"kind\":\"paragraph\",\"text\":\"برای ارزیابی واقعی باید به توانایی تیم در پیگیری نظارت انسانی بر خروجی‌های مدل‌ها توجه کرد؛ این کار خطر انحراف و خطای مدل را کاهش می‌دهد.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"شفافیت فرآیندهای توسعه و مستندات واضح\",\"مکانیزم‌های نظارت انسانی و شناسایی سریع خطاها\",\"پایش پیشرفت پس از دریافت سرمایه با معیارهای عملکردی مشخص\"]},{\"kind\":\"quote\",\"text\":\"OpenAI continuously measures human oversight in AI research.\",\"attribution\":\"OpenAI\"}],\"facts\":[{\"claim\":\"OpenAI continuously measures human oversight in AI research.\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#سرمایه_گذاری\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    "09e65b8cb34ef0f23b248320e42ee4dda8aa8789": {
+      "data": {
+        "title": "NVIDIA releases Nemotron 3.5 model that improves Arabic speech‑to‑text accuracy",
+        "type": "news",
+        "entities": [
+          "NVIDIA",
+          "Nemotron 3.5",
+          "Arabic ASR"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "NVIDIA announced the Nemotron 3.5 model, a large language model fine‑tuned for automatic speech recognition (ASR) in Arabic. The release highlights that prompting the model in Arabic yields noticeably better transcription quality than using English prompts."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Why it matters for Iranian readers: many Persian‑speaking users also work with Arabic content—news, religious texts, or regional media. A more accurate Arabic ASR can be leveraged for multilingual transcription pipelines, saving time when converting interviews or webinars that mix Persian and Arabic."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Try the Nemotron 3.5 model on Hugging Face’s inference API (requires a free account).",
+              "Provide Arabic prompts when you call the model; the same English prompt may give lower quality results.",
+              "Combine the output with a Persian‑language post‑processing script to clean up punctuation and integrate into your workflow."
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "NVIDIA released the Nemotron 3.5 model for Arabic ASR and noted that prompt language affects transcription quality",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#ArabicASR",
+          "#NVIDIA"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"NVIDIA releases Nemotron 3.5 model that improves Arabic speech‑to‑text accuracy\",\"type\":\"news\",\"entities\":[\"NVIDIA\",\"Nemotron 3.5\",\"Arabic ASR\"],\"angle\":\"global_ai_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"NVIDIA announced the Nemotron 3.5 model, a large language model fine‑tuned for automatic speech recognition (ASR) in Arabic. The release highlights that prompting the model in Arabic yields noticeably better transcription quality than using English prompts.\"},{\"kind\":\"paragraph\",\"text\":\"Why it matters for Iranian readers: many Persian‑speaking users also work with Arabic content—news, religious texts, or regional media. A more accurate Arabic ASR can be leveraged for multilingual transcription pipelines, saving time when converting interviews or webinars that mix Persian and Arabic.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Try the Nemotron 3.5 model on Hugging Face’s inference API (requires a free account).\",\"Provide Arabic prompts when you call the model; the same English prompt may give lower quality results.\",\"Combine the output with a Persian‑language post‑processing script to clean up punctuation and integrate into your workflow.\" ]}],\"facts\":[{\"claim\":\"NVIDIA released the Nemotron 3.5 model for Arabic ASR and noted that prompt language affects transcription quality\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#ArabicASR\",\"#NVIDIA\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    "208027628c38f7e53ec918713d8b7df3fb85cb25": {
+      "data": {
+        "title": "NVIDIA's Nemotron 3.5 improves Arabic speech‑to‑text when prompted in Arabic",
+        "type": "news",
+        "entities": [
+          "NVIDIA",
+          "Nemotron 3.5",
+          "Arabic ASR"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "NVIDIA released the Nemotron 3.5 model, a large language model tuned for automatic speech recognition (ASR) in Arabic. The blog notes that using Arabic prompts with the model yields noticeably better transcription quality than English prompts."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Why it matters for Iranian readers: many Persian‑speaking professionals handle Arabic content—news, religious texts, or regional media. More accurate Arabic ASR can streamline multilingual transcription pipelines, saving time when converting interviews or webinars that mix Persian and Arabic."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Run the Nemotron 3.5 model through Hugging Face’s inference platform (if you have access).",
+              "Provide prompts in Arabic to get the best transcription results.",
+              "Post‑process the output with a simple Persian‑language script to clean punctuation and integrate it into your workflow."
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "NVIDIA released the Nemotron 3.5 model for Arabic ASR and highlighted that prompt language affects transcription quality",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#ArabicASR",
+          "#NVIDIA"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"NVIDIA's Nemotron 3.5 improves Arabic speech‑to‑text when prompted in Arabic\",\"type\":\"news\",\"entities\":[\"NVIDIA\",\"Nemotron 3.5\",\"Arabic ASR\"],\"angle\":\"global_ai_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"NVIDIA released the Nemotron 3.5 model, a large language model tuned for automatic speech recognition (ASR) in Arabic. The blog notes that using Arabic prompts with the model yields noticeably better transcription quality than English prompts.\"},{\"kind\":\"paragraph\",\"text\":\"Why it matters for Iranian readers: many Persian‑speaking professionals handle Arabic content—news, religious texts, or regional media. More accurate Arabic ASR can streamline multilingual transcription pipelines, saving time when converting interviews or webinars that mix Persian and Arabic.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Run the Nemotron 3.5 model through Hugging Face’s inference platform (if you have access).\",\"Provide prompts in Arabic to get the best transcription results.\",\"Post‑process the output with a simple Persian‑language script to clean punctuation and integrate it into your workflow.\"]}],\"facts\":[{\"claim\":\"NVIDIA released the Nemotron 3.5 model for Arabic ASR and highlighted that prompt language affects transcription quality\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#ArabicASR\",\"#NVIDIA\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:47:17+00:00"
     }
   },
   "llm_events": [
@@ -629,6 +946,54 @@
       "kind": "request_failed",
       "provider": "groq",
       "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3365, Requested 4719. Please try again in 630ms. Need more tokens? Upgrade to Dev Tier today at https://console.gr"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: gene"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:47:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -636,25 +1001,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:42:51+00:00"
+      "checked_at": "2026-12-18T20:47:18+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-18T20:42:51+00:00"
+      "checked_at": "2026-12-18T20:47:18+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:42:51+00:00"
+      "checked_at": "2026-12-18T20:47:18+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:42:51+00:00"
+      "checked_at": "2026-12-18T20:47:18+00:00"
     }
   },
   "sources_daily": {
@@ -866,7 +1231,7 @@
       }
     },
     "2026-12-19": {
-      "at": "2026-12-18T20:42:50+00:00",
+      "at": "2026-12-18T20:47:17+00:00",
       "generated": [
         {
           "post_id": "p_20261218_865cda",
@@ -915,6 +1280,30 @@
           "issue_codes": [
             "unsupported_entity"
           ]
+        },
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.6,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "news_funding_meaning",
+          "score": 9.5,
+          "issue_codes": [
+            "unsupported_quote"
+          ]
+        },
+        {
+          "language": "en",
+          "angle": "global_ai_update",
+          "score": 8.6,
+          "issue_codes": [
+            "unverified_claim"
+          ]
         }
       ],
       "errors": [
@@ -922,7 +1311,10 @@
         "rewrite failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens pe…",
         "generation failed (en/global_ai_update): no LLM provider has a token configured ()",
         "generation failed (fa/free_vs_paid_verdict): no LLM provider has a token configured ()",
-        "generation failed (fa/explain_ai_agents): no LLM provider has a token configured ()"
+        "generation failed (fa/explain_ai_agents): no LLM provider has a token configured ()",
+        "generation failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
+        "generation failed (fa/explain_ai_agents): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
+        "generation failed (fa/explain_open_vs_closed_models): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached"
       ],
       "sources": {
         "feeds": 4,
@@ -930,7 +1322,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 20,
+        "new_items": 18,
         "results": [
           {
             "source": "openai",
@@ -974,7 +1366,7 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 160,
+    "collected": 178,
     "generated": 5,
     "commands": 2
   },
@@ -1064,43 +1456,6 @@
     "tool_spotlight": "2026-12-18"
   },
   "proposed_angles": [
-    {
-      "id": "trend_18716959ec",
-      "label": "Trending topic: chatgpt",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «chatgpt» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Global post-election report | PerfectTed is making AI everyone’s advantage",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai",
-      "breaking": false,
-      "score": 4.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "gap_fa_tutorial",
-      "label": "شکاف محتوایی: tutorial (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "tutorial",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tutorial نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "tutorial"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
     {
       "id": "gap_fa_tool_of_day",
       "label": "شکاف محتوایی: tool_of_day (fa)",
@@ -1617,6 +1972,44 @@
       "breaking": false,
       "score": 7.5,
       "created_at": "2026-12-18T20:42:50+00:00"
+    },
+    {
+      "id": "prop_5132bb6fee",
+      "label": "Source angle: Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "huggingface",
+      "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    {
+      "id": "prop_660a41ffbf",
+      "label": "Source angle: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "huggingface",
+      "created_at": "2026-12-18T20:47:17+00:00"
     }
   ],
   "owner_inputs": [],
@@ -1681,7 +2074,7 @@
   ],
   "trending": {
     "day": "2026-12-19",
-    "updated_at": "2026-12-18T20:42:50+00:00",
+    "updated_at": "2026-12-18T20:47:17+00:00",
     "topics": [
       {
         "topic": "openai",
