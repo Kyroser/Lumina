@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T15:01:22+00:00",
+  "updated_at": "2026-12-18T18:08:25+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": null,
+  "last_publish_at": "2026-12-18T18:08:19+00:00",
   "last_collect_at": "2026-12-18T14:41:23+00:00",
-  "last_healthcheck_at": null,
+  "last_healthcheck_at": "2026-12-18T18:08:19+00:00",
   "seen": {},
   "quota": {
     "2026-12-18": {
@@ -354,10 +354,10 @@
   "paused": false,
   "paused_at": null,
   "platform_paused": {},
-  "admin_offset": 0,
-  "admin_last_update_at": null,
+  "admin_offset": 810625422,
+  "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 0,
+    "published": 1,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -369,15 +369,79 @@
     "2026-12-18": {
       "planned": {
         "telegram": 2
+      },
+      "published": {
+        "telegram": 1
       }
     }
   },
-  "platform_health": {},
+  "platform_health": {
+    "telegram": {
+      "status": "ok",
+      "ok": true,
+      "checked_at": "2026-12-18T18:08:19+00:00",
+      "last_ok_at": "2026-12-18T18:08:19+00:00",
+      "error_kind": "",
+      "message": "ok",
+      "latency_ms": 1017,
+      "details": {
+        "bot": "luminafa_bot",
+        "chat_title": "Lumina",
+        "chat_type": "channel",
+        "chat_id": -1005973603235,
+        "bot_status": "administrator"
+      }
+    }
+  },
   "platform_events": [],
-  "published_history": [],
-  "variety_log": {},
-  "entity_cooldowns": {},
-  "angle_usage": {},
+  "published_history": [
+    {
+      "id": "p_20261218_8c6857",
+      "day": "2026-12-18",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_spotlight",
+      "entities": [
+        "Canva"
+      ],
+      "title": "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی",
+      "text": "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی\nاگر می‌خواهی بدون مهارت گرافیک یک بنر تبلیغاتی یا پست اینستاگرامی جذاب بسازی، می‌توانی از قابلیت Magic Studio در کانوا استفاده کنی؛ فقط متن و چند کلیدواژه بده، بقیه کار هوش مصنوعی انجام می‌دهد.\nبه سایت یا اپ کانوا وارد شو و یک پروژه جدید (مثلاً Instagram Post) انتخاب کن.\nدر قسمت «Magic Write» بگو: «یک بنر ساده برای فروش کتاب برنامه‌نویسی با رنگ‌های آبی‑سفید، شامل عنوان «کد بزن، کتاب بخون» باشد».\nنتیجه را ببین، رنگ‌ها یا فونت‌ها را در صورت نیاز ویرایش کن و سپس دانلود یا مستقیم در شبکه‌های اجتماعی منتشر کن.\nمحدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2026-12-18T18:08:19+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "3"
+      },
+      "published_by_day": {
+        "telegram": "2026-12-18"
+      }
+    }
+  ],
+  "variety_log": {
+    "2026-12-18": {
+      "types": {
+        "tool_of_day": 1
+      },
+      "entities": {
+        "canva": 1
+      },
+      "angles": {
+        "tool_spotlight": 1
+      },
+      "languages": {
+        "fa": 1
+      }
+    }
+  },
+  "entity_cooldowns": {
+    "canva": "2026-12-18"
+  },
+  "angle_usage": {
+    "tool_spotlight": "2026-12-18"
+  },
   "proposed_angles": [
     {
       "id": "prop_42110b3d57",
@@ -935,11 +999,25 @@
     }
   ],
   "owner_inputs": [],
-  "platform_usage": {},
+  "platform_usage": {
+    "telegram": {
+      "2026-12": {
+        "posts": 1,
+        "requests": 1,
+        "updated_at": "2026-12-18T18:08:19+00:00"
+      }
+    }
+  },
   "style": {
-    "openings": [],
-    "closings": [],
-    "types": [],
+    "openings": [
+      "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی"
+    ],
+    "closings": [
+      "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید."
+    ],
+    "types": [
+      "tool_of_day"
+    ],
     "emoji_sets": []
   },
   "notes": [],
