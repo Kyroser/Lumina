@@ -1,0 +1,4 @@
+# Smart three-way merge for shared runtime JSON changed by concurrent workflows
+# (configured in .github/workflows/*.yml via merge.lumina-json.driver).
+data/state.json merge=lumina-json
+data/queue.json merge=lumina-json

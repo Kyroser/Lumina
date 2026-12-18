@@ -88,8 +88,10 @@ jobs:
             exit 0
           fi
           git commit -m "chore(reports): daily/weekly reports $(date -u +%Y-%m-%dT%H:%MZ)"
+          git config merge.lumina-json.name "Lumina JSON state/queue merge"
+          git config merge.lumina-json.driver "python3 -m bot.jsonmerge %O %A %B %L %P"
           for attempt in 1 2 3; do
-            if git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase --no-edit origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
               echo "Pushed on attempt $attempt."
               exit 0
             fi
