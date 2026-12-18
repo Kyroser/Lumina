@@ -335,13 +335,8 @@ llm:
   # Tried in order; a provider is skipped when its token is missing or its
   # daily_limit (stored per Tehran-local day in state.json) is exhausted.
   providers:
-    - name: gemini
-      enabled: true
-      token_env: GEMINI_API_KEY
-      model: gemini-3.8-flash          # verify current free-tier model name in Google AI docs
-      api_base: https://generativelanguage.googleapis.com/v1beta
-      timeout_seconds: 25              # fail fast so Groq fallback does not wait a minute
-      daily_limit: 200                 # conservative Lumina cap, not a claim about Google's exact quota
+    # Groq is tried first because it has been more reliable here; Gemini stays
+    # as fallback when its free-tier quota/timeouts allow.
     - name: groq
       enabled: true
       token_env: GROQ_API_KEY
@@ -349,6 +344,13 @@ llm:
       api_base: https://api.groq.com/openai/v1
       timeout_seconds: 60
       daily_limit: 500                 # conservative Lumina cap
+    - name: gemini
+      enabled: true
+      token_env: GEMINI_API_KEY
+      model: gemini-3.8-flash          # verify current free-tier model name in Google AI docs
+      api_base: https://generativelanguage.googleapis.com/v1beta
+      timeout_seconds: 25              # fail fast so Groq fallback does not wait a minute
+      daily_limit: 15                  # Google's free tier for this model showed a 20 request/day cap
   temperature: 0.7
   max_output_tokens: 1000              # fits Groq's 8000 TPM free-tier limit with two requests/min
   timeout_seconds: 60
@@ -357,13 +359,13 @@ llm:
   rate_limit_max_wait_seconds: 75      # longer waits skip the provider for this run
   circuit_breaker_after: 2             # skip a repeatedly failing provider for the rest of the run
   cache_enabled: true                  # identical prompt -> cached in state.json (30 days)
-  system_prompt_max_chars: 6000        # persona core rules without the long examples (saves Groq TPM)
+  system_prompt_max_chars: 7160        # persona rules + JSON contract without the long examples
 
 writer:
   max_posts_per_run: 3                 # daily totals still capped by content.posts_per_day
   lead_minutes: 15                     # earliest slot after the current time
   slot_round_minutes: 5
-  source_excerpt_chars: 600            # max source text passed to the LLM (keeps Groq TPM usage low)
+  source_excerpt_chars: 900            # max source text passed to the LLM (balances grounding and TPM)
   recent_titles_in_prompt: 4           # recent titles shown to the writer to avoid repeats
   recent_excerpt_chars: 160
 

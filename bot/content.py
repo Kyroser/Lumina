@@ -275,6 +275,9 @@ def build_system_prompt(cfg: Config) -> str:
         "- Output ONLY one valid JSON object. No markdown fences, no commentary before/after.\n"
         "- Never invent prices, statistics, dates, versions, quotes or links.\n"
         "- If a tool's price/access status is UNVERIFIED, hedge it and tell the reader to verify; never write an absolute claim.\n"
+        "- Price/access safety: never state a tool's price, free/paid plan, quota, or access status (especially in Iran) as fact unless its tools.json status is verified_access. If unverified, either omit those details or put an explicit hedge in the same sentence (e.g. «ممکن است تغییر کند؛ صفحهٔ رسمی را بررسی کنید» / \"may change; check the official page\"). Never use absolute claims like «کاملاً رایگان» or \"always free\".\n"
+        "- Source grounding: when a SOURCE EXCERPT is provided, use only entities, numbers, dates and quotes that appear in the excerpt. Do not put quotation marks around paraphrases; only quote exact words from the excerpt. With no source excerpt, avoid quotation marks and invented quotes.\n"
+        "- facts: use source:'source' only for claims stated in the source excerpt; use source:'tools' only for verified tools; keep facts empty when unsure and never put unverified price/access claims in facts.\n"
         "- Return `cta` as null; the pipeline chooses CTA separately.\n"
         "- Write in the exact requested language (fa = natural Persian, en = clear English).\n"
     )

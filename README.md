@@ -238,11 +238,11 @@ llm:
   rate_limit_max_wait_seconds: 75
   circuit_breaker_after: 2      # skip a failing provider for the rest of the run
   timeout_seconds: 60
-  system_prompt_max_chars: 6000
+  system_prompt_max_chars: 7160
 
 writer:
   max_posts_per_run: 3
-  source_excerpt_chars: 600    # excerpt sent to the LLM
+  source_excerpt_chars: 900    # excerpt sent to the LLM
   recent_titles_in_prompt: 4
 
 sources:

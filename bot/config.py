@@ -218,7 +218,7 @@ DEFAULTS: dict[str, Any] = {
         "rate_limit_max_wait_seconds": 75,
         "circuit_breaker_after": 2,
         "cache_enabled": True,
-        "system_prompt_max_chars": 6000,
+        "system_prompt_max_chars": 7160,
     },
     "sources": {
         "enabled": False,
@@ -236,7 +236,7 @@ DEFAULTS: dict[str, Any] = {
         "max_posts_per_run": 3,
         "lead_minutes": 15,
         "slot_round_minutes": 5,
-        "source_excerpt_chars": 600,
+        "source_excerpt_chars": 900,
         "recent_titles_in_prompt": 4,
         "recent_excerpt_chars": 160,
     },
