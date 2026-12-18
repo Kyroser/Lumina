@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T20:58:30+00:00",
+  "updated_at": "2026-12-18T21:04:00+00:00",
   "posts": [
     {
       "id": "p_20261218_865cda",
@@ -112,120 +112,6 @@
           "platform": "telegram",
           "status": "awaiting_approval",
           "scheduled_at": "2026-12-19T04:33:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-18T20:38:35+00:00",
-      "updated_at": "2026-12-18T20:38:35+00:00"
-    },
-    {
-      "id": "p_20261218_1dfd83",
-      "language": "en",
-      "type": "tutorial",
-      "angle": "en_workflow_15_minutes",
-      "entities": [
-        "ChatGPT"
-      ],
-      "title": "Summarize a report in 15 minutes with AI",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Need a quick summary of a long report? You can do it in three short steps using an AI chat assistant like ChatGPT."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Open the report and copy the key sections (introduction, findings, conclusion).",
-            "Paste the text into ChatGPT and ask: “Summarize the main points in 3‑4 sentences.”",
-            "Read the output, verify that the core ideas are captured, and edit any missing details."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "⚠️ Safety note: AI can miss nuances or hallucinate. Always compare the summary with the original text before sharing it."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261218_1dfd83/tip_card.png",
-          "template": "tip_card",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "hashtags": [
-        "#productivity",
-        "#AIworkflow"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 62,
-        "char_count": 486,
-        "checked_at": "2026-12-18T20:38:35+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tip_card",
-          "files": [
-            "media/generated/p_20261218_1dfd83/tip_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "awaiting_approval",
-          "scheduled_at": "2026-12-19T05:20:00+00:00",
           "title": "",
           "text": "",
           "hashtags": null,
@@ -635,6 +521,120 @@
       },
       "created_at": "2026-12-18T14:41:23+00:00",
       "updated_at": "2026-12-18T18:08:19+00:00"
+    },
+    {
+      "id": "p_20261218_1dfd83",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_workflow_15_minutes",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "Summarize a report in 15 minutes with AI",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Need a quick summary of a long report? You can do it in three short steps using an AI chat assistant like ChatGPT."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Open the report and copy the key sections (introduction, findings, conclusion).",
+            "Paste the text into ChatGPT and ask: “Summarize the main points in 3‑4 sentences.”",
+            "Read the output, verify that the core ideas are captured, and edit any missing details."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "⚠️ Safety note: AI can miss nuances or hallucinate. Always compare the summary with the original text before sharing it."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261218_1dfd83/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#productivity",
+        "#AIworkflow"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 62,
+        "char_count": 486,
+        "checked_at": "2026-12-18T20:38:35+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261218_1dfd83/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-19T05:20:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-18T20:38:35+00:00",
+      "updated_at": "2026-12-18T21:04:00+00:00"
     }
   ]
 }
