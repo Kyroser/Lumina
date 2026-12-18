@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T14:57:14+00:00",
+  "updated_at": "2026-12-18T15:01:22+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": null,
   "last_collect_at": "2026-12-18T14:41:23+00:00",
@@ -961,6 +961,14 @@
       "action": "ok",
       "ok": true,
       "message": "✅ پست <code>p_20261218_8c6857</code> تأیید شد (1 مورد) و طبق زمان‌بندی منتشر می‌شود.",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-18T15:01:22+00:00",
+      "id": "cmd_20261218T150036Z_f4aab",
+      "action": "ok",
+      "ok": false,
+      "message": "ℹ️ پست <code>p_20261218_8c6857</code> موردی در انتظار تأیید ندارد.",
       "by": "dashboard"
     }
   ],
