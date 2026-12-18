@@ -1,16 +1,16 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T20:13:37+00:00",
+  "updated_at": "2026-12-18T20:23:26+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-18T18:08:19+00:00",
-  "last_collect_at": "2026-12-18T14:41:23+00:00",
+  "last_collect_at": "2026-12-18T20:18:19+00:00",
   "last_healthcheck_at": "2026-12-18T18:08:19+00:00",
   "seen": {},
   "quota": {
     "2026-12-18": {
-      "gemini": 9,
-      "groq": 5
+      "gemini": 15,
+      "groq": 6
     }
   },
   "llm_cache": {
@@ -187,32 +187,74 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "groq",
+      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6963, Requested 7197. Please try again in 46.2s.…"
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
+    },
+    {
+      "at": "2026-12-18T20:18:19+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 6,
+      "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T14:41:24+00:00"
+      "checked_at": "2026-12-18T20:18:21+00:00"
     },
     "deepmind": {
       "status": "ok",
-      "items": 4,
+      "items": 2,
       "error": "",
-      "checked_at": "2026-12-18T14:41:24+00:00"
+      "checked_at": "2026-12-18T20:18:21+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T14:41:24+00:00"
+      "checked_at": "2026-12-18T20:18:21+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T14:41:24+00:00"
+      "checked_at": "2026-12-18T20:18:21+00:00"
     }
   },
   "sources_daily": {
@@ -225,13 +267,13 @@
         {
           "source": "openai",
           "status": "ok",
-          "items": 6,
+          "items": 8,
           "error": ""
         },
         {
           "source": "deepmind",
           "status": "ok",
-          "items": 4,
+          "items": 2,
           "error": ""
         },
         {
@@ -278,7 +320,7 @@
   },
   "editor_log": {
     "2026-12-18": {
-      "at": "2026-12-18T14:41:23+00:00",
+      "at": "2026-12-18T20:18:19+00:00",
       "generated": [
         {
           "post_id": "p_20261218_77762d",
@@ -309,7 +351,13 @@
         "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: token GROQ_API_KEY is missing",
         "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: HTTP 404: The model `llama-3.3-70b…",
         "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0)); groq: HTTP 404: The model…",
-        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: HTTP 400: Failed to generate JSON.…"
+        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: HTTP 400: Failed to generate JSON.…",
+        "generation failed (fa/iran_remote_work_security): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0)); groq: HTTP 429: Rate limit…",
+        "generation failed (fa/weekend_practice): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+        "generation failed (en/en_compare_free_paid): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))",
+        "generation failed (en/en_explain_concept): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))",
+        "generation failed (fa/free_vs_paid_verdict): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))",
+        "generation failed (fa/mistake_to_fix): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
       ],
       "sources": {
         "feeds": 4,
@@ -322,14 +370,14 @@
           {
             "source": "openai",
             "status": "ok",
-            "items": 6,
+            "items": 8,
             "error": "",
             "url": "https://openai.com/news/rss.xml"
           },
           {
             "source": "deepmind",
             "status": "ok",
-            "items": 4,
+            "items": 2,
             "error": "",
             "url": "https://deepmind.google/blog/rss.xml"
           },
@@ -361,7 +409,7 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 100,
+    "collected": 120,
     "generated": 2,
     "commands": 2
   },
@@ -446,177 +494,6 @@
     "tool_spotlight": "2026-12-18"
   },
   "proposed_angles": [
-    {
-      "id": "prop_42110b3d57",
-      "label": "Source angle: Advancing frontier cyber defense with Gemini Titanium",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Advancing frontier cyber defense with Gemini Titanium",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source_title": "Advancing frontier cyber defense with Gemini Titanium",
-      "source": "deepmind",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_873136f4b2",
-      "label": "Source angle: How Gemini 4 is helping scientists accelerate their research",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: How Gemini 4 is helping scientists accelerate their research",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "source_title": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "deepmind",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_49a7ca2542",
-      "label": "Source angle: Lyria 4: Evolving music generation into co-production",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Lyria 4: Evolving music generation into co-production",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "source_title": "Lyria 4: Evolving music generation into co-production",
-      "source": "deepmind",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_8658ae0adb",
-      "label": "Source angle: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "deepmind",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_b35bff7c8b",
-      "label": "Source angle: Dynamic Weird Machine Programming",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source_title": "Dynamic Weird Machine Programming",
-      "source": "openai",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_3c8680d298",
-      "label": "Source angle: Global post-election report",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/global-post-election-report",
-      "source_title": "Global post-election report",
-      "source": "openai",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_500f205313",
-      "label": "Source angle: How Brex is testing Daybreak to speed up security reviews",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source_title": "How Brex is testing Daybreak to speed up security reviews",
-      "source": "openai",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_47fafbcac0",
-      "label": "Source angle: How Deutsche Telekom turns conversation into connection",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source_title": "How Deutsche Telekom turns conversation into connection",
-      "source": "openai",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "prop_b9c9869abe",
-      "label": "Source angle: PerfectTed is making AI everyone’s advantage",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/perfectted",
-      "source_title": "PerfectTed is making AI everyone’s advantage",
-      "source": "openai",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
     {
       "id": "prop_195bc86b47",
       "label": "Source angle: The judgement bubble",
@@ -999,6 +876,182 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-18T14:27:55+00:00"
+    },
+    {
+      "id": "prop_1329d71670",
+      "label": "Source angle: How we built Intelligent UI in ChatGPT",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source_title": "How we built Intelligent UI in ChatGPT",
+      "source": "openai",
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "prop_a2a10c53f3",
+      "label": "Source angle: Introducing GPT-Live-1.2 with full-duplex video",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source_title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "openai",
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "prop_85b5c49457",
+      "label": "Source angle: Market beyond your means",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "source_title": "Market beyond your means",
+      "source": "openai",
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "prop_d921d743a9",
+      "label": "Source angle: Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "openai",
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "trend_3aebb30701",
+      "label": "Trending topic: live",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «live» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | OpenAI adds live video chat to ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "trend_c446b86038",
+      "label": "Trending topic: means",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «means» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | OpenAI adds live video chat to ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "trend_8f4bf38a41",
+      "label": "Trending topic: phone",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «phone» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | OpenAI adds live video chat to ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "trend_ab43caca9b",
+      "label": "Trending topic: through",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «through» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: SmolSwarm: learning to collaborate through self-distillation | OpenAI adds live video chat to ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:huggingface,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "trend_8496eada57",
+      "label": "Trending topic: codex",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «codex» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | PerfectTed is making AI everyone’s advantage | Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-18T20:18:19+00:00"
     }
   ],
   "owner_inputs": [],
@@ -1063,14 +1116,80 @@
   ],
   "trending": {
     "day": "2026-12-18",
-    "updated_at": "2026-12-18T14:41:23+00:00",
+    "updated_at": "2026-12-18T20:18:19+00:00",
     "topics": [
       {
-        "topic": "language",
+        "topic": "openai",
+        "count": 7,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 13.0,
+        "sample_titles": [
+          "Global post-election report",
+          "How Deutsche Telekom turns conversation into connection",
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      },
+      {
+        "topic": "chatgpt",
+        "count": 6,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 12.0,
+        "sample_titles": [
+          "Global post-election report",
+          "How we built Intelligent UI in ChatGPT",
+          "Introducing GPT-Live-1.2 with full-duplex video"
+        ]
+      },
+      {
+        "topic": "live",
         "count": 2,
         "sources": [
-          "huggingface",
-          "openai"
+          "deepmind",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "OpenAI adds live video chat to ChatGPT"
+        ]
+      },
+      {
+        "topic": "means",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Market beyond your means",
+          "OpenAI adds live video chat to ChatGPT"
+        ]
+      },
+      {
+        "topic": "phone",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
         ],
         "source_count": 2,
         "fresh": true,
@@ -1078,7 +1197,23 @@
         "score": 8.0,
         "sample_titles": [
           "How Deutsche Telekom turns conversation into connection",
-          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+          "OpenAI adds live video chat to ChatGPT"
+        ]
+      },
+      {
+        "topic": "through",
+        "count": 2,
+        "sources": [
+          "huggingface",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "SmolSwarm: learning to collaborate through self-distillation",
+          "OpenAI adds live video chat to ChatGPT"
         ]
       },
       {
@@ -1099,98 +1234,19 @@
         ]
       },
       {
-        "topic": "openai",
-        "count": 4,
-        "sources": [
-          "openai"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Dynamic Weird Machine Programming",
-          "Global post-election report",
-          "How Deutsche Telekom turns conversation into connection"
-        ]
-      },
-      {
-        "topic": "cyber",
-        "count": 2,
-        "sources": [
-          "deepmind",
-          "openai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Advancing frontier cyber defense with Gemini Titanium",
-          "Dynamic Weird Machine Programming"
-        ]
-      },
-      {
-        "topic": "models",
-        "count": 2,
-        "sources": [
-          "huggingface",
-          "openai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "How Deutsche Telekom turns conversation into connection",
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-        ]
-      },
-      {
-        "topic": "real-time",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "How Deutsche Telekom turns conversation into connection",
-          "Thinking Machines launches its real-time AI model in limited preview"
-        ]
-      },
-      {
-        "topic": "gemini",
+        "topic": "codex",
         "count": 3,
         "sources": [
-          "deepmind"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 5.5,
-        "sample_titles": [
-          "Advancing frontier cyber defense with Gemini Titanium",
-          "How Gemini 4 is helping scientists accelerate their research",
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
-        ]
-      },
-      {
-        "topic": "chatgpt",
-        "count": 2,
-        "sources": [
           "openai"
         ],
         "source_count": 1,
-        "fresh": false,
+        "fresh": true,
         "breaking": false,
-        "score": 4.5,
+        "score": 7.0,
         "sample_titles": [
-          "Global post-election report",
-          "PerfectTed is making AI everyone’s advantage"
+          "How Deutsche Telekom turns conversation into connection",
+          "PerfectTed is making AI everyone’s advantage",
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
         ]
       }
     ]
