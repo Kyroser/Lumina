@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T14:38:21+00:00",
+  "updated_at": "2026-12-18T14:42:27+00:00",
   "posts": [
     {
       "id": "p_20261218_77762d",
@@ -133,6 +133,125 @@
       },
       "created_at": "2026-12-18T14:37:10+00:00",
       "updated_at": "2026-12-18T14:37:10+00:00"
+    },
+    {
+      "id": "p_20261218_8c6857",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_spotlight",
+      "entities": [
+        "Canva"
+      ],
+      "title": "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "اگر می‌خواهی بدون مهارت گرافیک یک بنر تبلیغاتی یا پست اینستاگرامی جذاب بسازی، می‌توانی از قابلیت Magic Studio در کانوا استفاده کنی؛ فقط متن و چند کلیدواژه بده، بقیه کار هوش مصنوعی انجام می‌دهد."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "به سایت یا اپ کانوا وارد شو و یک پروژه جدید (مثلاً Instagram Post) انتخاب کن.",
+            "در قسمت «Magic Write» بگو: «یک بنر ساده برای فروش کتاب برنامه‌نویسی با رنگ‌های آبی‑سفید، شامل عنوان «کد بزن، کتاب بخون» باشد».",
+            "نتیجه را ببین، رنگ‌ها یا فونت‌ها را در صورت نیاز ویرایش کن و سپس دانلود یا مستقیم در شبکه‌های اجتماعی منتشر کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید."
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Canva یک ابزار طراحی گرافیکی آنلاین با قابلیت‌های هوش مصنوعی برای تولید متن و طرح است.",
+          "source": "internal"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261218_8c6857/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#طراحی",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 116,
+        "char_count": 748,
+        "checked_at": "2026-12-18T14:41:23+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261218_8c6857/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-18T15:44:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-18T14:41:23+00:00",
+      "updated_at": "2026-12-18T14:41:23+00:00"
     }
   ]
 }
