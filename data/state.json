@@ -1,19 +1,142 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-16T12:39:41+00:00",
+  "updated_at": "2026-12-18T13:48:28+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": null,
-  "last_collect_at": null,
+  "last_collect_at": "2026-12-18T13:48:27+00:00",
   "last_healthcheck_at": null,
   "seen": {},
-  "quota": {},
+  "quota": {
+    "2026-12-18": {
+      "gemini": 2
+    }
+  },
   "llm_cache": {},
-  "llm_events": [],
-  "sources_health": {},
-  "sources_daily": {},
+  "llm_events": [
+    {
+      "at": "2026-12-18T13:48:27+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.…"
+    },
+    {
+      "at": "2026-12-18T13:48:27+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.…"
+    }
+  ],
+  "sources_health": {
+    "openai": {
+      "status": "ok",
+      "items": 6,
+      "error": "",
+      "checked_at": "2026-12-18T13:48:28+00:00"
+    },
+    "deepmind": {
+      "status": "ok",
+      "items": 4,
+      "error": "",
+      "checked_at": "2026-12-18T13:48:28+00:00"
+    },
+    "huggingface": {
+      "status": "ok",
+      "items": 8,
+      "error": "",
+      "checked_at": "2026-12-18T13:48:28+00:00"
+    },
+    "techcrunch-ai": {
+      "status": "ok",
+      "items": 8,
+      "error": "",
+      "checked_at": "2026-12-18T13:48:28+00:00"
+    }
+  },
+  "sources_daily": {
+    "2026-12-18": {
+      "worked": 4,
+      "failed": 0,
+      "blocked": 0,
+      "items": 26,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 6,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 4,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
+    }
+  },
   "plan": {},
-  "editor_log": {},
+  "editor_log": {
+    "2026-12-18": {
+      "at": "2026-12-18T13:48:27+00:00",
+      "generated": [],
+      "rejected": [],
+      "errors": [
+        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…",
+        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…"
+      ],
+      "sources": {
+        "feeds": 4,
+        "ok": 4,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 6,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 4,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          }
+        ]
+      }
+    }
+  },
   "paused": false,
   "paused_at": null,
   "platform_paused": {},
@@ -24,7 +147,7 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 0,
+    "collected": 20,
     "generated": 0,
     "commands": 0
   },
@@ -35,7 +158,200 @@
   "variety_log": {},
   "entity_cooldowns": {},
   "angle_usage": {},
-  "proposed_angles": [],
+  "proposed_angles": [
+    {
+      "id": "prop_42110b3d57",
+      "label": "Source angle: Advancing frontier cyber defense with Gemini Titanium",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Advancing frontier cyber defense with Gemini Titanium",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "deepmind",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_873136f4b2",
+      "label": "Source angle: How Gemini 4 is helping scientists accelerate their research",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: How Gemini 4 is helping scientists accelerate their research",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source_title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "deepmind",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_49a7ca2542",
+      "label": "Source angle: Lyria 4: Evolving music generation into co-production",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Lyria 4: Evolving music generation into co-production",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source_title": "Lyria 4: Evolving music generation into co-production",
+      "source": "deepmind",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_8658ae0adb",
+      "label": "Source angle: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "deepmind",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_b35bff7c8b",
+      "label": "Source angle: Dynamic Weird Machine Programming",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source_title": "Dynamic Weird Machine Programming",
+      "source": "openai",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_3c8680d298",
+      "label": "Source angle: Global post-election report",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/global-post-election-report",
+      "source_title": "Global post-election report",
+      "source": "openai",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_500f205313",
+      "label": "Source angle: How Brex is testing Daybreak to speed up security reviews",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source_title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "openai",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_47fafbcac0",
+      "label": "Source angle: How Deutsche Telekom turns conversation into connection",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source_title": "How Deutsche Telekom turns conversation into connection",
+      "source": "openai",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_b9c9869abe",
+      "label": "Source angle: PerfectTed is making AI everyone’s advantage",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/perfectted",
+      "source_title": "PerfectTed is making AI everyone’s advantage",
+      "source": "openai",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "prop_195bc86b47",
+      "label": "Source angle: The judgement bubble",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/the-judgement-bubble",
+      "source_title": "The judgement bubble",
+      "source": "openai",
+      "created_at": "2026-12-18T13:48:27+00:00"
+    }
+  ],
+  "owner_inputs": [],
+  "platform_usage": {},
   "style": {
     "openings": [],
     "closings": [],
@@ -54,5 +370,139 @@
   "growth": {},
   "tool_checks": {},
   "feedback": {},
-  "dashboard_command_log": []
+  "dashboard_command_log": [],
+  "trending": {
+    "day": "2026-12-18",
+    "updated_at": "2026-12-18T13:48:27+00:00",
+    "topics": [
+      {
+        "topic": "language",
+        "count": 2,
+        "sources": [
+          "huggingface",
+          "openai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "How Deutsche Telekom turns conversation into connection",
+          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+        ]
+      },
+      {
+        "topic": "frontier",
+        "count": 3,
+        "sources": [
+          "deepmind",
+          "huggingface"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 7.5,
+        "sample_titles": [
+          "Advancing frontier cyber defense with Gemini Titanium",
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ]
+      },
+      {
+        "topic": "openai",
+        "count": 4,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "Dynamic Weird Machine Programming",
+          "Global post-election report",
+          "How Deutsche Telekom turns conversation into connection"
+        ]
+      },
+      {
+        "topic": "cyber",
+        "count": 2,
+        "sources": [
+          "deepmind",
+          "openai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "Advancing frontier cyber defense with Gemini Titanium",
+          "Dynamic Weird Machine Programming"
+        ]
+      },
+      {
+        "topic": "models",
+        "count": 2,
+        "sources": [
+          "huggingface",
+          "openai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "How Deutsche Telekom turns conversation into connection",
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ]
+      },
+      {
+        "topic": "real-time",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "How Deutsche Telekom turns conversation into connection",
+          "Thinking Machines launches its real-time AI model in limited preview"
+        ]
+      },
+      {
+        "topic": "gemini",
+        "count": 3,
+        "sources": [
+          "deepmind"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 5.5,
+        "sample_titles": [
+          "Advancing frontier cyber defense with Gemini Titanium",
+          "How Gemini 4 is helping scientists accelerate their research",
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+        ]
+      },
+      {
+        "topic": "chatgpt",
+        "count": 2,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 4.5,
+        "sample_titles": [
+          "Global post-election report",
+          "PerfectTed is making AI everyone’s advantage"
+        ]
+      }
+    ]
+  }
 }
