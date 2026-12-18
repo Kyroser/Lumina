@@ -11,7 +11,7 @@ import requests
 
 from bot.config import Config
 from bot.errors import LLMError
-from bot.llm import LLMResult, LLMService, extract_json_object, _gemini_payload, _openai_payload
+from bot.llm import LLMResult, LLMService, extract_json_object, _gemini_payload, _openai_payload, _retry_after_seconds
 from bot.state import StateStore
 
 from tests.helpers import NOW, TempProject, env
@@ -104,6 +104,14 @@ class ExtractJsonTests(unittest.TestCase):
         self.assertEqual(o["messages"][0]["role"], "system")
         self.assertEqual(o["messages"][1]["content"], "user")
         self.assertEqual(o["response_format"], {"type": "json_object"})
+
+    def test_retry_after_seconds_parsing(self) -> None:
+        self.assertEqual(_retry_after_seconds("Please try again in 630ms."), 0.63)
+        self.assertAlmostEqual(_retry_after_seconds("Please try again in 28.0724s."), 28.0724)
+        self.assertAlmostEqual(_retry_after_seconds("Please try again in 20.8s"), 20.8)
+        self.assertEqual(_retry_after_seconds("Please try again in 2m30s"), 150.0)
+        self.assertEqual(_retry_after_seconds("Retry-After: 12s"), 12.0)
+        self.assertIsNone(_retry_after_seconds("no delay here"))
 
 
 class LLMServiceTests(unittest.TestCase):
@@ -363,6 +371,11 @@ class LLMServiceTests(unittest.TestCase):
             sleep.assert_called_once_with(1.5)
             self.assertIn("groq", service._blocked_for_run)
             self.assertEqual(state.quota_used("groq", service.day), 1)
+            with self.assertRaises(LLMError) as blocked:
+                service.generate_json("s", "u2")
+            self.assertIn("blocked for this run", str(blocked.exception))
+            self.assertNotIn("no LLM provider has a token", str(blocked.exception))
+            self.assertEqual(len(session.calls), 2)
 
     def test_circuit_breaker_skips_repeatedly_failing_provider(self) -> None:
         with tempfile.TemporaryDirectory() as tmp, env(GEMINI_API_KEY="g", GROQ_API_KEY="q"):

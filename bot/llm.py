@@ -55,23 +55,32 @@ _FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```\s*$", re.IGNORECASE)
 _TRAILING_COMMA_RE = re.compile(r",(\s*[}\]])")
 
 
-_RATE_LIMIT_PATTERNS = (
-    re.compile(r"try again in\s*([0-9]+(?:\.[0-9]+)?)\s*s", re.IGNORECASE),
-    re.compile(r"retry[- ]after[:= ]+\s*([0-9]+(?:\.[0-9]+)?)\s*s?", re.IGNORECASE),
+_RETRY_AFTER_RE = re.compile(
+    r"(?:try again in|retry[- ]after[:= ]+)\s*(?:"
+    r"(?P<millis>\d+(?:\.\d+)?)\s*ms"
+    r"|(?P<minutes>\d+)\s*m(?:in(?:ute)?s?)?(?:\s*(?P<secs>\d+(?:\.\d+)?)\s*s)?"
+    r"|(?P<seconds>\d+(?:\.\d+)?)\s*s(?:ec(?:ond)?s?)?"
+    r")",
+    re.IGNORECASE,
 )
 
 
 def _retry_after_seconds(message: str) -> float | None:
-    """Extract a retry delay from common 429 messages (Groq says 'try again in 46.2s')."""
+    """Extract a retry delay from common 429 messages (Groq says '630ms' / '46.2s')."""
     text = str(message or "")
-    for pattern in _RATE_LIMIT_PATTERNS:
-        match = pattern.search(text)
-        if match:
-            try:
-                return max(0.0, float(match.group(1)))
-            except (TypeError, ValueError):
-                continue
-    return None
+    match = _RETRY_AFTER_RE.search(text)
+    if not match:
+        return None
+    try:
+        if match.group("millis") is not None:
+            return max(0.0, float(match.group("millis")) / 1000.0)
+        if match.group("minutes") is not None:
+            minutes = int(match.group("minutes"))
+            seconds = float(match.group("secs") or 0)
+            return max(0.0, minutes * 60.0 + seconds)
+        return max(0.0, float(match.group("seconds")))
+    except (TypeError, ValueError):
+        return None
 
 
 def extract_json_object(text: str) -> dict[str, Any]:
@@ -358,7 +367,10 @@ class LLMService:
         saw_token = False
         for provider in self.providers:
             name = provider["name"]
-            if not provider["enabled"] or name in self._blocked_for_run:
+            if not provider["enabled"]:
+                continue
+            if name in self._blocked_for_run:
+                errors.append(f"{name}: blocked for this run after repeated failures or rate limits")
                 continue
             token = Config.secret(provider["token_env"])
             if not token:
@@ -441,6 +453,11 @@ class LLMService:
             self._event("ok", f"model={provider['model']}", name)
             return LLMResult(data=data, provider=name, model=provider["model"], cached=False, text=text, errors=errors)
 
-        if not saw_token and self.providers:
-            raise LLMError("no LLM provider has a token configured (" + "; ".join(errors[:3]) + ")")
+        if not saw_token:
+            if errors and all("is missing" in err for err in errors):
+                raise LLMError("no LLM provider has a token configured (" + "; ".join(errors[:3]) + ")")
+            if errors:
+                raise LLMError("all LLM providers failed or hit their limits: " + "; ".join(errors[-3:]))
+            if self.providers:
+                raise LLMError("no enabled LLM provider is available for this run")
         raise LLMError("all LLM providers failed or hit their limits: " + "; ".join(errors[-3:] or ["no provider available"]))
