@@ -59,7 +59,7 @@ It runs entirely on **GitHub Actions + GitHub Pages** with **zero server cost**.
 ├── docs/                   # Exported dashboard (GitHub Pages root)
 ├── data/                   # State, queue, angles, tools, brand config, reports
 ├── media/generated/        # Rendered brand cards (committed for runners)
-├── tests/                  # stdlib unittest suite (249 tests)
+├── tests/                  # stdlib unittest suite (250 tests)
 ├── .github/workflows/      # Publish, Content, Reports, Commands, Pages, Tests
 ├── config.yaml             # Main configuration
 ├── requirements.txt
@@ -358,7 +358,7 @@ The suite uses only the Python standard library:
 python -m unittest discover -s tests -t . -v
 ```
 
-Current status: **249 tests passing**.
+Current status: **250 tests passing**.
 
 Coverage includes config validation, models, state migrations, queue, planner, approval logic, admin routing/commands, LLM providers/cache/quota, content pipeline, QC/grounding/editorial, owner input, proposed angles, sources/feed parsing, media rendering with mocks, all platform adapters, assisted packs, X threads and monthly caps, reports/growth, dashboard payload/encryption/export, CLI wiring, and workflow-safe dry-run behavior.
 

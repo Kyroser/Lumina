@@ -231,48 +231,71 @@ class LLMService:
         if not provider["api_base"]:
             raise LLMError(f"provider {name} has no api_base configured")
         requester = self.session if self.session is not None else requests
-        try:
-            if name == "gemini":
-                url = f"{provider['api_base']}/models/{model}:generateContent"
-                response = requester.post(
-                    url,
-                    params={"key": token},
-                    json=_gemini_payload(system, user, self.temperature, self.max_tokens),
-                    timeout=self.timeout,
-                )
-            else:
-                url = f"{provider['api_base']}/chat/completions"
-                headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
-                if name == "openrouter":
-                    headers.setdefault("X-Title", "Lumina")
-                response = requester.post(
-                    url,
-                    headers=headers,
-                    json=_openai_payload(model, system, user, self.temperature, self.max_tokens),
-                    timeout=self.timeout,
-                )
-        except requests.RequestException as exc:
-            raise LLMError(f"{name}: network error ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
-        except Exception as exc:  # noqa: BLE001 - injected clients/tests, never crash pipeline
-            if isinstance(exc, LLMError):
-                raise
-            raise LLMError(f"{name}: request failed ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
+        if name == "gemini":
+            url = f"{provider['api_base']}/models/{model}:generateContent"
+            request_kwargs: dict[str, Any] = {"params": {"key": token}}
+            payload = _gemini_payload(system, user, self.temperature, self.max_tokens)
+        else:
+            url = f"{provider['api_base']}/chat/completions"
+            headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+            if name == "openrouter":
+                headers.setdefault("X-Title", "Lumina")
+            request_kwargs = {"headers": headers}
+            payload = _openai_payload(model, system, user, self.temperature, self.max_tokens)
+            if name == "groq" and "gpt-oss" in model:
+                # Reasoning models otherwise spend the output budget on hidden reasoning
+                # and can fail Groq's strict JSON-mode validation.
+                payload["reasoning_effort"] = "low"
 
-        status = int(getattr(response, "status_code", 0) or 0)
-        try:
-            body = response.json()
-        except Exception:  # noqa: BLE001 - non-JSON error page
-            body = None
-        if status >= 400:
-            error_text = ""
-            if isinstance(body, dict):
-                err = body.get("error")
+        def _send(body_payload: dict[str, Any]) -> Any:
+            try:
+                return requester.post(url, json=body_payload, timeout=self.timeout, **request_kwargs)
+            except requests.RequestException as exc:
+                raise LLMError(f"{name}: network error ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
+            except Exception as exc:  # noqa: BLE001 - injected clients/tests, never crash pipeline
+                if isinstance(exc, LLMError):
+                    raise
+                raise LLMError(f"{name}: request failed ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
+
+        def _decode(resp: Any) -> tuple[int, Any]:
+            status_code = int(getattr(resp, "status_code", 0) or 0)
+            try:
+                parsed_body = resp.json()
+            except Exception:  # noqa: BLE001 - non-JSON error page
+                parsed_body = None
+            return status_code, parsed_body
+
+        def _error_text(resp: Any, parsed_body: Any) -> str:
+            text = ""
+            if isinstance(parsed_body, dict):
+                err = parsed_body.get("error")
                 if isinstance(err, dict):
-                    error_text = str(err.get("message") or err.get("status") or "")
+                    text = str(err.get("message") or err.get("status") or "")
                 elif err:
-                    error_text = str(err)
-            if not error_text:
-                error_text = truncate(str(getattr(response, "text", "") or ""), 200)
+                    text = str(err)
+            if not text:
+                text = truncate(str(getattr(resp, "text", "") or ""), 200)
+            return text
+
+        response = _send(payload)
+        status, body = _decode(response)
+
+        # Groq's JSON mode rejects the whole request with HTTP 400 when the model
+        # produced invalid JSON. Retry once without response_format and let
+        # extract_json_object() salvage or fall through to the next provider.
+        if (
+            status == 400
+            and name != "gemini"
+            and "response_format" in payload
+            and "failed to generate json" in _error_text(response, body).lower()
+        ):
+            retry_payload = dict(payload)
+            retry_payload.pop("response_format", None)
+            response = _send(retry_payload)
+            status, body = _decode(response)
+
+        if status >= 400:
+            error_text = _error_text(response, body)
             # Never include the query string / token in messages.
             raise LLMError(f"{name}: HTTP {status}: {truncate(error_text, 220)}")
         if body is None:

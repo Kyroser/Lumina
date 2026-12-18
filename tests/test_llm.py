@@ -143,6 +143,28 @@ class LLMServiceTests(unittest.TestCase):
             self.assertEqual(len(session.calls), 2)
             self.assertEqual(state.quota_used("gemini", service.day), 2)
 
+    def test_groq_json_mode_400_retries_without_response_format(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp, env(GROQ_API_KEY="groq-secret"):
+            project = llm_project(tmp, extra={"llm": {"providers": [
+                {"name": "groq", "enabled": True, "token_env": "GROQ_API_KEY", "model": "openai/gpt-oss-120b", "daily_limit": 3},
+            ]}})
+            state = StateStore.load(project.cfg.path("state"))
+            route = "https://api.groq.com/openai/v1/chat/completions"
+            session = FakePostSession({route: [
+                FakeJSONResponse(400, {"error": {"message": "Failed to generate JSON. Please adjust your prompt."}}),
+                groq_reply({"title": "بازیابی شد"}),
+            ]})
+            service = LLMService(project.cfg, state, now=NOW, session=session)
+            result = service.generate_json("system", "user")
+            self.assertEqual(result.data, {"title": "بازیابی شد"})
+            self.assertEqual(result.provider, "groq")
+            self.assertEqual(len(session.calls), 2)
+            self.assertEqual(session.calls[0]["json"]["reasoning_effort"], "low")
+            self.assertEqual(session.calls[0]["json"]["response_format"], {"type": "json_object"})
+            self.assertNotIn("response_format", session.calls[1]["json"])
+            self.assertEqual(session.calls[1]["json"]["reasoning_effort"], "low")
+            self.assertEqual(state.quota_used("groq", service.day), 1)
+
     def test_cache_can_be_disabled(self) -> None:
         with tempfile.TemporaryDirectory() as tmp, env(GEMINI_API_KEY="k"):
             project = llm_project(tmp, extra={"llm": {"cache_enabled": False}})
