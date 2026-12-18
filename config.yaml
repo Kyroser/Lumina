@@ -338,7 +338,7 @@ llm:
     - name: gemini
       enabled: true
       token_env: GEMINI_API_KEY
-      model: gemini-2.0-flash          # verify current free-tier model name in Google AI docs
+      model: gemini-3.8-flash          # verify current free-tier model name in Google AI docs
       api_base: https://generativelanguage.googleapis.com/v1beta
       daily_limit: 200                 # conservative Lumina cap, not a claim about Google's exact quota
     - name: groq
