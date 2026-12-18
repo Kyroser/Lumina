@@ -1,15 +1,15 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T13:48:28+00:00",
+  "updated_at": "2026-12-18T14:18:16+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": null,
-  "last_collect_at": "2026-12-18T13:48:27+00:00",
+  "last_collect_at": "2026-12-18T14:18:06+00:00",
   "last_healthcheck_at": null,
   "seen": {},
   "quota": {
     "2026-12-18": {
-      "gemini": 2
+      "gemini": 4
     }
   },
   "llm_cache": {},
@@ -25,6 +25,18 @@
       "kind": "request_failed",
       "provider": "gemini",
       "message": "gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.…"
+    },
+    {
+      "at": "2026-12-18T14:18:06+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    },
+    {
+      "at": "2026-12-18T14:18:06+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
     }
   ],
   "sources_health": {
@@ -32,25 +44,25 @@
       "status": "ok",
       "items": 6,
       "error": "",
-      "checked_at": "2026-12-18T13:48:28+00:00"
+      "checked_at": "2026-12-18T14:18:07+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2026-12-18T13:48:28+00:00"
+      "checked_at": "2026-12-18T14:18:07+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T13:48:28+00:00"
+      "checked_at": "2026-12-18T14:18:07+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T13:48:28+00:00"
+      "checked_at": "2026-12-18T14:18:07+00:00"
     }
   },
   "sources_daily": {
@@ -90,12 +102,14 @@
   "plan": {},
   "editor_log": {
     "2026-12-18": {
-      "at": "2026-12-18T13:48:27+00:00",
+      "at": "2026-12-18T14:18:06+00:00",
       "generated": [],
       "rejected": [],
       "errors": [
         "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…",
-        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…"
+        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…",
+        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: token GROQ_API_KEY is missing",
+        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: token GROQ_API_KEY is missing"
       ],
       "sources": {
         "feeds": 4,
@@ -147,7 +161,7 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 20,
+    "collected": 40,
     "generated": 0,
     "commands": 0
   },
@@ -348,6 +362,200 @@
       "source_title": "The judgement bubble",
       "source": "openai",
       "created_at": "2026-12-18T13:48:27+00:00"
+    },
+    {
+      "id": "trend_ed85317a54",
+      "label": "Trending topic: language",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «language» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:huggingface,openai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_83e434a3d1",
+      "label": "Trending topic: frontier",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «frontier» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,huggingface",
+      "breaking": false,
+      "score": 7.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_1f4a89aef3",
+      "label": "Trending topic: openai",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «openai» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Dynamic Weird Machine Programming | Global post-election report | How Deutsche Telekom turns conversation into connection",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_cc92e2065b",
+      "label": "Trending topic: cyber",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «cyber» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | Dynamic Weird Machine Programming",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,openai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_eca7cd6bc8",
+      "label": "Trending topic: models",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «models» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:huggingface,openai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_b0ca7a688c",
+      "label": "Trending topic: real-time",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «real-time» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Thinking Machines launches its real-time AI model in limited preview",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_b21bf40f02",
+      "label": "Trending topic: gemini",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «gemini» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | How Gemini 4 is helping scientists accelerate their research | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind",
+      "breaking": false,
+      "score": 5.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "trend_18716959ec",
+      "label": "Trending topic: chatgpt",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «chatgpt» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Global post-election report | PerfectTed is making AI everyone’s advantage",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai",
+      "breaking": false,
+      "score": 4.5,
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "gap_fa_tutorial",
+      "label": "شکاف محتوایی: tutorial (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "tutorial",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tutorial نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "tutorial"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-18T14:18:06+00:00"
+    },
+    {
+      "id": "gap_fa_tool_of_day",
+      "label": "شکاف محتوایی: tool_of_day (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "tool_of_day",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tool_of_day نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "tool_of_day"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-18T14:18:06+00:00"
     }
   ],
   "owner_inputs": [],
@@ -373,7 +581,7 @@
   "dashboard_command_log": [],
   "trending": {
     "day": "2026-12-18",
-    "updated_at": "2026-12-18T13:48:27+00:00",
+    "updated_at": "2026-12-18T14:18:06+00:00",
     "topics": [
       {
         "topic": "language",
