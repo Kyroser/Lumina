@@ -1,16 +1,20 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T20:23:26+00:00",
+  "updated_at": "2026-12-18T20:39:55+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-18T18:08:19+00:00",
-  "last_collect_at": "2026-12-18T20:18:19+00:00",
+  "last_collect_at": "2026-12-18T20:38:35+00:00",
   "last_healthcheck_at": "2026-12-18T18:08:19+00:00",
   "seen": {},
   "quota": {
     "2026-12-18": {
       "gemini": 15,
       "groq": 6
+    },
+    "2026-12-19": {
+      "gemini": 2,
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -101,6 +105,175 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-18T14:41:23+00:00"
+    },
+    "f4d19fbbd257830e8e106ebf53a38227c45f0b04": {
+      "data": {
+        "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
+        "type": "guide",
+        "entities": [
+          "ChatGPT",
+          "Notion AI",
+          "OpenRouter"
+        ],
+        "angle": "iran_remote_work_security",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کار از خانه راحت است، اما اگر امنیت اطلاعات‌تو رو نادیده بگیری، می‌تونی به‌سرعت به مشکلات بربخشی. در ادامه پنج عادت ساده که می‌تونه حساب کار و شخصی‌تو جدا و داده‌های مشتریان رو محفوظ نگه داره."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "حساب‌های ایمیل و پیام‌رسان کاری رو از حساب‌های شخصی جدا کن؛ یک آدرس ایمیل اختصاصی برای کار بساز.",
+              "هرگز جزئیات قرارداد یا اطلاعات حساس مشتری رو داخل پرامپت هوش مصنوعی نگذار. اگر نیاز به تحلیل متن داری، ابتدا آن را در یک فایل محلی پاک‌سازی کن.",
+              "قبل از ارسال خروجی‌های هوش مصنوعی (متن، کد یا تصویر) حتماً یک بار بازبینی کن. از ابزارهای مثل Notion AI می‌تونی برای خلاصه‌سازی استفاده کنی، اما نگذار اطلاعات حساس به‌صورت خودکار منتشر شود.",
+              "فایل‌های کاری رو در فضای ابری امن (مثلاً در OneDrive یا Google Drive با دسترسی محدود) ذخیره کن و از اشتراک‌گذاری عمومی خودداری کن.",
+              "هر هفته یک بار مرور کن که چه برنامه‌ها یا افزونه‌های هوش مصنوعی به سیستم‌ات دسترسی دارند و دسترسی‌های غیرضروری را حذف کن."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#دورکاری",
+          "#امنیت",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها\",\"type\":\"guide\",\"entities\":[\"ChatGPT\",\"Notion AI\",\"OpenRouter\"],\"angle\":\"iran_remote_work_security\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کار از خانه راحت است، اما اگر امنیت اطلاعات‌تو رو نادیده بگیری، می‌تونی به‌سرعت به مشکلات بربخشی. در ادامه پنج عادت ساده که می‌تونه حساب کار و شخصی‌تو جدا و داده‌های مشتریان رو محفوظ نگه داره.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"حساب‌های ایمیل و پیام‌رسان کاری رو از حساب‌های شخصی جدا کن؛ یک آدرس ایمیل اختصاصی برای کار بساز.\",\"هرگز جزئیات قرارداد یا اطلاعات حساس مشتری رو داخل پرامپت هوش مصنوعی نگذار. اگر نیاز به تحلیل متن داری، ابتدا آن را در یک فایل محلی پاک‌سازی کن.\",\"قبل از ارسال خروجی‌های هوش مصنوعی (متن، کد یا تصویر) حتماً یک بار بازبینی کن. از ابزارهای مثل Notion AI می‌تونی برای خلاصه‌سازی استفاده کنی، اما نگذار اطلاعات حساس به‌صورت خودکار منتشر شود.\",\"فایل‌های کاری رو در فضای ابری امن (مثلاً در OneDrive یا Google Drive با دسترسی محدود) ذخیره کن و از اشتراک‌گذاری عمومی خودداری کن.\",\"هر هفته یک بار مرور کن که چه برنامه‌ها یا افزونه‌های هوش مصنوعی به سیستم‌ات دسترسی دارند و دسترسی‌های غیرضروری را حذف کن.\"]}],\"facts\":[],\"hashtags\":[\"#دورکاری\",\"#امنیت\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    "933ff92fa332bdb34d8b7a8e4b173c4733478895": {
+      "data": {
+        "title": "Summarize a report in 15 minutes with AI",
+        "type": "tutorial",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "en_workflow_15_minutes",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Need a quick summary of a long report? You can do it in three short steps using an AI chat assistant like ChatGPT."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Open the report and copy the key sections (introduction, findings, conclusion).",
+              "Paste the text into ChatGPT and ask: “Summarize the main points in 3‑4 sentences.”",
+              "Read the output, verify that the core ideas are captured, and edit any missing details."
+            ],
+            "description": "Three‑step workflow"
+          },
+          {
+            "kind": "paragraph",
+            "text": "⚠️ Safety note: AI can miss nuances or hallucinate. Always compare the summary with the original text before sharing it."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#productivity",
+          "#AIworkflow"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Summarize a report in 15 minutes with AI\",\"type\":\"tutorial\",\"entities\":[\"ChatGPT\"],\"angle\":\"en_workflow_15_minutes\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Need a quick summary of a long report? You can do it in three short steps using an AI chat assistant like ChatGPT.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Open the report and copy the key sections (introduction, findings, conclusion).\",\"Paste the text into ChatGPT and ask: “Summarize the main points in 3‑4 sentences.”\",\"Read the output, verify that the core ideas are captured, and edit any missing details.\"],\"description\":\"Three‑step workflow\"} ,{\"kind\":\"paragraph\",\"text\":\"⚠️ Safety note: AI can miss nuances or hallucinate. Always compare the summary with the original text before sharing it.\"}],\"facts\":[],\"hashtags\":[\"#productivity\",\"#AIworkflow\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    "63fbccde888c9304efaf19586611d9849125f813": {
+      "data": {
+        "title": "نسخهٔ رایگان کافیست یا باید به پلن پرداختی ارتقا بدی؟",
+        "type": "comparison",
+        "entities": [
+          "نوشن ای‌آی"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "نوشن ای‌آی (Notion AI) توی نسخهٔ رایگان بهت کمک می‌کنه تا یادداشت‌هات رو خلاصه‌سازی کنی، متن‌های کوتاه بنویسی یا ایده‌برداری سریع داشته باشی. این امکانات برای دانشجوها، فریلنسرها یا کسی که فقط به‌صورت گاه‌به‌گاه محتوا می‌سازه، معمولاً کافی است."
+          },
+          {
+            "kind": "heading",
+            "text": "کی به پلن پرداختی نیاز داره؟"
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر روزانه حجم زیادی از اسناد، پروژه‌های تیمی یا محتواهای طولانی تولید می‌کنی، محدودیت‌های رایگان (مثلاً تعداد درخواست‌های ماهانه یا طول متن) می‌تونه مانع‌ت بشه. در این حالت ارتقا به پلن پرداختی می‌تونه دسترسی نامحدود، سرعت بالاتر و قابلیت‌های پیشرفته مثل تجزیه و تحلیل داده‌های ساختاری را بده."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "محدودیت تعداد درخواست‌های ماهانه در رایگان",
+              "دسترسی به قالب‌های پیشرفته و تنظیمات سفارشی در پرداختی",
+              "پشتیبانی اولویت‌دار برای کاربران پرداختی"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#ابزارهای_هوش_مصنوعی",
+          "#قیمت_ابزار"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات قیمت و دسترسی دقیق برای Notion AI در دیتابیس ابزارها تأیید نشده؛ لطفاً قبل از ذکر قیمت، وضعیت فعلی را بررسی کنید."
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان کافیست یا باید به پلن پرداختی ارتقا بدی؟\",\"type\":\"comparison\",\"entities\":[\"نوشن ای‌آی\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"نوشن ای‌آی (Notion AI) توی نسخهٔ رایگان بهت کمک می‌کنه تا یادداشت‌هات رو خلاصه‌سازی کنی، متن‌های کوتاه بنویسی یا ایده‌برداری سریع داشته باشی. این امکانات برای دانشجوها، فریلنسرها یا کسی که فقط به‌صورت گاه‌به‌گاه محتوا می‌سازه، معمولاً کافی است.\"},{\"kind\":\"heading\",\"text\":\"کی به پلن پرداختی نیاز داره؟\"},{\"kind\":\"paragraph\",\"text\":\"اگر روزانه حجم زیادی از اسناد، پروژه‌های تیمی یا محتواهای طولانی تولید می‌کنی، محدودیت‌های رایگان (مثلاً تعداد درخواست‌های ماهانه یا طول متن) می‌تونه مانع‌ت بشه. در این حالت ارتقا به پلن پرداختی می‌تونه دسترسی نامحدود، سرعت بالاتر و قابلیت‌های پیشرفته مثل تجزیه و تحلیل داده‌های ساختاری را بده.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"محدودیت تعداد درخواست‌های ماهانه در رایگان\",\"دسترسی به قالب‌های پیشرفته و تنظیمات سفارشی در پرداختی\",\"پشتیبانی اولویت‌دار برای کاربران پرداختی\"]}],\"facts\":[],\"hashtags\":[\"#ابزارهای_هوش_مصنوعی\",\"#قیمت_ابزار\"],\"cta\":null,\"editorial_note\":\"اطلاعات قیمت و دسترسی دقیق برای Notion AI در دیتابیس ابزارها تأیید نشده؛ لطفاً قبل از ذکر قیمت، وضعیت فعلی را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    "b02fbec83c0cfd75ae1f7cf3e91c6eb5e583e034": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان نوشن ای‌آی کافی است یا باید ارتقا بدهید؟",
+        "type": "comparison",
+        "entities": [
+          "نوشن ای‌آی"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "نوشن ای‌آی (Notion AI) در نسخهٔ رایگان به‌صورت کلی امکاناتی مثل خلاصه‌سازی سریع یادداشت‌ها و تولید متن‌های کوتاه فراهم می‌کنه. این قابلیت‌ها برای دانشجوها، فریلنسرهایی که به‌صورت گاه‌به‌گاه محتوا می‌سازند یا تیم‌های کوچک که به‌دستیار هوش مصنوعی برای کارهای روزمره نیاز دارند، معمولاً کافی است."
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع به پلن پرداختی نیاز پیدا می‌کنید؟"
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر حجم اسناد و پروژه‌های تیمی‌تان زیاد است، یا نیاز به پردازش متون طولانی، قالب‌های پیشرفته یا پشتیبانی اولویت‌دار دارید، ممکن است محدودیت‌های رایگان مانع شما شوند. در این شرایط ارتقا به پلن پرداختی می‌تواند دسترسی بیشتر، سرعت بهتر و ویژگی‌های پیشرفته‌تری ارائه بدهد."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "محدودیت‌های تعداد درخواست یا حجم متن در نسخهٔ رایگان",
+              "دسترسی به قالب‌ها و تنظیمات سفارشی در پلن پرداختی",
+              "پشتیبانی سریع‌تر برای کاربران پولی"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دقیق دربارهٔ محدودیت‌های رایگان و ویژگی‌های پلن پرداختی Notion AI در دیتابیس ابزارها تأیید نشده؛ لطفاً قبل از ذکر جزئیات، وضعیت فعلی را بررسی کنید."
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان نوشن ای‌آی کافی است یا باید ارتقا بدهید؟\",\"type\":\"comparison\",\"entities\":[\"نوشن ای‌آی\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"نوشن ای‌آی (Notion AI) در نسخهٔ رایگان به‌صورت کلی امکاناتی مثل خلاصه‌سازی سریع یادداشت‌ها و تولید متن‌های کوتاه فراهم می‌کنه. این قابلیت‌ها برای دانشجوها، فریلنسرهایی که به‌صورت گاه‌به‌گاه محتوا می‌سازند یا تیم‌های کوچک که به‌دستیار هوش مصنوعی برای کارهای روزمره نیاز دارند، معمولاً کافی است.\"},{\"kind\":\"heading\",\"text\":\"چه موقع به پلن پرداختی نیاز پیدا می‌کنید؟\"},{\"kind\":\"paragraph\",\"text\":\"اگر حجم اسناد و پروژه‌های تیمی‌تان زیاد است، یا نیاز به پردازش متون طولانی، قالب‌های پیشرفته یا پشتیبانی اولویت‌دار دارید، ممکن است محدودیت‌های رایگان مانع شما شوند. در این شرایط ارتقا به پلن پرداختی می‌تواند دسترسی بیشتر، سرعت بهتر و ویژگی‌های پیشرفته‌تری ارائه بدهد.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"محدودیت‌های تعداد درخواست یا حجم متن در نسخهٔ رایگان\",\"دسترسی به قالب‌ها و تنظیمات سفارشی در پلن پرداختی\",\"پشتیبانی سریع‌تر برای کاربران پولی\"]}],\"facts\":[],\"hashtags\":[\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دقیق دربارهٔ محدودیت‌های رایگان و ویژگی‌های پلن پرداختی Notion AI در دیتابیس ابزارها تأیید نشده؛ لطفاً قبل از ذکر جزئیات، وضعیت فعلی را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:38:35+00:00"
     }
   },
   "llm_events": [
@@ -229,6 +402,48 @@
       "kind": "request_failed",
       "provider": "gemini",
       "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:38:35+00:00",
+      "kind": "request_failed",
+      "provider": "groq",
+      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7759, Requested 3984. Please try again in 28.0724…"
     }
   ],
   "sources_health": {
@@ -236,29 +451,61 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:18:21+00:00"
+      "checked_at": "2026-12-18T20:38:36+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-18T20:18:21+00:00"
+      "checked_at": "2026-12-18T20:38:36+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:18:21+00:00"
+      "checked_at": "2026-12-18T20:38:36+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:18:21+00:00"
+      "checked_at": "2026-12-18T20:38:36+00:00"
     }
   },
   "sources_daily": {
     "2026-12-18": {
+      "worked": 4,
+      "failed": 0,
+      "blocked": 0,
+      "items": 26,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 2,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
+    },
+    "2026-12-19": {
       "worked": 4,
       "failed": 0,
       "blocked": 0,
@@ -312,6 +559,31 @@
           "title": "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی",
           "platforms": {
             "telegram": "2026-12-18T15:44:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-19": {
+      "generated_at": "2026-12-18T20:38:35+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261218_865cda",
+          "language": "fa",
+          "angle": "iran_remote_work_security",
+          "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
+          "platforms": {
+            "telegram": "2026-12-19T04:33:00+00:00"
+          },
+          "score": 9.45
+        },
+        {
+          "post_id": "p_20261218_1dfd83",
+          "language": "en",
+          "angle": "en_workflow_15_minutes",
+          "title": "Summarize a report in 15 minutes with AI",
+          "platforms": {
+            "telegram": "2026-12-19T05:20:00+00:00"
           },
           "score": 10.0
         }
@@ -397,6 +669,82 @@
           }
         ]
       }
+    },
+    "2026-12-19": {
+      "at": "2026-12-18T20:38:35+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261218_865cda",
+          "language": "fa",
+          "angle": "iran_remote_work_security",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2026-12-19T04:33:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261218_1dfd83",
+          "language": "en",
+          "angle": "en_workflow_15_minutes",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-19T05:20:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [
+        "generation failed (fa/weekend_practice): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limi…"
+      ],
+      "sources": {
+        "feeds": 4,
+        "ok": 4,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 2,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -409,8 +757,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 120,
-    "generated": 2,
+    "collected": 140,
+    "generated": 4,
     "commands": 2
   },
   "daily": {
@@ -423,6 +771,11 @@
       },
       "skipped": {
         "telegram": 1
+      }
+    },
+    "2026-12-19": {
+      "planned": {
+        "telegram": 2
       }
     }
   },
@@ -494,125 +847,6 @@
     "tool_spotlight": "2026-12-18"
   },
   "proposed_angles": [
-    {
-      "id": "prop_195bc86b47",
-      "label": "Source angle: The judgement bubble",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/the-judgement-bubble",
-      "source_title": "The judgement bubble",
-      "source": "openai",
-      "created_at": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "id": "trend_ed85317a54",
-      "label": "Trending topic: language",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «language» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:huggingface,openai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "trend_83e434a3d1",
-      "label": "Trending topic: frontier",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «frontier» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,huggingface",
-      "breaking": false,
-      "score": 7.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "trend_1f4a89aef3",
-      "label": "Trending topic: openai",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «openai» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Dynamic Weird Machine Programming | Global post-election report | How Deutsche Telekom turns conversation into connection",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "trend_cc92e2065b",
-      "label": "Trending topic: cyber",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «cyber» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | Dynamic Weird Machine Programming",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,openai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "trend_eca7cd6bc8",
-      "label": "Trending topic: models",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «models» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:huggingface,openai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
     {
       "id": "trend_b0ca7a688c",
       "label": "Trending topic: real-time",
@@ -1052,6 +1286,120 @@
       "breaking": false,
       "score": 7.0,
       "created_at": "2026-12-18T20:18:19+00:00"
+    },
+    {
+      "id": "prop_42110b3d57",
+      "label": "Source angle: Advancing frontier cyber defense with Gemini Titanium",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Advancing frontier cyber defense with Gemini Titanium",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "deepmind",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "prop_8658ae0adb",
+      "label": "Source angle: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "deepmind",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "prop_3c8680d298",
+      "label": "Source angle: Global post-election report",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/global-post-election-report",
+      "source_title": "Global post-election report",
+      "source": "openai",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "prop_500f205313",
+      "label": "Source angle: How Brex is testing Daybreak to speed up security reviews",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source_title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "openai",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "prop_47fafbcac0",
+      "label": "Source angle: How Deutsche Telekom turns conversation into connection",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source_title": "How Deutsche Telekom turns conversation into connection",
+      "source": "openai",
+      "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "prop_b9c9869abe",
+      "label": "Source angle: PerfectTed is making AI everyone’s advantage",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/perfectted",
+      "source_title": "PerfectTed is making AI everyone’s advantage",
+      "source": "openai",
+      "created_at": "2026-12-18T20:38:35+00:00"
     }
   ],
   "owner_inputs": [],
@@ -1115,8 +1463,8 @@
     }
   ],
   "trending": {
-    "day": "2026-12-18",
-    "updated_at": "2026-12-18T20:18:19+00:00",
+    "day": "2026-12-19",
+    "updated_at": "2026-12-18T20:38:35+00:00",
     "topics": [
       {
         "topic": "openai",
