@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T21:04:00+00:00",
+  "updated_at": "2026-12-18T21:04:20+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-18T18:08:19+00:00",
   "last_collect_at": "2026-12-18T20:56:51+00:00",
@@ -1581,7 +1581,7 @@
     "assisted": 0,
     "collected": 193,
     "generated": 5,
-    "commands": 3
+    "commands": 5
   },
   "daily": {
     "2026-12-18": {
@@ -1600,7 +1600,7 @@
         "telegram": 3
       },
       "skipped": {
-        "telegram": 1
+        "telegram": 3
       }
     }
   },
@@ -2301,11 +2301,19 @@
       "by": "dashboard"
     },
     {
-      "at": "2026-12-18T21:04:00+00:00",
+      "at": "2026-12-18T21:04:20+00:00",
       "id": "cmd_20261218T210331Z_b4t78",
       "action": "reject",
       "ok": true,
       "message": "🚫 پست <code>p_20261218_1dfd83</code> رد شد (1 مورد).",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-18T21:04:20+00:00",
+      "id": "cmd_20261218T210346Z_z6br3",
+      "action": "reject",
+      "ok": true,
+      "message": "🚫 پست <code>p_20261218_640997</code> رد شد (1 مورد).",
       "by": "dashboard"
     }
   ],
