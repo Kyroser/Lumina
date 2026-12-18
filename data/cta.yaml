@@ -1,0 +1,31 @@
+# Optional call-to-action entries for the writer (used from Part 2).
+# Keep it soft: max_per_10_posts limits how often a CTA is attached to posts.
+# ⚠️ Replace the placeholder links below with YOUR real links before setting
+# `enabled: true`. Placeholder URLs are intentionally obvious.
+
+enabled: false
+max_per_10_posts: 1
+
+entries:
+  - id: channel_join
+    kind: channel
+    text_fa: "برای آموزش‌های روزانه‌ی هوش مصنوعی عضو کانال لومینا شو:"
+    text_en: "For daily practical AI guides, join Lumina:"
+    url: "https://t.me/REPLACE_ME"        # TODO: replace with your Telegram channel link
+
+  - id: prompt_pack
+    kind: prompt_pack
+    text_fa: "بسته‌ی پرامپت‌های آماده‌ی این هفته را از اینجا بگیر:"
+    text_en: "Grab this week's ready-made prompt pack here:"
+    url: "https://example.com/REPLACE_ME"  # TODO: replace with your real prompt pack page
+
+  - id: service_consult
+    kind: service
+    text_fa: "برای مشاوره یا سفارش کار هوش مصنوعی، پیام بده:"
+    text_en: "For AI consulting or custom work, get in touch:"
+    url: "https://t.me/REPLACE_ME_SERVICE"  # TODO: replace with your real service contact
+
+# Rules the Part 2 writer will follow:
+#  * never attach a CTA entry whose url still contains "REPLACE_ME"
+#  * at most `max_per_10_posts` posts out of every 10 get a CTA
+#  * a post's own `cta` field (e.g. set manually) always wins over these entries

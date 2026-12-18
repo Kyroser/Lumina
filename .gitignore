@@ -1,0 +1,58 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+.venv/
+venv/
+env/
+ENV/
+
+# Personal / internal docs (kept local for now)
+GUIDE.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Generated encrypted dashboard bundle (built by the Pages workflow at deploy time)
+docs/data/
+data/lumina.enc.json
+
+# Generated media & temp files
+# media/generated/ is committed on purpose: rendered brand cards must be
+# available to the publish workflow runners that send the posts.
+data/**/*.tmp
+*.tmp
+*.corrupt
+*.bak
+*.orig
+*.rej
+*.swp
+*~
+*.log
+logs/
+tmp/
+.cache/
+
+# Processed dashboard commands (archived results can contain admin text/actions;
+# state changes and the queue/state still get committed by the workflow)
+data/commands/archive/*.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+# Optional dependencies for the Part 2 content pipeline (writer / sources /
+# rendered media). The publish workflow stays on requirements.txt only.
+# Install locally with:
+#   pip install -r requirements.txt -r requirements-content.txt
+#   python -m playwright install chromium
+-r requirements.txt
+
+feedparser>=6.0,<7
+trafilatura>=1.12,<3
+playwright>=1.45,<2

@@ -1,0 +1,50 @@
+{
+  "_comment": "SAMPLE POST for testing `python -m bot enqueue data/samples/sample_post.json` (add --dry-run to only preview). It is clearly fake test content: edit or delete it before real use. `scheduled_at` is optional; omit it to make the post due immediately. Add `\"platforms\": [\"telegram\"]` to target specific platforms, otherwise all enabled platforms get a variant.",
+  "id": "p_20261216_sample01",
+  "language": "fa",
+  "type": "tool_of_day",
+  "angle": "tool_spotlight",
+  "entities": ["ChatGPT"],
+  "title": "پست آزمایشی لومینا: سه قدم برای شروع کار با هوش مصنوعی",
+  "body_blocks": [
+    {
+      "kind": "paragraph",
+      "text": "این یک پست نمونه برای آزمایش سیستم است، نه محتوای واقعی. هدفش این است که ببینی متن فارسی، لیست، هشتگ و لینک منبع در تلگرام و بله چطور نمایش داده می‌شوند."
+    },
+    {
+      "kind": "list",
+      "ordered": true,
+      "items": [
+        "یک کار واقعی و کوچک انتخاب کن؛ مثلاً خلاصه‌کردن یک ایمیل طولانی.",
+        "درخواستت را دقیق بنویس: مخاطب، لحن و طول خروجی را مشخص کن.",
+        "نتیجه را یک بار دیگر با «مثال بزن» یا «ساده‌تر بگو» بهبود بده."
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "text": "بعد از انتشار آزمایشی، در ربات ادمین /status را بفرست و در داشبورد نتیجه را ببین."
+    }
+  ],
+  "facts": [
+    {
+      "claim": "این پست فقط برای آزمایش است.",
+      "source": "internal"
+    }
+  ],
+  "media": [],
+  "hashtags": ["#هوش_مصنوعی", "#آموزش", "#Lumina"],
+  "cta": null,
+  "source": {
+    "title": "Sample source (not real)",
+    "url": "https://example.com/lumina-sample-source",
+    "publisher": "Lumina Test"
+  },
+  "quality": {
+    "score": 8.6,
+    "needs_verification": false,
+    "checked_at": null
+  },
+  "priority": 0,
+  "breaking": false,
+  "editorial_note": "پست نمونه برای تست دستور enqueue؛ قبل از استفاده‌ی واقعی حذف یا ویرایش شود."
+}

@@ -1,0 +1,74 @@
+name: Deploy dashboard (GitHub Pages)
+
+# Builds the encrypted dashboard bundle from data/state.json + data/queue.json
+# using the DASHBOARD_PASSPHRASE secret, then deploys docs/ to GitHub Pages.
+# The bundle is generated at deploy time and is NOT committed to the repo
+# (docs/data/ is in .gitignore).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "dashboard/**"
+      - "bot/dashboard.py"
+      - "config.yaml"
+      - ".github/workflows/pages.yml"
+  schedule:
+    # Refresh the dashboard data periodically (also picks up state commits).
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build encrypted dashboard into docs/
+        env:
+          DASHBOARD_PASSPHRASE: ${{ secrets.DASHBOARD_PASSPHRASE }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          if [ -z "$DASHBOARD_PASSPHRASE" ]; then
+            echo "Secret DASHBOARD_PASSPHRASE is not set. Add it in Settings > Secrets and variables > Actions." >&2
+            exit 1
+          fi
+          python -m bot dashboard export --out docs
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

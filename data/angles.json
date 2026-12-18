@@ -1,0 +1,1562 @@
+{
+  "schema_version": 2,
+  "_note": "Editorial angle library for the Part 2 writer. Each angle maps to a Post.type (type_hint) and carries matching metadata used by the planner/diversity checks. Add new angles freely; keep ids unique. needs_source=true means the angle requires a news/source item.",
+  "angles": [
+    {
+      "id": "tool_spotlight",
+      "label": "معرفی یک ابزار کاربردی",
+      "lang": "fa",
+      "type_hint": "tool_of_day",
+      "text": "یک ابزار را با یک کاربرد مشخص و قابل آزمایش معرفی کن: برای چه کاری خوب است، چطور شروع کنیم، و یک محدودیت واقعی آن را صادقانه بگو.",
+      "tags": [
+        "tool",
+        "ai",
+        "beginner"
+      ],
+      "needs_source": false,
+      "media_hint": "tool_of_day"
+    },
+    {
+      "id": "mistake_to_fix",
+      "label": "یک اشتباه رایج و راه‌حلش",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک اشتباه رایج کاربران فارسی‌زبان در استفاده از هوش مصنوعی را نام ببر، نشان بده چرا دردسر می‌سازد و یک اصلاح عملی با مثال قبل/بعد ارائه کن.",
+      "tags": [
+        "prompting",
+        "tutorial",
+        "beginner"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_in_15_minutes",
+      "label": "یک گردش‌کار در ۱۵ دقیقه",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک کار روزمره (ایمیل، رزومه، خلاصه‌سازی، برنامه‌ریزی) را قدم‌به‌قدم با کمک هوش مصنوعی حل کن؛ مراحل شماره‌دار و کوتاه باشند.",
+      "tags": [
+        "workflow",
+        "productivity",
+        "tutorial"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_showdown",
+      "label": "پرامپت ضعیف در برابر پرامپت قوی",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "یک درخواست مبهم را کنار نسخه‌ی دقیق‌ترش بگذار و توضیح بده کدام جزء پرامپت نتیجه را بهتر کرد و چرا.",
+      "tags": [
+        "prompting",
+        "example"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_simply",
+      "label": "یک مفهوم را ساده کن",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "یک اصطلاح داغ هوش مصنوعی را بدون اصطلاح تخصصی توضیح بده: با یک تشبیه روزمره، یک مثال ملموس و یک نکته که چرا برای زندگی کاری مهم است.",
+      "tags": [
+        "concept",
+        "explainer"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "free_vs_paid_verdict",
+      "label": "آیا نسخه‌ی رایگان کافی است؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "برای یک ابزار مشخص توضیح بده نسخه‌ی رایگان برای چه کسی کافی است و چه کسی واقعاً به پلن پرداختی نیاز دارد. قیمت‌ها را فقط از دانش‌نامه‌ی تأییدشده یا منبع نقل کن.",
+      "tags": [
+        "tools",
+        "pricing",
+        "comparison"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_access_reality",
+      "label": "واقعیت دسترسی از ایران",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "درباره‌ی دسترسی به یک سرویس یا روش جایگزین بنویس. فقط وقتی وضعیت را قطعی بگو که در tools.json تأیید شده باشد؛ در غیر این صورت شفاف بگو «نیازمند بررسی» و جایگزین‌ها را معرفی کن.",
+      "tags": [
+        "iran",
+        "access",
+        "alternatives"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "automation_idea",
+      "label": "یک ایده‌ی اتوماسیون",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک کار تکراری را انتخاب کن و نشان بده چطور می‌شود آن را ساده خودکار کرد؛ ابزارها را نام ببر و بگو از کجا شروع کند.",
+      "tags": [
+        "automation",
+        "n8n",
+        "workflow"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "news_what_changed",
+      "label": "خبر مهم؛ چه چیزی برای تو عوض می‌شود؟",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "یک خبر داغ را در سه بخش بگو: چه شد، چرا مهم است، و کاربر فارسی‌زبان از امروز چه کاری می‌تواند بکند. از هیاهو و پیش‌بینی قطعی پرهیز کن.",
+      "tags": [
+        "news",
+        "analysis"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "english_tech_phrase",
+      "label": "یک اصطلاح انگلیسی فناوری",
+      "lang": "en",
+      "type_hint": "short_tip",
+      "text": "Teach one useful English tech/AI phrase or idiom to Persian-speaking professionals with a short example and a real usage scenario.",
+      "tags": [
+        "english",
+        "career"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "global_ai_update",
+      "label": "Global AI update for Iranian readers",
+      "lang": "en",
+      "type_hint": "news",
+      "text": "Summarise one global AI development for an English-speaking audience with Iranian context: what happened, why it matters, and what readers can do today. Avoid hype.",
+      "tags": [
+        "news",
+        "en",
+        "global"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "weekend_practice",
+      "label": "تمرین آخر هفته",
+      "lang": "fa",
+      "type_hint": "challenge",
+      "text": "یک تمرین کوتاه و سرگرم‌کننده برای آخر هفته بده که با یک ابزار رایگان انجام شود و خروجی ملموس داشته باشد.",
+      "tags": [
+        "practice",
+        "beginner",
+        "weekend"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_role_play",
+      "label": "به هوش مصنوعی نقش بده",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "یک پرامپت ساده را با افزودن نقش (مثلاً «مثل یک معلم ریاضی دبیرستان») مقایسه کن و نشان بده نقش چطور لحن و سطح جواب را عوض می‌کند.",
+      "tags": [
+        "prompting",
+        "beginner"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_few_shot",
+      "label": "با یک مثال، جواب را دقیق‌تر کن",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "نشان بده اگر یک یا دو نمونه از خروجی دلخواهت به پرامپت بدهی، مدل قالب و لحن را بهتر دنبال می‌کند. یک نمونه قبل/بعد کوتاه بیاور.",
+      "tags": [
+        "prompting",
+        "example"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "prompt_output_format",
+      "label": "قالب خروجی را از اول تعیین کن",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "توضیح بده چطور خواستن قالب مشخص (جدول، سه بولت، حداکثر ۱۲۰ کلمه) خروجی را قابل‌استفاده‌تر می‌کند و از بازنویسی‌های پی‌درپی جلو می‌گیرد.",
+      "tags": [
+        "prompting",
+        "productivity"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_step_by_step",
+      "label": "قدم‌به‌قدم فکر کن؛ ولی نه همیشه",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "دربارهٔ درخواست «مرحله‌به‌مرحله توضیح بده» توضیح بده کِی برای مسائل منطقی و محاسباتی کمک می‌کند و کِی فقط جواب را طولانی‌تر می‌کند.",
+      "tags": [
+        "prompting",
+        "concept"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "prompt_critique",
+      "label": "از هوش مصنوعی بخواه جواب خودش را نقد کند",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "یک الگوی ساده بده: بعد از گرفتن جواب، بخواه ضعیف‌ترین بخش پاسخ را نام ببرد و نسخهٔ بهتر بنویسد. خروجی را خودت داور نهایی باش.",
+      "tags": [
+        "prompting",
+        "quality"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_translate_tone",
+      "label": "ترجمه فقط کلمه‌به‌کلمه نیست",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک متن کوتاه را با دو لحن متفاوت (رسمی و دوستانه) ترجمه یا بازنویسی کن و توضیح بده چطور مخاطب و لحن را در پرامپت مشخص کنیم.",
+      "tags": [
+        "translation",
+        "writing"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "prompt_summarize_levels",
+      "label": "از یک متن، سه سطح خلاصه بگیر",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "از هوش مصنوعی بخواه یک متن را در سه سطح بدهد: یک جمله، سه بولت و یک پاراگراف. بگو هر سطح برای چه موقعیتی مناسب است.",
+      "tags": [
+        "study",
+        "summarizing"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_rewrite_email",
+      "label": "ایمیلت را قبل از ارسال کوتاه و روشن کن",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک ایمیل معمولی را با کمک هوش مصنوعی بازنویسی کن تا کوتاه‌تر و محترمانه‌تر شود؛ مراحل و پرامپت را بیاور و یادآوری کن اطلاعات حساس را حذف کند.",
+      "tags": [
+        "writing",
+        "work"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "prompt_meeting_notes",
+      "label": "از یادداشت‌های خام، صورت‌جلسه مرتب بساز",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یادداشت‌های پراکندهٔ یک جلسه را به سه بخش «تصمیم‌ها، کارهای بعدی، مسئول‌ها» تبدیل کن و نشان بده چطور باید خروجی را با واقعیت جلسه تطبیق داد.",
+      "tags": [
+        "work",
+        "productivity"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_interview_prep",
+      "label": "برای مصاحبه شغلی با هوش مصنوعی تمرین کن",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "نشان بده چطور از هوش مصنوعی بخواهی برای یک موقعیت شغلی سؤال‌های رایج بپرسد، به جواب‌هایت بازخورد بدهد و پاسخ‌هایت را با تجربهٔ واقعی خودت اصلاح کنی.",
+      "tags": [
+        "career",
+        "practice"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "prompt_fix_hallucination",
+      "label": "وقتی هوش مصنوعی اشتباه می‌گوید چه کنیم؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "یک اشتباه رایج (ساختن منبع یا عدد اشتباه) را توضیح بده و سه عادت درست بده: درخواست منبع، بررسی مستقل و پرسیدن «از کجا می‌دانی؟».",
+      "tags": [
+        "accuracy",
+        "prompting"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "prompt_compare_answers",
+      "label": "دو خروجی را کنار هم بگذار و قضاوت کن",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "یک درخواست را با دو پرامپت مختلف اجرا کن، خروجی‌ها را در یک جدول ساده مقایسه کن و معیار انتخاب را بگو (دقت، طول، لحن، قابلیت اجرا).",
+      "tags": [
+        "prompting",
+        "comparison"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_weekly_review",
+      "label": "مرور هفتگی را در ۱۰ دقیقه انجام بده",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک قالب مرور هفتگی بده: کارهای انجام‌شده، یادگیری‌ها، کارهای عقب‌افتاده و اولویت هفتهٔ بعد. نشان بده چطور هوش مصنوعی از یادداشت‌های خام این جمع‌بندی را می‌سازد.",
+      "tags": [
+        "productivity",
+        "planning"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_study_plan",
+      "label": "برنامهٔ مطالعهٔ یک درس سخت را شخصی‌سازی کن",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "نشان بده چطور با دادن سطح فعلی، زمان آزاد و هدف، یک برنامهٔ مطالعهٔ روزانه بگیریم و چطور هر هفته با بازخورد واقعی آن را کوتاه‌تر و دقیق‌تر کنیم.",
+      "tags": [
+        "study",
+        "planning"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_cv_improve",
+      "label": "رزومه‌ات را برای یک آگهی شغلی دقیق‌تر کن",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک آگهی شغلی را با رزومه مقایسه کن، کلمات کلیدی واقعی را پیدا کن و رزومه را بدون اغراق بازنویسی کن. تأکید کن هیچ تجربه‌ای را نباید ساختگی اضافه کرد.",
+      "tags": [
+        "career",
+        "writing"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_presentation_outline",
+      "label": "اسکلت ارائه را در ۵ دقیقه بساز",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "از موضوع و مخاطب شروع کن، یک ساختار ۵ اسلایدی بگیر و برای هر اسلاید یک پیام اصلی و حداکثر سه نکته بنویس. بعد محتوا را با اطلاعات واقعی خودت پر کن.",
+      "tags": [
+        "presentation",
+        "work"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_social_caption",
+      "label": "از یک ایده، سه نسخهٔ کپشن بگیر",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک ایدهٔ ساده را با سه لحن متفاوت (آموزشی، کوتاه، داستانی) به کپشن شبکه‌های اجتماعی تبدیل کن؛ اثر انگشت کلیشه‌ای را حذف کن و یک دعوت به گفت‌وگو اضافه کن.",
+      "tags": [
+        "content",
+        "writing"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "workflow_excel_formula",
+      "label": "فرمول اکسل را با توضیح گام‌به‌گام بگیر",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک مسئلهٔ واقعی اکسل را مطرح کن (مثلاً حذف تکراری‌ها یا جمع شرطی)، از هوش مصنوعی فرمول و توضیح هر بخش را بخواه و یادت باشند فرمول را روی فایل کپی تست کنی.",
+      "tags": [
+        "excel",
+        "office"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_customer_reply",
+      "label": "پاسخ مشتری را حرفه‌ای و کوتاه بنویس",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "برای یک شکایت یا سؤال پرتکرار مشتری، پیش‌نویس پاسخ مؤدبانه با عذرخواهی مناسب و راه‌حل مشخص بگیر؛ اسم و اطلاعات واقعی مشتری را وارد نکن.",
+      "tags": [
+        "business",
+        "support"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "workflow_reading_notes",
+      "label": "یادداشت‌برداری از کتاب و مقاله با کمک هوش مصنوعی",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "نشان بده چطور هایلایت‌ها و یادداشت‌های خودت را به خلاصه‌ای ساختارمند تبدیل کنی: ایده‌های اصلی، نقل‌قول‌های مهم و یک سؤال برای فکر کردن.",
+      "tags": [
+        "study",
+        "reading"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_job_application_tailor",
+      "label": "برای هر آگهی شغلی، درخواستت را جداگانه تنظیم کن",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک چک‌لیست بده که با آن مهارت‌های مرتبط آگهی را پیدا کنی، نامهٔ کوتاه اختصاصی بنویسی و از فرستادن رزومهٔ یکسان برای همه جلوگیری کنی.",
+      "tags": [
+        "career",
+        "job"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "workflow_inbox_triage",
+      "label": "صندوق ایمیلت را با یک قاعدهٔ ساده مرتب کن",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "یک روش سه‌دسته برای ایمیل‌ها بده (جواب فوری، این هفته، بایگانی) و نشان بده هوش مصنوعی چطور برای دستهٔ اول پیش‌نویس پاسخ می‌سازد؛ تصمیم نهایی با خودت است.",
+      "tags": [
+        "productivity",
+        "email"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "workflow_project_brief",
+      "label": "از یک ایدهٔ مبهم به خلاصهٔ پروژه برس",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "با چند سؤال پشت‌سرهم از هوش مصنوعی بخواه ایده، مخاطب، خروجی و محدودیت‌های پروژه را روشن کند و در پایان یک خلاصهٔ یک‌صفحه‌ای بسازد.",
+      "tags": [
+        "project",
+        "planning"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "workflow_pdf_questions",
+      "label": "از یک PDF طولانی، سؤال‌های درست را بپرس",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "نشان بده چطور قبل از خواندن کامل یک گزارش، ده سؤال کلیدی از فهرست مطالب بسازی و بعد جواب‌ها را در خود متن پیدا و راستی‌آزمایی کنی.",
+      "tags": [
+        "research",
+        "reading"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "tool_for_pdf_chat",
+      "label": "چت با PDF: چه وقت به کار می‌آید و چه وقت نه؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "کاربردهای واقعی پرسش از اسناد PDF را بگو (خلاصه، پیدا کردن بخش، مقایسهٔ نسخه‌ها) و محدودیت‌ها را هم صادقانه بگو: جواب ممکن است صفحه را اشتباه نقل کند، پس بخش ارجاع‌داده‌شده را خودت باز کن.",
+      "tags": [
+        "tools",
+        "pdf"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "tool_for_transcription",
+      "label": "پیاده‌سازی صدا به متن: برای جلسات و یادداشت صوتی",
+      "lang": "fa",
+      "type_hint": "tool_of_day",
+      "text": "یک دستهٔ ابزار رایگان یا محدود برای تبدیل صدا به متن معرفی کن و بگو برای فایل کوتاه یا بلند، فارسی یا انگلیسی، کدام معیارها مهم‌اند. نام و قیمت را فقط با بررسی اعلام کن.",
+      "tags": [
+        "tools",
+        "audio",
+        "productivity"
+      ],
+      "needs_source": false,
+      "media_hint": "tool_of_day"
+    },
+    {
+      "id": "tool_for_image_editing",
+      "label": "ویرایش عکس با هوش مصنوعی بدون نصب نرم‌افزار سنگین",
+      "lang": "fa",
+      "type_hint": "tool_of_day",
+      "text": "یک کاربرد مشخص را انتخاب کن (حذف پس‌زمینه، بزرگ‌کردن عکس قدیمی، تغییر اندازه) و ابزارهای رایج را با یک محدودیت واقعی هرکدام معرفی کن.",
+      "tags": [
+        "tools",
+        "image"
+      ],
+      "needs_source": false,
+      "media_hint": "tool_of_day"
+    },
+    {
+      "id": "tool_for_slides",
+      "label": "ساخت اسلاید با هوش مصنوعی: چه بخشی را به آن بسپاریم؟",
+      "lang": "fa",
+      "type_hint": "tool_of_day",
+      "text": "توضیح بده هوش مصنوعی برای چیدمان اولیه و متن اسلاید خوب است، ولی طراحی نهایی و داده‌های واقعی را باید خودت کنترل کنی. یک جریان کار کوتاه پیشنهاد بده.",
+      "tags": [
+        "tools",
+        "presentation"
+      ],
+      "needs_source": false,
+      "media_hint": "tool_of_day"
+    },
+    {
+      "id": "tool_for_code_review",
+      "label": "بازبینی کد با هوش مصنوعی: چک‌لیست قبل از ادغام",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "یک چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی بده: خوانایی، خطاهای مرزی، امنیت پایه، تست‌ها و وابستگی‌ها. تأکید کن هر پیشنهاد را خودت بررسی و اجرا کنی.",
+      "tags": [
+        "tools",
+        "coding"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "tool_for_data_analysis",
+      "label": "تحلیل یک فایل CSV کوچک بدون فرمول‌های پیچیده",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "نشان بده چطور یک فایل داده‌ی کوچک و غیرحساس را خلاصه کنی: ستون‌ها را توصیف کن، سه سؤال بپرس و جواب‌ها را با محاسبهٔ ساده دستی چک کن.",
+      "tags": [
+        "data",
+        "tutorial"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "tool_for_voiceover",
+      "label": "صدای مصنوعی برای ویدیوی کوتاه: کجا مفید است؟",
+      "lang": "fa",
+      "type_hint": "tool_of_day",
+      "text": "موارد مناسب استفاده (آموزش کوتاه، نریشن آزمایشی) و مواردی که باید از صدای انسان استفاده کرد (اعتماد، لحن احساسی) را مقایسه کن و به محدودیت‌های قانونی و برچسب‌گذاری اشاره کن.",
+      "tags": [
+        "tools",
+        "audio"
+      ],
+      "needs_source": false,
+      "media_hint": "tool_of_day"
+    },
+    {
+      "id": "tool_for_research_papers",
+      "label": "خلاصهٔ مقالهٔ علمی با هوش مصنوعی: با احتیاط",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "مراحل امن خلاصه‌کردن یک مقاله را بگو: خواندن چکیده و نتیجه‌گیری، درخواست خلاصهٔ روش و محدودیت‌ها، و استخراج نقل‌قول دقیق. هرگز به خلاصهٔ بدون ارجاع تکیه نکن.",
+      "tags": [
+        "research",
+        "study"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "tool_for_learning_language",
+      "label": "تمرین مکالمهٔ انگلیسی با یک دستیار هوش مصنوعی",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک سناریوی نقش‌بازی روزمره (مثلاً مصاحبه یا سفارش در رستوران) طراحی کن، از هوش مصنوعی بخواه اشتباه‌ها را آخر مکالمه با تصحیح کوتاه بگوید و یک قالب تمرین روزانه بده.",
+      "tags": [
+        "english",
+        "learning"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "tool_for_note_taking",
+      "label": "یادداشت‌های پراکنده را به سیستم قابل جست‌وجو تبدیل کن",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "یک روش ساده بده: هر یادداشت یک عنوان روشن و دو برچسب داشته باشد، هر هفته با هوش مصنوعی تکراری‌ها را ادغام کن و یک فهرست موضوعی بساز.",
+      "tags": [
+        "tools",
+        "notes"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "tool_for_spreadsheets",
+      "label": "از داده‌های جدولی، گزارش خوانا بساز",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک جدول فروش یا حضور و غیاب فرضی را خلاصه کن: سه روند اصلی، یک نمودار پیشنهادی و دو اقدام بعدی. یادآوری کن نام‌ها و اعداد واقعی را قبل از اشتراک‌گذاری حذف کنیم.",
+      "tags": [
+        "data",
+        "office"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "tool_for_website_builder",
+      "label": "ساخت صفحهٔ فرود ساده با کمک هوش مصنوعی",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "مراحل نوشتن متن صفحهٔ فرود (عنوان، سه فایده، پاسخ به تردیدها، دکمهٔ اقدام) را با کمک هوش مصنوعی اجرا کن و یادآوری کن ادعاهای عددی بدون منبع ننویس.",
+      "tags": [
+        "tools",
+        "business"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "explain_llm_tokens",
+      "label": "توکن چیست و چرا طول متن مهم است؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "مفهوم توکن را با مثال تکه‌های کلمات توضیح بده و بگو چرا مدل‌ها سقف ورودی و خروجی دارند و این موضوع چه تأثیری روی خلاصه‌سازی متن‌های بلند دارد.",
+      "tags": [
+        "concept",
+        "llm"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_context_window",
+      "label": "پنجرهٔ زمینه (Context Window) به زبان ساده",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "توضیح بده مدل موقع جواب‌دادن چقدر متن قبلی را می‌بیند و چرا در گفتگوی طولانی جزئیات ابتدای گفتگو ممکن است فراموش شود. یک راه‌حل عملی بده.",
+      "tags": [
+        "concept",
+        "llm"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_hallucination",
+      "label": "توهم هوش مصنوعی یعنی چه و چطور متوجه شویم؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "با مثال‌های ملموس (منبع ساختگی، تاریخ اشتباه) توضیح بده چرا مدل‌ها گاهی با اطمینان اشتباه می‌گویند و سه راه‌حل عملی برای بررسی خروجی بده.",
+      "tags": [
+        "concept",
+        "accuracy"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_ai_agents",
+      "label": "عامل هوش مصنوعی (Agent) چه فرقی با چت‌بات دارد؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "تفاوت چت‌بات و عامل را با مثال «نوشتن ایمیل» در برابر «برنامه‌ریزی و ارسال ایمیل» توضیح بده و به ریسک‌های کنترل و دسترسی اشاره کن.",
+      "tags": [
+        "concept",
+        "agents"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_prompt_injection",
+      "label": "تزریق پرامپت: خطری که باید بشناسی",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "توضیح بده اگر به یک دستیار هوش مصنوعی اجازهٔ خواندن ایمیل یا سایت بدهی، متن مخرب داخل آن می‌تواند دستور پنهان داشته باشد. یک قانون ساده برای محافظت بگو.",
+      "tags": [
+        "concept",
+        "security"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_open_vs_closed_models",
+      "label": "مدل متن‌باز و بسته چه تفاوتی برای کاربر دارند؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "تفاوت مدل باز و بسته را از سه زاویه توضیح بده: حریم خصوصی، هزینه و دسترسی. از پیش‌بینی قطعی دربارهٔ برنده پرهیز کن و معیار انتخاب بده.",
+      "tags": [
+        "concept",
+        "models"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_diffusion_models",
+      "label": "مدل‌های تصویری چطور از نویز عکس می‌سازند؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "فرایند ساخت تصویر را با یک تشبیه ساده (مجسمه‌سازی از سنگ یا پاک‌کردن نویز) توضیح بده و بگو چرا پرامپت دقیق و محدودیت‌های سبک مهم‌اند.",
+      "tags": [
+        "concept",
+        "image"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_speech_models",
+      "label": "تبدیل گفتار به متن و متن به گفتار چطور کار می‌کنند؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "با مثال یادداشت صوتی و زیرنویس، تفاوت دو جهت تبدیل گفتار را توضیح بده و به خطاهای نام‌های خاص و لهجه اشاره کن.",
+      "tags": [
+        "concept",
+        "audio"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_embedding",
+      "label": "برداری‌سازی متن (Embedding) چیست؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "مفهوم نمایش عددی معنا را با مثال نزدیکی کلمات هم‌معنی توضیح بده و بگو جست‌وجوی معنایی و سیستم‌های توصیه‌گر چطور از آن استفاده می‌کنند.",
+      "tags": [
+        "concept",
+        "search"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_finetuning",
+      "label": "آموزش مجدد مدل (Fine-tuning) چه وقت لازم است؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "تفاوت پرامپت‌نویسی خوب و آموزش مجدد را توضیح بده و نشان بده برای بیشتر کارهای کوچک، تنظیم پرامپت و نمونه‌دادن کافی است و آموزش مجدد هزینه و پیچیدگی دارد.",
+      "tags": [
+        "concept",
+        "models"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_ai_privacy",
+      "label": "داده‌هایت وقتی به هوش مصنوعی می‌دهی کجا می‌رود؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "سه سؤال بده که قبل از وارد کردن اطلاعات در هر ابزار هوش مصنوعی باید بپرسی: داده کجا پردازش می‌شود، آیا برای آموزش استفاده می‌شود، چطور حذفش کنم؟ و یک عادت امن پیشنهاد بده.",
+      "tags": [
+        "concept",
+        "privacy"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "explain_benchmark_scores",
+      "label": "عددهای بنچمارک مدل‌ها را چطور بخوانیم؟",
+      "lang": "fa",
+      "type_hint": "explainer",
+      "text": "توضیح بده چرا درصدهای تست‌های استاندارد همیشه معادل کیفیت در کار واقعی نیستند و چطور یک تست کوچک شخصی برای نیاز خودت طراحی کنی.",
+      "tags": [
+        "concept",
+        "evaluation"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_chatbot_vs_search",
+      "label": "چت‌بات یا موتور جست‌وجو؟ کدام برای چه سؤالی بهتر است",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "سه نوع سؤال را مثال بزن (تعریف ساده، پیدا کردن لینک رسمی، تصمیم شخصی) و نشان بده کدام ابزار برای هرکدام مناسب‌تر است و چطور جواب‌ها را ترکیب کنیم.",
+      "tags": [
+        "comparison",
+        "search"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_assistant_vs_editor",
+      "label": "دستیار هوش مصنوعی یا ویراستار انسانی؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "نشان بده هوش مصنوعی برای پیش‌نویس و ایده اولیه عالی است اما برای لحن دقیق، مسئولیت و متن حساس به اعتبار، ویراستار انسانی هنوز لازم است. یک تقسیم کار عملی پیشنهاد بده.",
+      "tags": [
+        "comparison",
+        "writing"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_cloud_vs_local_ai",
+      "label": "ابزار ابری یا مدل محلی روی کامپیوتر خودت؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "تفاوت‌های اصلی را مقایسه کن: حریم خصوصی، نیاز به سخت‌افزار، کیفیت مدل و سادگی راه‌اندازی. برای هر پروفایل کاربری یک توصیهٔ کوتاه بده.",
+      "tags": [
+        "comparison",
+        "privacy"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_ai_vs_template",
+      "label": "هوش مصنوعی یا قالب آماده برای شروع کار؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "برای کارهای پرتکرار مثل گزارش یا ایمیل، مزیت قالب آماده را در برابر انعطاف هوش مصنوعی مقایسه کن و یک الگوی ترکیبی بده: قالب ثابت + پر کردن بخش‌های متغیر با هوش مصنوعی.",
+      "tags": [
+        "comparison",
+        "productivity"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_meeting_assistants",
+      "label": "دستیارهای جلسه: چه چیزی را خودت باید چک کنی؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "معیارهای انتخاب یک ابزار خلاصه‌سازی جلسه را بده (کیفیت فارسی، امنیت، خروجی، قیمت) و بگو تصمیم‌ها و وظایف را همیشه با حاضران تأیید کن.",
+      "tags": [
+        "comparison",
+        "tools"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_learning_with_ai_vs_without",
+      "label": "یادگیری با هوش مصنوعی در برابر روش سنتی",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "نشان بده هوش مصنوعی برای توضیح فوری و تمرین خوب است، اما خواندن منبع اصلی و حل مسئله بدون کمک، یادگیری را ماندگارتر می‌کند. یک روش ترکیبی پیشنهاد بده.",
+      "tags": [
+        "comparison",
+        "learning"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_mobile_vs_web",
+      "label": "کار با هوش مصنوعی روی موبایل یا مرورگر کامپیوتر؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "تفاوت تجربه در موبایل و وب را برای کارهای واقعی مقایسه کن: آپلود فایل، ویرایش متن بلند، ورود راحت و محدودیت‌ها. یک تقسیم کار منطقی بده.",
+      "tags": [
+        "comparison",
+        "tools"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "compare_two_tools_same_job",
+      "label": "وقتی دو ابزار یک کار را انجام می‌دهند، چطور انتخاب کنیم؟",
+      "lang": "fa",
+      "type_hint": "comparison",
+      "text": "یک چارچوب تصمیم چهارمعیاری بده: کیفیت خروجی روی نمونهٔ واقعی، سهولت استفاده، هزینهٔ قابل پیش‌بینی و حریم خصوصی. یک تست پنج‌دقیقه‌ای عملی معرفی کن.",
+      "tags": [
+        "comparison",
+        "tools"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_alternatives_for_tool",
+      "label": "برای هر ابزار مسدود، یک جایگزین قابل‌دسترس پیدا کن",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "یک روش فکر کردن بده: اول کار اصلی را مشخص کن، بعد دو جایگزین هم‌رده پیدا کن و هر کدام را با یک محدودیت واقعی بسنج. وضعیت دسترسی را فقط با بررسی روز اعلام کن.",
+      "tags": [
+        "iran",
+        "access"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_privacy_checklist",
+      "label": "چک‌لیست حریم خصوصی برای کاربران در ایران",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "پنج عادت امن بده: حذف اطلاعات هویتی قبل از ارسال، جدا کردن حساب‌های کاری، بررسی مجوزها، احتیاط با افزونه‌های مرورگر و مرور دوره‌ای دسترسی‌ها.",
+      "tags": [
+        "iran",
+        "privacy"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_offline_use_cases",
+      "label": "وقتی اینترنت ضعیف است، کدام کارها را می‌شود آفلاین انجام داد؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "چند کاربرد واقعی آفلاین یا کم‌مصرف را پیشنهاد بده (نوشتن پیش‌نویس در ویرایشگر محلی، تمرین زبان با متن‌های ذخیره‌شده، مرتب‌سازی فایل‌ها) و بگو کدام‌ها به مدل محلی نیاز دارند.",
+      "tags": [
+        "iran",
+        "offline"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_self_hosted_options",
+      "label": "مدل‌های محلی روی سیستم شخصی: از کجا شروع کنیم؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "توضیح بده چه کسی به مدل محلی نیاز دارد، حداقل منابع سخت‌افزاری چقدر است و چه محدودیت‌هایی دارد (سرعت، کیفیت، مصرف برق). از قطعیت دربارهٔ مدل خاص پرهیز کن و راه بررسی بده.",
+      "tags": [
+        "iran",
+        "local"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_shared_accounts_risks",
+      "label": "خطر اشتراک‌گذاری حساب هوش مصنوعی چیست؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "توضیح بده چرا حساب مشترک می‌تواند تاریخچه و داده‌ها را لو بدهد، حساب را قفل کند یا شرایط سرویس را نقض کند. جایگزین‌های امن‌تر مثل حساب شخصی یا نسخهٔ تیمی را معرفی کن.",
+      "tags": [
+        "iran",
+        "security"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_legal_and_tos_caution",
+      "label": "قبل از استفاده از هر سرویس، شرایط استفاده را بخوان",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "توضیح بده چرا یک روش موقت ممکن است فردا کار نکند و چطور با خواندن شرایط سرویس و انتخاب گزینه‌های رسمی، ریسک قطع دسترسی یا از دست رفتن داده را کم کنیم.",
+      "tags": [
+        "iran",
+        "access"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "iran_persian_prompt_tips",
+      "label": "پرامپت فارسی بهتر: چند اصل ساده",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "سه اصل بده: دقیق نوشتن هدف، استفاده از جمله‌های کوتاه، و درخواست خروجی فارسی روان. یک مثال کوتاه قبل/بعد بیاور و به خطر ترجمهٔ نامفهوم اشاره کن.",
+      "tags": [
+        "iran",
+        "prompting",
+        "persian"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "iran_remote_work_security",
+      "label": "دورکاری امن با ابزارهای هوش مصنوعی",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "برای کسانی که از خانه کار می‌کنند: جداسازی حساب کار و شخصی، ممنوعیت گذاشتن قرارداد یا اطلاعات مشتری در پرامپت، تأیید خروجی قبل از ارسال و بررسی عادت‌های ذخیره‌سازی فایل.",
+      "tags": [
+        "iran",
+        "work",
+        "security"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "career_ai_prompt_portfolio",
+      "label": "یک نمونه‌کار کوچک با هوش مصنوعی بساز",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "پیشنهاد بده یک کار واقعی کوچک (مثلاً بازنویسی صفحهٔ محصول یا ساخت چک‌لیست) را در چند ساعت انجام بدهد و نتیجهٔ قبل/بعد را با توضیح نقش هوش مصنوعی در نمونه‌کار بگذارد.",
+      "tags": [
+        "career",
+        "portfolio"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "career_freelance_ai_offer",
+      "label": "چطور با کمک هوش مصنوعی یک خدمت کوچک تعریف کنیم؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "سه نمونهٔ خدمت واقعی بده (خلاصه‌سازی محتوا، ساخت قالب، پاسخ‌گویی اولیه) و بگو چطور محدودهٔ کار، زمان تحویل و قیمت را شفاف مشخص کند و مسئولیت بررسی نهایی را بپذیرد.",
+      "tags": [
+        "career",
+        "freelance"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "career_resume_keywords",
+      "label": "کلمات کلیدی رزومه: صادقانه و مؤثر",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "توضیح بده چطور از آگهی شغلی، کلمات کلیدی واقعی را استخراج کنیم و فقط برای مهارت‌هایی که واقعاً داریم در رزومه بیاوریم؛ هوش مصنوعی را برای مقایسهٔ رزومه با آگهی استفاده کنیم.",
+      "tags": [
+        "career",
+        "resume"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "career_first_ai_job_skills",
+      "label": "برای اولین نقش مرتبط با هوش مصنوعی چه مهارت‌هایی لازم است؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "سه دستهٔ مهارت پایه را بگو: سواد داده و متن، نوشتن و تست پرامپت، و درک محدودیت‌های مدل‌ها. یک مسیر یادگیری خودخوان چهارهفته‌ای کوتاه پیشنهاد بده.",
+      "tags": [
+        "career",
+        "learning"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "learn_practice_20_minutes",
+      "label": "یادگیری روزی ۲۰ دقیقه: برنامهٔ ساده",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "یک الگوی روزانه بده: ۵ دقیقه یاد گرفتن یک مفهوم، ۱۰ دقیقه تمرین با یک مثال واقعی و ۵ دقیقه یادداشت. توضیح بده چطور هوش مصنوعی به‌عنوان معلم شخصی این الگو را تقویت می‌کند.",
+      "tags": [
+        "learning",
+        "habit"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "learn_teach_back",
+      "label": "به هوش مصنوعی درس بده تا یاد بگیری",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "روش فیلمن را ساده کن: یک مفهوم را با زبان خودت برای هوش مصنوعی توضیح بده و از آن بخواه بخش‌های مبهم یا اشتباه را پیدا کند. یک نمونهٔ کوتاه بیاور.",
+      "tags": [
+        "learning",
+        "concept"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "english_ai_vocabulary",
+      "label": "ده اصطلاح انگلیسی هوش مصنوعی که در آگهی‌ها می‌بینی",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "چند اصطلاح رایج (prompt, token, model, inference, fine-tune) را با ترجمهٔ کوتاه و یک مثال کاربردی توضیح بده و یک تمرین کوتاه برای مرور بده.",
+      "tags": [
+        "english",
+        "learning"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "english_work_email_phrases",
+      "label": "جمله‌های کاربردی انگلیسی برای ایمیل کاری",
+      "lang": "fa",
+      "type_hint": "short_tip",
+      "text": "چند جملهٔ کوتاه برای پیگیری، درخواست مهلت و قدردانی بیاور و نشان بده چطور با هوش مصنوعی برای موقعیت خودت بازنویسی و تمرین مکالمه کنی.",
+      "tags": [
+        "english",
+        "career"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "news_model_release",
+      "label": "یک مدل هوش مصنوعی جدید معرفی شد؛ برای تو چه معنایی دارد؟",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "خبر انتشار مدل را در سه بخش بگو: چه شد (بر اساس منبع)، چه چیزی ادعا شده و چه چیزی هنوز تأیید نشده، و خواننده از امروز چه آزمون ساده‌ای می‌تواند انجام دهد.",
+      "tags": [
+        "news",
+        "models"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "news_tool_update",
+      "label": "ابزار محبوبت به‌روزرسانی شد: چه چیزهایی عوض شده؟",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "یک تغییر واقعی در یک ابزار را خلاصه کن: ویژگی جدید، تغییر محدودیت‌ها یا قیمت (فقط با ذکر منبع)، و اثر عملی برای کاربر روزمره. از هیجان بی‌مورد پرهیز کن.",
+      "tags": [
+        "news",
+        "tools"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "news_policy_impact",
+      "label": "خبر یک قانون یا سیاست فناوری: اثرش روی کاربر چیست؟",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "خبر سیاستی را بی‌طرفانه خلاصه کن و بگو چه چیزی قطعی است و چه چیزی هنوز روشن نیست. دو اقدام احتیاطی عملی پیشنهاد بده.",
+      "tags": [
+        "news",
+        "policy"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "news_funding_meaning",
+      "label": "سرمایه‌گذاری روی یک استارتاپ هوش مصنوعی چه معنایی دارد؟",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "توضیح بده سرمایه‌گذاری بزرگ به‌تنهایی تضمین‌کنندهٔ کیفیت محصول نیست؛ چه چیزی را باید در ماه‌های بعد پیگیری کنیم و چرا کاربر عادی نباید عجله کند.",
+      "tags": [
+        "news",
+        "business"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "news_study_explained",
+      "label": "یک پژوهش تازه: یافته‌ها را ساده و با احتیاط بخوان",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "یک پژوهش را طبق منبع خلاصه کن: سؤال، روش، نتیجهٔ اصلی و محدودیت‌ها. تأکید کن نتیجهٔ یک مطالعه را نباید به همهٔ موقعیت‌ها تعمیم داد.",
+      "tags": [
+        "news",
+        "research"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "news_rumor_vs_fact",
+      "label": "شایعه یا خبر؟ چطور ادعاهای داغ را راستی‌آزمایی کنیم",
+      "lang": "fa",
+      "type_hint": "news",
+      "text": "یک روش سه‌قدمی برای بررسی خبرها بده: پیدا کردن منبع اصلی، تاریخ انتشار و تأیید از یک منبع مستقل. یک نمونهٔ فرضی نشان بده.",
+      "tags": [
+        "news",
+        "accuracy"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "challenge_copy_edit",
+      "label": "چالش پنج دقیقه‌ای: یک متن را کوتاه‌تر و بهتر کن",
+      "lang": "fa",
+      "type_hint": "challenge",
+      "text": "یک متن کوتاه (مثلاً یک پیام کاری) را انتخاب کن و با سه پرامپت مختلف کوتاه‌ترش کن؛ نسخه‌ها را مقایسه کن و بهترین را با دلیل انتخاب کن.",
+      "tags": [
+        "challenge",
+        "writing"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "challenge_prompt_improve",
+      "label": "چالش: یک پرامپت متوسط را دو برابر بهتر کن",
+      "lang": "fa",
+      "type_hint": "challenge",
+      "text": "یک پرامپت ساده بده و از خواننده بخواه با افزودن مخاطب، هدف، قالب و محدودیت آن را بهبود دهد؛ خروجی قبل و بعد را در یک پیام مقایسه کند.",
+      "tags": [
+        "challenge",
+        "prompting"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "challenge_automate_one_task",
+      "label": "چالش هفته: یک کار تکراری را ساده خودکار کن",
+      "lang": "fa",
+      "type_hint": "challenge",
+      "text": "از خواننده بخواه یک کار تکراری روزانه را انتخاب کند، مسیر دستی آن را بنویسد و با یک قالب یا اتوماسیون ساده بخشی از آن را کم کند.",
+      "tags": [
+        "challenge",
+        "automation"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "challenge_teach_a_friend",
+      "label": "چالش: یک مفهوم را به یک دوست یاد بده",
+      "lang": "fa",
+      "type_hint": "challenge",
+      "text": "از خواننده بخواه یک مفهوم تازه را در پنج جمله برای دوستش توضیح دهد، بازخورد بگیرد و بگوید کجای توضیحش مبهم بود. هدف، تثبیت یادگیری است.",
+      "tags": [
+        "challenge",
+        "learning"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "business_customer_support_draft",
+      "label": "پاسخ به سؤالات پرتکرار مشتری را نیمه‌خودکار کن",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک پایگاه پاسخ کوتاه برای پنج سؤال پرتکرار بساز، پیش‌نویس پاسخ را با هوش مصنوعی آماده کن و یک مرحلهٔ تأیید انسانی قبل از ارسال بگذار.",
+      "tags": [
+        "business",
+        "support"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "business_landing_page_copy",
+      "label": "متن صفحهٔ محصول: از ویژگی به فایده برس",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "با هوش مصنوعی فهرست ویژگی‌ها را به سه فایدهٔ روشن برای مشتری تبدیل کن، یک عنوان جذاب و صادق بساز و ادعاهای بدون شاهد را حذف کن.",
+      "tags": [
+        "business",
+        "copywriting"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "business_pricing_page_check",
+      "label": "صفحهٔ قیمت‌گذاری را از نگاه مشتری نقد کن",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "از هوش مصنوعی بخواه صفحهٔ قیمت را از دید مشتری تازه‌وارد تحلیل کند: چه چیزی مبهم است، چه سؤالی بی‌جواب مانده و چه تغییری تصمیم‌گیری را ساده‌تر می‌کند.",
+      "tags": [
+        "business",
+        "pricing"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "business_content_calendar",
+      "label": "تقویم محتوای دو هفته‌ای برای یک کسب‌وکار کوچک",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "چهار ستون محتوایی پیشنهاد بده (آموزش، پشت‌صحنه، پاسخ به تردید، معرفی محصول) و نشان بده چطور با هوش مصنوعی ایده‌ها را در قالب تقویم دو هفته‌ای بچینی و خودت بازبینی کنی.",
+      "tags": [
+        "business",
+        "content"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "automation_email_summary",
+      "label": "خلاصهٔ خودکار ایمیل‌های روزانه با یک ابزار ساده",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "یک سناریوی ساده برای خلاصه‌کردن ایمیل‌ها یا خبرنامه‌ها بده: جمع‌آوری متن، خلاصه‌سازی با قالب ثابت و بازبینی انسانی. به محدودیت‌های دسترسی و حریم خصوصی اشاره کن.",
+      "tags": [
+        "automation",
+        "email"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "automation_report_builder",
+      "label": "ساخت گزارش هفتگی از یادداشت‌های پراکنده",
+      "lang": "fa",
+      "type_hint": "tutorial",
+      "text": "نشان بده چطور یادداشت‌های روزانه را در پایان هفته به یک گزارش سه‌بخشی (انجام‌شده‌ها، موانع، برنامهٔ بعد) تبدیل کنیم و بخش اعداد را خودمان بررسی کنیم.",
+      "tags": [
+        "automation",
+        "reporting"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "security_phishing_check",
+      "label": "قبل از کلیک، این ایمیل مشکوک را چطور بررسی کنیم؟",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "روش بررسی یک ایمیل مشکوک را بگو: دامنهٔ فرستنده، درخواست عجولانه، لینک‌های نامعتبر و پیوست. هوش مصنوعی می‌تواند کمک کند ولی لینک را باز نکن و مستقیم از وب‌سایت رسمی وارد شو.",
+      "tags": [
+        "security",
+        "email"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "security_ai_usage_guardrails",
+      "label": "قواعد ساده برای استفادهٔ امن تیم از هوش مصنوعی",
+      "lang": "fa",
+      "type_hint": "guide",
+      "text": "پنج قاعدهٔ شفاف پیشنهاد بده: اطلاعات محرمانه وارد نکن، خروجی را قبل از انتشار بررسی کن، ابزار موردتأیید استفاده کن، منبع را ثبت کن و داده‌های شخصی را حذف کن.",
+      "tags": [
+        "security",
+        "business"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_news_weekly_roundup",
+      "label": "This week in AI: 3 updates that affect your work",
+      "lang": "en",
+      "type_hint": "news",
+      "text": "Summarise up to three real AI developments from the provided source in a calm, practical tone: what happened, what is confirmed, and one action readers can take today.",
+      "tags": [
+        "news",
+        "en",
+        "weekly"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_tool_spotlight",
+      "label": "One useful AI tool, one concrete job",
+      "lang": "en",
+      "type_hint": "tool_of_day",
+      "text": "Introduce one tool through a single realistic task: who it helps, how to start in 3 steps, and one honest limitation. Mention pricing or access only when verified in provided data.",
+      "tags": [
+        "tool",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tool_of_day"
+    },
+    {
+      "id": "en_prompt_formula",
+      "label": "A tiny prompt upgrade: audience + goal + format",
+      "lang": "en",
+      "type_hint": "short_tip",
+      "text": "Show a weak prompt next to a sharper version that adds audience, goal and output format; explain in one sentence why the second works better.",
+      "tags": [
+        "prompting",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_compare_free_paid",
+      "label": "Free plan or paid plan? A simple decision test",
+      "lang": "en",
+      "type_hint": "comparison",
+      "text": "Help readers decide when a free plan is enough and when paying makes sense. Avoid stale prices: tell them which official page to check and give a one-week testing rule.",
+      "tags": [
+        "comparison",
+        "tools",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_explain_concept",
+      "label": "Explain one AI concept without jargon",
+      "lang": "en",
+      "type_hint": "explainer",
+      "text": "Pick one AI term (tokens, context window, hallucination, RAG) and explain it with a concrete everyday analogy plus one practical takeaway for work or study.",
+      "tags": [
+        "concept",
+        "explainer",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_workflow_15_minutes",
+      "label": "A 15-minute AI workflow for a real task",
+      "lang": "en",
+      "type_hint": "tutorial",
+      "text": "Pick a small everyday task (summarising a report, drafting an email, preparing for a meeting) and give 3 short steps with a clear safety note about checking the result.",
+      "tags": [
+        "workflow",
+        "productivity",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "en_common_mistake",
+      "label": "One common mistake people make with chatbots",
+      "lang": "en",
+      "type_hint": "short_tip",
+      "text": "Name one frequent mistake (vague prompts, trusting numbers, sharing private data) and show a simple before/after fix in a few lines.",
+      "tags": [
+        "mistake",
+        "prompting",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_iran_context_guide",
+      "label": "Practical AI options when access is uncertain",
+      "lang": "en",
+      "type_hint": "guide",
+      "text": "Write for learners who face changing availability: focus on picking a backup tool, avoiding risky workarounds, protecting private data and checking official status instead of guessing.",
+      "tags": [
+        "iran",
+        "access",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_automation_idea",
+      "label": "Automate one boring task with a simple AI step",
+      "lang": "en",
+      "type_hint": "tutorial",
+      "text": "Show one repetitive task (meeting notes, weekly summary, inbox sorting) and a small human-in-the-loop workflow. Mention tools only as examples and keep data private.",
+      "tags": [
+        "automation",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "en_weekend_challenge",
+      "label": "Weekend challenge: use AI for one real task",
+      "lang": "en",
+      "type_hint": "challenge",
+      "text": "Give a small 20-minute weekend exercise with a concrete output, a way to check quality and a short reflection question.",
+      "tags": [
+        "challenge",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "en_meeting_notes",
+      "label": "Turn messy notes into clear action items",
+      "lang": "en",
+      "type_hint": "tutorial",
+      "text": "Walk through converting rough meeting notes into three sections: decisions, action items with owners, and open questions. Remind readers to remove sensitive details.",
+      "tags": [
+        "workflow",
+        "meetings",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "en_cv_tailor",
+      "label": "Tailor your CV to one job post without exaggerating",
+      "lang": "en",
+      "type_hint": "tutorial",
+      "text": "Give a short process to extract real keywords from a job post, compare them with your experience and rewrite 3 bullet points honestly. No invented experience.",
+      "tags": [
+        "career",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    },
+    {
+      "id": "en_privacy_checklist",
+      "label": "5 privacy habits before you paste text into an AI tool",
+      "lang": "en",
+      "type_hint": "guide",
+      "text": "List five practical habits: remove names and secrets, use approved accounts, check data settings, avoid pasting contracts and review tool permissions.",
+      "tags": [
+        "privacy",
+        "security",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_ai_myth",
+      "label": "Myth check: what AI can and cannot reliably do",
+      "lang": "en",
+      "type_hint": "explainer",
+      "text": "Pick one common myth (AI always tells the truth, AI replaces all writing, bigger model always wins) and explain the reality with one example and one verification habit.",
+      "tags": [
+        "concept",
+        "accuracy",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_bilingual_workflow",
+      "label": "A bilingual workflow for Persian-English work",
+      "lang": "en",
+      "type_hint": "short_tip",
+      "text": "Show how to draft in one language, ask for a natural translation, then check names and numbers manually. Include a short prompt pattern.",
+      "tags": [
+        "bilingual",
+        "workflow",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card"
+    },
+    {
+      "id": "en_learning_habit",
+      "label": "Learn one AI skill in 20 minutes a day",
+      "lang": "en",
+      "type_hint": "challenge",
+      "text": "Suggest a 7-day mini plan: 5 minutes reading, 10 minutes hands-on with a real example, 5 minutes writing notes. Keep it realistic and beginner-friendly.",
+      "tags": [
+        "learning",
+        "habit",
+        "en"
+      ],
+      "needs_source": false,
+      "media_hint": "tip_card"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+# =============================================================================
+# Lumina — configuration (Parts 1–3)
+# =============================================================================
+# English comments, Persian admin texts. Secrets are NEVER stored here:
+#   * platform tokens are read from the environment variable named in
+#     `token_env` (set them as GitHub Secrets for the workflows), and
+#   * `${VAR}` placeholders are expanded from the environment when the file
+#     is loaded (`${VAR}` -> "" when unset, `${VAR:-fallback}` -> fallback).
+#
+# After changing this file, run:
+#   python -m bot validate --offline
+# =============================================================================
+
+project:
+  name: Lumina
+  timezone: Asia/Tehran
+  languages: [fa, en]
+  primary_language: fa
+
+# All paths are relative to the project root.
+paths:
+  state: data/state.json
+  queue: data/queue.json
+  commands_dir: data/commands            # dashboard command files (processed & archived)
+  commands_archive: data/commands/archive
+  assisted_dir: data/assisted            # ready-to-paste packs for geo-blocked platforms
+  reports_dir: data/reports              # automated daily/weekly JSON reports
+  tools: data/tools.json                 # manually verified tools knowledge base
+  angles: data/angles.json               # 118 editorial angles (100 fa + 18 en)
+  persona: data/persona.md               # brand voice, writer rules and examples
+  banned_phrases: data/banned_phrases.json  # QC banned words/patterns (fa + en)
+  brand: data/brand.yaml                 # brand colors/fonts/templates for rendered cards
+  cta: data/cta.yaml                     # optional call-to-action entries (soft cap)
+  notes: data/notes
+  media: media                           # local images/fonts (media/fonts, media/generated)
+  dashboard_out: docs                    # static dashboard site (GitHub Pages)
+  dashboard_src: dashboard               # dashboard source files
+
+channel:
+  name: Lumina
+  # Appended to the end of every post (channel handle, slogan, ...). Leave empty to disable.
+  signature: ""
+  link_preview: false
+
+# -- schedule ----------------------------------------------------------------
+# All times in `windows` are Tehran local time. The Part 2 slot planner fills
+# free slots inside these windows while respecting min_gap_minutes and jitter.
+schedule:
+  windows:
+    telegram:  {start: "08:00", end: "23:00"}
+    bale:      {start: "08:00", end: "23:00"}
+    eitaa:     {start: "08:00", end: "23:00"}
+    rubika:    {start: "08:00", end: "23:00"}
+    x:         {start: "17:00", end: "23:30"}
+    instagram: {start: "19:00", end: "23:00"}
+  min_gap_minutes: 45
+  max_late_hours: 12
+  default_jitter_minutes: 6
+
+# -- content / editorial policy ---------------------------------------------
+content:
+  posts_per_day:
+    fa: 5
+    en: 2
+  hashtags:
+    min: 0
+    max: 3
+  # Approval policy:
+  #   mode: initial -> ask for /ok during the first `initial_days` days, then
+  #                    only when quality.score < min_quality_score
+  #   mode: always  -> every post waits for /ok
+  #   mode: auto    -> only posts below min_quality_score wait for /ok
+  #   mode: off     -> publish automatically
+  approval:
+    mode: initial
+    initial_days: 14
+    started_at: ""            # leave empty to start counting from the first run
+    min_quality_score: 7.5
+  similarity:
+    threshold: 0.62           # posts more similar than this are rejected by QC
+    compare_last: 30
+  diversity:
+    entity_cooldown_days: 5
+    angle_cooldown_days: 30
+    adjacent_same_type: false
+    adjacent_same_entity: false
+  qc:
+    min_score: 6.5
+    rewrite_below: 7.0
+    max_rewrites: 1
+    grounding: true            # hard-fail numbers/dates/entities/quotes not found in the source excerpt
+  # Optional second LLM editorial review after QC (falls back to offline check)
+  editorial:
+    enabled: false
+    min_score: 6.5
+  # Owner input (/idea, /test, #idea, #test, #note): optional LLM polish must keep facts
+  owner:
+    polish: true
+    max_chars: 4000
+
+# -- safety limits per publish run (every ~15 minutes) ------------------------
+limits:
+  max_posts_per_run: 4
+  max_posts_per_platform_per_run: 2
+  max_send_attempts: 3
+  retry_base_minutes: 10
+  retry_max_minutes: 120
+  max_late_hours: 12          # a due post older than this is skipped ("expired"), never sent late
+  admin_reply_chars: 3600     # hard cap for admin chat replies
+
+# -- platforms ---------------------------------------------------------------
+# Adapters available: telegram, bale, eitaa, rubika, x, instagram.
+# ⚠️ Eitaa, Rubika, X and Instagram API details (endpoints, auth, limits) are
+# NOT verified by Lumina — see each adapter's module docstring and comments
+# here before enabling. Any platform can also run in manual mode with
+# `mode: assisted` (no API calls; posts become ready-to-paste packs in the
+# admin chat/dashboard). `focus_language` limits which posts a platform gets.
+platforms:
+  telegram:
+    enabled: true
+    token_env: TELEGRAM_BOT_TOKEN
+    channel_id: "${TELEGRAM_CHANNEL_ID}"
+    base_url: https://api.telegram.org/bot
+    parse_mode: HTML
+    max_message_chars: 3800        # Telegram hard limit is 4096; we split earlier for safety
+    features:
+      polls: true                  # native sendPoll (regular + quiz)
+      photos: true
+      blockquote: true
+      pre: true
+      caption_limit: 1024          # photo caption limit; longer posts = photo + follow-up message
+      album: true                  # sendMediaGroup for 2-10 photos
+    photo_fallback: true           # if a photo/album is rejected, send text only
+    timeout_seconds: 30
+    retry_attempts: 2
+    silent: false
+    protect_content: false
+    geo_block:
+      enabled: true
+      status_codes: [403, 451]
+      keywords: []
+      connection_errors_are_geo: false
+      non_json_forbidden_is_geo: false
+
+  bale:
+    # ⚠️ Bale's Bot API details (base URL, message/caption limits, polls, albums,
+    # parse_mode) are NOT verified by Lumina. Verify against https://docs.bale.ai
+    # before enabling. See bot/platforms/bale.py for what is assumed.
+    enabled: false
+    token_env: BALE_BOT_TOKEN
+    channel_id: "${BALE_CHANNEL_ID}"
+    base_url: https://tapi.bale.ai/bot   # prefix before the token; verify with Bale docs
+    parse_mode: HTML
+    max_message_chars: 3800              # may differ on Bale — lower it if messages are rejected
+    features:
+      polls: false                       # unverified on Bale -> polls are rendered as text
+      photos: true
+      blockquote: false                  # unverified on Bale -> quotes rendered as «...»
+      pre: true
+      caption_limit: 1024
+      album: false                       # unverified on Bale -> only the first photo is sent
+    photo_fallback: true
+    timeout_seconds: 30
+    retry_attempts: 2
+    silent: false
+    protect_content: false
+    geo_block:
+      # GitHub Actions runners sit on foreign IPs; an Iranian service may refuse
+      # them. Connection failures or block pages are treated as geo-block and
+      # switch this platform to "assisted mode" (ready-to-paste pack for admin).
+      enabled: true
+      status_codes: [403, 451]
+      keywords: [geo, region, country, blocked, not available, access denied, forbidden, cloudflare, captcha, sanction]
+      connection_errors_are_geo: true
+      non_json_forbidden_is_geo: true
+
+  eitaa:
+    # ⚠️ Eitaa/EitaaYar API details are NOT verified by Lumina. See
+    # bot/platforms/eitaa.py for what is assumed; verify against
+    # https://developer.eitaa.com / https://eitaayar.ir before enabling.
+    enabled: false
+    token_env: EITAA_BOT_TOKEN
+    channel_id: "${EITAA_CHANNEL_ID}"
+    base_url: https://eitaayar.ir/api/   # prefix BEFORE the token; keep trailing slash
+    parse_mode: HTML
+    max_message_chars: 3500
+    features:
+      polls: false                       # unverified -> polls rendered as text
+      photos: false                      # sendFile payload unverified -> text only by default
+      blockquote: false
+      pre: false
+      caption_limit: 1024
+      album: false
+    photo_fallback: true
+    timeout_seconds: 30
+    retry_attempts: 2
+    geo_block:
+      # Iranian service: foreign GitHub Actions runners may be refused.
+      # Connection failures / block pages -> assisted pack instead of failure.
+      enabled: true
+      status_codes: [403, 451]
+      keywords: [geo, region, country, blocked, not available, access denied, forbidden, cloudflare, captcha, sanction]
+      connection_errors_are_geo: true
+      non_json_forbidden_is_geo: true
+
+  rubika:
+    # ⚠️ Rubika bot API details are NOT verified by Lumina. See
+    # bot/platforms/rubika.py for what is assumed (status/data envelope);
+    # verify against https://docs.rubika.ir / https://botapi.rubika.ir before enabling.
+    enabled: false
+    token_env: RUBIKA_BOT_TOKEN
+    channel_id: "${RUBIKA_CHANNEL_ID}"
+    base_url: https://botapi.rubika.ir/v3/   # prefix BEFORE the token; keep trailing slash
+    parse_mode: HTML
+    max_message_chars: 3500
+    features:
+      polls: false                       # unverified -> polls rendered as text
+      photos: false                      # payload unverified -> text only by default
+      blockquote: false
+      pre: false
+      caption_limit: 1024
+      album: false
+    photo_fallback: true
+    timeout_seconds: 30
+    retry_attempts: 2
+    geo_block:
+      # Iranian service: foreign runners may be refused -> assisted pack.
+      enabled: true
+      status_codes: [403, 451]
+      keywords: [geo, region, country, blocked, not available, access denied, forbidden, cloudflare, captcha, sanction]
+      connection_errors_are_geo: true
+      non_json_forbidden_is_geo: true
+
+  x:
+    # ⚠️ X API v2 endpoint/auth/free-tier limits are NOT verified by Lumina.
+    # See bot/platforms/x.py. Text-only adapter (media skipped); focus_language
+    # keeps X to one language because free-tier quota is very limited.
+    enabled: false
+    token_env: X_API_TOKEN
+    focus_language: en                   # en | fa | "" (any); other posts skip X
+    base_url: https://api.x.com/2
+    max_message_chars: 280               # capped at 280 (URLs count as 23 chars)
+    threads_enabled: true                # split long posts into a reply thread
+    max_thread_parts: 4                  # cap on tweets per thread (1-10)
+    monthly_post_limit: 450              # tweets/month cap (0 = unlimited); over cap -> assisted pack
+    timeout_seconds: 30
+    retry_attempts: 2
+    geo_block:
+      enabled: false
+      status_codes: [403, 451]
+      keywords: [geo, region, country, blocked, not available, access denied, forbidden]
+      connection_errors_are_geo: false
+      non_json_forbidden_is_geo: false
+
+  instagram:
+    # ⚠️ Instagram Graph API details are NOT verified by Lumina. See
+    # bot/platforms/instagram.py. mode: assisted (default) never calls
+    # Instagram; posts become ready-to-paste packs (image required).
+    # mode: api needs a professional account + INSTAGRAM_ACCESS_TOKEN +
+    # INSTAGRAM_USER_ID and a public image_base_url.
+    enabled: false
+    token_env: INSTAGRAM_ACCESS_TOKEN
+    mode: assisted                       # assisted | api
+    ig_user_id: "${INSTAGRAM_USER_ID}"
+    base_url: https://graph.facebook.com/v21.0
+    image_base_url: ""                   # public URL prefix for rendered images (api mode)
+    max_message_chars: 2200
+    features:
+      carousel: true
+      max_carousel: 10
+    timeout_seconds: 30
+    retry_attempts: 2
+    container_poll_attempts: 0           # optional: poll container status before publish
+    container_poll_seconds: 2
+    geo_block:
+      enabled: false
+      status_codes: [403, 451]
+      keywords: [geo, region, country, blocked, not available, access denied, forbidden]
+      connection_errors_are_geo: false
+      non_json_forbidden_is_geo: false
+
+# -- admin chat (Telegram or Bale private chat with your bot) -----------------
+admin:
+  transport: telegram              # telegram | bale
+  chat_id: "${ADMIN_CHAT_ID}"
+  token_env: ADMIN_BOT_TOKEN       # if unset, the transport's own bot token is reused
+  allowed_user_ids: []             # optional extra filter: only these user ids may command the bot
+  update_limit: 50
+  max_updates_per_run: 20
+  auto_delete_webhook: true        # getUpdates needs no webhook; harmless if unsupported
+  notes_limit: 20
+  send_allowed_updates: false
+
+publish:
+  admin_poll: true
+  healthcheck_every_hours: 6
+
+geo_block:
+  direct_assisted_when_marked: true   # platform already marked geo_blocked -> skip network, go straight to pack
+  max_packs_kept: 150                 # data/assisted keeps at most this many packs (oldest pruned)
+
+# -- automated reports & growth (Part 4) --------------------------------------
+# The reports workflow (`reports.yml`) runs `python -m bot reports due --notify`
+# once a day (23:30 Tehran): it writes yesterday's daily report and, on
+# Saturday, the trailing weekly report. Reports are plain JSON in data/reports
+# (committed) and shown in the dashboard. Only the last 30 reports are kept.
+# Growth snapshots are recorded manually with `/growth PLATFORM MEMBERS` or
+# `python -m bot reports growth`.
+reports:
+  enabled: true
+  weekly: true                 # weekly report on Saturday local time (previous Sat..Fri)
+  keep_days: 30                # older report files are pruned after each write (last 30 days / reports)
+  max_files: 30                # hard cap on kept report JSON files (last 30 reports)
+  chart_days: 30               # growth snapshots shown in the dashboard chart
+
+# -- encrypted dashboard skeleton -------------------------------------------
+dashboard:
+  enabled: true
+  data_file: data/lumina.enc.json
+  pbkdf2_iterations: 250000        # PBKDF2-SHA256 iterations for the browser-side key derivation
+  history_days: 14                 # finished posts newer than this are included in the bundle
+  posts_limit: 200
+  reports_limit: 30
+  repo: ""                         # "owner/repo" for dashboard commands; empty -> uses GITHUB_REPOSITORY at build time
+  branch: main                     # branch the dashboard commits command files to
+
+# =============================================================================
+# PART 2 — writer, sources, LLM free tiers, media
+# =============================================================================
+# ⚠️ Third-party API details (model names, free-tier quotas, RSS URLs, endpoints)
+# change over time. They are configuration + documented assumptions, not
+# guarantees: verify official docs before relying on a provider. Tokens are
+# read from the env var named in token_env (GitHub Secrets in Actions).
+llm:
+  # Tried in order; a provider is skipped when its token is missing or its
+  # daily_limit (stored per Tehran-local day in state.json) is exhausted.
+  providers:
+    - name: gemini
+      enabled: true
+      token_env: GEMINI_API_KEY
+      model: gemini-2.0-flash          # verify current free-tier model name in Google AI docs
+      api_base: https://generativelanguage.googleapis.com/v1beta
+      daily_limit: 200                 # conservative Lumina cap, not a claim about Google's exact quota
+    - name: groq
+      enabled: true
+      token_env: GROQ_API_KEY
+      model: llama-3.3-70b-versatile   # verify current model names / limits in Groq docs
+      api_base: https://api.groq.com/openai/v1
+      daily_limit: 500                 # conservative Lumina cap
+  temperature: 0.7
+  max_output_tokens: 2000
+  timeout_seconds: 60
+  max_requests_per_run: 8              # includes rejected drafts + rewrites
+  cache_enabled: true                  # identical prompt -> cached in state.json (30 days)
+  system_prompt_max_chars: 16000       # personas are truncated in prompt, never logged as secrets
+
+sources:
+  enabled: true
+  fetch_timeout_seconds: 15
+  max_items_per_feed: 8
+  max_items_per_run: 20
+  max_age_hours: 72                    # undated items are kept; old dated items are skipped
+  extract_full_text: false             # true needs trafilatura (requirements-content.txt)
+  max_extract_per_feed: 2
+  trends_limit: 8                      # number of cross-source trend topics stored in state
+  user_agent: "LuminaBot/2.0 (RSS reader)"
+  # ⚠️ Verify each feed URL and its usage terms before enabling it. If a feed
+  # moves, set enabled: false or replace the URL; the rest keep working.
+  feeds:
+    - name: openai
+      url: https://openai.com/news/rss.xml
+      language: en
+      weight: 1.0
+      enabled: true
+    - name: deepmind
+      url: https://deepmind.google/blog/rss.xml
+      language: en
+      weight: 1.0
+      enabled: true
+    - name: huggingface
+      url: https://huggingface.co/blog/feed.xml
+      language: en
+      weight: 0.9
+      enabled: true
+    - name: techcrunch-ai
+      url: https://techcrunch.com/category/artificial-intelligence/feed/
+      language: en
+      weight: 0.9
+      enabled: true
+    - name: arstechnica-ai
+      url: https://arstechnica.com/ai/feed/
+      language: en
+      weight: 0.9
+      enabled: true
+    - name: bbc-persian-tech
+      url: https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml
+      language: fa
+      weight: 1.0
+      enabled: true
+    # Additional discovery feeds requested by the editorial brief. URLs and
+    # usage terms are NOT verified by Lumina; disable/replace any that break.
+    - name: hackernews
+      url: https://news.ycombinator.com/rss
+      language: en
+      weight: 0.8
+      enabled: true
+    - name: producthunt
+      url: https://www.producthunt.com/feed
+      language: en
+      weight: 0.8
+      enabled: true
+    - name: theverge-ai
+      url: https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+      language: en
+      weight: 0.9
+      enabled: true
+    - name: meta-ai
+      url: https://ai.meta.com/blog/rss/
+      language: en
+      weight: 0.9
+      enabled: true
+    - name: mistral-ai
+      url: https://mistral.ai/news/rss.xml
+      language: en
+      weight: 0.9
+      enabled: true
+    - name: arxiv-ai
+      url: https://export.arxiv.org/rss/cs.AI
+      language: en
+      weight: 0.7
+      enabled: true
+    - name: arxiv-cl
+      url: https://export.arxiv.org/rss/cs.CL
+      language: en
+      weight: 0.7
+      enabled: true
+    - name: reddit-artificial
+      url: https://www.reddit.com/r/artificial/.rss
+      language: en
+      weight: 0.6
+      enabled: true
+    - name: google-news-ai
+      url: https://news.google.com/rss/search?q=artificial+intelligence+when:2d&hl=en-US&gl=US&ceid=US:en
+      language: en
+      weight: 0.8
+      enabled: true
+    - name: google-news-ai-fa
+      url: https://news.google.com/rss/search?q=%D9%87%D9%88%D8%B4+%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C+when:2d&hl=fa&gl=IR&ceid=IR:fa
+      language: fa
+      weight: 0.9
+      enabled: true
+    - name: zoomit
+      url: https://zoomit.ir/feed/
+      language: fa
+      weight: 0.9
+      enabled: true
+    - name: digiato
+      url: https://digiato.com/feed
+      language: fa
+      weight: 0.9
+      enabled: true
+    - name: techrasa
+      url: https://techrasa.com/feed/
+      language: fa
+      weight: 0.8
+      enabled: true
+    # YouTube RSS needs a concrete channel id; replace the placeholder and
+    # enable it (or add your favourite AI channels). Kept disabled by default.
+    - name: youtube-ai
+      url: https://www.youtube.com/feeds/videos.xml?channel_id=REPLACE_ME_CHANNEL_ID
+      language: en
+      weight: 0.7
+      enabled: false
+  max_posts_per_run: 3                 # daily totals still capped by content.posts_per_day
+  lead_minutes: 15                     # earliest slot after the current time
+  slot_round_minutes: 5
+  source_excerpt_chars: 4000           # max source text passed to the LLM
+  recent_titles_in_prompt: 8           # recent titles shown to the writer to avoid repeats
+  recent_excerpt_chars: 160
+
+media:
+  enabled: true                        # render brand cards when Playwright is available
+  required: false                      # true => variants wait in needs_image if rendering fails
+  default_template: quote_card         # quote_card | tip_card | tool_of_day
+  output_dir: media/generated          # rendered PNG cards (committed so publish runners can send them)
+  image_type: png                      # png | jpeg
+  keep_days: 14                        # old unreferenced cards are pruned by the content run
+  browser_timeout_seconds: 30
+  require_fonts: false                 # true => skip rendering when media/fonts files are missing
+  # Fonts themselves live in media/fonts/ (see data/brand.yaml for paths and
+  # suggested OFL fonts). Playwright + Chromium are installed by the content
+  # workflow from requirements-content.txt; they are optional locally.

@@ -1,0 +1,6 @@
+{
+  "repo": "",
+  "branch": "main",
+  "bundle": "data/lumina.enc.json",
+  "commands_dir": "data/commands"
+}

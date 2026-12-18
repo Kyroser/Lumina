@@ -1,0 +1,10 @@
+# Lumina runtime dependencies (Python 3.11+)
+requests>=2.31,<3
+PyYAML>=6.0,<7
+cryptography>=41.0
+
+# Part 2 optional dependencies (feedparser, trafilatura, playwright) live in
+# requirements-content.txt so the publish workflow stays lean and fast.
+# The content pipeline imports them lazily and still works (with warnings)
+# when they are missing: built-in RSS parser, no full-text extraction, and
+# text-only posts instead of rendered brand cards.

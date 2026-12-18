@@ -1,0 +1,359 @@
+"""Free-tier LLM access for the Part 2 writer.
+
+Design goals:
+  * no vendor SDK: plain HTTP through ``requests`` (already a dependency),
+  * providers are tried in the order listed in config.yaml; a missing token,
+    an exhausted daily cap, an HTTP error or malformed JSON falls through to
+    the next provider,
+  * every real request consumes the provider's per-day budget stored in
+    state.json, so CI runs can never exceed the configured caps,
+  * identical prompts return the cached answer for 30 days,
+  * dry-run never makes a network call unless a test injects a session.
+
+Third-party endpoints, model names and free-tier limits change frequently.
+They are configuration, not guarantees — verify the official docs before
+relying on them (see README "Honest notes").
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+import re
+from dataclasses import dataclass, field
+from datetime import datetime
+from typing import Any
+
+import requests
+
+from bot.config import Config
+from bot.errors import LLMError
+from bot.state import StateStore
+from bot.utils import ensure_aware, stable_hash, to_iso, truncate, utcnow
+
+log = logging.getLogger(__name__)
+
+
+@dataclass
+class LLMResult:
+    data: dict[str, Any]
+    provider: str
+    model: str
+    cached: bool = False
+    text: str = ""
+    errors: list[str] = field(default_factory=list)
+
+    def summary(self) -> dict[str, Any]:
+        return {"provider": self.provider, "model": self.model, "cached": self.cached}
+
+
+# ---------------------------------------------------------------------------
+# JSON extraction / repair
+# ---------------------------------------------------------------------------
+_FENCE_RE = re.compile(r"^```(?:json)?\s*|\s*```\s*$", re.IGNORECASE)
+_TRAILING_COMMA_RE = re.compile(r",(\s*[}\]])")
+
+
+def extract_json_object(text: str) -> dict[str, Any]:
+    """Parse the first JSON object in an LLM reply, tolerating fences/noise."""
+    raw = str(text or "").strip()
+    if not raw:
+        raise LLMError("empty LLM response")
+    raw = _FENCE_RE.sub("", raw).strip()
+    candidates = [raw]
+    start, end = raw.find("{"), raw.rfind("}")
+    if start != -1 and end > start:
+        candidates.append(raw[start : end + 1])
+    for candidate in candidates:
+        for attempt in (candidate, _TRAILING_COMMA_RE.sub(r"\1", candidate)):
+            try:
+                parsed = json.loads(attempt)
+            except (ValueError, TypeError):
+                continue
+            if isinstance(parsed, dict):
+                return parsed
+    raise LLMError(f"LLM did not return a valid JSON object: {truncate(raw, 160)}")
+
+
+# ---------------------------------------------------------------------------
+# Provider adapters (pure request/response translation)
+# ---------------------------------------------------------------------------
+def _provider_settings(raw: dict[str, Any]) -> dict[str, Any]:
+    name = str(raw.get("name") or "").strip().lower()
+    api_base = str(raw.get("api_base") or "").strip().rstrip("/")
+    if not api_base:
+        if name == "gemini":
+            api_base = "https://generativelanguage.googleapis.com/v1beta"
+        elif name == "groq":
+            api_base = "https://api.groq.com/openai/v1"
+        elif name == "openrouter":
+            api_base = "https://openrouter.ai/api/v1"
+    try:
+        daily_limit = max(0, int(raw.get("daily_limit", 0) or 0))
+    except (TypeError, ValueError):
+        daily_limit = 0
+    return {
+        "name": name,
+        "enabled": bool(raw.get("enabled", True)),
+        "token_env": str(raw.get("token_env") or "").strip(),
+        "model": str(raw.get("model") or "").strip(),
+        "api_base": api_base,
+        "daily_limit": daily_limit,
+    }
+
+
+def _gemini_payload(system: str, user: str, temperature: float, max_tokens: int) -> dict[str, Any]:
+    payload: dict[str, Any] = {
+        "contents": [{"role": "user", "parts": [{"text": user}]}],
+        "generationConfig": {
+            "temperature": float(temperature),
+            "maxOutputTokens": int(max_tokens),
+            "responseMimeType": "application/json",
+        },
+    }
+    if system:
+        payload["system_instruction"] = {"parts": [{"text": system}]}
+    return payload
+
+
+def _gemini_text(body: Any) -> str:
+    if not isinstance(body, dict):
+        raise LLMError("Gemini returned a non-object response")
+    feedback = body.get("promptFeedback") if isinstance(body.get("promptFeedback"), dict) else {}
+    if feedback.get("blockReason"):
+        raise LLMError(f"Gemini blocked the prompt ({feedback.get('blockReason')})")
+    candidates = body.get("candidates")
+    if not isinstance(candidates, list) or not candidates:
+        raise LLMError("Gemini response has no candidates")
+    content = candidates[0].get("content") if isinstance(candidates[0], dict) else None
+    parts = content.get("parts") if isinstance(content, dict) else None
+    if not isinstance(parts, list):
+        raise LLMError("Gemini response has no content parts")
+    text = "".join(str(part.get("text") or "") for part in parts if isinstance(part, dict)).strip()
+    if not text:
+        raise LLMError("Gemini returned empty text")
+    return text
+
+
+def _openai_payload(model: str, system: str, user: str, temperature: float, max_tokens: int) -> dict[str, Any]:
+    messages: list[dict[str, str]] = []
+    if system:
+        messages.append({"role": "system", "content": system})
+    messages.append({"role": "user", "content": user})
+    return {
+        "model": model,
+        "messages": messages,
+        "temperature": float(temperature),
+        "max_tokens": int(max_tokens),
+        "response_format": {"type": "json_object"},
+    }
+
+
+def _openai_text(body: Any) -> str:
+    if not isinstance(body, dict):
+        raise LLMError("provider returned a non-object response")
+    choices = body.get("choices")
+    if not isinstance(choices, list) or not choices:
+        raise LLMError("provider response has no choices")
+    message = choices[0].get("message") if isinstance(choices[0], dict) else None
+    text = str(message.get("content") or "").strip() if isinstance(message, dict) else ""
+    if not text:
+        raise LLMError("provider returned empty text")
+    return text
+
+
+# ---------------------------------------------------------------------------
+# Service
+# ---------------------------------------------------------------------------
+class LLMService:
+    """Provider rotation + quota + cache + JSON validation."""
+
+    def __init__(
+        self,
+        cfg: Config,
+        state: StateStore,
+        *,
+        now: datetime | None = None,
+        dry_run: bool = False,
+        session: Any = None,
+    ) -> None:
+        self.cfg = cfg
+        self.state = state
+        self.now = ensure_aware(now or utcnow())
+        self.day = cfg.local_day(self.now)
+        self.dry_run = bool(dry_run)
+        self.session = session
+        self._explicit_session = session is not None
+        self.temperature = cfg.get_float("llm.temperature", 0.7)
+        self.max_tokens = cfg.get_int("llm.max_output_tokens", 2000)
+        self.timeout = max(1.0, cfg.get_float("llm.timeout_seconds", 60))
+        self.max_requests = max(0, cfg.get_int("llm.max_requests_per_run", 8))
+        self.cache_enabled = cfg.get_bool("llm.cache_enabled", True)
+        self.requests_this_run = 0
+        self.providers = [
+            _provider_settings(item)
+            for item in cfg.get_list("llm.providers", [])
+            if isinstance(item, dict) and _provider_settings(item)["name"]
+        ]
+        self._blocked_for_run: set[str] = set()
+        self._quota_noted: set[str] = set()
+
+    # -- introspection ----------------------------------------------------
+    def provider_status(self) -> list[dict[str, Any]]:
+        """Safe, token-free provider overview (used by validate/dashboard)."""
+        rows: list[dict[str, Any]] = []
+        for provider in self.providers:
+            name = provider["name"]
+            token = Config.secret(provider["token_env"])
+            used = self.state.quota_used(name, self.day)
+            limit = provider["daily_limit"]
+            rows.append({
+                "name": name,
+                "model": provider["model"],
+                "enabled": provider["enabled"],
+                "token_env": provider["token_env"],
+                "token_configured": bool(token),
+                "daily_limit": limit,
+                "used_today": used,
+                "remaining_today": max(0, limit - used) if limit else None,
+                "blocked_for_run": name in self._blocked_for_run,
+            })
+        return rows
+
+    def _event(self, kind: str, message: str, provider: str = "") -> None:
+        self.state.record_llm_event(kind, message, provider, self.now)
+
+    def _request_text(self, provider: dict[str, Any], token: str, system: str, user: str) -> str:
+        name = provider["name"]
+        model = provider["model"]
+        if not model:
+            raise LLMError(f"provider {name} has no model configured")
+        if not provider["api_base"]:
+            raise LLMError(f"provider {name} has no api_base configured")
+        requester = self.session if self.session is not None else requests
+        try:
+            if name == "gemini":
+                url = f"{provider['api_base']}/models/{model}:generateContent"
+                response = requester.post(
+                    url,
+                    params={"key": token},
+                    json=_gemini_payload(system, user, self.temperature, self.max_tokens),
+                    timeout=self.timeout,
+                )
+            else:
+                url = f"{provider['api_base']}/chat/completions"
+                headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+                if name == "openrouter":
+                    headers.setdefault("X-Title", "Lumina")
+                response = requester.post(
+                    url,
+                    headers=headers,
+                    json=_openai_payload(model, system, user, self.temperature, self.max_tokens),
+                    timeout=self.timeout,
+                )
+        except requests.RequestException as exc:
+            raise LLMError(f"{name}: network error ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
+        except Exception as exc:  # noqa: BLE001 - injected clients/tests, never crash pipeline
+            if isinstance(exc, LLMError):
+                raise
+            raise LLMError(f"{name}: request failed ({type(exc).__name__}: {truncate(str(exc), 160)})") from exc
+
+        status = int(getattr(response, "status_code", 0) or 0)
+        try:
+            body = response.json()
+        except Exception:  # noqa: BLE001 - non-JSON error page
+            body = None
+        if status >= 400:
+            error_text = ""
+            if isinstance(body, dict):
+                err = body.get("error")
+                if isinstance(err, dict):
+                    error_text = str(err.get("message") or err.get("status") or "")
+                elif err:
+                    error_text = str(err)
+            if not error_text:
+                error_text = truncate(str(getattr(response, "text", "") or ""), 200)
+            # Never include the query string / token in messages.
+            raise LLMError(f"{name}: HTTP {status}: {truncate(error_text, 220)}")
+        if body is None:
+            raise LLMError(f"{name}: response was not JSON")
+        try:
+            return _gemini_text(body) if name == "gemini" else _openai_text(body)
+        except LLMError as exc:
+            raise LLMError(f"{name}: {exc}") from exc
+
+    def generate_json(self, system: str, user: str, *, cache_salt: str = "") -> LLMResult:
+        """Return a validated JSON object from the first working provider."""
+        cache_key = stable_hash("llm-v1", cache_salt, system[:2000], user)
+        cache = self.state.data.setdefault("llm_cache", {})
+        if self.cache_enabled and cache_key in cache:
+            entry = cache.get(cache_key)
+            if isinstance(entry, dict) and isinstance(entry.get("data"), dict):
+                return LLMResult(
+                    data=dict(entry["data"]),
+                    provider=str(entry.get("provider") or "cache"),
+                    model=str(entry.get("model") or ""),
+                    cached=True,
+                    text=str(entry.get("text") or ""),
+                )
+
+        if not self.providers:
+            raise LLMError("no LLM providers configured (see llm.providers in config.yaml)")
+        errors: list[str] = []
+        saw_token = False
+        for provider in self.providers:
+            name = provider["name"]
+            if not provider["enabled"] or name in self._blocked_for_run:
+                continue
+            token = Config.secret(provider["token_env"])
+            if not token:
+                errors.append(f"{name}: token {provider['token_env'] or '(unset)'} is missing")
+                continue
+            saw_token = True
+            limit = provider["daily_limit"]
+            if limit and self.state.quota_used(name, self.day) >= limit:
+                if name not in self._quota_noted:
+                    self._quota_noted.add(name)
+                    self._event("quota_exhausted", f"daily_limit {limit} reached", name)
+                errors.append(f"{name}: daily_limit {limit} reached")
+                continue
+            if self.max_requests and self.requests_this_run >= self.max_requests:
+                errors.append(f"max_requests_per_run ({self.max_requests}) reached")
+                break
+            if self.dry_run and not self._explicit_session:
+                raise LLMError("dry-run: live LLM requests are disabled (use dry-run offline drafts)")
+
+            self.requests_this_run += 1
+            try:
+                text = self._request_text(provider, token, system, user)
+            except LLMError as exc:
+                # Count the attempted request against the daily cap anyway.
+                self.state.quota_consume(name, self.day)
+                self._event("request_failed", str(exc), name)
+                errors.append(str(exc))
+                log.warning("LLM provider %s failed: %s", name, exc)
+                if "HTTP 429" in str(exc):
+                    self._blocked_for_run.add(name)
+                continue
+
+            self.state.quota_consume(name, self.day)
+            try:
+                data = extract_json_object(text)
+            except LLMError as exc:
+                self._event("invalid_json", str(exc), name)
+                errors.append(f"{name}: {exc}")
+                continue
+            if self.cache_enabled:
+                cache[cache_key] = {
+                    "data": data,
+                    "text": text[:4000],
+                    "provider": name,
+                    "model": provider["model"],
+                    "created_at": to_iso(self.now),
+                }
+            self._event("ok", f"model={provider['model']}", name)
+            return LLMResult(data=data, provider=name, model=provider["model"], cached=False, text=text, errors=errors)
+
+        if not saw_token and self.providers:
+            raise LLMError("no LLM provider has a token configured (" + "; ".join(errors[:3]) + ")")
+        raise LLMError("all LLM providers failed or hit their limits: " + "; ".join(errors[-3:] or ["no provider available"]))

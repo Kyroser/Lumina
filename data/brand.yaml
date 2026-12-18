@@ -1,0 +1,74 @@
+# Lumina brand tokens.
+# Used by the Part 2 media renderer (Playwright cards) and the dashboard.
+# Starter values — tweak freely.
+
+name: Lumina
+name_fa: لومینا
+tagline_fa: "امروز یاد بگیر، فردا جلو باش"
+tagline_en: "Learn today, stay ahead tomorrow"
+mission_fa: "رسانه‌ی فارسی‌زبان هوش مصنوعی و فناوری؛ آموزش کاربردی، ابزارهای واقعی، بدون هیاهو."
+audience_fa: "علاقه‌مندان فارسی‌زبان در ایران (اصلی) و خارج از کشور (دوم)"
+default_language: fa
+
+# Brand palette (hex). Keep contrast readable for RTL Persian text.
+colors:
+  background: "#0E1116"
+  surface: "#161B22"
+  primary: "#F5B841"        # amber — highlights, CTA, logo accent
+  accent: "#4CC9F0"         # cyan — links, secondary accents
+  text: "#F4F1EA"           # warm off-white for body text on dark
+  muted: "#8B949E"          # captions, metadata
+  success: "#3FB950"
+  warning: "#D29922"
+  danger: "#F85149"
+
+# Fonts: files live in media/fonts/. Download links are listed for convenience;
+# verify they are current and that each font's license allows embedding before
+# shipping (Part 2). Suggested licenses: Vazirmatn (OFL), Inter (OFL).
+fonts:
+  fa:
+    family: Vazirmatn
+    file: media/fonts/Vazirmatn-Regular.ttf
+    bold_file: media/fonts/Vazirmatn-Bold.ttf
+    download_url: "https://github.com/rastikerdar/vazirmatn/releases"   # verify
+    license: "SIL Open Font License 1.1"
+  en:
+    family: Inter
+    file: media/fonts/Inter-Regular.ttf
+    bold_file: media/fonts/Inter-Bold.ttf
+    download_url: "https://rsms.me/inter/"                              # verify
+    license: "SIL Open Font License 1.1"
+
+logo:
+  text: "Lumina"
+  text_fa: "لومینا"
+  mark: ""                  # optional path under media/, e.g. media/brand/logo.svg
+
+# Image templates the Part 2 renderer will implement (canvas sizes in px).
+templates:
+  - id: quote_card
+    size: [1080, 1080]
+    description: "A single strong sentence or tool verdict on the brand background."
+  - id: tip_card
+    size: [1080, 1350]
+    description: "Numbered list of 3-5 practical steps."
+  - id: tool_of_day
+    size: [1080, 1080]
+    description: "Tool name, one-line value, price/availability badge."
+  - id: carousel_cover
+    size: [1080, 1350]
+    description: "Cover slide for a 3-5 slide carousel tutorial."
+  - id: carousel_slide
+    size: [1080, 1350]
+    description: "One step per slide with large readable Persian text."
+  - id: cta_card
+    size: [1080, 1080]
+    description: "Closing call-to-action card with one clear next step."
+  - id: carousel_cta
+    size: [1080, 1350]
+    description: "Final CTA slide appended to every carousel."
+
+# Footer watermark on rendered images.
+watermark:
+  text: "Lumina | لومینا"
+  show_social_handle: ""
