@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T21:04:20+00:00",
+  "updated_at": "2026-12-18T21:04:39+00:00",
   "posts": [
     {
       "id": "p_20261218_865cda",
@@ -110,7 +110,7 @@
       "variants": {
         "telegram": {
           "platform": "telegram",
-          "status": "awaiting_approval",
+          "status": "queued",
           "scheduled_at": "2026-12-19T04:33:00+00:00",
           "title": "",
           "text": "",
@@ -125,12 +125,12 @@
           "published_at": null,
           "published_url": "",
           "assisted_pack_id": "",
-          "approved_by": "",
+          "approved_by": "dashboard",
           "meta": {}
         }
       },
       "created_at": "2026-12-18T20:38:35+00:00",
-      "updated_at": "2026-12-18T20:38:35+00:00"
+      "updated_at": "2026-12-18T21:04:39+00:00"
     },
     {
       "id": "p_20261218_640997",
@@ -261,7 +261,7 @@
         }
       },
       "created_at": "2026-12-18T20:42:50+00:00",
-      "updated_at": "2026-12-18T21:04:20+00:00"
+      "updated_at": "2026-12-18T21:04:39+00:00"
     },
     {
       "id": "p_20261218_77762d",
