@@ -344,7 +344,7 @@ llm:
     - name: groq
       enabled: true
       token_env: GROQ_API_KEY
-      model: llama-3.3-70b-versatile   # verify current model names / limits in Groq docs
+      model: openai/gpt-oss-120b       # verify current model names / limits in Groq docs
       api_base: https://api.groq.com/openai/v1
       daily_limit: 500                 # conservative Lumina cap
   temperature: 0.7
