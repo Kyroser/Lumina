@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T20:49:26+00:00",
+  "updated_at": "2026-12-18T20:58:30+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-18T18:08:19+00:00",
-  "last_collect_at": "2026-12-18T20:47:17+00:00",
+  "last_collect_at": "2026-12-18T20:56:51+00:00",
   "last_healthcheck_at": "2026-12-18T18:08:19+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -16,7 +16,13 @@
     "huggingface:e86c773126": "2026-12-18T20:47:17+00:00",
     "url:e86c773126": "2026-12-18T20:47:17+00:00",
     "techcrunch-ai:d714817ae2": "2026-12-18T20:47:17+00:00",
-    "url:d714817ae2": "2026-12-18T20:47:17+00:00"
+    "url:d714817ae2": "2026-12-18T20:47:17+00:00",
+    "openai:d7e1ba763c": "2026-12-18T20:56:51+00:00",
+    "url:d7e1ba763c": "2026-12-18T20:56:51+00:00",
+    "techcrunch-ai:3b71120326": "2026-12-18T20:56:51+00:00",
+    "url:3b71120326": "2026-12-18T20:56:51+00:00",
+    "openai:7379159793": "2026-12-18T20:56:51+00:00",
+    "url:7379159793": "2026-12-18T20:56:51+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -24,8 +30,8 @@
       "groq": 6
     },
     "2026-12-19": {
-      "gemini": 6,
-      "groq": 15
+      "gemini": 7,
+      "groq": 19
     }
   },
   "llm_cache": {
@@ -740,6 +746,155 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    "ff7f085a550e5b1999c917a15db56c34fc314536": {
+      "data": {
+        "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه چیزهایی را باید بعد از دریافت پول پیگیری کنیم؟",
+        "type": "news",
+        "entities": [],
+        "angle": "news_funding_meaning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دریافت یک سرمایه‌گذاری بزرگ برای استارتاپ هوش مصنوعی خوشایند است، اما به‌تنهایی تضمین‌کنندهٔ محصول نهایی یا موفقیت بازار نیست."
+          },
+          {
+            "kind": "paragraph",
+            "text": "چند نکتهٔ کلیدی که در ماه‌های بعد باید به‌دقت دنبال شوند:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پیشرفت فنی واقعی: آیا تیم توانسته ویژگی‌های جدید مثل رابط کاربری هوشمند یا بهبودهای زیرساختی را تحویل دهد؟",
+              "پایداری منابع: آیا سرورها، دیتاست‌ها و ابزارهای مورد نیاز برای مقیاس‌پذیری در دسترس هستند؟",
+              "بازخورد کاربران: جمع‌آوری نظرات واقعی کاربران و بررسی نرخ نگه‌داشتن (retention) برای ارزیابی ارزش محصول."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌عنوان مثال، OpenAI در مقالهٔ «How we built Intelligent UI in ChatGPT» توضیح داد که برای ساخت یک رابط هوشمند از فرمت پاسخ جدید، کامپایلر سمت سرور و رندرهای بومی استفاده کرده‌اند. این جزئیات نشان می‌دهد که سرمایه‌گذاری صرفاً پول نیست؛ باید به‌دست‌آوردهای فنی ملموس هم توجه کرد."
+          },
+          {
+            "kind": "quote",
+            "text": "ما با ترکیب فرمت پاسخ جدید، کامپایلر سمت سرور و رندرهای بومی، یک رابط کاربری هوشمند ساختیم.",
+            "attribution": "OpenAI"
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI با ترکیب فرمت پاسخ جدید، کامپایلر سمت سرور و رندرهای بومی، رابط کاربری هوشمند در ChatGPT ساخت.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#سرمایه_گذاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه چیزهایی را باید بعد از دریافت پول پیگیری کنیم؟\",\n  \"type\": \"news\",\n  \"entities\": [],\n  \"angle\": \"news_funding_meaning\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"دریافت یک سرمایه‌گذاری بزرگ برای استارتاپ هوش مصنوعی خوشایند است، اما به‌تنهایی تضمین‌کنندهٔ محصول نهایی یا موفقیت بازار نیست.\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"چند نکتهٔ کلیدی که در ماه‌های بعد باید به‌دقت دنبال شوند:\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"پیشرفت فنی واقعی: آیا تیم توانسته ویژگی‌های جدید مثل رابط کاربری هوشمند یا بهبودهای زیرساختی را تحویل دهد؟\",\n        \"پایداری منابع: آیا سرورها، دیتاست‌ها و ابزارهای مورد نیاز برای مقیاس‌پذیری در دسترس هستند؟\",\n        \"بازخورد کاربران: جمع‌آوری نظرات واقعی کاربران و بررسی نرخ نگه‌داشتن (retention) برای ارزیابی ارزش محصول.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"به‌عنوان مثال، OpenAI در مقالهٔ «How we built Intelligent UI in ChatGPT» توضیح داد که برای ساخت یک رابط هوشمند از فرمت پاسخ جدید، کامپایلر سمت سرور و رندرهای بومی استفاده کرده‌اند. این جزئیات نشان می‌دهد که سرمایه‌گذاری صرفاً پول نیست؛ باید به‌دست‌آوردهای فنی ملموس هم توجه کرد.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"ما با ترکیب فرمت پاسخ جدید، کامپایلر سمت سرور و رندرهای بومی، یک رابط کاربری هوشمند ساختیم.\",\n      \"attribution\": \"OpenAI\"\n    }\n  ],\n  \"facts\": [\n    {\n      \"claim\": \"OpenAI با ترکیب فرمت پاسخ جدید، کامپایلر سمت سرور و رندرهای بومی، رابط کاربری هوشمند در ChatGPT ساخت.\",\n      \"source\": \"source\"\n    }\n  ],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#سرمایه_گذاری\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    "97b0a1a396da09cdcaa3004287598f33c7b955a8": {
+      "data": {
+        "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چرا فقط پول کافی نیست؟",
+        "type": "news",
+        "entities": [],
+        "angle": "news_funding_meaning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی خوشایند است، اما به‌تنهایی تضمین‌کنندهٔ محصول نهایی یا موفقیت بازار نیست."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پیشرفت فنی ملموس: آیا تیم توانسته ویژگی‌های کلیدی مثل رابط کاربری هوشمند را تحویل دهد؟",
+              "پایداری زیرساخت‌ها: دسترسی به سرورها، دیتاست‌ها و ابزارهای مورد نیاز برای مقیاس‌پذیری را بررسی کنید.",
+              "بازخورد واقعی کاربران: نظرات و نرخ نگه‌داشتن کاربران را جمع‌آوری کنید تا ارزش محصول را بسنجید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در مقالهٔ OpenAI با عنوان «How we built Intelligent UI in ChatGPT» توضیح داده شد که برای ساخت رابط کاربری هوشمند از فرمت پاسخ جدید و کامپایلر سمت سرور استفاده شده است. این مثال نشان می‌دهد که سرمایه‌گذاری باید به دستاوردهای فنی واقعی هم پیوند بخورد."
+          },
+          {
+            "kind": "quote",
+            "text": "OpenAI built Intelligent UI in ChatGPT using a new response format and server‑side compiler.",
+            "attribution": "OpenAI"
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI built Intelligent UI in ChatGPT using a new response format and server‑side compiler.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#سرمایه_گذاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"سرمایه‌گذاری در استارتاپ هوش مصنوعی: چرا فقط پول کافی نیست؟\",\"type\":\"news\",\"entities\":[],\"angle\":\"news_funding_meaning\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی خوشایند است، اما به‌تنهایی تضمین‌کنندهٔ محصول نهایی یا موفقیت بازار نیست.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"پیشرفت فنی ملموس: آیا تیم توانسته ویژگی‌های کلیدی مثل رابط کاربری هوشمند را تحویل دهد؟\",\"پایداری زیرساخت‌ها: دسترسی به سرورها، دیتاست‌ها و ابزارهای مورد نیاز برای مقیاس‌پذیری را بررسی کنید.\",\"بازخورد واقعی کاربران: نظرات و نرخ نگه‌داشتن کاربران را جمع‌آوری کنید تا ارزش محصول را بسنجید.\"]},{\"kind\":\"paragraph\",\"text\":\"در مقالهٔ OpenAI با عنوان «How we built Intelligent UI in ChatGPT» توضیح داده شد که برای ساخت رابط کاربری هوشمند از فرمت پاسخ جدید و کامپایلر سمت سرور استفاده شده است. این مثال نشان می‌دهد که سرمایه‌گذاری باید به دستاوردهای فنی واقعی هم پیوند بخورد.\"},{\"kind\":\"quote\",\"text\":\"OpenAI built Intelligent UI in ChatGPT using a new response format and server‑side compiler.\",\"attribution\":\"OpenAI\"}],\"facts\":[{\"claim\":\"OpenAI built Intelligent UI in ChatGPT using a new response format and server‑side compiler.\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#سرمایه_گذاری\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    "81dca38ec36b7bbe36630f6cb479d2caf40eefa1": {
+      "data": {
+        "title": "Anthropic faces Wall Street hype while calling for slower AI rollout",
+        "type": "news",
+        "entities": [
+          "Anthropic"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Wall Street analysts are forecasting trillion‑dollar revenues for Anthropic, the AI startup known for its Claude model, even as the company, safety researchers, and lawmakers urge a more measured pace for building ever‑more powerful systems."
+          },
+          {
+            "kind": "heading",
+            "text": "Why it matters for Iranian AI enthusiasts"
+          },
+          {
+            "kind": "paragraph",
+            "text": "If large‑scale models keep accelerating, the gap between cutting‑edge research and accessible tools widens. Iranian developers may find it harder to experiment with the latest models without paying steep fees or navigating export restrictions."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Check the licensing terms of any new model before integrating it into a product.",
+              "Consider open‑source alternatives like DeepSeek or Hugging Face models that can be run locally.",
+              "Stay updated on local regulations and any sanctions that could affect cloud‑based AI services."
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#TechNews"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"Anthropic faces Wall Street hype while calling for slower AI rollout\",\n  \"type\": \"news\",\n  \"entities\": [\"Anthropic\"],\n  \"angle\": \"global_ai_update\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"Wall Street analysts are forecasting trillion‑dollar revenues for Anthropic, the AI startup known for its Claude model, even as the company, safety researchers, and lawmakers urge a more measured pace for building ever‑more powerful systems.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"Why it matters for Iranian AI enthusiasts\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"If large‑scale models keep accelerating, the gap between cutting‑edge research and accessible tools widens. Iranian developers may find it harder to experiment with the latest models without paying steep fees or navigating export restrictions.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"Check the licensing terms of any new model before integrating it into a product.\",\n        \"Consider open‑source alternatives like DeepSeek or Hugging Face models that can be run locally.\",\n        \"Stay updated on local regulations and any sanctions that could affect cloud‑based AI services.\"\n      ]\n    }\n  ],\n  \"facts\": [\n    {\n      \"claim\": \"Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.\",\n      \"source\": \"source\"\n    }\n  ],\n  \"hashtags\": [\"#AI\", \"#TechNews\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:56:51+00:00"
     }
   },
   "llm_events": [
@@ -994,6 +1149,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:56:51+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:56:51+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:56:51+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:56:51+00:00",
+      "kind": "request_failed",
+      "provider": "groq",
+      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2564, Requested 5510. Please try again in 554.999999ms. Need more tokens? Upgrade to Dev Tier today at https://con"
+    },
+    {
+      "at": "2026-12-18T20:56:51+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: gene"
     }
   ],
   "sources_health": {
@@ -1001,25 +1186,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:47:18+00:00"
+      "checked_at": "2026-12-18T20:56:52+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-18T20:47:18+00:00"
+      "checked_at": "2026-12-18T20:56:52+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:47:18+00:00"
+      "checked_at": "2026-12-18T20:56:52+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:47:18+00:00"
+      "checked_at": "2026-12-18T20:56:52+00:00"
     }
   },
   "sources_daily": {
@@ -1231,7 +1416,7 @@
       }
     },
     "2026-12-19": {
-      "at": "2026-12-18T20:47:17+00:00",
+      "at": "2026-12-18T20:56:51+00:00",
       "generated": [
         {
           "post_id": "p_20261218_865cda",
@@ -1304,6 +1489,30 @@
           "issue_codes": [
             "unverified_claim"
           ]
+        },
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.6,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "news_funding_meaning",
+          "score": 9.5,
+          "issue_codes": [
+            "unsupported_quote"
+          ]
+        },
+        {
+          "language": "en",
+          "angle": "global_ai_update",
+          "score": 9.65,
+          "issue_codes": [
+            "unsupported_date"
+          ]
         }
       ],
       "errors": [
@@ -1314,7 +1523,11 @@
         "generation failed (fa/explain_ai_agents): no LLM provider has a token configured ()",
         "generation failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
         "generation failed (fa/explain_ai_agents): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
-        "generation failed (fa/explain_open_vs_closed_models): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached"
+        "generation failed (fa/explain_open_vs_closed_models): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
+        "rewrite failed (en/global_ai_update): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens pe…",
+        "generation failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: groq: blocked for this run after repeated failures or rate limits; gemini: blocked for this run after repeated failures or rate limits",
+        "generation failed (fa/explain_ai_agents): all LLM providers failed or hit their limits: groq: blocked for this run after repeated failures or rate limits; gemini: blocked for this run after repeated failures or rate limits",
+        "generation failed (fa/explain_open_vs_closed_models): all LLM providers failed or hit their limits: groq: blocked for this run after repeated failures or rate limits; gemini: blocked for this run after repeated failures or rate limits"
       ],
       "sources": {
         "feeds": 4,
@@ -1322,7 +1535,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 18,
+        "new_items": 15,
         "results": [
           {
             "source": "openai",
@@ -1366,7 +1579,7 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 178,
+    "collected": 193,
     "generated": 5,
     "commands": 2
   },
@@ -1456,108 +1669,6 @@
     "tool_spotlight": "2026-12-18"
   },
   "proposed_angles": [
-    {
-      "id": "gap_fa_tool_of_day",
-      "label": "شکاف محتوایی: tool_of_day (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "tool_of_day",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tool_of_day نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "tool_of_day"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "gap_fa_short_tip",
-      "label": "شکاف محتوایی: short_tip (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "short_tip",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست short_tip نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "short_tip"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_fa_explainer",
-      "label": "شکاف محتوایی: explainer (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "explainer",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_fa_comparison",
-      "label": "شکاف محتوایی: comparison (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "comparison",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست comparison نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "comparison"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_fa_challenge",
-      "label": "شکاف محتوایی: challenge (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "challenge",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست challenge نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "challenge"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_en_tutorial",
-      "label": "Content gap: tutorial (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tutorial",
-      "text": "No tutorial post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tutorial"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
     {
       "id": "gap_en_tool_of_day",
       "label": "Content gap: tool_of_day (en)",
@@ -2010,6 +2121,121 @@
       "source_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "source": "huggingface",
       "created_at": "2026-12-18T20:47:17+00:00"
+    },
+    {
+      "id": "prop_c5fcfb15c5",
+      "label": "Source angle: Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "huggingface",
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    {
+      "id": "prop_b712508563",
+      "label": "Source angle: Hugging Face Memo Series",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Hugging Face Memo Series",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source_title": "Hugging Face Memo Series",
+      "source": "huggingface",
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    {
+      "id": "trend_18716959ec",
+      "label": "Trending topic: chatgpt",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «chatgpt» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Global post-election report | How we built Intelligent UI in ChatGPT | Introducing GPT-Live-1.2 with full-duplex video",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 12.0,
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    {
+      "id": "trend_eca7cd6bc8",
+      "label": "Trending topic: models",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «models» در 3 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:huggingface,openai,techcrunch-ai",
+      "breaking": true,
+      "score": 11.0,
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    {
+      "id": "trend_92928743e8",
+      "label": "Trending topic: researchers",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «researchers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Staying in the loop: Measuring human oversight of agent-mediated AI research | Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    {
+      "id": "gap_fa_tutorial",
+      "label": "شکاف محتوایی: tutorial (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "tutorial",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tutorial نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "tutorial"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-18T20:56:51+00:00"
     }
   ],
   "owner_inputs": [],
@@ -2074,7 +2300,7 @@
   ],
   "trending": {
     "day": "2026-12-19",
-    "updated_at": "2026-12-18T20:47:17+00:00",
+    "updated_at": "2026-12-18T20:56:51+00:00",
     "topics": [
       {
         "topic": "openai",
@@ -2108,6 +2334,24 @@
           "Global post-election report",
           "How we built Intelligent UI in ChatGPT",
           "Introducing GPT-Live-1.2 with full-duplex video"
+        ]
+      },
+      {
+        "topic": "models",
+        "count": 3,
+        "sources": [
+          "huggingface",
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 3,
+        "fresh": true,
+        "breaking": true,
+        "score": 11.0,
+        "sample_titles": [
+          "How Deutsche Telekom turns conversation into connection",
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
         ]
       },
       {
@@ -2159,6 +2403,22 @@
         ]
       },
       {
+        "topic": "researchers",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+        ]
+      },
+      {
         "topic": "through",
         "count": 2,
         "sources": [
@@ -2172,39 +2432,6 @@
         "sample_titles": [
           "SmolSwarm: learning to collaborate through self-distillation",
           "OpenAI adds live video chat to ChatGPT"
-        ]
-      },
-      {
-        "topic": "frontier",
-        "count": 3,
-        "sources": [
-          "deepmind",
-          "huggingface"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
-        "sample_titles": [
-          "Advancing frontier cyber defense with Gemini Titanium",
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
-        ]
-      },
-      {
-        "topic": "codex",
-        "count": 3,
-        "sources": [
-          "openai"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "How Deutsche Telekom turns conversation into connection",
-          "PerfectTed is making AI everyone’s advantage",
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
         ]
       }
     ]
