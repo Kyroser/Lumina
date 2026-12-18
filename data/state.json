@@ -1,20 +1,25 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-18T20:39:55+00:00",
+  "updated_at": "2026-12-18T20:43:45+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-18T18:08:19+00:00",
-  "last_collect_at": "2026-12-18T20:38:35+00:00",
+  "last_collect_at": "2026-12-18T20:42:50+00:00",
   "last_healthcheck_at": "2026-12-18T18:08:19+00:00",
-  "seen": {},
+  "seen": {
+    "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
+    "url:3aeade938f": "2026-12-18T20:42:50+00:00",
+    "openai:73dd2a7b88": "2026-12-18T20:42:50+00:00",
+    "url:73dd2a7b88": "2026-12-18T20:42:50+00:00"
+  },
   "quota": {
     "2026-12-18": {
       "gemini": 15,
       "groq": 6
     },
     "2026-12-19": {
-      "gemini": 2,
-      "groq": 5
+      "gemini": 4,
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -274,6 +279,150 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    "ff11852bdfaeef35560f41456666fb10fedcaf66": {
+      "data": {
+        "title": "یک چالش خلاقانه برای آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی",
+        "type": "challenge",
+        "entities": [
+          "chatgpt"
+        ],
+        "angle": "weekend_practice",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تو که همیشه دنبال کاری جذاب برای آخر هفته‌ات می‌گردی، این بار یک تمرین ساده اما جالب داریم: با استفاده از چت‌جی‌پی‌تی یک داستان کوتاه بنویس و در ۲ ساعت یک نسخه صوتی ازش بساز!"
+          },
+          "",
+          {
+            "kind": "heading",
+            "text": "چرا چت‌جی‌پی‌تی؟"
+          },
+          "",
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی یک دستیار گفتگویی رایگان است که می‌تونه به سرعت ایده‌هات رو بگیره، متن‌مون رو تنظیم کنه و حتی به صورت خلاصه‌نویسی کمک کنه."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "موضوعی که دوست داری (مثلاً سفر، علم‌تخیلی یا خاطرهٔ کودکی) را انتخاب کن.",
+              "در پنجرهٔ چت‌جی‌پی‌تی بنویس: «یک داستان کوتاه ۵۰۰ کلمه‌ای دربارهٔ [موضوع] بنویس».",
+              "نتیجه را کپی کن، سپس در یک برنامهٔ رایگان تبدیل متن به گفتار مثل Balabolka یا وب‌سایت‌های متن‑به‑صدا (که بدون ثبت‌نام کار می‌کنن) پیست کن و فایل صوتی بگیر."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "«نوشتن و شنیدن داستان‌هات توی یک روز، حس خلاقیت دو برابر می‌ده!»",
+            "attribution": "نویسندهٔ چالش"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#تمرین_آخر_هفته",
+          "#هوش_مصنوعی",
+          "#خلاقیت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"یک چالش خلاقانه برای آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی\",\"type\":\"challenge\",\"entities\":[\"chatgpt\"],\"angle\":\"weekend_practice\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"تو که همیشه دنبال کاری جذاب برای آخر هفته‌ات می‌گردی، این بار یک تمرین ساده اما جالب داریم: با استفاده از چت‌جی‌پی‌تی یک داستان کوتاه بنویس و در ۲ ساعت یک نسخه صوتی ازش بساز!\"},\"\",{\"kind\":\"heading\",\"text\":\"چرا چت‌جی‌پی‌تی؟\"},\"\",{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی یک دستیار گفتگویی رایگان است که می‌تونه به سرعت ایده‌هات رو بگیره، متن‌مون رو تنظیم کنه و حتی به صورت خلاصه‌نویسی کمک کنه.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"موضوعی که دوست داری (مثلاً سفر، علم‌تخیلی یا خاطرهٔ کودکی) را انتخاب کن.\",\"در پنجرهٔ چت‌جی‌پی‌تی بنویس: «یک داستان کوتاه ۵۰۰ کلمه‌ای دربارهٔ [موضوع] بنویس».\",\"نتیجه را کپی کن، سپس در یک برنامهٔ رایگان تبدیل متن به گفتار مثل Balabolka یا وب‌سایت‌های متن‑به‑صدا (که بدون ثبت‌نام کار می‌کنن) پیست کن و فایل صوتی بگیر.\"]},{\"kind\":\"quote\",\"text\":\"«نوشتن و شنیدن داستان‌هات توی یک روز، حس خلاقیت دو برابر می‌ده!»\",\"attribution\":\"نویسندهٔ چالش\"}],\"facts\":[],\"hashtags\":[\"#تمرین_آخر_هفته\",\"#هوش_مصنوعی\",\"#خلاقیت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:42:50+00:00"
+    },
+    "4fe6528d2f2c98b3f8b5bb91454bd59ed651bdce": {
+      "data": {
+        "title": "چالش آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی",
+        "type": "challenge",
+        "entities": [
+          "chatgpt"
+        ],
+        "angle": "weekend_practice",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "به دنبال یک فعالیت ساده و سرگرم‌کننده برای آخر هفته‌ات هستی؟ این بار می‌تونی با کمک چت‌جی‌پی‌تی یک داستان کوتاه بنویسی و صدای آن را هم تولید کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چرا چت‌جی‌پی‌تی؟"
+          },
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی یک دستیار گفتگویی هوش مصنوعی است که می‌تواند به سرعت ایده‌ها را جمع‌آوری و متن را تنظیم کند؛ البته وضعیت دسترسی و هزینه ممکن است بسته به شرایط متفاوت باشد."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "موضوعی که دوست داری (مثلاً سفر، علم‌تخیلی یا خاطرهٔ کودکی) را انتخاب کن.",
+              "در پنجرهٔ چت‌جی‌پی‌تی بنویس: «یک داستان کوتاه ۵۰۰ کلمه‌ای دربارهٔ [موضوع] بنویس».",
+              "متن خروجی را کپی کن و در یک ابزار رایگان تبدیل متن به گفتار مثل Balabolka یا وب‌سایت‌های متن‑به‑صدا بدون ثبت‌نام پیست کن تا فایل صوتی بگیری."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "«نوشتن و شنیدن داستان‌هات توی یک روز، حس خلاقیت دو برابر می‌ده!»",
+            "attribution": "نویسندهٔ چالش"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#تمرین_آخر_هفته",
+          "#هوش_مصنوعی",
+          "#خلاقیت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چالش آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی\",\"type\":\"challenge\",\"entities\":[\"chatgpt\"],\"angle\":\"weekend_practice\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"به دنبال یک فعالیت ساده و سرگرم‌کننده برای آخر هفته‌ات هستی؟ این بار می‌تونی با کمک چت‌جی‌پی‌تی یک داستان کوتاه بنویسی و صدای آن را هم تولید کنی.\"},{\"kind\":\"heading\",\"text\":\"چرا چت‌جی‌پی‌تی؟\"},{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی یک دستیار گفتگویی هوش مصنوعی است که می‌تواند به سرعت ایده‌ها را جمع‌آوری و متن را تنظیم کند؛ البته وضعیت دسترسی و هزینه ممکن است بسته به شرایط متفاوت باشد.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"موضوعی که دوست داری (مثلاً سفر، علم‌تخیلی یا خاطرهٔ کودکی) را انتخاب کن.\",\"در پنجرهٔ چت‌جی‌پی‌تی بنویس: «یک داستان کوتاه ۵۰۰ کلمه‌ای دربارهٔ [موضوع] بنویس».\",\"متن خروجی را کپی کن و در یک ابزار رایگان تبدیل متن به گفتار مثل Balabolka یا وب‌سایت‌های متن‑به‑صدا بدون ثبت‌نام پیست کن تا فایل صوتی بگیری.\"]},{\"kind\":\"quote\",\"text\":\"«نوشتن و شنیدن داستان‌هات توی یک روز، حس خلاقیت دو برابر می‌ده!»\",\"attribution\":\"نویسندهٔ چالش\"}],\"facts\":[],\"hashtags\":[\"#تمرین_آخر_هفته\",\"#هوش_مصنوعی\",\"#خلاقیت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:42:50+00:00"
+    },
+    "626961027ab30e65cdaa05f82a904616443fd41c": {
+      "data": {
+        "title": "This Week in AI: Real‑time Video Chat with GPT‑Live 1.2",
+        "type": "news",
+        "entities": [
+          "GPT‑Live",
+          "ChatGPT"
+        ],
+        "angle": "en_news_weekly_roundup",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI announced GPT‑Live 1.2, adding full‑duplex video to ChatGPT and the OpenAI API. The model can watch what you share on screen while listening and respond instantly, turning text‑only chats into live visual conversations."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Try the new video mode in the ChatGPT app or via the API to demo real‑time interaction.",
+              "Test how the visual feedback improves your remote presentations or tutoring sessions.",
+              "Check the official OpenAI blog for integration details and update your API client if you rely on video features."
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "GPT‑Live‑1.2 brings full‑duplex video to ChatGPT and the OpenAI API, allowing the model to see shared content while responding in real time.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AIUpdates",
+          "#ProductNews"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"This Week in AI: Real‑time Video Chat with GPT‑Live 1.2\",\"type\":\"news\",\"entities\":[\"GPT‑Live\",\"ChatGPT\"],\"angle\":\"en_news_weekly_roundup\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI announced GPT‑Live 1.2, adding full‑duplex video to ChatGPT and the OpenAI API. The model can watch what you share on screen while listening and respond instantly, turning text‑only chats into live visual conversations.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Try the new video mode in the ChatGPT app or via the API to demo real‑time interaction.\",\"Test how the visual feedback improves your remote presentations or tutoring sessions.\",\"Check the official OpenAI blog for integration details and update your API client if you rely on video features.\"]}],\"facts\":[{\"claim\":\"GPT‑Live‑1.2 brings full‑duplex video to ChatGPT and the OpenAI API, allowing the model to see shared content while responding in real time.\",\"source\":\"source\"}],\"hashtags\":[\"#AIUpdates\",\"#ProductNews\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-18T20:42:50+00:00"
     }
   },
   "llm_events": [
@@ -444,6 +593,42 @@
       "kind": "request_failed",
       "provider": "groq",
       "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7759, Requested 3984. Please try again in 28.0724…"
+    },
+    {
+      "at": "2026-12-18T20:42:50+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
+    },
+    {
+      "at": "2026-12-18T20:42:50+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:42:50+00:00",
+      "kind": "request_failed",
+      "provider": "gemini",
+      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
+    },
+    {
+      "at": "2026-12-18T20:42:50+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:42:50+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-18T20:42:50+00:00",
+      "kind": "request_failed",
+      "provider": "groq",
+      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3365, Requested 4719. Please try again in 630ms. Need more tokens? Upgrade to Dev Tier today at https://console.gr"
     }
   ],
   "sources_health": {
@@ -451,25 +636,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:38:36+00:00"
+      "checked_at": "2026-12-18T20:42:51+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-18T20:38:36+00:00"
+      "checked_at": "2026-12-18T20:42:51+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:38:36+00:00"
+      "checked_at": "2026-12-18T20:42:51+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:38:36+00:00"
+      "checked_at": "2026-12-18T20:42:51+00:00"
     }
   },
   "sources_daily": {
@@ -565,7 +750,7 @@
       ]
     },
     "2026-12-19": {
-      "generated_at": "2026-12-18T20:38:35+00:00",
+      "generated_at": "2026-12-18T20:42:50+00:00",
       "posts": [
         {
           "post_id": "p_20261218_865cda",
@@ -586,6 +771,16 @@
             "telegram": "2026-12-19T05:20:00+00:00"
           },
           "score": 10.0
+        },
+        {
+          "post_id": "p_20261218_640997",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "title": "چالش آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی",
+          "platforms": {
+            "telegram": "2026-12-19T06:08:00+00:00"
+          },
+          "score": 9.85
         }
       ]
     }
@@ -671,7 +866,7 @@
       }
     },
     "2026-12-19": {
-      "at": "2026-12-18T20:38:35+00:00",
+      "at": "2026-12-18T20:42:50+00:00",
       "generated": [
         {
           "post_id": "p_20261218_865cda",
@@ -692,6 +887,16 @@
             "telegram": "2026-12-19T05:20:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261218_640997",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "score": 9.85,
+          "platforms": {
+            "telegram": "2026-12-19T06:08:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -702,10 +907,22 @@
           "issue_codes": [
             "unverified_claim"
           ]
+        },
+        {
+          "language": "en",
+          "angle": "en_news_weekly_roundup",
+          "score": 9.6,
+          "issue_codes": [
+            "unsupported_entity"
+          ]
         }
       ],
       "errors": [
-        "generation failed (fa/weekend_practice): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limi…"
+        "generation failed (fa/weekend_practice): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limi…",
+        "rewrite failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens pe…",
+        "generation failed (en/global_ai_update): no LLM provider has a token configured ()",
+        "generation failed (fa/free_vs_paid_verdict): no LLM provider has a token configured ()",
+        "generation failed (fa/explain_ai_agents): no LLM provider has a token configured ()"
       ],
       "sources": {
         "feeds": 4,
@@ -757,8 +974,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 140,
-    "generated": 4,
+    "collected": 160,
+    "generated": 5,
     "commands": 2
   },
   "daily": {
@@ -775,7 +992,7 @@
     },
     "2026-12-19": {
       "planned": {
-        "telegram": 2
+        "telegram": 3
       }
     }
   },
@@ -847,46 +1064,6 @@
     "tool_spotlight": "2026-12-18"
   },
   "proposed_angles": [
-    {
-      "id": "trend_b0ca7a688c",
-      "label": "Trending topic: real-time",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «real-time» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Thinking Machines launches its real-time AI model in limited preview",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
-    {
-      "id": "trend_b21bf40f02",
-      "label": "Trending topic: gemini",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «gemini» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | How Gemini 4 is helping scientists accelerate their research | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind",
-      "breaking": false,
-      "score": 5.5,
-      "created_at": "2026-12-18T14:18:06+00:00"
-    },
     {
       "id": "trend_18716959ec",
       "label": "Trending topic: chatgpt",
@@ -1400,6 +1577,46 @@
       "source_title": "PerfectTed is making AI everyone’s advantage",
       "source": "openai",
       "created_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "trend_1f4a89aef3",
+      "label": "Trending topic: openai",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Global post-election report | How Deutsche Telekom turns conversation into connection | How we built Intelligent UI in ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 13.0,
+      "created_at": "2026-12-18T20:42:50+00:00"
+    },
+    {
+      "id": "trend_83e434a3d1",
+      "label": "Trending topic: frontier",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «frontier» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,huggingface",
+      "breaking": false,
+      "score": 7.5,
+      "created_at": "2026-12-18T20:42:50+00:00"
     }
   ],
   "owner_inputs": [],
@@ -1464,7 +1681,7 @@
   ],
   "trending": {
     "day": "2026-12-19",
-    "updated_at": "2026-12-18T20:38:35+00:00",
+    "updated_at": "2026-12-18T20:42:50+00:00",
     "topics": [
       {
         "topic": "openai",

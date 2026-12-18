@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T20:39:55+00:00",
+  "updated_at": "2026-12-18T20:43:45+00:00",
   "posts": [
     {
       "id": "p_20261218_865cda",
@@ -245,6 +245,137 @@
       },
       "created_at": "2026-12-18T20:38:35+00:00",
       "updated_at": "2026-12-18T20:38:35+00:00"
+    },
+    {
+      "id": "p_20261218_640997",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "weekend_practice",
+      "entities": [
+        "chatgpt"
+      ],
+      "title": "چالش آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "به دنبال یک فعالیت ساده و سرگرم‌کننده برای آخر هفته‌ات هستی؟ این بار می‌تونی با کمک چت‌جی‌پی‌تی یک داستان کوتاه بنویسی و صدای آن را هم تولید کنی."
+        },
+        {
+          "kind": "heading",
+          "text": "چرا چت‌جی‌پی‌تی؟"
+        },
+        {
+          "kind": "paragraph",
+          "text": "چت‌جی‌پی‌تی یک دستیار گفتگویی هوش مصنوعی است که می‌تواند به سرعت ایده‌ها را جمع‌آوری و متن را تنظیم کند؛ البته وضعیت دسترسی و هزینه ممکن است بسته به شرایط متفاوت باشد."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "موضوعی که دوست داری (مثلاً سفر، علم‌تخیلی یا خاطرهٔ کودکی) را انتخاب کن.",
+            "در پنجرهٔ چت‌جی‌پی‌تی بنویس: «یک داستان کوتاه ۵۰۰ کلمه‌ای دربارهٔ [موضوع] بنویس».",
+            "متن خروجی را کپی کن و در یک ابزار رایگان تبدیل متن به گفتار مثل Balabolka یا وب‌سایت‌های متن‑به‑صدا بدون ثبت‌نام پیست کن تا فایل صوتی بگیری."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "«نوشتن و شنیدن داستان‌هات توی یک روز، حس خلاقیت دو برابر می‌ده!»",
+          "attribution": "نویسندهٔ چالش"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261218_640997/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#تمرین_آخر_هفته",
+        "#هوش_مصنوعی",
+        "#خلاقیت"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.85,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 1.85,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "ChatGPT: چت‌جی‌پی‌تی یک دستیار گفتگویی هوش مصنوعی است که می‌تواند به سرعت ایده‌ها را جمع‌آوری و متن را تنظیم کند؛ البته وضعیت دس…",
+            "tool": "chatgpt"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 118,
+        "char_count": 691,
+        "checked_at": "2026-12-18T20:42:50+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261218_640997/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-19T06:08:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-18T20:42:50+00:00",
+      "updated_at": "2026-12-18T20:42:50+00:00"
     },
     {
       "id": "p_20261218_77762d",
