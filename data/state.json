@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-19T09:11:31+00:00",
+  "updated_at": "2026-12-19T09:27:00+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-19T06:12:44+00:00",
   "last_collect_at": "2026-12-19T09:11:09+00:00",
@@ -2134,7 +2134,7 @@
     "assisted": 0,
     "collected": 218,
     "generated": 9,
-    "commands": 5
+    "commands": 6
   },
   "daily": {
     "2026-12-18": {
@@ -2925,6 +2925,14 @@
       "action": "ok",
       "ok": true,
       "message": "✅ پست <code>p_20261218_865cda</code> تأیید شد (1 مورد) و طبق زمان‌بندی منتشر می‌شود.",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-19T09:27:00+00:00",
+      "id": "cmd_20261219T092630Z_6noen",
+      "action": "ok",
+      "ok": true,
+      "message": "✅ پست <code>p_20261219_037c73</code> تأیید شد (1 مورد) و طبق زمان‌بندی منتشر می‌شود.",
       "by": "dashboard"
     }
   ],
