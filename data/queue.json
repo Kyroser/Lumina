@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T20:19:30+00:00",
+  "updated_at": "2026-12-19T22:46:16+00:00",
   "posts": [
     {
       "id": "p_20261219_eb3e71",
@@ -128,6 +128,365 @@
       },
       "created_at": "2026-12-19T09:11:09+00:00",
       "updated_at": "2026-12-19T09:11:09+00:00"
+    },
+    {
+      "id": "p_20261219_0c028a",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "automation_idea",
+      "entities": [
+        "n8n"
+      ],
+      "title": "چگونه یک گزارش هفتگی خودکار با n8n بسازیم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هر هفته باید داده‌های فروش یا بازدید سایت رو تو یک جدول جمع‌آوری کنی و تو ایمیل گزارش بفرستی. این کار تکراریه و می‌تونه با n8n به‌صورت خودکار انجام بشه."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "n8n را از سایت رسمی نصب یا به‌صورت سرویس ابری راه‌اندازی کن؛",
+            "یک گره \"Google Sheets\" اضافه کن و به شیت ماهانه‌ات وصل شو؛",
+            "یک گره \"Email\" اضافه کن و قالب ایمیل گزارش را بنویس؛",
+            "اتصال گره‌ها: وقتی سطر جدید در شیت اضافه شد، داده‌ها به قالب ایمیل منتقل می‌شوند و فوراً ارسال می‌شود."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "برای شروع، فقط کافی است در n8n یک ورک‌فلو جدید بسازی، گره‌های Google Sheets و Email را به‌هم وصل کنی و یک زمان‌بند (cron) برای اجرای روزانه تنظیم کنی. پس از ذخیره، n8n به‌صورت خودکار هر روز گزارش تو را می‌فرستاده."
+        },
+        {
+          "kind": "quote",
+          "text": "اتوماتیک کردن کارهای تکراری، زمان بیشتری برای تفکر و خلاقیت می‌ذاره."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_0c028a/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#اتوماسیون",
+        "#n8n"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0038,
+          "closest": {
+            "similarity": 0.003816793893129771,
+            "id": "p_20261219_037c73",
+            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 111,
+        "char_count": 711,
+        "checked_at": "2026-12-19T22:45:19+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261219_0c028a/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-20T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T22:45:19+00:00",
+      "updated_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "p_20261219_ca296f",
+      "language": "en",
+      "type": "comparison",
+      "angle": "en_compare_free_paid",
+      "entities": [
+        "Gemini",
+        "Claude",
+        "DeepSeek"
+      ],
+      "title": "Free plan or paid plan? A simple one‑week test",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you start using an AI assistant, the free tier often feels enough at first. To know if you really need to upgrade, try the one‑week test: use the free version for a specific task and see if any limits hurt your workflow."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Pick the core task you want the tool to handle (e.g., code suggestions, text summarization).",
+            "Work with the free plan on that task for seven consecutive days.",
+            "Record any interruptions: rate limits, missing features, or slower responses.",
+            "If the interruptions slow you down, consider the paid plan; otherwise stay with the free tier."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Check the official page of the tool for the latest limits and pricing before you decide—details can change, so a quick look will keep you up to date."
+        },
+        {
+          "kind": "quote",
+          "text": "Test for a week, then decide based on real usage, not hype."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_ca296f/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AItools",
+        "#productivity"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 104,
+        "char_count": 766,
+        "checked_at": "2026-12-19T22:45:19+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261219_ca296f/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-20T05:18:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T22:45:19+00:00",
+      "updated_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "p_20261219_315806",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "weekend_practice",
+      "entities": [],
+      "title": "تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "این آخر هفته، یک کار خفن و سریع انجام بده: یک تصویر هوش مصنوعی بساز که تو توصیف‌ات زنده می‌شود. فقط کافی‌ست یک ابزار رایگان مثل DALL·E Mini (یا سرویس‌های مشابه) رو باز کنی و توی چند دقیقه نتیجه بگیری."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "وب‌سایت ابزار را باز کن (مثلاً https://huggingface.co/spaces/dalle-mini/dalle-mini)",
+            "متن کوتاهی که می‌خوای تصویرش ساخته شود، بنویس؛ مثلا «یک گربه با کلاه فضایی در باغچه»",
+            "دکمهٔ Generate یا مشابه را بزن و صبر کن تا تصویر تولید شود",
+            "نتیجه را دانلود یا اسکرین‌شات بگیر و توی استوری یا چت‌گروه‌هات به‌اشتراک بگذار"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا تو می‌تونی این تصویر رو به‌عنوان پس‌زمینهٔ صفحهٔ موبایل یا هدر ایمیل‌ات استفاده کنی. یک قدم ساده، یک خروجی ملموس و حس رضایت از خلق چیزی جدید!"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_315806/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#تمرین_آخر_هفته",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.5,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.5,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "all_caps_title",
+            "severity": "medium",
+            "message": "title is all caps"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 111,
+        "char_count": 654,
+        "checked_at": "2026-12-19T22:45:19+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261219_315806/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-20T06:10:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T22:45:19+00:00",
+      "updated_at": "2026-12-19T22:45:19+00:00"
     },
     {
       "id": "p_20261218_77762d",

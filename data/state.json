@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-19T20:19:30+00:00",
+  "updated_at": "2026-12-19T22:46:16+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-19T20:19:28+00:00",
-  "last_collect_at": "2026-12-19T09:11:09+00:00",
+  "last_collect_at": "2026-12-19T22:45:19+00:00",
   "last_healthcheck_at": "2026-12-19T20:19:28+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -34,6 +34,9 @@
     "2026-12-19": {
       "gemini": 7,
       "groq": 28
+    },
+    "2026-12-20": {
+      "groq": 4
     }
   },
   "llm_cache": {
@@ -1342,33 +1345,189 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    "f2ef9741eadeaa8840211ab07072acd7e2c8e3c8": {
+      "data": {
+        "title": "چگونه یک گزارش هفتگی خودکار با n8n بسازیم",
+        "type": "tutorial",
+        "entities": [
+          "n8n"
+        ],
+        "angle": "automation_idea",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "هر هفته باید داده‌های فروش یا بازدید سایت رو تو یک جدول جمع‌آوری کنی و تو ایمیل گزارش بفرستی. این کار تکراریه و می‌تونه با n8n به‌صورت خودکار انجام بشه."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "n8n را از سایت رسمی نصب یا به‌صورت سرویس ابری راه‌اندازی کن؛",
+              "یک گره \"Google Sheets\" اضافه کن و به شیت ماهانه‌ات وصل شو؛",
+              "یک گره \"Email\" اضافه کن و قالب ایمیل گزارش را بنویس؛",
+              "اتصال گره‌ها: وقتی سطر جدید در شیت اضافه شد، داده‌ها به قالب ایمیل منتقل می‌شوند و فوراً ارسال می‌شود."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای شروع، فقط کافی است در n8n یک ورک‌فلو جدید بسازی، گره‌های Google Sheets و Email را به‌هم وصل کنی و یک زمان‌بند (cron) برای اجرای روزانه تنظیم کنی. پس از ذخیره، n8n به‌صورت خودکار هر روز گزارش تو را می‌فرستاده."
+          },
+          {
+            "kind": "quote",
+            "text": "اتوماتیک کردن کارهای تکراری، زمان بیشتری برای تفکر و خلاقیت می‌ذاره."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#اتوماسیون",
+          "#n8n"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه یک گزارش هفتگی خودکار با n8n بسازیم\",\"type\":\"tutorial\",\"entities\":[\"n8n\"],\"angle\":\"automation_idea\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"هر هفته باید داده‌های فروش یا بازدید سایت رو تو یک جدول جمع‌آوری کنی و تو ایمیل گزارش بفرستی. این کار تکراریه و می‌تونه با n8n به‌صورت خودکار انجام بشه.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"n8n را از سایت رسمی نصب یا به‌صورت سرویس ابری راه‌اندازی کن؛\",\"یک گره \\\"Google Sheets\\\" اضافه کن و به شیت ماهانه‌ات وصل شو؛\",\"یک گره \\\"Email\\\" اضافه کن و قالب ایمیل گزارش را بنویس؛\",\"اتصال گره‌ها: وقتی سطر جدید در شیت اضافه شد، داده‌ها به قالب ایمیل منتقل می‌شوند و فوراً ارسال می‌شود.\"]},{\"kind\":\"paragraph\",\"text\":\"برای شروع، فقط کافی است در n8n یک ورک‌فلو جدید بسازی، گره‌های Google Sheets و Email را به‌هم وصل کنی و یک زمان‌بند (cron) برای اجرای روزانه تنظیم کنی. پس از ذخیره، n8n به‌صورت خودکار هر روز گزارش تو را می‌فرستاده.\"},{\"kind\":\"quote\",\"text\":\"اتوماتیک کردن کارهای تکراری، زمان بیشتری برای تفکر و خلاقیت می‌ذاره.\"}],\"facts\":[],\"hashtags\":[\"#اتوماسیون\",\"#n8n\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    "1946a313931ecefa6f6885c582a395cb2b68939f": {
+      "data": {
+        "title": "Free or paid? A quick test to decide your AI tool plan",
+        "type": "comparison",
+        "entities": [
+          "GitHub Copilot",
+          "Microsoft Copilot",
+          "OpenRouter"
+        ],
+        "angle": "en_compare_free_paid",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Choosing between a free tier and a paid subscription can feel fuzzy. Use this simple one‑week test: try the free version for seven days, then check if you hit any limits that block your core workflow."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Identify the key task you need the tool for (e.g., code completion, document summarization).",
+              "Use the free plan for a full week on that task.",
+              "Note any interruptions: rate limits, missing features, or slower responses.",
+              "If the interruptions affect your productivity, consider the paid tier; otherwise stay free."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Most AI assistants—like GitHub Copilot, Microsoft Copilot, or OpenRouter—offer a free tier with basic usage. Their official pages list current limits and pricing, so double‑check there before upgrading."
+          },
+          {
+            "kind": "quote",
+            "text": "Test for a week, then decide based on real usage, not hype.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AItools",
+          "#productivity"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Free or paid? A quick test to decide your AI tool plan\",\"type\":\"comparison\",\"entities\":[\"GitHub Copilot\",\"Microsoft Copilot\",\"OpenRouter\"],\"angle\":\"en_compare_free_paid\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Choosing between a free tier and a paid subscription can feel fuzzy. Use this simple one‑week test: try the free version for seven days, then check if you hit any limits that block your core workflow.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Identify the key task you need the tool for (e.g., code completion, document summarization).\",\"Use the free plan for a full week on that task.\",\"Note any interruptions: rate limits, missing features, or slower responses.\",\"If the interruptions affect your productivity, consider the paid tier; otherwise stay free.\"]},{\"kind\":\"paragraph\",\"text\":\"Most AI assistants—like GitHub Copilot, Microsoft Copilot, or OpenRouter—offer a free tier with basic usage. Their official pages list current limits and pricing, so double‑check there before upgrading.\"},{\"kind\":\"quote\",\"text\":\"Test for a week, then decide based on real usage, not hype.\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#AItools\",\"#productivity\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    "fd954ea1b2791b15c9b7e1ce1005c807eb5d349b": {
+      "data": {
+        "title": "Free plan or paid plan? A simple one‑week test",
+        "type": "comparison",
+        "entities": [
+          "Gemini",
+          "Claude",
+          "DeepSeek"
+        ],
+        "angle": "en_compare_free_paid",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "When you start using an AI assistant, the free tier often feels enough at first. To know if you really need to upgrade, try the one‑week test: use the free version for a specific task and see if any limits hurt your workflow."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Pick the core task you want the tool to handle (e.g., code suggestions, text summarization).",
+              "Work with the free plan on that task for seven consecutive days.",
+              "Record any interruptions: rate limits, missing features, or slower responses.",
+              "If the interruptions slow you down, consider the paid plan; otherwise stay with the free tier."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Check the official page of the tool for the latest limits and pricing before you decide—details can change, so a quick look will keep you up to date."
+          },
+          {
+            "kind": "quote",
+            "text": "Test for a week, then decide based on real usage, not hype.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AItools",
+          "#productivity"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Free plan or paid plan? A simple one‑week test\",\"type\":\"comparison\",\"entities\":[\"Gemini\",\"Claude\",\"DeepSeek\"],\"angle\":\"en_compare_free_paid\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"When you start using an AI assistant, the free tier often feels enough at first. To know if you really need to upgrade, try the one‑week test: use the free version for a specific task and see if any limits hurt your workflow.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Pick the core task you want the tool to handle (e.g., code suggestions, text summarization).\",\"Work with the free plan on that task for seven consecutive days.\",\"Record any interruptions: rate limits, missing features, or slower responses.\",\"If the interruptions slow you down, consider the paid plan; otherwise stay with the free tier.\"]},{\"kind\":\"paragraph\",\"text\":\"Check the official page of the tool for the latest limits and pricing before you decide—details can change, so a quick look will keep you up to date.\"},{\"kind\":\"quote\",\"text\":\"Test for a week, then decide based on real usage, not hype.\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#AItools\",\"#productivity\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    "a410cf5093b8a02fa20e06c9f978e52ebd520427": {
+      "data": {
+        "title": "تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده",
+        "type": "challenge",
+        "entities": [],
+        "angle": "weekend_practice",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "این آخر هفته، یک کار خفن و سریع انجام بده: یک تصویر هوش مصنوعی بساز که تو توصیف‌ات زنده می‌شود. فقط کافی‌ست یک ابزار رایگان مثل DALL·E Mini (یا سرویس‌های مشابه) رو باز کنی و توی چند دقیقه نتیجه بگیری."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "وب‌سایت ابزار را باز کن (مثلاً https://huggingface.co/spaces/dalle-mini/dalle-mini)",
+              "متن کوتاهی که می‌خوای تصویرش ساخته شود، بنویس؛ مثلا «یک گربه با کلاه فضایی در باغچه»",
+              "دکمهٔ Generate یا مشابه را بزن و صبر کن تا تصویر تولید شود",
+              "نتیجه را دانلود یا اسکرین‌شات بگیر و توی استوری یا چت‌گروه‌هات به‌اشتراک بگذار"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا تو می‌تونی این تصویر رو به‌عنوان پس‌زمینهٔ صفحهٔ موبایل یا هدر ایمیل‌ات استفاده کنی. یک قدم ساده، یک خروجی ملموس و حس رضایت از خلق چیزی جدید!"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#تمرین_آخر_هفته",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده\",\"type\":\"challenge\",\"entities\":[],\"angle\":\"weekend_practice\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"این آخر هفته، یک کار خفن و سریع انجام بده: یک تصویر هوش مصنوعی بساز که تو توصیف‌ات زنده می‌شود. فقط کافی‌ست یک ابزار رایگان مثل DALL·E Mini (یا سرویس‌های مشابه) رو باز کنی و توی چند دقیقه نتیجه بگیری.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"وب‌سایت ابزار را باز کن (مثلاً https://huggingface.co/spaces/dalle-mini/dalle-mini)\",\"متن کوتاهی که می‌خوای تصویرش ساخته شود، بنویس؛ مثلا «یک گربه با کلاه فضایی در باغچه»\",\"دکمهٔ Generate یا مشابه را بزن و صبر کن تا تصویر تولید شود\",\"نتیجه را دانلود یا اسکرین‌شات بگیر و توی استوری یا چت‌گروه‌هات به‌اشتراک بگذار\"]},{\"kind\":\"paragraph\",\"text\":\"حالا تو می‌تونی این تصویر رو به‌عنوان پس‌زمینهٔ صفحهٔ موبایل یا هدر ایمیل‌ات استفاده کنی. یک قدم ساده، یک خروجی ملموس و حس رضایت از خلق چیزی جدید!\"}],\"facts\":[],\"hashtags\":[\"#تمرین_آخر_هفته\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T22:45:19+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T14:27:55+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T14:27:55+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 404: The model `llama-3.3-70b-versatile` does not exist or you do not have access to it."
-    },
-    {
-      "at": "2026-12-18T14:37:10+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    },
-    {
-      "at": "2026-12-18T14:37:10+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 400: Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details."
-    },
     {
       "at": "2026-12-18T14:37:10+00:00",
       "kind": "request_failed",
@@ -1644,6 +1803,30 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T22:45:19+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T22:45:19+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T22:45:19+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T22:45:19+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -1651,25 +1834,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-19T09:11:09+00:00"
+      "checked_at": "2026-12-19T22:45:20+00:00"
     },
     "deepmind": {
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-19T09:11:09+00:00"
+      "checked_at": "2026-12-19T22:45:20+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 7,
+      "items": 6,
       "error": "",
-      "checked_at": "2026-12-19T09:11:09+00:00"
+      "checked_at": "2026-12-19T22:45:20+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-19T09:11:09+00:00"
+      "checked_at": "2026-12-19T22:45:20+00:00"
     }
   },
   "sources_daily": {
@@ -1727,6 +1910,38 @@
           "source": "huggingface",
           "status": "ok",
           "items": 7,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
+    },
+    "2026-12-20": {
+      "worked": 4,
+      "failed": 0,
+      "blocked": 0,
+      "items": 22,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 6,
           "error": ""
         },
         {
@@ -1836,6 +2051,41 @@
             "telegram": "2026-12-19T09:30:00+00:00"
           },
           "score": 9.85
+        }
+      ]
+    },
+    "2026-12-20": {
+      "generated_at": "2026-12-19T22:45:19+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261219_0c028a",
+          "language": "fa",
+          "angle": "automation_idea",
+          "title": "چگونه یک گزارش هفتگی خودکار با n8n بسازیم",
+          "platforms": {
+            "telegram": "2026-12-20T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261219_ca296f",
+          "language": "en",
+          "angle": "en_compare_free_paid",
+          "title": "Free plan or paid plan? A simple one‑week test",
+          "platforms": {
+            "telegram": "2026-12-20T05:18:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261219_315806",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "title": "تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده",
+          "platforms": {
+            "telegram": "2026-12-20T06:10:00+00:00"
+          },
+          "score": 9.5
         }
       ]
     }
@@ -2120,6 +2370,81 @@
           }
         ]
       }
+    },
+    "2026-12-20": {
+      "at": "2026-12-19T22:45:19+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261219_0c028a",
+          "language": "fa",
+          "angle": "automation_idea",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-20T04:30:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261219_ca296f",
+          "language": "en",
+          "angle": "en_compare_free_paid",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-20T05:18:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261219_315806",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "score": 9.5,
+          "platforms": {
+            "telegram": "2026-12-20T06:10:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [],
+      "errors": [],
+      "sources": {
+        "feeds": 4,
+        "ok": 4,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 11,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 6,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -2132,8 +2457,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 218,
-    "generated": 9,
+    "collected": 229,
+    "generated": 12,
     "commands": 8
   },
   "daily": {
@@ -2156,6 +2481,11 @@
         "telegram": 5
       },
       "published": {
+        "telegram": 3
+      }
+    },
+    "2026-12-20": {
+      "planned": {
         "telegram": 3
       }
     }
@@ -2324,121 +2654,6 @@
     "compare_cloud_vs_local_ai": "2026-12-19"
   },
   "proposed_angles": [
-    {
-      "id": "trend_8496eada57",
-      "label": "Trending topic: codex",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «codex» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | PerfectTed is making AI everyone’s advantage | Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "prop_42110b3d57",
-      "label": "Source angle: Advancing frontier cyber defense with Gemini Titanium",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Advancing frontier cyber defense with Gemini Titanium",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source_title": "Advancing frontier cyber defense with Gemini Titanium",
-      "source": "deepmind",
-      "created_at": "2026-12-18T20:38:35+00:00"
-    },
-    {
-      "id": "prop_8658ae0adb",
-      "label": "Source angle: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "deepmind",
-      "created_at": "2026-12-18T20:38:35+00:00"
-    },
-    {
-      "id": "prop_3c8680d298",
-      "label": "Source angle: Global post-election report",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/global-post-election-report",
-      "source_title": "Global post-election report",
-      "source": "openai",
-      "created_at": "2026-12-18T20:38:35+00:00"
-    },
-    {
-      "id": "prop_500f205313",
-      "label": "Source angle: How Brex is testing Daybreak to speed up security reviews",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source_title": "How Brex is testing Daybreak to speed up security reviews",
-      "source": "openai",
-      "created_at": "2026-12-18T20:38:35+00:00"
-    },
-    {
-      "id": "prop_47fafbcac0",
-      "label": "Source angle: How Deutsche Telekom turns conversation into connection",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source_title": "How Deutsche Telekom turns conversation into connection",
-      "source": "openai",
-      "created_at": "2026-12-18T20:38:35+00:00"
-    },
     {
       "id": "prop_b9c9869abe",
       "label": "Source angle: PerfectTed is making AI everyone’s advantage",
@@ -2889,6 +3104,123 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    {
+      "id": "prop_d8ad7ea2aa",
+      "label": "Source angle: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "prop_ec1a8f3751",
+      "label": "Source angle: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "prop_b0564d8fb9",
+      "label": "Source angle: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Anthropic said, \"We expect this approach to be unpopular.\"",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "trend_5f661b9535",
+      "label": "Trending topic: research",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «research» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | Staying in the loop: Measuring human oversight of agent-mediated AI research | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 9.0,
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "trend_c446b86038",
+      "label": "Trending topic: means",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «means» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | OpenAI adds live video chat to ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "trend_371635fb4d",
+      "label": "Trending topic: users",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «users» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Qodo reviews code 1.5x as fast with 50% fewer tokens | OpenAI adds live video chat to ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-19T22:45:19+00:00"
     }
   ],
   "owner_inputs": [],
@@ -3009,9 +3341,43 @@
     }
   ],
   "trending": {
-    "day": "2026-12-19",
-    "updated_at": "2026-12-19T09:11:09+00:00",
+    "day": "2026-12-20",
+    "updated_at": "2026-12-19T22:45:19+00:00",
     "topics": [
+      {
+        "topic": "chatgpt",
+        "count": 6,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 10.5,
+        "sample_titles": [
+          "Global post-election report",
+          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      },
+      {
+        "topic": "openai",
+        "count": 6,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 10.5,
+        "sample_titles": [
+          "From better models to faster inference with Etched",
+          "Global post-election report",
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      },
       {
         "topic": "models",
         "count": 3,
@@ -3031,8 +3397,8 @@
         ]
       },
       {
-        "topic": "turn",
-        "count": 2,
+        "topic": "research",
+        "count": 3,
         "sources": [
           "openai",
           "techcrunch-ai"
@@ -3040,59 +3406,27 @@
         "source_count": 2,
         "fresh": true,
         "breaking": true,
-        "score": 8.0,
+        "score": 9.0,
         "sample_titles": [
           "Market beyond your means",
-          "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
         ]
       },
       {
-        "topic": "chatgpt",
-        "count": 5,
+        "topic": "means",
+        "count": 2,
         "sources": [
-          "openai"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
-        "sample_titles": [
-          "Global post-election report",
-          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "How we built Intelligent UI in ChatGPT"
-        ]
-      },
-      {
-        "topic": "openai",
-        "count": 5,
-        "sources": [
-          "openai"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
-        "sample_titles": [
-          "From better models to faster inference with Etched",
-          "Global post-election report",
-          "How we built Intelligent UI in ChatGPT"
-        ]
-      },
-      {
-        "topic": "frontier",
-        "count": 3,
-        "sources": [
-          "deepmind",
-          "huggingface"
+          "openai",
+          "techcrunch-ai"
         ],
         "source_count": 2,
         "fresh": false,
         "breaking": false,
-        "score": 7.5,
+        "score": 6.5,
         "sample_titles": [
-          "Advancing frontier cyber defense with Gemini Titanium",
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+          "Market beyond your means",
+          "OpenAI adds live video chat to ChatGPT"
         ]
       },
       {
@@ -3112,33 +3446,35 @@
         ]
       },
       {
-        "topic": "built",
+        "topic": "turn",
         "count": 2,
         "sources": [
-          "openai"
+          "openai",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": false,
         "breaking": false,
-        "score": 4.5,
+        "score": 6.5,
         "sample_titles": [
-          "From better models to faster inference with Etched",
-          "How we built Intelligent UI in ChatGPT"
+          "Market beyond your means",
+          "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
         ]
       },
       {
-        "topic": "codex",
+        "topic": "users",
         "count": 2,
         "sources": [
-          "openai"
+          "openai",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": false,
         "breaking": false,
-        "score": 4.5,
+        "score": 6.5,
         "sample_titles": [
-          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+          "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "OpenAI adds live video chat to ChatGPT"
         ]
       }
     ]
