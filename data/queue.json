@@ -1,393 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T09:27:36+00:00",
+  "updated_at": "2026-12-19T12:17:43+00:00",
   "posts": [
-    {
-      "id": "p_20261219_b10471",
-      "language": "fa",
-      "type": "news",
-      "angle": "news_funding_meaning",
-      "entities": [],
-      "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی می‌تواند مسیر رشد را هموار کند، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول نیست. در ماه‌های بعد باید به پیشرفت‌های فنی و بازخورد کاربران توجه کرد."
-        },
-        {
-          "kind": "heading",
-          "text": "چه مواردی را باید پیگیری کرد؟"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "سرعت و کارایی مدل‌ها؛ مثال: OpenAI با استفاده از تراشه‌های Etched زمان استنتاج را به‌طور قابل‌توجهی کاهش داد",
-            "کیفیت خروجی نسبت به اهداف محصول، نه فقط تعداد کاربران یا مبلغ جذب شده",
-            "قابلیت جذب و نگهداشت مهندسان متخصص در تیم فنی",
-            "بازخورد واقعی کاربران و به‌روزرسانی‌های مستمر محصول"
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "quote",
-          "text": "OpenAI models sped up inference on Etched chips.",
-          "attribution": "source"
-        },
-        {
-          "kind": "paragraph",
-          "text": "کاربر عادی نیازی به عجله ندارد؛ صبر کنید تا استارتاپ بتواند این بهبودها را به‌صورت مستمر ارائه دهد."
-        }
-      ],
-      "facts": [
-        {
-          "claim": "OpenAI models sped up inference on Etched chips.",
-          "source": "source"
-        }
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_b10471/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#هوش_مصنوعی",
-        "#سرمایه_گذاری"
-      ],
-      "cta": null,
-      "source": {
-        "url": "https://openai.com/index/faster-inference-with-etched",
-        "title": "From better models to faster inference with Etched",
-        "publisher": "Openai",
-        "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
-      },
-      "sources": [
-        {
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "title": "From better models to faster inference with Etched",
-          "publisher": "Openai",
-          "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
-        }
-      ],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 100,
-        "char_count": 651,
-        "checked_at": "2026-12-19T03:43:17+00:00",
-        "rewritten": 1,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261219_b10471/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-19T05:22:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "dashboard",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T03:43:17+00:00",
-      "updated_at": "2026-12-19T09:27:36+00:00"
-    },
-    {
-      "id": "p_20261219_e1ea84",
-      "language": "en",
-      "type": "explainer",
-      "angle": "en_ai_myth",
-      "entities": [
-        "ChatGPT"
-      ],
-      "title": "Myth: AI always tells the truth – what’s really happening?",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A common myth is that AI models, like ChatGPT, give only correct information. In reality they generate text based on patterns in their training data, which can include outdated or incorrect facts."
-        },
-        {
-          "kind": "paragraph",
-          "text": "For example, ask ChatGPT “Who won the Nobel Prize in Physics in 2023?” and you might receive a plausible‑looking answer that is actually wrong because the model’s knowledge cutoff is September 2021."
-        },
-        {
-          "kind": "heading",
-          "text": "How to verify AI output"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Cross‑check any factual claim with a reliable source (e.g., official websites, reputable news outlets).",
-            "Use a tool that provides citations, such as Perplexity, which shows source links alongside its answers."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "quote",
-          "text": "Treat AI as a helpful assistant, not an infallible oracle."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_e1ea84/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#AIaccuracy",
-        "#mythbusting"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 94,
-        "char_count": 686,
-        "checked_at": "2026-12-19T03:43:17+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261219_e1ea84/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "skipped",
-          "scheduled_at": "2026-12-19T06:18:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "rejected by dashboard",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T03:43:17+00:00",
-      "updated_at": "2026-12-19T09:27:36+00:00"
-    },
-    {
-      "id": "p_20261219_037c73",
-      "language": "fa",
-      "type": "comparison",
-      "angle": "compare_cloud_vs_local_ai",
-      "entities": [],
-      "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "مدل‌های هوش مصنوعی می‌تونن یا به‌صورت سرویس ابری استفاده بشن یا روی کامپیوتر شخصی نصب شوند. هر روش ویژگی‌های خاص خودش رو داره که بسته به نیاز و شرایطت مهم می‌شن."
-        },
-        {
-          "kind": "heading",
-          "text": "نکات کلیدی برای مقایسه"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "حریم خصوصی: در سرویس ابری داده‌ها روی سرورهای خارجی ذخیره می‌شن؛ در مدل محلی همه چیز روی دستگاه تو می‌مونه.",
-            "نیاز به سخت‌افزار: سرویس ابری فقط به اینترنت نیاز داره؛ مدل محلی برای عملکرد خوب به GPU یا RAM کافی احتیاج دارد.",
-            "کیفیت مدل: سرویس‌های ابری معمولاً به‌روزترین نسخه‌ها رو ارائه می‌دن؛ مدل محلی ممکنه نیاز به به‌روزرسانی دستی داشته باشه.",
-            "راه‌اندازی: سرویس ابری با کلید API یا حساب کاربری فعال می‌شود؛ مدل محلی نیاز به نصب کتابخانه‌ها و تنظیمات محیط دارد."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "heading",
-          "text": "توصیه برای پروفایل‌های مختلف"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "دانشجو یا فریلنسر با لپ‌تاپ متوسط: سرویس ابری می‌تونه به‌دلیل نیاز به سخت‌افزار کم و سرعت بالا گزینه مناسب باشد.",
-            "کارمند شرکت با محدودیت‌های امنیتی: مدل محلی روی ماشین داخلی توصیه می‌شود تا داده‌ها بیرون نروند.",
-            "کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد."
-          ],
-          "ordered": true
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_037c73/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#هوش_مصنوعی",
-        "#حریم_خصوصی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 159,
-        "char_count": 1009,
-        "checked_at": "2026-12-19T03:43:17+00:00",
-        "rewritten": 1,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261219_037c73/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-19T07:08:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "dashboard",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T03:43:17+00:00",
-      "updated_at": "2026-12-19T09:27:17+00:00"
-    },
     {
       "id": "p_20261219_eb3e71",
       "language": "fa",
@@ -1156,6 +770,410 @@
       },
       "created_at": "2026-12-18T20:42:50+00:00",
       "updated_at": "2026-12-18T21:04:39+00:00"
+    },
+    {
+      "id": "p_20261219_b10471",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_funding_meaning",
+      "entities": [],
+      "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی می‌تواند مسیر رشد را هموار کند، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول نیست. در ماه‌های بعد باید به پیشرفت‌های فنی و بازخورد کاربران توجه کرد."
+        },
+        {
+          "kind": "heading",
+          "text": "چه مواردی را باید پیگیری کرد؟"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "سرعت و کارایی مدل‌ها؛ مثال: OpenAI با استفاده از تراشه‌های Etched زمان استنتاج را به‌طور قابل‌توجهی کاهش داد",
+            "کیفیت خروجی نسبت به اهداف محصول، نه فقط تعداد کاربران یا مبلغ جذب شده",
+            "قابلیت جذب و نگهداشت مهندسان متخصص در تیم فنی",
+            "بازخورد واقعی کاربران و به‌روزرسانی‌های مستمر محصول"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "OpenAI models sped up inference on Etched chips.",
+          "attribution": "source"
+        },
+        {
+          "kind": "paragraph",
+          "text": "کاربر عادی نیازی به عجله ندارد؛ صبر کنید تا استارتاپ بتواند این بهبودها را به‌صورت مستمر ارائه دهد."
+        }
+      ],
+      "facts": [
+        {
+          "claim": "OpenAI models sped up inference on Etched chips.",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_b10471/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#سرمایه_گذاری"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "title": "From better models to faster inference with Etched",
+        "publisher": "Openai",
+        "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "title": "From better models to faster inference with Etched",
+          "publisher": "Openai",
+          "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 100,
+        "char_count": 651,
+        "checked_at": "2026-12-19T03:43:17+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261219_b10471/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-19T05:22:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "5",
+          "published_at": "2026-12-19T12:17:36+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "dashboard",
+          "meta": {
+            "parts": [
+              "photo"
+            ],
+            "warnings": [],
+            "message_ids": [
+              5
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-19T03:43:17+00:00",
+      "updated_at": "2026-12-19T12:17:36+00:00"
+    },
+    {
+      "id": "p_20261219_e1ea84",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_ai_myth",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "Myth: AI always tells the truth – what’s really happening?",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A common myth is that AI models, like ChatGPT, give only correct information. In reality they generate text based on patterns in their training data, which can include outdated or incorrect facts."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, ask ChatGPT “Who won the Nobel Prize in Physics in 2023?” and you might receive a plausible‑looking answer that is actually wrong because the model’s knowledge cutoff is September 2021."
+        },
+        {
+          "kind": "heading",
+          "text": "How to verify AI output"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Cross‑check any factual claim with a reliable source (e.g., official websites, reputable news outlets).",
+            "Use a tool that provides citations, such as Perplexity, which shows source links alongside its answers."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "quote",
+          "text": "Treat AI as a helpful assistant, not an infallible oracle."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_e1ea84/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AIaccuracy",
+        "#mythbusting"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 94,
+        "char_count": 686,
+        "checked_at": "2026-12-19T03:43:17+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261219_e1ea84/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-19T06:18:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T03:43:17+00:00",
+      "updated_at": "2026-12-19T09:27:36+00:00"
+    },
+    {
+      "id": "p_20261219_037c73",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_cloud_vs_local_ai",
+      "entities": [],
+      "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "مدل‌های هوش مصنوعی می‌تونن یا به‌صورت سرویس ابری استفاده بشن یا روی کامپیوتر شخصی نصب شوند. هر روش ویژگی‌های خاص خودش رو داره که بسته به نیاز و شرایطت مهم می‌شن."
+        },
+        {
+          "kind": "heading",
+          "text": "نکات کلیدی برای مقایسه"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "حریم خصوصی: در سرویس ابری داده‌ها روی سرورهای خارجی ذخیره می‌شن؛ در مدل محلی همه چیز روی دستگاه تو می‌مونه.",
+            "نیاز به سخت‌افزار: سرویس ابری فقط به اینترنت نیاز داره؛ مدل محلی برای عملکرد خوب به GPU یا RAM کافی احتیاج دارد.",
+            "کیفیت مدل: سرویس‌های ابری معمولاً به‌روزترین نسخه‌ها رو ارائه می‌دن؛ مدل محلی ممکنه نیاز به به‌روزرسانی دستی داشته باشه.",
+            "راه‌اندازی: سرویس ابری با کلید API یا حساب کاربری فعال می‌شود؛ مدل محلی نیاز به نصب کتابخانه‌ها و تنظیمات محیط دارد."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "توصیه برای پروفایل‌های مختلف"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "دانشجو یا فریلنسر با لپ‌تاپ متوسط: سرویس ابری می‌تونه به‌دلیل نیاز به سخت‌افزار کم و سرعت بالا گزینه مناسب باشد.",
+            "کارمند شرکت با محدودیت‌های امنیتی: مدل محلی روی ماشین داخلی توصیه می‌شود تا داده‌ها بیرون نروند.",
+            "کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد."
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_037c73/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#حریم_خصوصی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 159,
+        "char_count": 1009,
+        "checked_at": "2026-12-19T03:43:17+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261219_037c73/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-19T07:08:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "6",
+          "published_at": "2026-12-19T12:17:36+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "dashboard",
+          "meta": {
+            "parts": [
+              "photo",
+              "text"
+            ],
+            "warnings": [],
+            "message_ids": [
+              6,
+              7
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-19T03:43:17+00:00",
+      "updated_at": "2026-12-19T12:17:36+00:00"
     }
   ]
 }
