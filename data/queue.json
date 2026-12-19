@@ -1,137 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T03:45:38+00:00",
+  "updated_at": "2026-12-19T06:12:47+00:00",
   "posts": [
-    {
-      "id": "p_20261218_865cda",
-      "language": "fa",
-      "type": "guide",
-      "angle": "iran_remote_work_security",
-      "entities": [
-        "ChatGPT",
-        "Notion AI",
-        "OpenRouter"
-      ],
-      "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "کار از خانه راحت است، اما اگر امنیت اطلاعات‌تو رو نادیده بگیری، می‌تونی به‌سرعت به مشکلات بربخشی. در ادامه پنج عادت ساده که می‌تونه حساب کار و شخصی‌تو جدا و داده‌های مشتریان رو محفوظ نگه داره."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "حساب‌های ایمیل و پیام‌رسان کاری رو از حساب‌های شخصی جدا کن؛ یک آدرس ایمیل اختصاصی برای کار بساز.",
-            "هرگز جزئیات قرارداد یا اطلاعات حساس مشتری رو داخل پرامپت هوش مصنوعی نگذار. اگر نیاز به تحلیل متن داری، ابتدا آن را در یک فایل محلی پاک‌سازی کن.",
-            "قبل از ارسال خروجی‌های هوش مصنوعی (متن، کد یا تصویر) حتماً یک بار بازبینی کن. از ابزارهای مثل Notion AI می‌تونی برای خلاصه‌سازی استفاده کنی، اما نگذار اطلاعات حساس به‌صورت خودکار منتشر شود.",
-            "فایل‌های کاری رو در فضای ابری امن (مثلاً در OneDrive یا Google Drive با دسترسی محدود) ذخیره کن و از اشتراک‌گذاری عمومی خودداری کن.",
-            "هر هفته یک بار مرور کن که چه برنامه‌ها یا افزونه‌های هوش مصنوعی به سیستم‌ات دسترسی دارند و دسترسی‌های غیرضروری را حذف کن."
-          ],
-          "ordered": true
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261218_865cda/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#دورکاری",
-        "#امنیت",
-        "#هوش_مصنوعی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 9.45,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 1.45,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [
-          {
-            "code": "banned_phrase_medium",
-            "severity": "medium",
-            "message": "phrase «هرگز» x1 (absolute)"
-          }
-        ],
-        "needs_verification": true,
-        "banned": [
-          {
-            "rule": "هرگز",
-            "kind": "phrase",
-            "category": "absolute",
-            "severity": "medium",
-            "count": 1,
-            "note": "absolute generalization"
-          }
-        ],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 135,
-        "char_count": 876,
-        "checked_at": "2026-12-18T20:38:35+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261218_865cda/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-19T04:33:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "dashboard",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-18T20:38:35+00:00",
-      "updated_at": "2026-12-18T21:04:39+00:00"
-    },
     {
       "id": "p_20261219_b10471",
       "language": "fa",
@@ -776,6 +646,144 @@
       },
       "created_at": "2026-12-18T14:41:23+00:00",
       "updated_at": "2026-12-18T18:08:19+00:00"
+    },
+    {
+      "id": "p_20261218_865cda",
+      "language": "fa",
+      "type": "guide",
+      "angle": "iran_remote_work_security",
+      "entities": [
+        "ChatGPT",
+        "Notion AI",
+        "OpenRouter"
+      ],
+      "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "کار از خانه راحت است، اما اگر امنیت اطلاعات‌تو رو نادیده بگیری، می‌تونی به‌سرعت به مشکلات بربخشی. در ادامه پنج عادت ساده که می‌تونه حساب کار و شخصی‌تو جدا و داده‌های مشتریان رو محفوظ نگه داره."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "حساب‌های ایمیل و پیام‌رسان کاری رو از حساب‌های شخصی جدا کن؛ یک آدرس ایمیل اختصاصی برای کار بساز.",
+            "هرگز جزئیات قرارداد یا اطلاعات حساس مشتری رو داخل پرامپت هوش مصنوعی نگذار. اگر نیاز به تحلیل متن داری، ابتدا آن را در یک فایل محلی پاک‌سازی کن.",
+            "قبل از ارسال خروجی‌های هوش مصنوعی (متن، کد یا تصویر) حتماً یک بار بازبینی کن. از ابزارهای مثل Notion AI می‌تونی برای خلاصه‌سازی استفاده کنی، اما نگذار اطلاعات حساس به‌صورت خودکار منتشر شود.",
+            "فایل‌های کاری رو در فضای ابری امن (مثلاً در OneDrive یا Google Drive با دسترسی محدود) ذخیره کن و از اشتراک‌گذاری عمومی خودداری کن.",
+            "هر هفته یک بار مرور کن که چه برنامه‌ها یا افزونه‌های هوش مصنوعی به سیستم‌ات دسترسی دارند و دسترسی‌های غیرضروری را حذف کن."
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261218_865cda/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#دورکاری",
+        "#امنیت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «هرگز» x1 (absolute)"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [
+          {
+            "rule": "هرگز",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 135,
+        "char_count": 876,
+        "checked_at": "2026-12-18T20:38:35+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261218_865cda/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-19T04:33:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "4",
+          "published_at": "2026-12-19T06:12:44+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "dashboard",
+          "meta": {
+            "parts": [
+              "photo"
+            ],
+            "warnings": [],
+            "message_ids": [
+              4
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-18T20:38:35+00:00",
+      "updated_at": "2026-12-19T06:12:44+00:00"
     },
     {
       "id": "p_20261218_1dfd83",
