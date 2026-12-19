@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T06:12:47+00:00",
+  "updated_at": "2026-12-19T09:11:31+00:00",
   "posts": [
     {
       "id": "p_20261219_b10471",
@@ -387,6 +387,133 @@
       },
       "created_at": "2026-12-19T03:43:17+00:00",
       "updated_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "p_20261219_eb3e71",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_for_transcription",
+      "entities": [
+        "CapCut",
+        "ElevenLabs",
+        "Google Docs Voice Typing"
+      ],
+      "title": "ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه زمان تو را صرفه‌جویی کند. در این پست چند ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و از فارسی و انگلیسی پشتیبانی می‌کند (وضعیت دسترسی ممکن است تغییر کند).",
+            "ElevenLabs – سرویس تبدیل گفتار به متن با تنظیمات دقت؛ در نسخهٔ آزمایشی می‌توانید چند دقیقه صدا را پردازش کنید و هر دو زبان فارسی و انگلیسی پشتیبانی می‌شود (قابلیت‌ها ممکن است به‌روز شود).",
+            "Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط میکروفن را فعال کنید و به‌صورت زنده می‌توانید متن فارسی یا انگلیسی بنویسید."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "معیارهای مهم برای انتخاب ابزار شامل دقت تشخیص (به‌خصوص برای فارسی)، حداکثر طول فایل، نیاز به اتصال اینترنت یا امکان کار آفلاین، و این است که آیا ثبت‌نام لازم است یا می‌توانید فوراً شروع کنید."
+        },
+        {
+          "kind": "quote",
+          "text": "دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنید."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_eb3e71/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#صدا_به_متن",
+        "#ابزارهای_رایگان"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.85,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 1.85,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "CapCut: CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و…",
+            "tool": "capcut"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 150,
+        "char_count": 1062,
+        "checked_at": "2026-12-19T09:11:09+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261219_eb3e71/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-19T09:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T09:11:09+00:00",
+      "updated_at": "2026-12-19T09:11:09+00:00"
     },
     {
       "id": "p_20261218_77762d",

@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-19T06:12:47+00:00",
+  "updated_at": "2026-12-19T09:11:31+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-19T06:12:44+00:00",
-  "last_collect_at": "2026-12-19T03:43:17+00:00",
+  "last_collect_at": "2026-12-19T09:11:09+00:00",
   "last_healthcheck_at": "2026-12-19T01:09:41+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -33,7 +33,7 @@
     },
     "2026-12-19": {
       "gemini": 7,
-      "groq": 26
+      "groq": 28
     }
   },
   "llm_cache": {
@@ -1251,21 +1251,100 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "38e81d8e5a3fa966a135f9be3bff5f5d41a78662": {
+      "data": {
+        "title": "ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+        "type": "tool_of_day",
+        "entities": [
+          "CapCut",
+          "ElevenLabs"
+        ],
+        "angle": "tool_for_transcription",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در طول جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه وقتتو ذخیره کنه. در این پست سه ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "CapCut – زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ نسخهٔ رایگان برای فایل‌های کوتاه (حدود ۱۰ دقیقه) کار می‌کند و زبان‌های فارسی و انگلیسی را پشتیبانی می‌کند.",
+              "ElevenLabs – سرویس تبدیل گفتار به متن با قابلیت تنظیم دقت؛ نسخهٔ آزمایشی اجازه می‌دهد تا چند دقیقه صدا را پردازش کنی و برای هر دو زبان پشتیبانی دارد.",
+              "Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط کافی است میکروفن را فعال کنی و می‌توانی به صورت زنده متن فارسی یا انگلیسی بنویسی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "معیارهای مهم برای انتخاب ابزار: دقت تشخیص (به‌خصوص برای فارسی)، طول حداکثر فایل، نیاز به اینترنت یا امکان کار آفلاین، و این‌که آیا نیاز به ثبت‌نام دارد یا می‌توانی به‌سرعت شروع کنی."
+          },
+          {
+            "kind": "quote",
+            "text": "دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#صدا_به_متن",
+          "#ابزارهای_رایگان"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی\",\n  \"type\": \"tool_of_day\",\n  \"entities\": [\"CapCut\", \"ElevenLabs\"],\n  \"angle\": \"tool_for_transcription\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"در طول جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه وقتتو ذخیره کنه. در این پست سه ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"CapCut – زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ نسخهٔ رایگان برای فایل‌های کوتاه (حدود ۱۰ دقیقه) کار می‌کند و زبان‌های فارسی و انگلیسی را پشتیبانی می‌کند.\",\n        \"ElevenLabs – سرویس تبدیل گفتار به متن با قابلیت تنظیم دقت؛ نسخهٔ آزمایشی اجازه می‌دهد تا چند دقیقه صدا را پردازش کنی و برای هر دو زبان پشتیبانی دارد.\",\n        \"Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط کافی است میکروفن را فعال کنی و می‌توانی به صورت زنده متن فارسی یا انگلیسی بنویسی.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"معیارهای مهم برای انتخاب ابزار: دقت تشخیص (به‌خصوص برای فارسی)، طول حداکثر فایل، نیاز به اینترنت یا امکان کار آفلاین، و این‌که آیا نیاز به ثبت‌نام دارد یا می‌توانی به‌سرعت شروع کنی.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنی.\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#صدا_به_متن\", \"#ابزارهای_رایگان\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    "7d829ac27d5ad1003a675efdfeb7fdbc486ac043": {
+      "data": {
+        "title": "ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+        "type": "tool_of_day",
+        "entities": [
+          "CapCut",
+          "ElevenLabs",
+          "Google Docs Voice Typing"
+        ],
+        "angle": "tool_for_transcription",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه زمان تو را صرفه‌جویی کند. در این پست چند ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و از فارسی و انگلیسی پشتیبانی می‌کند (وضعیت دسترسی ممکن است تغییر کند).",
+              "ElevenLabs – سرویس تبدیل گفتار به متن با تنظیمات دقت؛ در نسخهٔ آزمایشی می‌توانید چند دقیقه صدا را پردازش کنید و هر دو زبان فارسی و انگلیسی پشتیبانی می‌شود (قابلیت‌ها ممکن است به‌روز شود).",
+              "Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط میکروفن را فعال کنید و به‌صورت زنده می‌توانید متن فارسی یا انگلیسی بنویسید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "معیارهای مهم برای انتخاب ابزار شامل دقت تشخیص (به‌خصوص برای فارسی)، حداکثر طول فایل، نیاز به اتصال اینترنت یا امکان کار آفلاین، و این است که آیا ثبت‌نام لازم است یا می‌توانید فوراً شروع کنید."
+          },
+          {
+            "kind": "quote",
+            "text": "دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#صدا_به_متن",
+          "#ابزارهای_رایگان"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی\",\"type\":\"tool_of_day\",\"entities\":[\"CapCut\",\"ElevenLabs\",\"Google Docs Voice Typing\"],\"angle\":\"tool_for_transcription\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه زمان تو را صرفه‌جویی کند. در این پست چند ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و از فارسی و انگلیسی پشتیبانی می‌کند (وضعیت دسترسی ممکن است تغییر کند).\",\"ElevenLabs – سرویس تبدیل گفتار به متن با تنظیمات دقت؛ در نسخهٔ آزمایشی می‌توانید چند دقیقه صدا را پردازش کنید و هر دو زبان فارسی و انگلیسی پشتیبانی می‌شود (قابلیت‌ها ممکن است به‌روز شود).\",\"Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط میکروفن را فعال کنید و به‌صورت زنده می‌توانید متن فارسی یا انگلیسی بنویسید.\"]},{\"kind\":\"paragraph\",\"text\":\"معیارهای مهم برای انتخاب ابزار شامل دقت تشخیص (به‌خصوص برای فارسی)، حداکثر طول فایل، نیاز به اتصال اینترنت یا امکان کار آفلاین، و این است که آیا ثبت‌نام لازم است یا می‌توانید فوراً شروع کنید.\"},{\"kind\":\"quote\",\"text\":\"دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنید.\"}],\"facts\":[],\"hashtags\":[\"#صدا_به_متن\",\"#ابزارهای_رایگان\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T09:11:09+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T14:27:55+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    },
-    {
-      "at": "2026-12-18T14:27:55+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 404: The model `llama-3.3-70b-versatile` does not exist or you do not have access to it."
-    },
     {
       "at": "2026-12-18T14:27:55+00:00",
       "kind": "request_failed",
@@ -1553,6 +1632,18 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T09:11:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T09:11:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -1560,25 +1651,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-19T03:43:17+00:00"
+      "checked_at": "2026-12-19T09:11:09+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-19T03:43:17+00:00"
+      "checked_at": "2026-12-19T09:11:09+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 7,
       "error": "",
-      "checked_at": "2026-12-19T03:43:17+00:00"
+      "checked_at": "2026-12-19T09:11:09+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-19T03:43:17+00:00"
+      "checked_at": "2026-12-19T09:11:09+00:00"
     }
   },
   "sources_daily": {
@@ -1674,7 +1765,7 @@
       ]
     },
     "2026-12-19": {
-      "generated_at": "2026-12-19T03:43:17+00:00",
+      "generated_at": "2026-12-19T09:11:09+00:00",
       "posts": [
         {
           "post_id": "p_20261218_865cda",
@@ -1735,6 +1826,16 @@
             "telegram": "2026-12-19T07:08:00+00:00"
           },
           "score": 10.0
+        },
+        {
+          "post_id": "p_20261219_eb3e71",
+          "language": "fa",
+          "angle": "tool_for_transcription",
+          "title": "ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+          "platforms": {
+            "telegram": "2026-12-19T09:30:00+00:00"
+          },
+          "score": 9.85
         }
       ]
     }
@@ -1820,7 +1921,7 @@
       }
     },
     "2026-12-19": {
-      "at": "2026-12-19T03:43:17+00:00",
+      "at": "2026-12-19T09:11:09+00:00",
       "generated": [
         {
           "post_id": "p_20261218_865cda",
@@ -1881,6 +1982,16 @@
             "telegram": "2026-12-19T07:08:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261219_eb3e71",
+          "language": "fa",
+          "angle": "tool_for_transcription",
+          "score": 9.85,
+          "platforms": {
+            "telegram": "2026-12-19T09:30:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -1977,7 +2088,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 13,
+        "new_items": 12,
         "results": [
           {
             "source": "openai",
@@ -2021,8 +2132,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 206,
-    "generated": 8,
+    "collected": 218,
+    "generated": 9,
     "commands": 5
   },
   "daily": {
@@ -2039,7 +2150,7 @@
     },
     "2026-12-19": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       },
       "skipped": {
         "telegram": 4
@@ -2163,105 +2274,6 @@
     "iran_remote_work_security": "2026-12-19"
   },
   "proposed_angles": [
-    {
-      "id": "prop_d921d743a9",
-      "label": "Source angle: Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "openai",
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "trend_3aebb30701",
-      "label": "Trending topic: live",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «live» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | OpenAI adds live video chat to ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "trend_c446b86038",
-      "label": "Trending topic: means",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «means» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | OpenAI adds live video chat to ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "trend_8f4bf38a41",
-      "label": "Trending topic: phone",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «phone» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | OpenAI adds live video chat to ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "trend_ab43caca9b",
-      "label": "Trending topic: through",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «through» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: SmolSwarm: learning to collaborate through self-distillation | OpenAI adds live video chat to ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:huggingface,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
     {
       "id": "trend_8496eada57",
       "label": "Trending topic: codex",
@@ -2740,6 +2752,93 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "prop_e33993edb6",
+      "label": "Source angle: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every…",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "huggingface",
+      "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    {
+      "id": "gap_en_tool_of_day",
+      "label": "Content gap: tool_of_day (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "tool_of_day",
+      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "tool_of_day"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    {
+      "id": "gap_en_short_tip",
+      "label": "Content gap: short_tip (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "No short_tip post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "short_tip"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    {
+      "id": "gap_en_comparison",
+      "label": "Content gap: comparison (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "comparison",
+      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "comparison"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-19T09:11:09+00:00"
+    },
+    {
+      "id": "gap_en_challenge",
+      "label": "Content gap: challenge (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "challenge",
+      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "challenge"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-19T09:11:09+00:00"
     }
   ],
   "owner_inputs": [],
@@ -2831,7 +2930,7 @@
   ],
   "trending": {
     "day": "2026-12-19",
-    "updated_at": "2026-12-19T03:43:17+00:00",
+    "updated_at": "2026-12-19T09:11:09+00:00",
     "topics": [
       {
         "topic": "models",
@@ -2842,28 +2941,12 @@
           "techcrunch-ai"
         ],
         "source_count": 3,
-        "fresh": true,
-        "breaking": true,
-        "score": 11.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 9.5,
         "sample_titles": [
           "From better models to faster inference with Etched",
           "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-        ]
-      },
-      {
-        "topic": "researchers",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
         ]
       },
@@ -2930,6 +3013,22 @@
           "Advancing frontier cyber defense with Gemini Titanium",
           "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
           "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ]
+      },
+      {
+        "topic": "researchers",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
         ]
       },
       {
