@@ -59,7 +59,7 @@ It runs entirely on **GitHub Actions + GitHub Pages** with **zero server cost**.
 ├── docs/                   # Exported dashboard (GitHub Pages root)
 ├── data/                   # State, queue, angles, tools, brand config, reports
 ├── media/generated/        # Rendered brand cards (committed for runners)
-├── tests/                  # stdlib unittest suite (256 tests)
+├── tests/                  # stdlib unittest suite (257 tests)
 ├── .github/workflows/      # Publish, Content, Reports, Commands, Pages, Tests
 ├── config.yaml             # Main configuration
 ├── requirements.txt
@@ -232,13 +232,13 @@ content:
     max_chars: 4000
 
 llm:
-  max_output_tokens: 1000      # keep free-tier TPM usage low
+  max_output_tokens: 800      # keep free-tier TPM usage low
   max_requests_per_run: 8
-  rate_limit_retries: 2         # honor provider retry-after on HTTP 429
+  rate_limit_retries: 3         # honor provider retry-after on HTTP 429
   rate_limit_max_wait_seconds: 75
   circuit_breaker_after: 2      # skip a failing provider for the rest of the run
   timeout_seconds: 60
-  system_prompt_max_chars: 7160
+  system_prompt_max_chars: 7200
 
 writer:
   max_posts_per_run: 3
@@ -371,7 +371,7 @@ The suite uses only the Python standard library:
 python -m unittest discover -s tests -t . -v
 ```
 
-Current status: **256 tests passing**.
+Current status: **257 tests passing**.
 
 Coverage includes config validation, models, state migrations, queue, planner, approval logic, admin routing/commands, LLM providers/cache/quota, content pipeline, QC/grounding/editorial, owner input, proposed angles, sources/feed parsing, media rendering with mocks, all platform adapters, assisted packs, X threads and monthly caps, reports/growth, dashboard payload/encryption/export, CLI wiring, and workflow-safe dry-run behavior.
 

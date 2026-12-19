@@ -211,14 +211,14 @@ DEFAULTS: dict[str, Any] = {
     "llm": {
         "providers": [],
         "temperature": 0.7,
-        "max_output_tokens": 1000,
+        "max_output_tokens": 800,
         "timeout_seconds": 60,
         "max_requests_per_run": 8,
-        "rate_limit_retries": 2,
+        "rate_limit_retries": 3,
         "rate_limit_max_wait_seconds": 75,
         "circuit_breaker_after": 2,
         "cache_enabled": True,
-        "system_prompt_max_chars": 7160,
+        "system_prompt_max_chars": 7200,
     },
     "sources": {
         "enabled": False,

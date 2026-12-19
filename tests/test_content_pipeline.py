@@ -284,6 +284,25 @@ class AngleTests(unittest.TestCase):
             # Only angle for en is live -> fallback still returns it with relaxed warning.
             self.assertEqual(en2.id, "en1")
 
+    def test_select_angle_skips_angles_rejected_today(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            project = content_project(tmp)
+            cfg = project.cfg
+            state = StateStore.load(cfg.path("state"))
+            angles = [
+                Angle(id="a1", label="یک", lang="fa", type_hint="tutorial", text="متن یک", tags=[]),
+                Angle(id="a2", label="دو", lang="fa", type_hint="tutorial", text="متن دو", tags=[]),
+                Angle(id="a3", label="سه", lang="fa", type_hint="tutorial", text="متن سه", tags=[]),
+            ]
+            state.data["editor_log"] = {
+                "2026-12-17": {"rejected": [{"angle": "a1"}, {"angle": "a2"}]},
+            }
+            chosen, warnings = select_angle(
+                cfg, state, angles, "fa", today=date(2026, 12, 17), day="2026-12-17",
+            )
+            self.assertEqual(chosen.id, "a3")
+            self.assertEqual(warnings, [])
+
     def test_offline_draft_and_normalize_draft(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             project = content_project(tmp)

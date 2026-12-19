@@ -352,14 +352,14 @@ llm:
       timeout_seconds: 25              # fail fast so Groq fallback does not wait a minute
       daily_limit: 15                  # Google's free tier for this model showed a 20 request/day cap
   temperature: 0.7
-  max_output_tokens: 1000              # fits Groq's 8000 TPM free-tier limit with two requests/min
+  max_output_tokens: 800              # fits Groq's 8000 TPM free-tier limit with two requests/min
   timeout_seconds: 60
   max_requests_per_run: 8              # includes rejected drafts + rewrites
-  rate_limit_retries: 2                # honor Groq's "try again in Xs" on HTTP 429
+  rate_limit_retries: 3                # honor Groq's "try again in Xs" on HTTP 429
   rate_limit_max_wait_seconds: 75      # longer waits skip the provider for this run
   circuit_breaker_after: 2             # skip a repeatedly failing provider for the rest of the run
   cache_enabled: true                  # identical prompt -> cached in state.json (30 days)
-  system_prompt_max_chars: 7160        # persona rules + JSON contract without the long examples
+  system_prompt_max_chars: 7200        # persona rules + JSON contract without the long examples
 
 writer:
   max_posts_per_run: 3                 # daily totals still capped by content.posts_per_day

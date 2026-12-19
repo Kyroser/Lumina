@@ -190,6 +190,16 @@ def select_angle(
     base = [angle for angle in base if (not angle.needs_source) or source_available]
     if not base:
         return None, warnings
+    # Do not burn another cycle on an angle that already failed QC today. Keep the
+    # rejected angles as a last-resort pool so a quiet day still produces a post.
+    rejected_today: set[str] = set()
+    logs = state.data.get("editor_log") if isinstance(state.data.get("editor_log"), dict) else {}
+    day_log = logs.get(day) if isinstance(logs.get(day), dict) else {}
+    for item in day_log.get("rejected") or []:
+        if isinstance(item, dict) and item.get("angle"):
+            rejected_today.add(str(item["angle"]).strip().lower())
+    if rejected_today:
+        base = [angle for angle in base if angle.id.lower() not in rejected_today] or base
 
     def adjacency_ok(angle: Angle) -> bool:
         if last is None:
@@ -370,7 +380,14 @@ def build_user_prompt(
     ])
     if angle_warnings:
         lines.append("Editorial warnings: " + "; ".join(angle_warnings))
-    lines.append("Return the JSON object now.")
+    lines.extend([
+        "Before returning, silently check:",
+        "- The title contains no prices, free/paid plan names, access claims, dates, or quoted phrases.",
+        "- Every tool price/access sentence is hedged or omitted while its tools.json status is UNVERIFIED.",
+        "- Every entity, number, date, and quotation mark is supported by the SOURCE EXCERPT (when present).",
+        "- facts use only allowed sources and contain no unverified price/access claims.",
+        "Return the JSON object now.",
+    ])
     return "\n".join(lines)
 
 
