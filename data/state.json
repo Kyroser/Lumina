@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-19T01:09:43+00:00",
+  "updated_at": "2026-12-19T03:45:38+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-19T01:09:41+00:00",
-  "last_collect_at": "2026-12-18T20:56:51+00:00",
+  "last_collect_at": "2026-12-19T03:43:17+00:00",
   "last_healthcheck_at": "2026-12-19T01:09:41+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -22,7 +22,9 @@
     "techcrunch-ai:3b71120326": "2026-12-18T20:56:51+00:00",
     "url:3b71120326": "2026-12-18T20:56:51+00:00",
     "openai:7379159793": "2026-12-18T20:56:51+00:00",
-    "url:7379159793": "2026-12-18T20:56:51+00:00"
+    "url:7379159793": "2026-12-18T20:56:51+00:00",
+    "openai:d89c0cd582": "2026-12-19T03:43:17+00:00",
+    "url:d89c0cd582": "2026-12-19T03:43:17+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -31,7 +33,7 @@
     },
     "2026-12-19": {
       "gemini": 7,
-      "groq": 19
+      "groq": 26
     }
   },
   "llm_cache": {
@@ -895,33 +897,363 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    "1f4cead716e3873a5eed3e6edc899b97a2ce9ed6": {
+      "data": {
+        "title": "نسخهٔ رایگان یا پولی؟ چه موقع باید ارتقا بدی",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو پلن رایگان و پولی داره. نسخهٔ رایگان برای کارهای روزمره مثل پرسش‌های کوتاه، ایده‌پردازی ساده یا نوشتن متن کوتاه مناسب است."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر نیاز به استفادهٔ مکرر، طول متون بلند، دسترسی به مدل‌های پیشرفته یا سرعت بالاتر داری، ممکنه به پلن پولی فکر کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "رایگان: محدود به تعداد توکن در هر ماه، تاخیر معمولی، مدل پایه",
+              "پولی: توکن‌های بیشتر، اولویت در صف پردازش، دسترسی به مدل‌های جدیدتر مثل GPT‑4"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌طور کلی، اگر فقط برای یادگیری، نوشتن ایمیل یا تولید محتواهای کوتاه استفاده می‌کنی، رایگان کافی است؛ اما برای پروژه‌های جدی مثل توسعهٔ نرم‌افزار، تولید محتوای بزرگ یا تحقیقات، پلن پولی می‌تونه بهره‌وری تو رو بالا ببرد."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "نسخهٔ رایگان چت‌جی‌پی‌تی محدود به تعداد توکن در هر ماه است",
+            "source": "internal"
+          },
+          {
+            "claim": "پلن پولی توکن‌های بیشتری و اولویت پردازش ارائه می‌دهد",
+            "source": "internal"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزار_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "قیمت و جزئیات پلن‌های پولی چت‌جی‌پی‌تی در زمان نوشتن این پست تأیید نشده؛ لطفاً قبل از خرید آخرین اطلاعات را از صفحهٔ رسمی بررسی کنید."
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان یا پولی؟ چه موقع باید ارتقا بدی\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی دو پلن رایگان و پولی داره. نسخهٔ رایگان برای کارهای روزمره مثل پرسش‌های کوتاه، ایده‌پردازی ساده یا نوشتن متن کوتاه مناسب است.\"},{\"kind\":\"paragraph\",\"text\":\"اگر نیاز به استفادهٔ مکرر، طول متون بلند، دسترسی به مدل‌های پیشرفته یا سرعت بالاتر داری، ممکنه به پلن پولی فکر کنی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"رایگان: محدود به تعداد توکن در هر ماه، تاخیر معمولی، مدل پایه\",\"پولی: توکن‌های بیشتر، اولویت در صف پردازش، دسترسی به مدل‌های جدیدتر مثل GPT‑4\"]},{\"kind\":\"paragraph\",\"text\":\"به‌طور کلی، اگر فقط برای یادگیری، نوشتن ایمیل یا تولید محتواهای کوتاه استفاده می‌کنی، رایگان کافی است؛ اما برای پروژه‌های جدی مثل توسعهٔ نرم‌افزار، تولید محتوای بزرگ یا تحقیقات، پلن پولی می‌تونه بهره‌وری تو رو بالا ببرد.\"}],\"facts\":[{\"claim\":\"نسخهٔ رایگان چت‌جی‌پی‌تی محدود به تعداد توکن در هر ماه است\",\"source\":\"internal\"},{\"claim\":\"پلن پولی توکن‌های بیشتری و اولویت پردازش ارائه می‌دهد\",\"source\":\"internal\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#ابزار_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"قیمت و جزئیات پلن‌های پولی چت‌جی‌پی‌تی در زمان نوشتن این پست تأیید نشده؛ لطفاً قبل از خرید آخرین اطلاعات را از صفحهٔ رسمی بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "6a267c13e1fa36a0843701ad17090ef84f9dd43d": {
+      "data": {
+        "title": "نسخهٔ رایگان چت‌جی‌پی‌تی کی کافی می‌شود؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو حالت رایگان و پولی داره. نسخهٔ رایگان برای کارهای روزمره مثل پرسش‌های کوتاه، ایده‌پردازی ساده یا نوشتن متن‌های کوتاه مناسب است."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر نیاز به استفادهٔ مکرر، متون بلند، یا دسترسی به مدل‌های پیشرفته‌تری داری، ممکنه زمانش برسد که به پلن پولی فکر کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "رایگان: مناسب برای کارهای سبک و زمان محدود",
+              "پولی: برای پروژه‌های بزرگ، تولید محتواهای طولانی و دسترسی به مدل‌های جدید"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌عبارت دیگر، اگر فقط برای یادگیری، نوشتن ایمیل یا تولید محتواهای کوتاه استفاده می‌کنی، رایگان کافی است؛ اما برای پروژه‌های جدی مثل توسعهٔ نرم‌افزار یا تولید محتوای بزرگ، ارتقا می‌تواند بهره‌وری تو رو بالا ببرد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزار_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دقیق دربارهٔ محدودیت‌ها و قیمت‌های پلن‌های پولی چت‌جی‌پی‌تی در زمان نوشتن این پست تأیید نشده؛ برای تصمیم‌گیری بهتر، آخرین جزئیات را در صفحهٔ رسمی بررسی کن."
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان چت‌جی‌پی‌تی کی کافی می‌شود؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی دو حالت رایگان و پولی داره. نسخهٔ رایگان برای کارهای روزمره مثل پرسش‌های کوتاه، ایده‌پردازی ساده یا نوشتن متن‌های کوتاه مناسب است.\"},{\"kind\":\"paragraph\",\"text\":\"اگر نیاز به استفادهٔ مکرر، متون بلند، یا دسترسی به مدل‌های پیشرفته‌تری داری، ممکنه زمانش برسد که به پلن پولی فکر کنی.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"رایگان: مناسب برای کارهای سبک و زمان محدود\",\"پولی: برای پروژه‌های بزرگ، تولید محتواهای طولانی و دسترسی به مدل‌های جدید\"]},{\"kind\":\"paragraph\",\"text\":\"به‌عبارت دیگر، اگر فقط برای یادگیری، نوشتن ایمیل یا تولید محتواهای کوتاه استفاده می‌کنی، رایگان کافی است؛ اما برای پروژه‌های جدی مثل توسعهٔ نرم‌افزار یا تولید محتوای بزرگ، ارتقا می‌تواند بهره‌وری تو رو بالا ببرد.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#ابزار_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دقیق دربارهٔ محدودیت‌ها و قیمت‌های پلن‌های پولی چت‌جی‌پی‌تی در زمان نوشتن این پست تأیید نشده؛ برای تصمیم‌گیری بهتر، آخرین جزئیات را در صفحهٔ رسمی بررسی کن.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "6bca71a668031e19cc26da67f00fbdb36d28c532": {
+      "data": {
+        "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه چیزهایی را بعد از دریافت پول باید دنبال کنید",
+        "type": "news",
+        "entities": [],
+        "angle": "news_funding_meaning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی می‌تواند چشم‌انداز رشد را گسترش دهد، اما به‌تنهایی تضمین‌کنندهٔ محصول نهایی قوی نیست. مهم است که در ماه‌های بعدی به پیشرفت‌های فنی و عملیاتی توجه کنید."
+          },
+          {
+            "kind": "heading",
+            "text": "نکات کلیدی برای پیگیری پس از سرمایه‌گذاری"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "پیشرفت‌های واقعی در سرعت و کارایی مدل‌ها؛ مثال: OpenAI با استفاده از تراشه‌های Etched زمان استنتاج را به‌طور قابل‌توجهی کاهش داد.",
+              "ارزیابی مداوم کیفیت خروجی مدل نسبت به هدف‌های محصول؛ نه فقط تعداد کاربران یا سرمایه جذب شده.",
+              "ساختار تیم فنی و توانایی جذب مهندسان متخصص؛ بدون تیم قوی، سرمایه‌گذاری ممکن است به‌سرعت هدر شود.",
+              "بازخورد واقعی کاربران نهایی و به‌روزرسانی‌های محصول بر پایهٔ این بازخورد."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi‑K3 kernel to reach 97% of its estimated performance ceiling.",
+            "attribution": "source"
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌عنوان کاربر عادی، نیازی نیست بلافاصله به‌سرعت محصول نهایی واکنش نشان دهید؛ صبر کنید تا تیم استارتاپ بتواند این موارد را به‌صورت مستمر بهبود بخشد."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi‑K3 kernel to reach 97% of its estimated performance ceiling.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#سرمایه_گذاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه چیزهایی را بعد از دریافت پول باید دنبال کنید\",\n  \"type\": \"news\",\n  \"entities\": [],\n  \"angle\": \"news_funding_meaning\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی می‌تواند چشم‌انداز رشد را گسترش دهد، اما به‌تنهایی تضمین‌کنندهٔ محصول نهایی قوی نیست. مهم است که در ماه‌های بعدی به پیشرفت‌های فنی و عملیاتی توجه کنید.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"نکات کلیدی برای پیگیری پس از سرمایه‌گذاری\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": true,\n      \"items\": [\n        \"پیشرفت‌های واقعی در سرعت و کارایی مدل‌ها؛ مثال: OpenAI با استفاده از تراشه‌های Etched زمان استنتاج را به‌طور قابل‌توجهی کاهش داد.\",\n        \"ارزیابی مداوم کیفیت خروجی مدل نسبت به هدف‌های محصول؛ نه فقط تعداد کاربران یا سرمایه جذب شده.\",\n        \"ساختار تیم فنی و توانایی جذب مهندسان متخصص؛ بدون تیم قوی، سرمایه‌گذاری ممکن است به‌سرعت هدر شود.\",\n        \"بازخورد واقعی کاربران نهایی و به‌روزرسانی‌های محصول بر پایهٔ این بازخورد.\"\n      ]\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi‑K3 kernel to reach 97% of its estimated performance ceiling.\",\n      \"attribution\": \"source\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"به‌عنوان کاربر عادی، نیازی نیست بلافاصله به‌سرعت محصول نهایی واکنش نشان دهید؛ صبر کنید تا تیم استارتاپ بتواند این موارد را به‌صورت مستمر بهبود بخشد.\"\n    }\n  ],\n  \"facts\": [\n    {\n      \"claim\": \"OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi‑K3 kernel to reach 97% of its estimated performance ceiling.\",\n      \"source\": \"source\"\n    }\n  ],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#سرمایه_گذاری\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "cb092419ea280f38fd12fdddf325b8d732e59004": {
+      "data": {
+        "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
+        "type": "news",
+        "entities": [],
+        "angle": "news_funding_meaning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی می‌تواند مسیر رشد را هموار کند، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول نیست. در ماه‌های بعد باید به پیشرفت‌های فنی و بازخورد کاربران توجه کرد."
+          },
+          {
+            "kind": "heading",
+            "text": "چه مواردی را باید پیگیری کرد؟"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "سرعت و کارایی مدل‌ها؛ مثال: OpenAI با استفاده از تراشه‌های Etched زمان استنتاج را به‌طور قابل‌توجهی کاهش داد",
+              "کیفیت خروجی نسبت به اهداف محصول، نه فقط تعداد کاربران یا مبلغ جذب شده",
+              "قابلیت جذب و نگهداشت مهندسان متخصص در تیم فنی",
+              "بازخورد واقعی کاربران و به‌روزرسانی‌های مستمر محصول"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "OpenAI models sped up inference on Etched chips.",
+            "attribution": "source"
+          },
+          "",
+          {
+            "kind": "paragraph",
+            "text": "کاربر عادی نیازی به عجله ندارد؛ صبر کنید تا استارتاپ بتواند این بهبودها را به‌صورت مستمر ارائه دهد."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI models sped up inference on Etched chips.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#سرمایه_گذاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است\",\"type\":\"news\",\"entities\":[],\"angle\":\"news_funding_meaning\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دریافت سرمایه‌گذاری بزرگ برای یک استارتاپ هوش مصنوعی می‌تواند مسیر رشد را هموار کند، اما به‌تنهایی تضمین‌کنندهٔ کیفیت محصول نیست. در ماه‌های بعد باید به پیشرفت‌های فنی و بازخورد کاربران توجه کرد.\"},{\"kind\":\"heading\",\"text\":\"چه مواردی را باید پیگیری کرد؟\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"سرعت و کارایی مدل‌ها؛ مثال: OpenAI با استفاده از تراشه‌های Etched زمان استنتاج را به‌طور قابل‌توجهی کاهش داد\",\"کیفیت خروجی نسبت به اهداف محصول، نه فقط تعداد کاربران یا مبلغ جذب شده\",\"قابلیت جذب و نگهداشت مهندسان متخصص در تیم فنی\",\"بازخورد واقعی کاربران و به‌روزرسانی‌های مستمر محصول\"]},{\"kind\":\"quote\",\"text\":\"OpenAI models sped up inference on Etched chips.\",\"attribution\":\"source\"},\"\",{\"kind\":\"paragraph\",\"text\":\"کاربر عادی نیازی به عجله ندارد؛ صبر کنید تا استارتاپ بتواند این بهبودها را به‌صورت مستمر ارائه دهد.\"}],\"facts\":[{\"claim\":\"OpenAI models sped up inference on Etched chips.\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#سرمایه_گذاری\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "4a50149fc75785f2bab7399bca175240028fe3d0": {
+      "data": {
+        "title": "Myth: AI always tells the truth – what’s really happening?",
+        "type": "explainer",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "en_ai_myth",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A common myth is that AI models, like ChatGPT, give only correct information. In reality they generate text based on patterns in their training data, which can include outdated or incorrect facts."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For example, ask ChatGPT “Who won the Nobel Prize in Physics in 2023?” and you might receive a plausible‑looking answer that is actually wrong because the model’s knowledge cutoff is September 2021."
+          },
+          {
+            "kind": "heading",
+            "text": "How to verify AI output"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Cross‑check any factual claim with a reliable source (e.g., official websites, reputable news outlets).",
+              "Use a tool that provides citations, such as Perplexity, which shows source links alongside its answers."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "Treat AI as a helpful assistant, not an infallible oracle.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIaccuracy",
+          "#mythbusting"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"Myth: AI always tells the truth – what’s really happening?\",\n  \"type\": \"explainer\",\n  \"entities\": [\"ChatGPT\"],\n  \"angle\": \"en_ai_myth\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"A common myth is that AI models, like ChatGPT, give only correct information. In reality they generate text based on patterns in their training data, which can include outdated or incorrect facts.\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"For example, ask ChatGPT “Who won the Nobel Prize in Physics in 2023?” and you might receive a plausible‑looking answer that is actually wrong because the model’s knowledge cutoff is September 2021.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"How to verify AI output\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"Cross‑check any factual claim with a reliable source (e.g., official websites, reputable news outlets).\",\n        \"Use a tool that provides citations, such as Perplexity, which shows source links alongside its answers.\"\n      ]\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"Treat AI as a helpful assistant, not an infallible oracle.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#AIaccuracy\", \"#mythbusting\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "8e265b086bc925ac374a523256c6c3ae92ebb6e2": {
+      "data": {
+        "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+        "type": "comparison",
+        "entities": [],
+        "angle": "compare_cloud_vs_local_ai",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "استفاده از مدل‌های هوش مصنوعی می‌تونه دو مسیر اصلی داشته باشه: اجرا روی سرویس‌های ابری (مانند ChatGPT یا Gemini) یا نصب مدل روی کامپیوتر شخصی. هر کدوم مزایا و معایبی دارند که بسته به نیازت مهم میشن."
+          },
+          {
+            "kind": "heading",
+            "text": "نکات کلیدی برای مقایسه"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "حریم خصوصی: مدل‌های ابری داده‌هات رو روی سرورهای خارجی ذخیره می‌کنن؛ مدل محلی همه چیز روی دستگاه تو می‌مونه.",
+              "نیاز به سخت‌افزار: سرویس ابری فقط به اینترنت نیاز داره؛ مدل محلی برای عملکرد خوب به GPU یا RAM کافی احتیاج دارد.",
+              "کیفیت مدل: برخی سرویس‌های ابری به‌روزترین نسخه‌ها را دارند؛ مدل محلی ممکن است نسخه قدیمی‌تری باشد مگر این که خودت به‌روزرسانی کنی.",
+              "راه‌اندازی: سرویس ابری با یک کلید API فعال می‌شود؛ مدل محلی نیاز به نصب کتابخانه‌ها و تنظیمات محیط دارد."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "توصیه برای پروفایل‌های مختلف"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "دانشجو یا فریلنسر با لپ‌تاپ متوسط: استفاده از سرویس ابری مثل ChatGPT یا Gemini برای سرعت و کم‌هزینه بودن مناسب است.",
+              "کارمند شرکت با محدودیت‌های امنیتی: مدل محلی روی ماشین داخلی توصیه می‌شود تا داده‌ها بیرون نروند.",
+              "کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#حریم_خصوصی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره\",\"type\":\"comparison\",\"entities\":[],\"angle\":\"compare_cloud_vs_local_ai\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"استفاده از مدل‌های هوش مصنوعی می‌تونه دو مسیر اصلی داشته باشه: اجرا روی سرویس‌های ابری (مانند ChatGPT یا Gemini) یا نصب مدل روی کامپیوتر شخصی. هر کدوم مزایا و معایبی دارند که بسته به نیازت مهم میشن.\"},{\"kind\":\"heading\",\"text\":\"نکات کلیدی برای مقایسه\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"حریم خصوصی: مدل‌های ابری داده‌هات رو روی سرورهای خارجی ذخیره می‌کنن؛ مدل محلی همه چیز روی دستگاه تو می‌مونه.\",\"نیاز به سخت‌افزار: سرویس ابری فقط به اینترنت نیاز داره؛ مدل محلی برای عملکرد خوب به GPU یا RAM کافی احتیاج دارد.\",\"کیفیت مدل: برخی سرویس‌های ابری به‌روزترین نسخه‌ها را دارند؛ مدل محلی ممکن است نسخه قدیمی‌تری باشد مگر این که خودت به‌روزرسانی کنی.\",\"راه‌اندازی: سرویس ابری با یک کلید API فعال می‌شود؛ مدل محلی نیاز به نصب کتابخانه‌ها و تنظیمات محیط دارد.\"]},{\"kind\":\"heading\",\"text\":\"توصیه برای پروفایل‌های مختلف\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"دانشجو یا فریلنسر با لپ‌تاپ متوسط: استفاده از سرویس ابری مثل ChatGPT یا Gemini برای سرعت و کم‌هزینه بودن مناسب است.\",\"کارمند شرکت با محدودیت‌های امنیتی: مدل محلی روی ماشین داخلی توصیه می‌شود تا داده‌ها بیرون نروند.\",\"کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد.\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#حریم_خصوصی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    "c29bf983fea515cecce5510f05e46448e90c94a8": {
+      "data": {
+        "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+        "type": "comparison",
+        "entities": [],
+        "angle": "compare_cloud_vs_local_ai",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "مدل‌های هوش مصنوعی می‌تونن یا به‌صورت سرویس ابری استفاده بشن یا روی کامپیوتر شخصی نصب شوند. هر روش ویژگی‌های خاص خودش رو داره که بسته به نیاز و شرایطت مهم می‌شن."
+          },
+          {
+            "kind": "heading",
+            "text": "نکات کلیدی برای مقایسه"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "حریم خصوصی: در سرویس ابری داده‌ها روی سرورهای خارجی ذخیره می‌شن؛ در مدل محلی همه چیز روی دستگاه تو می‌مونه.",
+              "نیاز به سخت‌افزار: سرویس ابری فقط به اینترنت نیاز داره؛ مدل محلی برای عملکرد خوب به GPU یا RAM کافی احتیاج دارد.",
+              "کیفیت مدل: سرویس‌های ابری معمولاً به‌روزترین نسخه‌ها رو ارائه می‌دن؛ مدل محلی ممکنه نیاز به به‌روزرسانی دستی داشته باشه.",
+              "راه‌اندازی: سرویس ابری با کلید API یا حساب کاربری فعال می‌شود؛ مدل محلی نیاز به نصب کتابخانه‌ها و تنظیمات محیط دارد."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "توصیه برای پروفایل‌های مختلف"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "دانشجو یا فریلنسر با لپ‌تاپ متوسط: سرویس ابری می‌تونه به‌دلیل نیاز به سخت‌افزار کم و سرعت بالا گزینه مناسب باشد.",
+              "کارمند شرکت با محدودیت‌های امنیتی: مدل محلی روی ماشین داخلی توصیه می‌شود تا داده‌ها بیرون نروند.",
+              "کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#حریم_خصوصی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره\",\"type\":\"comparison\",\"entities\":[],\"angle\":\"compare_cloud_vs_local_ai\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"مدل‌های هوش مصنوعی می‌تونن یا به‌صورت سرویس ابری استفاده بشن یا روی کامپیوتر شخصی نصب شوند. هر روش ویژگی‌های خاص خودش رو داره که بسته به نیاز و شرایطت مهم می‌شن.\"},{\"kind\":\"heading\",\"text\":\"نکات کلیدی برای مقایسه\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"حریم خصوصی: در سرویس ابری داده‌ها روی سرورهای خارجی ذخیره می‌شن؛ در مدل محلی همه چیز روی دستگاه تو می‌مونه.\",\"نیاز به سخت‌افزار: سرویس ابری فقط به اینترنت نیاز داره؛ مدل محلی برای عملکرد خوب به GPU یا RAM کافی احتیاج دارد.\",\"کیفیت مدل: سرویس‌های ابری معمولاً به‌روزترین نسخه‌ها رو ارائه می‌دن؛ مدل محلی ممکنه نیاز به به‌روزرسانی دستی داشته باشه.\",\"راه‌اندازی: سرویس ابری با کلید API یا حساب کاربری فعال می‌شود؛ مدل محلی نیاز به نصب کتابخانه‌ها و تنظیمات محیط دارد.\"]},{\"kind\":\"heading\",\"text\":\"توصیه برای پروفایل‌های مختلف\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"دانشجو یا فریلنسر با لپ‌تاپ متوسط: سرویس ابری می‌تونه به‌دلیل نیاز به سخت‌افزار کم و سرعت بالا گزینه مناسب باشد.\",\"کارمند شرکت با محدودیت‌های امنیتی: مدل محلی روی ماشین داخلی توصیه می‌شود تا داده‌ها بیرون نروند.\",\"کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد.\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#حریم_خصوصی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-19T03:43:17+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T13:48:27+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.…"
-    },
-    {
-      "at": "2026-12-18T13:48:27+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.…"
-    },
-    {
-      "at": "2026-12-18T14:18:06+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    },
-    {
-      "at": "2026-12-18T14:18:06+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    },
     {
       "at": "2026-12-18T14:27:55+00:00",
       "kind": "request_failed",
@@ -1179,6 +1511,48 @@
       "kind": "request_failed",
       "provider": "gemini",
       "message": "gemini: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: gene"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-19T03:43:17+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -1186,25 +1560,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:56:52+00:00"
+      "checked_at": "2026-12-19T03:43:17+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-18T20:56:52+00:00"
+      "checked_at": "2026-12-19T03:43:17+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 8,
+      "items": 7,
       "error": "",
-      "checked_at": "2026-12-18T20:56:52+00:00"
+      "checked_at": "2026-12-19T03:43:17+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-18T20:56:52+00:00"
+      "checked_at": "2026-12-19T03:43:17+00:00"
     }
   },
   "sources_daily": {
@@ -1244,7 +1618,7 @@
       "worked": 4,
       "failed": 0,
       "blocked": 0,
-      "items": 26,
+      "items": 25,
       "details": [
         {
           "source": "openai",
@@ -1261,7 +1635,7 @@
         {
           "source": "huggingface",
           "status": "ok",
-          "items": 8,
+          "items": 7,
           "error": ""
         },
         {
@@ -1300,7 +1674,7 @@
       ]
     },
     "2026-12-19": {
-      "generated_at": "2026-12-18T20:42:50+00:00",
+      "generated_at": "2026-12-19T03:43:17+00:00",
       "posts": [
         {
           "post_id": "p_20261218_865cda",
@@ -1331,6 +1705,36 @@
             "telegram": "2026-12-19T06:08:00+00:00"
           },
           "score": 9.85
+        },
+        {
+          "post_id": "p_20261219_b10471",
+          "language": "fa",
+          "angle": "news_funding_meaning",
+          "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
+          "platforms": {
+            "telegram": "2026-12-19T05:22:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261219_e1ea84",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "title": "Myth: AI always tells the truth – what’s really happening?",
+          "platforms": {
+            "telegram": "2026-12-19T06:18:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261219_037c73",
+          "language": "fa",
+          "angle": "compare_cloud_vs_local_ai",
+          "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+          "platforms": {
+            "telegram": "2026-12-19T07:08:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -1416,7 +1820,7 @@
       }
     },
     "2026-12-19": {
-      "at": "2026-12-18T20:56:51+00:00",
+      "at": "2026-12-19T03:43:17+00:00",
       "generated": [
         {
           "post_id": "p_20261218_865cda",
@@ -1447,6 +1851,36 @@
             "telegram": "2026-12-19T06:08:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261219_b10471",
+          "language": "fa",
+          "angle": "news_funding_meaning",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-19T05:22:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261219_e1ea84",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-19T06:18:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261219_037c73",
+          "language": "fa",
+          "angle": "compare_cloud_vs_local_ai",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-19T07:08:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -1513,6 +1947,14 @@
           "issue_codes": [
             "unsupported_date"
           ]
+        },
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
         }
       ],
       "errors": [
@@ -1535,7 +1977,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 15,
+        "new_items": 13,
         "results": [
           {
             "source": "openai",
@@ -1554,7 +1996,7 @@
           {
             "source": "huggingface",
             "status": "ok",
-            "items": 8,
+            "items": 7,
             "error": "",
             "url": "https://huggingface.co/blog/feed.xml"
           },
@@ -1579,8 +2021,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 193,
-    "generated": 5,
+    "collected": 206,
+    "generated": 8,
     "commands": 5
   },
   "daily": {
@@ -1597,7 +2039,7 @@
     },
     "2026-12-19": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       },
       "skipped": {
         "telegram": 4
@@ -1672,148 +2114,6 @@
     "tool_spotlight": "2026-12-18"
   },
   "proposed_angles": [
-    {
-      "id": "gap_en_tool_of_day",
-      "label": "Content gap: tool_of_day (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tool_of_day",
-      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tool_of_day"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_en_short_tip",
-      "label": "Content gap: short_tip (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "No short_tip post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "short_tip"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_en_explainer",
-      "label": "Content gap: explainer (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "explainer",
-      "text": "No explainer post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_en_comparison",
-      "label": "Content gap: comparison (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "comparison",
-      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "comparison"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "gap_en_challenge",
-      "label": "Content gap: challenge (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "challenge",
-      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "challenge"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T14:27:55+00:00"
-    },
-    {
-      "id": "prop_1329d71670",
-      "label": "Source angle: How we built Intelligent UI in ChatGPT",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "source_title": "How we built Intelligent UI in ChatGPT",
-      "source": "openai",
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "prop_a2a10c53f3",
-      "label": "Source angle: Introducing GPT-Live-1.2 with full-duplex video",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source_title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "openai",
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
-    {
-      "id": "prop_85b5c49457",
-      "label": "Source angle: Market beyond your means",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/market-beyond-your-means",
-      "source_title": "Market beyond your means",
-      "source": "openai",
-      "created_at": "2026-12-18T20:18:19+00:00"
-    },
     {
       "id": "prop_d921d743a9",
       "label": "Source angle: Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -2239,6 +2539,158 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-18T20:56:51+00:00"
+    },
+    {
+      "id": "prop_90526c48d6",
+      "label": "Source angle: From better models to faster inference with Etched",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/faster-inference-with-etched",
+      "source_title": "From better models to faster inference with Etched",
+      "source": "openai",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "prop_52270233f3",
+      "label": "Source angle: How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "openai",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "prop_92c5dfee41",
+      "label": "Source angle: Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/business/customer-stories/qodo",
+      "source_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "openai",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "prop_ff9fa9c6a0",
+      "label": "Source angle: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source_title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "huggingface",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "prop_7c0b11573e",
+      "label": "Source angle: SmolSwarm: learning to collaborate through self-distillation",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: SmolSwarm: learning to collaborate through self-distillation",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/smolswarm",
+      "source_title": "SmolSwarm: learning to collaborate through self-distillation",
+      "source": "huggingface",
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "trend_e74b412081",
+      "label": "Trending topic: turn",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «turn» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "trend_09f0e15745",
+      "label": "Trending topic: built",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «built» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: From better models to faster inference with Etched | How we built Intelligent UI in ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai",
+      "breaking": false,
+      "score": 4.5,
+      "created_at": "2026-12-19T03:43:17+00:00"
+    },
+    {
+      "id": "gap_fa_explainer",
+      "label": "شکاف محتوایی: explainer (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "explainer",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "explainer"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-19T03:43:17+00:00"
     }
   ],
   "owner_inputs": [],
@@ -2327,42 +2779,8 @@
   ],
   "trending": {
     "day": "2026-12-19",
-    "updated_at": "2026-12-18T20:56:51+00:00",
+    "updated_at": "2026-12-19T03:43:17+00:00",
     "topics": [
-      {
-        "topic": "openai",
-        "count": 7,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 13.0,
-        "sample_titles": [
-          "Global post-election report",
-          "How Deutsche Telekom turns conversation into connection",
-          "How we built Intelligent UI in ChatGPT"
-        ]
-      },
-      {
-        "topic": "chatgpt",
-        "count": 6,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 12.0,
-        "sample_titles": [
-          "Global post-election report",
-          "How we built Intelligent UI in ChatGPT",
-          "Introducing GPT-Live-1.2 with full-duplex video"
-        ]
-      },
       {
         "topic": "models",
         "count": 3,
@@ -2376,57 +2794,9 @@
         "breaking": true,
         "score": 11.0,
         "sample_titles": [
-          "How Deutsche Telekom turns conversation into connection",
+          "From better models to faster inference with Etched",
           "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-        ]
-      },
-      {
-        "topic": "live",
-        "count": 2,
-        "sources": [
-          "deepmind",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "OpenAI adds live video chat to ChatGPT"
-        ]
-      },
-      {
-        "topic": "means",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Market beyond your means",
-          "OpenAI adds live video chat to ChatGPT"
-        ]
-      },
-      {
-        "topic": "phone",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "How Deutsche Telekom turns conversation into connection",
-          "OpenAI adds live video chat to ChatGPT"
         ]
       },
       {
@@ -2446,19 +2816,98 @@
         ]
       },
       {
-        "topic": "through",
+        "topic": "turn",
         "count": 2,
         "sources": [
-          "huggingface",
+          "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
         "fresh": true,
         "breaking": true,
-        "score": 7.95,
+        "score": 8.0,
         "sample_titles": [
-          "SmolSwarm: learning to collaborate through self-distillation",
-          "OpenAI adds live video chat to ChatGPT"
+          "Market beyond your means",
+          "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+        ]
+      },
+      {
+        "topic": "chatgpt",
+        "count": 5,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 7.5,
+        "sample_titles": [
+          "Global post-election report",
+          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      },
+      {
+        "topic": "openai",
+        "count": 5,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 7.5,
+        "sample_titles": [
+          "From better models to faster inference with Etched",
+          "Global post-election report",
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      },
+      {
+        "topic": "frontier",
+        "count": 3,
+        "sources": [
+          "deepmind",
+          "huggingface"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 7.5,
+        "sample_titles": [
+          "Advancing frontier cyber defense with Gemini Titanium",
+          "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+        ]
+      },
+      {
+        "topic": "built",
+        "count": 2,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 4.5,
+        "sample_titles": [
+          "From better models to faster inference with Etched",
+          "How we built Intelligent UI in ChatGPT"
+        ]
+      },
+      {
+        "topic": "codex",
+        "count": 2,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 4.5,
+        "sample_titles": [
+          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research"
         ]
       }
     ]
