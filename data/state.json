@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-20T02:08:51+00:00",
+  "updated_at": "2026-12-20T03:31:55+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-20T02:08:50+00:00",
-  "last_collect_at": "2026-12-19T22:45:19+00:00",
+  "last_collect_at": "2026-12-20T03:29:39+00:00",
   "last_healthcheck_at": "2026-12-19T20:19:28+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -36,7 +36,7 @@
       "groq": 28
     },
     "2026-12-20": {
-      "groq": 4
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -1525,39 +1525,232 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    "e00822425bc2c8420afc0673f0dd2e12c1c5d25b": {
+      "data": {
+        "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "iran_persian_prompt_tips",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "برای اینکه مدل‌های هوش مصنوعی فارسی‌ات نتایج دقیق‌تری بدهند، فقط کافی است سه اصل ساده را در پرامپت‌ات رعایت کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "هدف‌ات را به‌صورت واضح و مختصر بنویس؛ مثلا «یک متن تبلیغاتی ۵۰ کلمه‌ای بنویس».",
+              "از جملات کوتاه و بدون ابهام استفاده کن؛ هر بخش را در یک جمله بیان کن.",
+              "در انتها درخواست خروجی فارسی روان بده؛ مثل «نتیجه را به‌صورت پاراگراف ساده فارسی ارائه بده»."
+            ]
+          },
+          {
+            "kind": "code",
+            "text": "قبل:\n\"یک متن تبلیغاتی بنویس که محصولم را توصیف کند.\"\nبعد:\n\"یک متن تبلیغاتی ۵۰ کلمه‌ای برای محصول X بنویس. خروجی را به‌صورت پاراگراف فارسی روان ارائه بده.\""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#پرامپت",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"iran_persian_prompt_tips\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"برای اینکه مدل‌های هوش مصنوعی فارسی‌ات نتایج دقیق‌تری بدهند، فقط کافی است سه اصل ساده را در پرامپت‌ات رعایت کنی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"هدف‌ات را به‌صورت واضح و مختصر بنویس؛ مثلا «یک متن تبلیغاتی ۵۰ کلمه‌ای بنویس».\",\"از جملات کوتاه و بدون ابهام استفاده کن؛ هر بخش را در یک جمله بیان کن.\",\"در انتها درخواست خروجی فارسی روان بده؛ مثل «نتیجه را به‌صورت پاراگراف ساده فارسی ارائه بده».\"]},{\"kind\":\"code\",\"text\":\"قبل:\\n\\\"یک متن تبلیغاتی بنویس که محصولم را توصیف کند.\\\"\\nبعد:\\n\\\"یک متن تبلیغاتی ۵۰ کلمه‌ای برای محصول X بنویس. خروجی را به‌صورت پاراگراف فارسی روان ارائه بده.\\\"\"}],\"facts\":[],\"hashtags\":[\"#پرامپت\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    "53f4c580ed4049d21856858a293c63318d36f194": {
+      "data": {
+        "title": "Myth check: AI doesn’t always tell the truth",
+        "type": "explainer",
+        "entities": [
+          "AI"
+        ],
+        "angle": "en_ai_myth",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A common misconception is that AI models always give correct answers. In reality, they generate text based on patterns in training data and can hallucinate or mix facts."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For example, ask an AI to list the capital of a country it hasn’t seen much data about—sometimes it will fabricate a plausible‑looking name that isn’t real."
+          },
+          {
+            "kind": "heading",
+            "text": "How to verify AI output"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Cross‑check the claim with a trusted source (search engine, official website, or a reliable database).",
+              "Look for citations or links the model provides; if none, treat the answer as a hypothesis, not a fact.",
+              "Ask the same question in a different wording or to another model; consistent answers increase confidence but still need external verification."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "Treat AI as a helpful assistant, not an infallible oracle."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AI",
+          "#FactCheck"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Myth check: AI doesn’t always tell the truth\",\"type\":\"explainer\",\"entities\":[\"AI\"],\"angle\":\"en_ai_myth\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"A common misconception is that AI models always give correct answers. In reality, they generate text based on patterns in training data and can hallucinate or mix facts.\"},{\"kind\":\"paragraph\",\"text\":\"For example, ask an AI to list the capital of a country it hasn’t seen much data about—sometimes it will fabricate a plausible‑looking name that isn’t real.\"},{\"kind\":\"heading\",\"text\":\"How to verify AI output\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Cross‑check the claim with a trusted source (search engine, official website, or a reliable database).\",\"Look for citations or links the model provides; if none, treat the answer as a hypothesis, not a fact.\",\"Ask the same question in a different wording or to another model; consistent answers increase confidence but still need external verification.\"]},{\"kind\":\"quote\",\"text\":\"Treat AI as a helpful assistant, not an infallible oracle.\"}],\"facts\":[],\"hashtags\":[\"#AI\",\"#FactCheck\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    "1986c2aa715b7950bfc772e5837d940d411c2cd5": {
+      "data": {
+        "title": "دسترسی به هوش مصنوعی از ایران: چه می‌تونی استفاده کنی؟",
+        "type": "guide",
+        "entities": [
+          "ChatGPT",
+          "Gemini",
+          "Claude",
+          "DeepSeek",
+          "OpenRouter"
+        ],
+        "angle": "iran_access_reality",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دسترسی به اکثر سرویس‌های هوش مصنوعی بین‌المللی از داخل ایران ممکن است با فیلترشکن یا محدودیت‌های شبکه مواجه شود. در اینجا چند روش عملی برای استفاده یا جایگزینی ارائه می‌دیم."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "از VPN یا پروکسی معتبر برای وصل شدن به سرویس‌های ابری مثل ChatGPT یا Gemini استفاده کن؛ وضعیت دسترسی ممکن است تغییر کند، پس قبل از کار کردن وضعیت فعلی رو چک کن.",
+              "اگر سرویس اصلی در دسترس نیست، به سرویس‌های متن‌باز مثل DeepSeek یا مدل‌های موجود در Hugging Face مراجعه کن؛ این مدل‌ها می‌تونن روی سرورهای شخصی یا سرویس‌های ابری داخلی اجرا بشن.",
+              "از دروازه‌های یکپارچه مثل OpenRouter استفاده کن؛ این پلتفرم چندین مدل مختلف رو در یک API ترکیب می‌کنه و می‌تونه گزینه‌های جایگزین با دسترسی بهتر ارائه بده."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌علاوه، اگر به کدنویسی یا تحلیل داده نیاز داری، می‌تونی از ابزارهای محلی مانند n8n برای اتوماسیون و اتصال به APIهای مختلف استفاده کنی. این کار به تو اجازه می‌ده بدون وابستگی به یک سرویس خاص، کارهای هوش مصنوعی‌تو ادامه بدی."
+          },
+          {
+            "kind": "quote",
+            "text": "دسترس‌پذیری یک سرویس می‌تواند روزانه تغییر کند؛ همیشه آخرین وضعیت را بررسی کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#دسترسی_از_ایران"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"دسترسی به هوش مصنوعی از ایران: چه می‌تونی استفاده کنی؟\",\"type\":\"guide\",\"entities\":[\"ChatGPT\",\"Gemini\",\"Claude\",\"DeepSeek\",\"OpenRouter\"],\"angle\":\"iran_access_reality\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دسترسی به اکثر سرویس‌های هوش مصنوعی بین‌المللی از داخل ایران ممکن است با فیلترشکن یا محدودیت‌های شبکه مواجه شود. در اینجا چند روش عملی برای استفاده یا جایگزینی ارائه می‌دیم.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"از VPN یا پروکسی معتبر برای وصل شدن به سرویس‌های ابری مثل ChatGPT یا Gemini استفاده کن؛ وضعیت دسترسی ممکن است تغییر کند، پس قبل از کار کردن وضعیت فعلی رو چک کن.\",\"اگر سرویس اصلی در دسترس نیست، به سرویس‌های متن‌باز مثل DeepSeek یا مدل‌های موجود در Hugging Face مراجعه کن؛ این مدل‌ها می‌تونن روی سرورهای شخصی یا سرویس‌های ابری داخلی اجرا بشن.\",\"از دروازه‌های یکپارچه مثل OpenRouter استفاده کن؛ این پلتفرم چندین مدل مختلف رو در یک API ترکیب می‌کنه و می‌تونه گزینه‌های جایگزین با دسترسی بهتر ارائه بده.\"]},{\"kind\":\"paragraph\",\"text\":\"به‌علاوه، اگر به کدنویسی یا تحلیل داده نیاز داری، می‌تونی از ابزارهای محلی مانند n8n برای اتوماسیون و اتصال به APIهای مختلف استفاده کنی. این کار به تو اجازه می‌ده بدون وابستگی به یک سرویس خاص، کارهای هوش مصنوعی‌تو ادامه بدی.\"},{\"kind\":\"quote\",\"text\":\"دسترس‌پذیری یک سرویس می‌تواند روزانه تغییر کند؛ همیشه آخرین وضعیت را بررسی کنید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#دسترسی_از_ایران\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    "d3c271766221a46cd26a0ebb0ae887621955a6dd": {
+      "data": {
+        "title": "دسترسی به ابزارهای هوش مصنوعی از داخل ایران: راهکارهای عملی",
+        "type": "guide",
+        "entities": [
+          "Claude",
+          "Gemini",
+          "n8n",
+          "Hugging Face"
+        ],
+        "angle": "iran_access_reality",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دسترسی به سرویس‌های هوش مصنوعی بین‌المللی در ایران گاهی با فیلتر یا محدودیت شبکه مواجه می‌شود. در این راهنما چند روش قابل اجرا برای استفاده یا جایگزینی ارائه می‌کنیم."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر سرویس اصلی در دسترس نیست، می‌توانید از VPN یا پروکسی معتبر برای وصل شدن به ابزارهایی مثل Gemini یا Claude استفاده کنید؛ وضعیت دسترسی ممکن است تغییر کند، پس قبل از شروع بررسی کنید.",
+              "به‌جای سرویس‌های ابری، می‌توانید مدل‌های متن‌باز موجود در پلتفرم Hugging Face را روی سرورهای شخصی یا سرویس‌های ابری داخلی مستقر کنید؛ این گزینه نیاز به تنظیمات فنی دارد اما می‌تواند دسترسی مستقلی فراهم کند.",
+              "برای ترکیب چند سرویس مختلف و جلوگیری از وابستگی به یک منبع، می‌توانید از ابزار اتوماسیون متن‌باز n8n استفاده کنید و APIهای مختلف را در یک جریان کاری متصل کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌خاطر داشته باش که هر راه‌حل نیاز به تست و بررسی دوره‌ای دارد؛ اگر مشکلی پیش آمد، تنظیمات VPN یا سرورهای خود را بازبینی کنید."
+          },
+          {
+            "kind": "quote",
+            "text": "دسترس‌پذیری سرویس‌های آنلاین می‌تواند روزانه تغییر کند؛ همیشه آخرین وضعیت را چک کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#دسترسی_از_ایران"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"دسترسی به ابزارهای هوش مصنوعی از داخل ایران: راهکارهای عملی\",\"type\":\"guide\",\"entities\":[\"Claude\",\"Gemini\",\"n8n\",\"Hugging Face\"],\"angle\":\"iran_access_reality\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دسترسی به سرویس‌های هوش مصنوعی بین‌المللی در ایران گاهی با فیلتر یا محدودیت شبکه مواجه می‌شود. در این راهنما چند روش قابل اجرا برای استفاده یا جایگزینی ارائه می‌کنیم.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر سرویس اصلی در دسترس نیست، می‌توانید از VPN یا پروکسی معتبر برای وصل شدن به ابزارهایی مثل Gemini یا Claude استفاده کنید؛ وضعیت دسترسی ممکن است تغییر کند، پس قبل از شروع بررسی کنید.\",\"به‌جای سرویس‌های ابری، می‌توانید مدل‌های متن‌باز موجود در پلتفرم Hugging Face را روی سرورهای شخصی یا سرویس‌های ابری داخلی مستقر کنید؛ این گزینه نیاز به تنظیمات فنی دارد اما می‌تواند دسترسی مستقلی فراهم کند.\",\"برای ترکیب چند سرویس مختلف و جلوگیری از وابستگی به یک منبع، می‌توانید از ابزار اتوماسیون متن‌باز n8n استفاده کنید و APIهای مختلف را در یک جریان کاری متصل کنید.\"]},{\"kind\":\"paragraph\",\"text\":\"به‌خاطر داشته باش که هر راه‌حل نیاز به تست و بررسی دوره‌ای دارد؛ اگر مشکلی پیش آمد، تنظیمات VPN یا سرورهای خود را بازبینی کنید.\"},{\"kind\":\"quote\",\"text\":\"دسترس‌پذیری سرویس‌های آنلاین می‌تواند روزانه تغییر کند؛ همیشه آخرین وضعیت را چک کنید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#دسترسی_از_ایران\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    "9016c55aa69f5101edae1b25b1ceff00c33415b9": {
+      "data": {
+        "title": "صندوق ایمیلت را با سه دستهٔ ساده منظم کن",
+        "type": "guide",
+        "entities": [],
+        "angle": "workflow_inbox_triage",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "هر روز توی صندوق ایمیل پر می‌شه و تصمیم‌گیری سریع می‌تونه استرس‌زاست. با یک قاعدهٔ سه‌دسته می‌تونی پیام‌ها رو به‌سرعت دسته‌بندی کنی: جواب فوری، این هفته، بایگانی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "جواب فوری – ایمیل‌هایی که نیاز به پاسخ در ۲ ساعت دارند؛ برای این‌ها می‌تونی از هوش مصنوعی یک پیش‌نویس سریع بگیری.",
+              "این هفته – پیام‌هایی که می‌توانند بعد از چند روز حل شوند؛ یک یادآوری در تقویم یا لیست وظایف بساز.",
+              "بایگانی – ایمیل‌های اطلاعاتی یا قبلاً پردازش‌شده؛ به‌سرعت به پوشهٔ بایگانی منتقل کن."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "مثال: یک ایمیل درخواست اطلاعات محصول. با کلیک روی دکمهٔ «پیشنهاد هوش مصنوعی» (مثلاً در Gmail یا Outlook)، می‌تونی یک پیش‌نویس پاسخ دریافت کنی؛ فقط لازم است متن نهایی را بررسی و بفرستید."
+          },
+          {
+            "kind": "code",
+            "text": "Subject: درخواست اطلاعات محصول\n\nسلام،\n\nاز تماس شما متشکرم. در ادامه جزئیات محصول X را برای شما آماده کرده‌ام…"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#محصولیت",
+          "#ایمیل"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"صندوق ایمیلت را با سه دستهٔ ساده منظم کن\",\"type\":\"guide\",\"entities\":[],\"angle\":\"workflow_inbox_triage\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"هر روز توی صندوق ایمیل پر می‌شه و تصمیم‌گیری سریع می‌تونه استرس‌زاست. با یک قاعدهٔ سه‌دسته می‌تونی پیام‌ها رو به‌سرعت دسته‌بندی کنی: جواب فوری، این هفته، بایگانی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"جواب فوری – ایمیل‌هایی که نیاز به پاسخ در ۲ ساعت دارند؛ برای این‌ها می‌تونی از هوش مصنوعی یک پیش‌نویس سریع بگیری.\",\"این هفته – پیام‌هایی که می‌توانند بعد از چند روز حل شوند؛ یک یادآوری در تقویم یا لیست وظایف بساز.\",\"بایگانی – ایمیل‌های اطلاعاتی یا قبلاً پردازش‌شده؛ به‌سرعت به پوشهٔ بایگانی منتقل کن.\"]},{\"kind\":\"paragraph\",\"text\":\"مثال: یک ایمیل درخواست اطلاعات محصول. با کلیک روی دکمهٔ «پیشنهاد هوش مصنوعی» (مثلاً در Gmail یا Outlook)، می‌تونی یک پیش‌نویس پاسخ دریافت کنی؛ فقط لازم است متن نهایی را بررسی و بفرستید.\"},{\"kind\":\"code\",\"text\":\"Subject: درخواست اطلاعات محصول\\n\\nسلام،\\n\\nاز تماس شما متشکرم. در ادامه جزئیات محصول X را برای شما آماده کرده‌ام…\"}],\"facts\":[],\"hashtags\":[\"#محصولیت\",\"#ایمیل\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T03:29:39+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T14:37:10+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T14:37:10+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T14:41:23+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T14:41:23+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
     {
       "at": "2026-12-18T20:18:19+00:00",
       "kind": "request_failed",
@@ -1827,6 +2020,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T03:29:39+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T03:29:39+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T03:29:39+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T03:29:39+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T03:29:39+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -1834,25 +2057,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-19T22:45:20+00:00"
+      "checked_at": "2026-12-20T03:29:40+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-19T22:45:20+00:00"
+      "checked_at": "2026-12-20T03:29:40+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 6,
+      "items": 4,
       "error": "",
-      "checked_at": "2026-12-19T22:45:20+00:00"
+      "checked_at": "2026-12-20T03:29:40+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-19T22:45:20+00:00"
+      "checked_at": "2026-12-20T03:29:40+00:00"
     }
   },
   "sources_daily": {
@@ -1924,7 +2147,7 @@
       "worked": 4,
       "failed": 0,
       "blocked": 0,
-      "items": 22,
+      "items": 20,
       "details": [
         {
           "source": "openai",
@@ -1941,7 +2164,7 @@
         {
           "source": "huggingface",
           "status": "ok",
-          "items": 6,
+          "items": 4,
           "error": ""
         },
         {
@@ -2055,7 +2278,7 @@
       ]
     },
     "2026-12-20": {
-      "generated_at": "2026-12-19T22:45:19+00:00",
+      "generated_at": "2026-12-20T03:29:39+00:00",
       "posts": [
         {
           "post_id": "p_20261219_0c028a",
@@ -2086,6 +2309,36 @@
             "telegram": "2026-12-20T06:10:00+00:00"
           },
           "score": 9.5
+        },
+        {
+          "post_id": "p_20261220_0456d0",
+          "language": "fa",
+          "angle": "iran_persian_prompt_tips",
+          "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
+          "platforms": {
+            "telegram": "2026-12-20T06:56:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261220_b6f43e",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "title": "Myth check: AI doesn’t always tell the truth",
+          "platforms": {
+            "telegram": "2026-12-20T07:46:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261220_e89401",
+          "language": "fa",
+          "angle": "workflow_inbox_triage",
+          "title": "صندوق ایمیلت را با سه دستهٔ ساده منظم کن",
+          "platforms": {
+            "telegram": "2026-12-20T08:31:00+00:00"
+          },
+          "score": 9.56
         }
       ]
     }
@@ -2372,7 +2625,7 @@
       }
     },
     "2026-12-20": {
-      "at": "2026-12-19T22:45:19+00:00",
+      "at": "2026-12-20T03:29:39+00:00",
       "generated": [
         {
           "post_id": "p_20261219_0c028a",
@@ -2403,9 +2656,50 @@
             "telegram": "2026-12-20T06:10:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261220_0456d0",
+          "language": "fa",
+          "angle": "iran_persian_prompt_tips",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-20T06:56:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261220_b6f43e",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-20T07:46:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261220_e89401",
+          "language": "fa",
+          "angle": "workflow_inbox_triage",
+          "score": 9.56,
+          "platforms": {
+            "telegram": "2026-12-20T08:31:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
-      "rejected": [],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "iran_access_reality",
+          "score": 7.75,
+          "issue_codes": [
+            "banned_phrase_medium",
+            "hedged_unverified_claim",
+            "unverified_claim"
+          ]
+        }
+      ],
       "errors": [],
       "sources": {
         "feeds": 4,
@@ -2432,7 +2726,7 @@
           {
             "source": "huggingface",
             "status": "ok",
-            "items": 6,
+            "items": 4,
             "error": "",
             "url": "https://huggingface.co/blog/feed.xml"
           },
@@ -2457,8 +2751,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 229,
-    "generated": 12,
+    "collected": 240,
+    "generated": 15,
     "commands": 8
   },
   "daily": {
@@ -2486,7 +2780,7 @@
     },
     "2026-12-20": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -2654,84 +2948,6 @@
     "compare_cloud_vs_local_ai": "2026-12-19"
   },
   "proposed_angles": [
-    {
-      "id": "prop_b9c9869abe",
-      "label": "Source angle: PerfectTed is making AI everyone’s advantage",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/perfectted",
-      "source_title": "PerfectTed is making AI everyone’s advantage",
-      "source": "openai",
-      "created_at": "2026-12-18T20:38:35+00:00"
-    },
-    {
-      "id": "trend_1f4a89aef3",
-      "label": "Trending topic: openai",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Global post-election report | How Deutsche Telekom turns conversation into connection | How we built Intelligent UI in ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 13.0,
-      "created_at": "2026-12-18T20:42:50+00:00"
-    },
-    {
-      "id": "trend_83e434a3d1",
-      "label": "Trending topic: frontier",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «frontier» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Advancing frontier cyber defense with Gemini Titanium | Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,huggingface",
-      "breaking": false,
-      "score": 7.5,
-      "created_at": "2026-12-18T20:42:50+00:00"
-    },
-    {
-      "id": "prop_5132bb6fee",
-      "label": "Source angle: Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "source": "huggingface",
-      "created_at": "2026-12-18T20:47:17+00:00"
-    },
     {
       "id": "prop_660a41ffbf",
       "label": "Source angle: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -3221,6 +3437,84 @@
       "breaking": false,
       "score": 6.5,
       "created_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "prop_3cb3e75d70",
+      "label": "Source angle: India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "prop_4612f51e39",
+      "label": "Source angle: Thinking Machines launches its real-time AI model in limited preview",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source_title": "Thinking Machines launches its real-time AI model in limited preview",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "trend_9e0c9816d6",
+      "label": "Trending topic: said",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «said» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | Thinking Machines launches its real-time AI model in limited preview",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:techcrunch-ai",
+      "breaking": false,
+      "score": 6.95,
+      "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "trend_dd6b37ed84",
+      "label": "Trending topic: real",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «real» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing GPT-Live-1.2 with full-duplex video | Thinking Machines launches its real-time AI model in limited preview",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-20T03:29:39+00:00"
     }
   ],
   "owner_inputs": [],
@@ -3342,7 +3636,7 @@
   ],
   "trending": {
     "day": "2026-12-20",
-    "updated_at": "2026-12-19T22:45:19+00:00",
+    "updated_at": "2026-12-20T03:29:39+00:00",
     "topics": [
       {
         "topic": "chatgpt",
@@ -3414,6 +3708,22 @@
         ]
       },
       {
+        "topic": "said",
+        "count": 3,
+        "sources": [
+          "techcrunch-ai"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.95,
+        "sample_titles": [
+          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "Thinking Machines launches its real-time AI model in limited preview"
+        ]
+      },
+      {
         "topic": "means",
         "count": 2,
         "sources": [
@@ -3430,6 +3740,22 @@
         ]
       },
       {
+        "topic": "real",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "Introducing GPT-Live-1.2 with full-duplex video",
+          "Thinking Machines launches its real-time AI model in limited preview"
+        ]
+      },
+      {
         "topic": "researchers",
         "count": 2,
         "sources": [
@@ -3443,38 +3769,6 @@
         "sample_titles": [
           "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-        ]
-      },
-      {
-        "topic": "turn",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Market beyond your means",
-          "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
-        ]
-      },
-      {
-        "topic": "users",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "OpenAI adds live video chat to ChatGPT"
         ]
       }
     ]

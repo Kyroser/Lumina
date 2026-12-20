@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T02:08:51+00:00",
+  "updated_at": "2026-12-20T03:31:55+00:00",
   "posts": [
     {
       "id": "p_20261219_eb3e71",
@@ -487,6 +487,371 @@
       },
       "created_at": "2026-12-19T22:45:19+00:00",
       "updated_at": "2026-12-19T22:45:19+00:00"
+    },
+    {
+      "id": "p_20261220_0456d0",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "iran_persian_prompt_tips",
+      "entities": [],
+      "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "برای اینکه مدل‌های هوش مصنوعی فارسی‌ات نتایج دقیق‌تری بدهند، فقط کافی است سه اصل ساده را در پرامپت‌ات رعایت کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هدف‌ات را به‌صورت واضح و مختصر بنویس؛ مثلا «یک متن تبلیغاتی ۵۰ کلمه‌ای بنویس».",
+            "از جملات کوتاه و بدون ابهام استفاده کن؛ هر بخش را در یک جمله بیان کن.",
+            "در انتها درخواست خروجی فارسی روان بده؛ مثل «نتیجه را به‌صورت پاراگراف ساده فارسی ارائه بده»."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "code",
+          "text": "قبل: \"یک متن تبلیغاتی بنویس که محصولم را توصیف کند.\" بعد: \"یک متن تبلیغاتی ۵۰ کلمه‌ای برای محصول X بنویس. خروجی را به‌صورت پاراگراف فارسی روان ارائه بده.\""
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_0456d0/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0043,
+          "closest": {
+            "similarity": 0.004273504273504274,
+            "id": "p_20261219_037c73",
+            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 85,
+        "char_count": 509,
+        "checked_at": "2026-12-20T03:29:39+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261220_0456d0/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-20T06:56:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T03:29:39+00:00",
+      "updated_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "p_20261220_b6f43e",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_ai_myth",
+      "entities": [
+        "AI"
+      ],
+      "title": "Myth check: AI doesn’t always tell the truth",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A common misconception is that AI models always give correct answers. In reality, they generate text based on patterns in training data and can hallucinate or mix facts."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, ask an AI to list the capital of a country it hasn’t seen much data about—sometimes it will fabricate a plausible‑looking name that isn’t real."
+        },
+        {
+          "kind": "heading",
+          "text": "How to verify AI output"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Cross‑check the claim with a trusted source (search engine, official website, or a reliable database).",
+            "Look for citations or links the model provides; if none, treat the answer as a hypothesis, not a fact.",
+            "Ask the same question in a different wording or to another model; consistent answers increase confidence but still need external verification."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "Treat AI as a helpful assistant, not an infallible oracle."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_b6f43e/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AI",
+        "#FactCheck"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 97,
+        "char_count": 758,
+        "checked_at": "2026-12-20T03:29:39+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_b6f43e/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-20T07:46:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T03:29:39+00:00",
+      "updated_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "p_20261220_e89401",
+      "language": "fa",
+      "type": "guide",
+      "angle": "workflow_inbox_triage",
+      "entities": [],
+      "title": "صندوق ایمیلت را با سه دستهٔ ساده منظم کن",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هر روز توی صندوق ایمیل پر می‌شه و تصمیم‌گیری سریع می‌تونه استرس‌زاست. با یک قاعدهٔ سه‌دسته می‌تونی پیام‌ها رو به‌سرعت دسته‌بندی کنی: جواب فوری، این هفته، بایگانی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "جواب فوری – ایمیل‌هایی که نیاز به پاسخ در ۲ ساعت دارند؛ برای این‌ها می‌تونی از هوش مصنوعی یک پیش‌نویس سریع بگیری.",
+            "این هفته – پیام‌هایی که می‌توانند بعد از چند روز حل شوند؛ یک یادآوری در تقویم یا لیست وظایف بساز.",
+            "بایگانی – ایمیل‌های اطلاعاتی یا قبلاً پردازش‌شده؛ به‌سرعت به پوشهٔ بایگانی منتقل کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "مثال: یک ایمیل درخواست اطلاعات محصول. با کلیک روی دکمهٔ «پیشنهاد هوش مصنوعی» (مثلاً در Gmail یا Outlook)، می‌تونی یک پیش‌نویس پاسخ دریافت کنی؛ فقط لازم است متن نهایی را بررسی و بفرستید."
+        },
+        {
+          "kind": "code",
+          "text": "Subject: درخواست اطلاعات محصول سلام، از تماس شما متشکرم. در ادامه جزئیات محصول X را برای شما آماده کرده‌ام…"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_e89401/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#محصولیت",
+        "#ایمیل"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.56,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.56,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_low",
+            "severity": "low",
+            "message": "phrase «فوری» x2 (clickbait)"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [
+          {
+            "rule": "فوری",
+            "kind": "phrase",
+            "category": "clickbait",
+            "severity": "low",
+            "count": 2,
+            "note": "use only for verified breaking news"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 117,
+        "char_count": 753,
+        "checked_at": "2026-12-20T03:29:39+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_e89401/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-20T08:31:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T03:29:39+00:00",
+      "updated_at": "2026-12-20T03:29:39+00:00"
     },
     {
       "id": "p_20261218_77762d",
