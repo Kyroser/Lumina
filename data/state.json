@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-20T08:10:09+00:00",
+  "updated_at": "2026-12-20T09:54:13+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-20T08:10:07+00:00",
-  "last_collect_at": "2026-12-20T03:29:39+00:00",
+  "last_collect_at": "2026-12-20T09:53:49+00:00",
   "last_healthcheck_at": "2026-12-20T08:10:07+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -24,7 +24,9 @@
     "openai:7379159793": "2026-12-18T20:56:51+00:00",
     "url:7379159793": "2026-12-18T20:56:51+00:00",
     "openai:d89c0cd582": "2026-12-19T03:43:17+00:00",
-    "url:d89c0cd582": "2026-12-19T03:43:17+00:00"
+    "url:d89c0cd582": "2026-12-19T03:43:17+00:00",
+    "openai:d0c14dbf5a": "2026-12-20T09:53:49+00:00",
+    "url:d0c14dbf5a": "2026-12-20T09:53:49+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -36,7 +38,7 @@
       "groq": 28
     },
     "2026-12-20": {
-      "groq": 9
+      "groq": 11
     }
   },
   "llm_cache": {
@@ -1748,21 +1750,114 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    "eace6002db7898b3a36c65ff24c4d751e049d808": {
+      "data": {
+        "title": "پژوهشی تازه درباره سرعت مرور کد با مدل‌های GPT",
+        "type": "news",
+        "entities": [
+          "Qodo",
+          "OpenAI"
+        ],
+        "angle": "news_study_explained",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در این مطالعه، Qodo به بررسی کارایی مدل‌های زبانی OpenAI برای مرور کد می‌پردازد. سؤال اصلی این بود که آیا ارتقاء مدل می‌تواند سرعت مرور و مصرف توکن را بهبود بخشد یا نه."
+          },
+          {
+            "kind": "paragraph",
+            "text": "روش کار شامل مقایسهٔ مستقیم دو نسخهٔ GPT‑5.5 و GPT‑5.6 بود؛ هر دو برای مرور یک مجموعهٔ کد مشابه استفاده شدند و زمان پردازش و تعداد توکن مصرفی ثبت شد."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "GPT‑5.6 مرور کد را 1.5 برابر سریع‌تر انجام داد",
+              "مصرف توکن با GPT‑5.6 حدود 50 ٪ کمتر شد"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "نتیجهٔ اصلی نشان داد که مدل جدید نه تنها سرعت را افزایش می‌دهد، بلکه هزینهٔ محاسباتی (تعداد توکن) را به‌طور چشمگیری کاهش می‌دهد. همچنین، نسخهٔ پیش‌آمدهٔ GPT‑6 باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، 20 ٪ افزایش یابد."
+          },
+          {
+            "kind": "paragraph",
+            "text": "محدودیت این پژوهش این است که فقط روی مرور کدهای خاصی آزمایش شده و ممکن است نتایج برای سایر زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد؛ بنابراین، نتیجهٔ این مطالعه را نباید به‌طور کلی برای همهٔ موقعیت‌ها تعمیم داد."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5",
+            "source": "source"
+          },
+          {
+            "claim": "GPT‑6 raises the share of bug findings users act on by 20%",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#تحقیق",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"پژوهشی تازه درباره سرعت مرور کد با مدل‌های GPT\",\"type\":\"news\",\"entities\":[\"Qodo\",\"OpenAI\"],\"angle\":\"news_study_explained\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در این مطالعه، Qodo به بررسی کارایی مدل‌های زبانی OpenAI برای مرور کد می‌پردازد. سؤال اصلی این بود که آیا ارتقاء مدل می‌تواند سرعت مرور و مصرف توکن را بهبود بخشد یا نه.\"},{\"kind\":\"paragraph\",\"text\":\"روش کار شامل مقایسهٔ مستقیم دو نسخهٔ GPT‑5.5 و GPT‑5.6 بود؛ هر دو برای مرور یک مجموعهٔ کد مشابه استفاده شدند و زمان پردازش و تعداد توکن مصرفی ثبت شد.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"GPT‑5.6 مرور کد را 1.5 برابر سریع‌تر انجام داد\",\"مصرف توکن با GPT‑5.6 حدود 50 ٪ کمتر شد\"]},{\"kind\":\"paragraph\",\"text\":\"نتیجهٔ اصلی نشان داد که مدل جدید نه تنها سرعت را افزایش می‌دهد، بلکه هزینهٔ محاسباتی (تعداد توکن) را به‌طور چشمگیری کاهش می‌دهد. همچنین، نسخهٔ پیش‌آمدهٔ GPT‑6 باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، 20 ٪ افزایش یابد.\"},{\"kind\":\"paragraph\",\"text\":\"محدودیت این پژوهش این است که فقط روی مرور کدهای خاصی آزمایش شده و ممکن است نتایج برای سایر زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد؛ بنابراین، نتیجهٔ این مطالعه را نباید به‌طور کلی برای همهٔ موقعیت‌ها تعمیم داد.\"}],\"facts\":[{\"claim\":\"GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5\",\"source\":\"source\"},{\"claim\":\"GPT‑6 raises the share of bug findings users act on by 20%\",\"source\":\"source\"}],\"hashtags\":[\"#تحقیق\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T09:53:49+00:00"
+    },
+    "2de0d7c3fbf147c32fbefa3b6dd629dcba4c1820": {
+      "data": {
+        "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
+        "type": "news",
+        "entities": [
+          "Qodo"
+        ],
+        "angle": "news_study_explained",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در این مطالعه Qodo به مقایسهٔ دو نسخهٔ GPT‑5.5 و GPT‑5.6 پرداخته تا ببیند آیا ارتقاء مدل می‌تواند سرعت مرور کد و مصرف توکن را بهبود بخشد."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "GPT‑5.6 مرور کد را 1.5 برابر سریع‌تر انجام داد",
+              "مصرف توکن با GPT‑5.6 حدود ۵۰٪ کمتر شد"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد؛ پس نتایج را به‌طور کلی تعمیم ندهید."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5",
+            "source": "source"
+          },
+          {
+            "claim": "GPT‑6 raises the share of bug findings users act on by 20%",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#تحقیق",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT\",\"type\":\"news\",\"entities\":[\"Qodo\"],\"angle\":\"news_study_explained\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در این مطالعه Qodo به مقایسهٔ دو نسخهٔ GPT‑5.5 و GPT‑5.6 پرداخته تا ببیند آیا ارتقاء مدل می‌تواند سرعت مرور کد و مصرف توکن را بهبود بخشد.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"GPT‑5.6 مرور کد را 1.5 برابر سریع‌تر انجام داد\",\"مصرف توکن با GPT‑5.6 حدود ۵۰٪ کمتر شد\"]},{\"kind\":\"paragraph\",\"text\":\"نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد؛ پس نتایج را به‌طور کلی تعمیم ندهید.\"}],\"facts\":[{\"claim\":\"GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5\",\"source\":\"source\"},{\"claim\":\"GPT‑6 raises the share of bug findings users act on by 20%\",\"source\":\"source\"}],\"hashtags\":[\"#تحقیق\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T09:53:49+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6963, Requested 7197. Please try again in 46.2s.…"
-    },
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-    },
     {
       "at": "2026-12-18T20:18:19+00:00",
       "kind": "request_failed",
@@ -2050,6 +2145,18 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T09:53:49+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T09:53:49+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -2057,25 +2164,25 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-20T03:29:40+00:00"
+      "checked_at": "2026-12-20T09:53:50+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-20T03:29:40+00:00"
+      "checked_at": "2026-12-20T09:53:50+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2026-12-20T03:29:40+00:00"
+      "checked_at": "2026-12-20T09:53:50+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-20T03:29:40+00:00"
+      "checked_at": "2026-12-20T09:53:50+00:00"
     }
   },
   "sources_daily": {
@@ -2278,7 +2385,7 @@
       ]
     },
     "2026-12-20": {
-      "generated_at": "2026-12-20T03:29:39+00:00",
+      "generated_at": "2026-12-20T09:53:49+00:00",
       "posts": [
         {
           "post_id": "p_20261219_0c028a",
@@ -2339,6 +2446,16 @@
             "telegram": "2026-12-20T08:31:00+00:00"
           },
           "score": 9.56
+        },
+        {
+          "post_id": "p_20261220_29498e",
+          "language": "fa",
+          "angle": "news_study_explained",
+          "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
+          "platforms": {
+            "telegram": "2026-12-20T10:10:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -2625,7 +2742,7 @@
       }
     },
     "2026-12-20": {
-      "at": "2026-12-20T03:29:39+00:00",
+      "at": "2026-12-20T09:53:49+00:00",
       "generated": [
         {
           "post_id": "p_20261219_0c028a",
@@ -2684,6 +2801,16 @@
           "score": 9.56,
           "platforms": {
             "telegram": "2026-12-20T08:31:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261220_29498e",
+          "language": "fa",
+          "angle": "news_study_explained",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-20T10:10:00+00:00"
           },
           "needs_verification": false
         }
@@ -2751,8 +2878,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 240,
-    "generated": 15,
+    "collected": 251,
+    "generated": 16,
     "commands": 8
   },
   "daily": {
@@ -2780,7 +2907,7 @@
     },
     "2026-12-20": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       }
     }
   },
@@ -2948,63 +3075,6 @@
     "compare_cloud_vs_local_ai": "2026-12-19"
   },
   "proposed_angles": [
-    {
-      "id": "prop_660a41ffbf",
-      "label": "Source angle: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "huggingface",
-      "created_at": "2026-12-18T20:47:17+00:00"
-    },
-    {
-      "id": "prop_c5fcfb15c5",
-      "label": "Source angle: Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source": "huggingface",
-      "created_at": "2026-12-18T20:56:51+00:00"
-    },
-    {
-      "id": "prop_b712508563",
-      "label": "Source angle: Hugging Face Memo Series",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Hugging Face Memo Series",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source_title": "Hugging Face Memo Series",
-      "source": "huggingface",
-      "created_at": "2026-12-18T20:56:51+00:00"
-    },
     {
       "id": "trend_18716959ec",
       "label": "Trending topic: chatgpt",
@@ -3515,6 +3585,65 @@
       "breaking": false,
       "score": 6.5,
       "created_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "prop_5132bb6fee",
+      "label": "Source angle: Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "huggingface",
+      "created_at": "2026-12-20T09:53:49+00:00"
+    },
+    {
+      "id": "trend_1f4a89aef3",
+      "label": "Trending topic: openai",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: From better models to faster inference with Etched | Global post-election report | How we built Intelligent UI in ChatGPT",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 10.5,
+      "created_at": "2026-12-20T09:53:49+00:00"
+    },
+    {
+      "id": "trend_3f2fcffe1d",
+      "label": "Trending topic: small",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «small» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How a small wealth firm puts ChatGPT, Codex, and dots to work | Thinking Machines launches its real-time AI model in limited preview",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-20T09:53:49+00:00"
     }
   ],
   "owner_inputs": [],
@@ -3636,7 +3765,7 @@
   ],
   "trending": {
     "day": "2026-12-20",
-    "updated_at": "2026-12-20T03:29:39+00:00",
+    "updated_at": "2026-12-20T09:53:49+00:00",
     "topics": [
       {
         "topic": "chatgpt",
@@ -3698,29 +3827,13 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 9.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 7.5,
         "sample_titles": [
           "Market beyond your means",
           "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
-        ]
-      },
-      {
-        "topic": "said",
-        "count": 3,
-        "sources": [
-          "techcrunch-ai"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.95,
-        "sample_titles": [
-          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "Thinking Machines launches its real-time AI model in limited preview"
         ]
       },
       {
@@ -3769,6 +3882,22 @@
         "sample_titles": [
           "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+        ]
+      },
+      {
+        "topic": "small",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+          "Thinking Machines launches its real-time AI model in limited preview"
         ]
       }
     ]
