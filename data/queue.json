@@ -1,493 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T17:29:46+00:00",
+  "updated_at": "2026-12-20T18:52:07+00:00",
   "posts": [
-    {
-      "id": "p_20261219_eb3e71",
-      "language": "fa",
-      "type": "tool_of_day",
-      "angle": "tool_for_transcription",
-      "entities": [
-        "CapCut",
-        "ElevenLabs",
-        "Google Docs Voice Typing"
-      ],
-      "title": "ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "در جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه زمان تو را صرفه‌جویی کند. در این پست چند ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و از فارسی و انگلیسی پشتیبانی می‌کند (وضعیت دسترسی ممکن است تغییر کند).",
-            "ElevenLabs – سرویس تبدیل گفتار به متن با تنظیمات دقت؛ در نسخهٔ آزمایشی می‌توانید چند دقیقه صدا را پردازش کنید و هر دو زبان فارسی و انگلیسی پشتیبانی می‌شود (قابلیت‌ها ممکن است به‌روز شود).",
-            "Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط میکروفن را فعال کنید و به‌صورت زنده می‌توانید متن فارسی یا انگلیسی بنویسید."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "paragraph",
-          "text": "معیارهای مهم برای انتخاب ابزار شامل دقت تشخیص (به‌خصوص برای فارسی)، حداکثر طول فایل، نیاز به اتصال اینترنت یا امکان کار آفلاین، و این است که آیا ثبت‌نام لازم است یا می‌توانید فوراً شروع کنید."
-        },
-        {
-          "kind": "quote",
-          "text": "دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنید."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_eb3e71/tool_of_day.png",
-          "template": "tool_of_day",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#صدا_به_متن",
-        "#ابزارهای_رایگان"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 9.85,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 1.85,
-          "diversity": 1.5
-        },
-        "issues": [
-          {
-            "code": "hedged_unverified_claim",
-            "severity": "low",
-            "message": "CapCut: CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و…",
-            "tool": "capcut"
-          }
-        ],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 150,
-        "char_count": 1062,
-        "checked_at": "2026-12-19T09:11:09+00:00",
-        "rewritten": 1,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tool_of_day",
-          "files": [
-            "media/generated/p_20261219_eb3e71/tool_of_day.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-19T09:30:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "dashboard",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T09:11:09+00:00",
-      "updated_at": "2026-12-20T17:29:46+00:00"
-    },
-    {
-      "id": "p_20261219_0c028a",
-      "language": "fa",
-      "type": "tutorial",
-      "angle": "automation_idea",
-      "entities": [
-        "n8n"
-      ],
-      "title": "چگونه یک گزارش هفتگی خودکار با n8n بسازیم",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "هر هفته باید داده‌های فروش یا بازدید سایت رو تو یک جدول جمع‌آوری کنی و تو ایمیل گزارش بفرستی. این کار تکراریه و می‌تونه با n8n به‌صورت خودکار انجام بشه."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "n8n را از سایت رسمی نصب یا به‌صورت سرویس ابری راه‌اندازی کن؛",
-            "یک گره \"Google Sheets\" اضافه کن و به شیت ماهانه‌ات وصل شو؛",
-            "یک گره \"Email\" اضافه کن و قالب ایمیل گزارش را بنویس؛",
-            "اتصال گره‌ها: وقتی سطر جدید در شیت اضافه شد، داده‌ها به قالب ایمیل منتقل می‌شوند و فوراً ارسال می‌شود."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "برای شروع، فقط کافی است در n8n یک ورک‌فلو جدید بسازی، گره‌های Google Sheets و Email را به‌هم وصل کنی و یک زمان‌بند (cron) برای اجرای روزانه تنظیم کنی. پس از ذخیره، n8n به‌صورت خودکار هر روز گزارش تو را می‌فرستاده."
-        },
-        {
-          "kind": "quote",
-          "text": "اتوماتیک کردن کارهای تکراری، زمان بیشتری برای تفکر و خلاقیت می‌ذاره."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_0c028a/tip_card.png",
-          "template": "tip_card",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "hashtags": [
-        "#اتوماسیون",
-        "#n8n"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0038,
-          "closest": {
-            "similarity": 0.003816793893129771,
-            "id": "p_20261219_037c73",
-            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
-            "origin": "history"
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 111,
-        "char_count": 711,
-        "checked_at": "2026-12-19T22:45:19+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tip_card",
-          "files": [
-            "media/generated/p_20261219_0c028a/tip_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-20T04:30:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "dashboard",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T22:45:19+00:00",
-      "updated_at": "2026-12-20T17:29:46+00:00"
-    },
-    {
-      "id": "p_20261219_ca296f",
-      "language": "en",
-      "type": "comparison",
-      "angle": "en_compare_free_paid",
-      "entities": [
-        "Gemini",
-        "Claude",
-        "DeepSeek"
-      ],
-      "title": "Free plan or paid plan? A simple one‑week test",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "When you start using an AI assistant, the free tier often feels enough at first. To know if you really need to upgrade, try the one‑week test: use the free version for a specific task and see if any limits hurt your workflow."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Pick the core task you want the tool to handle (e.g., code suggestions, text summarization).",
-            "Work with the free plan on that task for seven consecutive days.",
-            "Record any interruptions: rate limits, missing features, or slower responses.",
-            "If the interruptions slow you down, consider the paid plan; otherwise stay with the free tier."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "Check the official page of the tool for the latest limits and pricing before you decide—details can change, so a quick look will keep you up to date."
-        },
-        {
-          "kind": "quote",
-          "text": "Test for a week, then decide based on real usage, not hype."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_ca296f/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#AItools",
-        "#productivity"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 104,
-        "char_count": 766,
-        "checked_at": "2026-12-19T22:45:19+00:00",
-        "rewritten": 1,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261219_ca296f/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "skipped",
-          "scheduled_at": "2026-12-20T05:18:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "rejected by dashboard",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T22:45:19+00:00",
-      "updated_at": "2026-12-20T17:29:46+00:00"
-    },
-    {
-      "id": "p_20261219_315806",
-      "language": "fa",
-      "type": "challenge",
-      "angle": "weekend_practice",
-      "entities": [],
-      "title": "تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "این آخر هفته، یک کار خفن و سریع انجام بده: یک تصویر هوش مصنوعی بساز که تو توصیف‌ات زنده می‌شود. فقط کافی‌ست یک ابزار رایگان مثل DALL·E Mini (یا سرویس‌های مشابه) رو باز کنی و توی چند دقیقه نتیجه بگیری."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "وب‌سایت ابزار را باز کن (مثلاً https://huggingface.co/spaces/dalle-mini/dalle-mini)",
-            "متن کوتاهی که می‌خوای تصویرش ساخته شود، بنویس؛ مثلا «یک گربه با کلاه فضایی در باغچه»",
-            "دکمهٔ Generate یا مشابه را بزن و صبر کن تا تصویر تولید شود",
-            "نتیجه را دانلود یا اسکرین‌شات بگیر و توی استوری یا چت‌گروه‌هات به‌اشتراک بگذار"
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "حالا تو می‌تونی این تصویر رو به‌عنوان پس‌زمینهٔ صفحهٔ موبایل یا هدر ایمیل‌ات استفاده کنی. یک قدم ساده، یک خروجی ملموس و حس رضایت از خلق چیزی جدید!"
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261219_315806/tip_card.png",
-          "template": "tip_card",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "hashtags": [
-        "#تمرین_آخر_هفته",
-        "#هوش_مصنوعی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 9.5,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 1.5,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [
-          {
-            "code": "all_caps_title",
-            "severity": "medium",
-            "message": "title is all caps"
-          }
-        ],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 111,
-        "char_count": 654,
-        "checked_at": "2026-12-19T22:45:19+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tip_card",
-          "files": [
-            "media/generated/p_20261219_315806/tip_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "skipped",
-          "scheduled_at": "2026-12-20T06:10:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "rejected by dashboard",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-19T22:45:19+00:00",
-      "updated_at": "2026-12-20T17:29:46+00:00"
-    },
     {
       "id": "p_20261220_0456d0",
       "language": "fa",
@@ -599,393 +113,6 @@
       },
       "created_at": "2026-12-20T03:29:39+00:00",
       "updated_at": "2026-12-20T03:29:39+00:00"
-    },
-    {
-      "id": "p_20261220_b6f43e",
-      "language": "en",
-      "type": "explainer",
-      "angle": "en_ai_myth",
-      "entities": [
-        "AI"
-      ],
-      "title": "Myth check: AI doesn’t always tell the truth",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A common misconception is that AI models always give correct answers. In reality, they generate text based on patterns in training data and can hallucinate or mix facts."
-        },
-        {
-          "kind": "paragraph",
-          "text": "For example, ask an AI to list the capital of a country it hasn’t seen much data about—sometimes it will fabricate a plausible‑looking name that isn’t real."
-        },
-        {
-          "kind": "heading",
-          "text": "How to verify AI output"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Cross‑check the claim with a trusted source (search engine, official website, or a reliable database).",
-            "Look for citations or links the model provides; if none, treat the answer as a hypothesis, not a fact.",
-            "Ask the same question in a different wording or to another model; consistent answers increase confidence but still need external verification."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "quote",
-          "text": "Treat AI as a helpful assistant, not an infallible oracle."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261220_b6f43e/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#AI",
-        "#FactCheck"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 97,
-        "char_count": 758,
-        "checked_at": "2026-12-20T03:29:39+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261220_b6f43e/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "skipped",
-          "scheduled_at": "2026-12-20T07:46:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "rejected by dashboard",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-20T03:29:39+00:00",
-      "updated_at": "2026-12-20T17:29:27+00:00"
-    },
-    {
-      "id": "p_20261220_e89401",
-      "language": "fa",
-      "type": "guide",
-      "angle": "workflow_inbox_triage",
-      "entities": [],
-      "title": "صندوق ایمیلت را با سه دستهٔ ساده منظم کن",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "هر روز توی صندوق ایمیل پر می‌شه و تصمیم‌گیری سریع می‌تونه استرس‌زاست. با یک قاعدهٔ سه‌دسته می‌تونی پیام‌ها رو به‌سرعت دسته‌بندی کنی: جواب فوری، این هفته، بایگانی."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "جواب فوری – ایمیل‌هایی که نیاز به پاسخ در ۲ ساعت دارند؛ برای این‌ها می‌تونی از هوش مصنوعی یک پیش‌نویس سریع بگیری.",
-            "این هفته – پیام‌هایی که می‌توانند بعد از چند روز حل شوند؛ یک یادآوری در تقویم یا لیست وظایف بساز.",
-            "بایگانی – ایمیل‌های اطلاعاتی یا قبلاً پردازش‌شده؛ به‌سرعت به پوشهٔ بایگانی منتقل کن."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "مثال: یک ایمیل درخواست اطلاعات محصول. با کلیک روی دکمهٔ «پیشنهاد هوش مصنوعی» (مثلاً در Gmail یا Outlook)، می‌تونی یک پیش‌نویس پاسخ دریافت کنی؛ فقط لازم است متن نهایی را بررسی و بفرستید."
-        },
-        {
-          "kind": "code",
-          "text": "Subject: درخواست اطلاعات محصول سلام، از تماس شما متشکرم. در ادامه جزئیات محصول X را برای شما آماده کرده‌ام…"
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261220_e89401/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#محصولیت",
-        "#ایمیل"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 9.56,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 1.56,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [
-          {
-            "code": "banned_phrase_low",
-            "severity": "low",
-            "message": "phrase «فوری» x2 (clickbait)"
-          }
-        ],
-        "needs_verification": false,
-        "banned": [
-          {
-            "rule": "فوری",
-            "kind": "phrase",
-            "category": "clickbait",
-            "severity": "low",
-            "count": 2,
-            "note": "use only for verified breaking news"
-          }
-        ],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 117,
-        "char_count": 753,
-        "checked_at": "2026-12-20T03:29:39+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261220_e89401/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "skipped",
-          "scheduled_at": "2026-12-20T08:31:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "rejected by dashboard",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-20T03:29:39+00:00",
-      "updated_at": "2026-12-20T17:29:27+00:00"
-    },
-    {
-      "id": "p_20261220_29498e",
-      "language": "fa",
-      "type": "news",
-      "angle": "news_study_explained",
-      "entities": [
-        "Qodo"
-      ],
-      "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "در این مطالعه Qodo به مقایسهٔ دو نسخهٔ GPT‑5.5 و GPT‑5.6 پرداخته تا ببیند آیا ارتقاء مدل می‌تواند سرعت مرور کد و مصرف توکن را بهبود بخشد."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "GPT‑5.6 مرور کد را 1.5 برابر سریع‌تر انجام داد",
-            "مصرف توکن با GPT‑5.6 حدود ۵۰٪ کمتر شد"
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد؛ پس نتایج را به‌طور کلی تعمیم ندهید."
-        }
-      ],
-      "facts": [
-        {
-          "claim": "GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5",
-          "source": "source"
-        },
-        {
-          "claim": "GPT‑6 raises the share of bug findings users act on by 20%",
-          "source": "source"
-        }
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261220_29498e/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#تحقیق",
-        "#هوش_مصنوعی"
-      ],
-      "cta": null,
-      "source": {
-        "url": "https://openai.com/business/customer-stories/qodo",
-        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-        "publisher": "Openai",
-        "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-      },
-      "sources": [
-        {
-          "url": "https://openai.com/business/customer-stories/qodo",
-          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "publisher": "Openai",
-          "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
-        }
-      ],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 91,
-        "char_count": 500,
-        "checked_at": "2026-12-20T09:53:49+00:00",
-        "rewritten": 1,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261220_29498e/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-20T10:10:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "dashboard",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-20T09:53:49+00:00",
-      "updated_at": "2026-12-20T17:29:08+00:00"
     },
     {
       "id": "p_20261218_77762d",
@@ -2032,6 +1159,887 @@
       },
       "created_at": "2026-12-19T03:43:17+00:00",
       "updated_at": "2026-12-19T12:17:36+00:00"
+    },
+    {
+      "id": "p_20261219_eb3e71",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_for_transcription",
+      "entities": [
+        "CapCut",
+        "ElevenLabs",
+        "Google Docs Voice Typing"
+      ],
+      "title": "ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در جلسات یا وقتی که می‌خواهی یادداشت صوتی داشته باشی، تبدیل صدا به متن می‌تونه زمان تو را صرفه‌جویی کند. در این پست چند ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه یا بلند، فارسی یا انگلیسی مناسب‌اند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و از فارسی و انگلیسی پشتیبانی می‌کند (وضعیت دسترسی ممکن است تغییر کند).",
+            "ElevenLabs – سرویس تبدیل گفتار به متن با تنظیمات دقت؛ در نسخهٔ آزمایشی می‌توانید چند دقیقه صدا را پردازش کنید و هر دو زبان فارسی و انگلیسی پشتیبانی می‌شود (قابلیت‌ها ممکن است به‌روز شود).",
+            "Google Docs Voice Typing – ابزار داخلی گوگل‌داکس؛ بدون نصب، فقط میکروفن را فعال کنید و به‌صورت زنده می‌توانید متن فارسی یا انگلیسی بنویسید."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "معیارهای مهم برای انتخاب ابزار شامل دقت تشخیص (به‌خصوص برای فارسی)، حداکثر طول فایل، نیاز به اتصال اینترنت یا امکان کار آفلاین، و این است که آیا ثبت‌نام لازم است یا می‌توانید فوراً شروع کنید."
+        },
+        {
+          "kind": "quote",
+          "text": "دقت ابزارهای تبدیل صدا به متن معمولاً برای فایل‌های کوتاه بهتر است؛ برای فایل‌های بلند بهتر است به‌صورت بخش‌بندی شده پردازش کنید."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_eb3e71/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#صدا_به_متن",
+        "#ابزارهای_رایگان"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.85,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 1.85,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "CapCut: CapCut – قابلیت زیرنویس خودکار و تبدیل صدا به متن برای ویدیوها؛ در نسخهٔ رایگان می‌تواند فایل‌های کوتاه را پردازش کند و…",
+            "tool": "capcut"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 150,
+        "char_count": 1062,
+        "checked_at": "2026-12-19T09:11:09+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261219_eb3e71/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-19T09:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "expired: scheduled 2026-12-19T09:30:00+00:00 is more than 12h late",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "dashboard",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T09:11:09+00:00",
+      "updated_at": "2026-12-20T18:52:06+00:00"
+    },
+    {
+      "id": "p_20261219_0c028a",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "automation_idea",
+      "entities": [
+        "n8n"
+      ],
+      "title": "چگونه یک گزارش هفتگی خودکار با n8n بسازیم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هر هفته باید داده‌های فروش یا بازدید سایت رو تو یک جدول جمع‌آوری کنی و تو ایمیل گزارش بفرستی. این کار تکراریه و می‌تونه با n8n به‌صورت خودکار انجام بشه."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "n8n را از سایت رسمی نصب یا به‌صورت سرویس ابری راه‌اندازی کن؛",
+            "یک گره \"Google Sheets\" اضافه کن و به شیت ماهانه‌ات وصل شو؛",
+            "یک گره \"Email\" اضافه کن و قالب ایمیل گزارش را بنویس؛",
+            "اتصال گره‌ها: وقتی سطر جدید در شیت اضافه شد، داده‌ها به قالب ایمیل منتقل می‌شوند و فوراً ارسال می‌شود."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "برای شروع، فقط کافی است در n8n یک ورک‌فلو جدید بسازی، گره‌های Google Sheets و Email را به‌هم وصل کنی و یک زمان‌بند (cron) برای اجرای روزانه تنظیم کنی. پس از ذخیره، n8n به‌صورت خودکار هر روز گزارش تو را می‌فرستاده."
+        },
+        {
+          "kind": "quote",
+          "text": "اتوماتیک کردن کارهای تکراری، زمان بیشتری برای تفکر و خلاقیت می‌ذاره."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_0c028a/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#اتوماسیون",
+        "#n8n"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0038,
+          "closest": {
+            "similarity": 0.003816793893129771,
+            "id": "p_20261219_037c73",
+            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 111,
+        "char_count": 711,
+        "checked_at": "2026-12-19T22:45:19+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261219_0c028a/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-20T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "expired: scheduled 2026-12-20T04:30:00+00:00 is more than 12h late",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "dashboard",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T22:45:19+00:00",
+      "updated_at": "2026-12-20T18:52:06+00:00"
+    },
+    {
+      "id": "p_20261219_ca296f",
+      "language": "en",
+      "type": "comparison",
+      "angle": "en_compare_free_paid",
+      "entities": [
+        "Gemini",
+        "Claude",
+        "DeepSeek"
+      ],
+      "title": "Free plan or paid plan? A simple one‑week test",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you start using an AI assistant, the free tier often feels enough at first. To know if you really need to upgrade, try the one‑week test: use the free version for a specific task and see if any limits hurt your workflow."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Pick the core task you want the tool to handle (e.g., code suggestions, text summarization).",
+            "Work with the free plan on that task for seven consecutive days.",
+            "Record any interruptions: rate limits, missing features, or slower responses.",
+            "If the interruptions slow you down, consider the paid plan; otherwise stay with the free tier."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Check the official page of the tool for the latest limits and pricing before you decide—details can change, so a quick look will keep you up to date."
+        },
+        {
+          "kind": "quote",
+          "text": "Test for a week, then decide based on real usage, not hype."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_ca296f/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AItools",
+        "#productivity"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 104,
+        "char_count": 766,
+        "checked_at": "2026-12-19T22:45:19+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261219_ca296f/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-20T05:18:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T22:45:19+00:00",
+      "updated_at": "2026-12-20T17:29:46+00:00"
+    },
+    {
+      "id": "p_20261219_315806",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "weekend_practice",
+      "entities": [],
+      "title": "تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "این آخر هفته، یک کار خفن و سریع انجام بده: یک تصویر هوش مصنوعی بساز که تو توصیف‌ات زنده می‌شود. فقط کافی‌ست یک ابزار رایگان مثل DALL·E Mini (یا سرویس‌های مشابه) رو باز کنی و توی چند دقیقه نتیجه بگیری."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "وب‌سایت ابزار را باز کن (مثلاً https://huggingface.co/spaces/dalle-mini/dalle-mini)",
+            "متن کوتاهی که می‌خوای تصویرش ساخته شود، بنویس؛ مثلا «یک گربه با کلاه فضایی در باغچه»",
+            "دکمهٔ Generate یا مشابه را بزن و صبر کن تا تصویر تولید شود",
+            "نتیجه را دانلود یا اسکرین‌شات بگیر و توی استوری یا چت‌گروه‌هات به‌اشتراک بگذار"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا تو می‌تونی این تصویر رو به‌عنوان پس‌زمینهٔ صفحهٔ موبایل یا هدر ایمیل‌ات استفاده کنی. یک قدم ساده، یک خروجی ملموس و حس رضایت از خلق چیزی جدید!"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261219_315806/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#تمرین_آخر_هفته",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.5,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.5,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "all_caps_title",
+            "severity": "medium",
+            "message": "title is all caps"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 111,
+        "char_count": 654,
+        "checked_at": "2026-12-19T22:45:19+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261219_315806/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-20T06:10:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-19T22:45:19+00:00",
+      "updated_at": "2026-12-20T17:29:46+00:00"
+    },
+    {
+      "id": "p_20261220_b6f43e",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_ai_myth",
+      "entities": [
+        "AI"
+      ],
+      "title": "Myth check: AI doesn’t always tell the truth",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A common misconception is that AI models always give correct answers. In reality, they generate text based on patterns in training data and can hallucinate or mix facts."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, ask an AI to list the capital of a country it hasn’t seen much data about—sometimes it will fabricate a plausible‑looking name that isn’t real."
+        },
+        {
+          "kind": "heading",
+          "text": "How to verify AI output"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Cross‑check the claim with a trusted source (search engine, official website, or a reliable database).",
+            "Look for citations or links the model provides; if none, treat the answer as a hypothesis, not a fact.",
+            "Ask the same question in a different wording or to another model; consistent answers increase confidence but still need external verification."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "Treat AI as a helpful assistant, not an infallible oracle."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_b6f43e/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AI",
+        "#FactCheck"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 97,
+        "char_count": 758,
+        "checked_at": "2026-12-20T03:29:39+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_b6f43e/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-20T07:46:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T03:29:39+00:00",
+      "updated_at": "2026-12-20T17:29:27+00:00"
+    },
+    {
+      "id": "p_20261220_e89401",
+      "language": "fa",
+      "type": "guide",
+      "angle": "workflow_inbox_triage",
+      "entities": [],
+      "title": "صندوق ایمیلت را با سه دستهٔ ساده منظم کن",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هر روز توی صندوق ایمیل پر می‌شه و تصمیم‌گیری سریع می‌تونه استرس‌زاست. با یک قاعدهٔ سه‌دسته می‌تونی پیام‌ها رو به‌سرعت دسته‌بندی کنی: جواب فوری، این هفته، بایگانی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "جواب فوری – ایمیل‌هایی که نیاز به پاسخ در ۲ ساعت دارند؛ برای این‌ها می‌تونی از هوش مصنوعی یک پیش‌نویس سریع بگیری.",
+            "این هفته – پیام‌هایی که می‌توانند بعد از چند روز حل شوند؛ یک یادآوری در تقویم یا لیست وظایف بساز.",
+            "بایگانی – ایمیل‌های اطلاعاتی یا قبلاً پردازش‌شده؛ به‌سرعت به پوشهٔ بایگانی منتقل کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "مثال: یک ایمیل درخواست اطلاعات محصول. با کلیک روی دکمهٔ «پیشنهاد هوش مصنوعی» (مثلاً در Gmail یا Outlook)، می‌تونی یک پیش‌نویس پاسخ دریافت کنی؛ فقط لازم است متن نهایی را بررسی و بفرستید."
+        },
+        {
+          "kind": "code",
+          "text": "Subject: درخواست اطلاعات محصول سلام، از تماس شما متشکرم. در ادامه جزئیات محصول X را برای شما آماده کرده‌ام…"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_e89401/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#محصولیت",
+        "#ایمیل"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.56,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.56,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_low",
+            "severity": "low",
+            "message": "phrase «فوری» x2 (clickbait)"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [
+          {
+            "rule": "فوری",
+            "kind": "phrase",
+            "category": "clickbait",
+            "severity": "low",
+            "count": 2,
+            "note": "use only for verified breaking news"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 117,
+        "char_count": 753,
+        "checked_at": "2026-12-20T03:29:39+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_e89401/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-20T08:31:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T03:29:39+00:00",
+      "updated_at": "2026-12-20T17:29:27+00:00"
+    },
+    {
+      "id": "p_20261220_29498e",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_study_explained",
+      "entities": [
+        "Qodo"
+      ],
+      "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در این مطالعه Qodo به مقایسهٔ دو نسخهٔ GPT‑5.5 و GPT‑5.6 پرداخته تا ببیند آیا ارتقاء مدل می‌تواند سرعت مرور کد و مصرف توکن را بهبود بخشد."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "GPT‑5.6 مرور کد را 1.5 برابر سریع‌تر انجام داد",
+            "مصرف توکن با GPT‑5.6 حدود ۵۰٪ کمتر شد"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد؛ پس نتایج را به‌طور کلی تعمیم ندهید."
+        }
+      ],
+      "facts": [
+        {
+          "claim": "GPT‑5.6 speeds up reviews and cuts token use compared with GPT‑5.5",
+          "source": "source"
+        },
+        {
+          "claim": "GPT‑6 raises the share of bug findings users act on by 20%",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_29498e/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#تحقیق",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "publisher": "Openai",
+        "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "publisher": "Openai",
+          "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 91,
+        "char_count": 500,
+        "checked_at": "2026-12-20T09:53:49+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_29498e/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-20T10:10:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "8",
+          "published_at": "2026-12-20T18:52:06+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "dashboard",
+          "meta": {
+            "parts": [
+              "photo"
+            ],
+            "warnings": [],
+            "message_ids": [
+              8
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-20T09:53:49+00:00",
+      "updated_at": "2026-12-20T18:52:06+00:00"
     }
   ]
 }
