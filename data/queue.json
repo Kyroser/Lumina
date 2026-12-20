@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T22:09:17+00:00",
+  "updated_at": "2026-12-20T23:03:41+00:00",
   "posts": [
     {
       "id": "p_20261220_0456d0",
@@ -113,6 +113,367 @@
       },
       "created_at": "2026-12-20T03:29:39+00:00",
       "updated_at": "2026-12-20T03:29:39+00:00"
+    },
+    {
+      "id": "p_20261220_13a2ce",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_for_transcription",
+      "entities": [
+        "Google Docs",
+        "Otter.ai",
+        "Vosk"
+      ],
+      "title": "چند گزینهٔ رایگان برای تبدیل صدا به متن در جلسات و یادداشت‌های صوتی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "تبدیل گفتار به متن می‌تونه زمان یادداشت‌برداری تو جلسات یا مصاحبه‌ها رو به‌طرز چشمگیری کاهش بده. در ادامه سه ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه و بلند، فارسی و انگلیسی مناسب هستند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Google Docs Voice typing – در داخل مرورگر گوگل‌داکس فعال می‌شود؛ برای فایل‌های کوتاه تا متوسط (چند دقیقه تا نیم ساعت) خوبه و از فارسی و انگلیسی پشتیبانی می‌کنه. فقط نیاز به میکروفن و اتصال اینترنت دارید.",
+            "Otter.ai (پلن رایگان) – می‌تواند تا 600 دقیقه صدا در ماه را به‌صورت خودکار به متن تبدیل کند؛ برای جلسات طولانی مناسب است و قابلیت شناسایی گوینده‌ها را دارد. نسخهٔ رایگان فقط به زبان انگلیسی دقیق‌ترین نتایج را می‌دهد.",
+            "Vosk offline model – مدل متن‌باز که می‌تونی روی کامپیوتر یا گوشی نصب کنی و بدون اتصال به اینترنت استفاده کنی. برای فایل‌های بلند مناسب است و از فارسی پشتیبانی می‌کند، اما نیاز به کمی تنظیم اولیه دارد."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "در انتخاب ابزار به این موارد توجه کن: طول فایل (کوتاه یا بلند)، زبان هدف (فارسی یا انگلیسی)، و آیا می‌خوای آنلاین کار کنی یا نیاز به حریم خصوصی دارید و می‌خواهید آفلاین اجرا شود."
+        },
+        {
+          "kind": "quote",
+          "text": "دقت تبدیل صدا به متن برای فارسی معمولاً پایین‌تر از انگلیسی است؛ ضبط واضح و بدون نویز می‌تواند کیفیت خروجی را بهبود بخشد."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_13a2ce/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#صدا_به_متن",
+        "#محصولیت"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 169,
+        "char_count": 1134,
+        "checked_at": "2026-12-20T23:02:11+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261220_13a2ce/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T23:02:11+00:00",
+      "updated_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "p_20261220_625048",
+      "language": "en",
+      "type": "short_tip",
+      "angle": "en_common_mistake",
+      "entities": [
+        "Claude"
+      ],
+      "title": "Avoid vague prompts: make your chatbot understand you",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A frequent mistake is asking a chatbot something like “Explain AI” – the request is too vague, so the answer can be generic or miss the point you need."
+        },
+        {
+          "kind": "heading",
+          "text": "Fix it in two lines"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Add context: \"Explain how transformer models work in simple terms for a beginner who knows basic Python.\"",
+            "Specify the format you want, e.g., \"Give me a 3‑bullet summary.\""
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "code",
+          "text": "# Before response = chatbot.ask(\"Explain AI\") # After prompt = \"Explain how transformer models work in simple terms for a beginner who knows basic Python. Provide a 3‑bullet summary.\" response = chatbot.ask(prompt)"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_625048/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#prompting",
+        "#chatbots"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 78,
+        "char_count": 557,
+        "checked_at": "2026-12-20T23:02:11+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_625048/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T05:21:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T23:02:11+00:00",
+      "updated_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "p_20261220_da72d6",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "mistake_to_fix",
+      "entities": [],
+      "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "بسیاری از کاربران فارسی‌زبان وقتی با هوش مصنوعی کار می‌کنن، سؤال یا درخواستشون رو به صورت کلی می‌نویسن مثل «یک متن خوب بنویس» یا «به من کد بده». این «دستورات کلی» باعث می‌شه مدل پاسخ‌های عمومی و گاهی نامربوط بده که زمان اصلاح و تصحیح می‌برد."
+        },
+        {
+          "kind": "heading",
+          "text": "چرا این کار دردسر می‌سازد"
+        },
+        {
+          "kind": "paragraph",
+          "text": "مدل‌های زبانی برای تولید دقیق محتوا نیاز به زمینه و جزئیات دارند. وقتی جزئیات کم باشه، خروجی ممکنه خیلی کوتاه، تکراری یا حتی نادرست باشه؛ مثلاً یک مقاله کوتاه به جای گزارش کامل یا کدی که توابع اصلیش گمشده."
+        },
+        {
+          "kind": "heading",
+          "text": "راه‌حل: پرامپت واضح و مرحله‌ای"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هدف واضح: بگو دقیقاً چه می‌خوای (مثلاً «یک مقاله ۳۰۰ کلمه‌ای دربارهٔ مزایای انرژی خورشیدی برای خانه‌های شهری»).",
+            "ساختار درخواست: «مقدمه ۲ جمله، بدنه ۳ نکته با مثال، نتیجه‌گیری ۱ جمله».",
+            "محدودیت‌ها: اگر می‌خوای متن رسمی یا دوستانه باشه، صراحتاً بگو (مثلاً «لحن رسمی»)."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "مثال قبل/بعد: قبل: «یک متن دربارهٔ هوش مصنوعی بنویس». بعد: «یک مقاله ۴۰۰ کلمه‌ای دربارهٔ کاربردهای هوش مصنوعی در آموزش، شامل مقدمه ۲ جمله، ۳ مثال عملی در مدارس، و نتیجه‌گیری ۲ جمله؛ لحن ساده و برای معلمین دبیرستان»."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_da72d6/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#آموزش"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 159,
+        "char_count": 986,
+        "checked_at": "2026-12-20T23:02:11+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261220_da72d6/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T06:17:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T23:02:11+00:00",
+      "updated_at": "2026-12-20T23:02:11+00:00"
     },
     {
       "id": "p_20261218_77762d",

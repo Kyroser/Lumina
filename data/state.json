@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-20T22:09:17+00:00",
+  "updated_at": "2026-12-20T23:03:41+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-20T22:09:14+00:00",
-  "last_collect_at": "2026-12-20T09:53:49+00:00",
+  "last_collect_at": "2026-12-20T23:02:11+00:00",
   "last_healthcheck_at": "2026-12-20T22:09:14+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -26,7 +26,9 @@
     "openai:d89c0cd582": "2026-12-19T03:43:17+00:00",
     "url:d89c0cd582": "2026-12-19T03:43:17+00:00",
     "openai:d0c14dbf5a": "2026-12-20T09:53:49+00:00",
-    "url:d0c14dbf5a": "2026-12-20T09:53:49+00:00"
+    "url:d0c14dbf5a": "2026-12-20T09:53:49+00:00",
+    "techcrunch-ai:ca4e492657": "2026-12-20T23:02:11+00:00",
+    "url:ca4e492657": "2026-12-20T23:02:11+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -39,6 +41,9 @@
     },
     "2026-12-20": {
       "groq": 11
+    },
+    "2026-12-21": {
+      "groq": 6
     }
   },
   "llm_cache": {
@@ -1855,45 +1860,303 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-20T09:53:49+00:00"
+    },
+    "44d82793059647e119fc4ed8c99abfeddae11b40": {
+      "data": {
+        "title": "سه ابزار رایگان برای تبدیل صدا به متن در جلسات یا یادداشت‌های صوتی",
+        "type": "tool_of_day",
+        "entities": [
+          "CapCut",
+          "Hugging Face",
+          "OpenRouter"
+        ],
+        "angle": "tool_for_transcription",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اگر می‌خواهی جلسات یا یادداشت‌های صوتی‌ات را به سرعت به متن تبدیل کنی، چند گزینهٔ رایگان یا با پلن‌های محدود وجود دارد که می‌توانی امتحان کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "CapCut – اپلیکیشن ویرایش ویدیو که قابلیت زیرنویس خودکار دارد؛ برای فایل‌های کوتاه (تا چند دقیقه) مناسب است و هم فارسی و هم انگلیسی را پشتیبانی می‌کند.",
+              "Hugging Face – مخزن مدل‌های متن‌باز؛ می‌توانی مدل Whisper را به‌صورت آنلاین اجرا کنی. برای فایل‌های بلند هم کار می‌کند، اما سرعت به اتصال اینترنت وابسته است.",
+              "OpenRouter – دروازهٔ API که به مدل‌های صوتی‑به‑متن (مانند Whisper) دسترسی می‌دهد. اگر برنامه‌نویس هستی می‌توانی یک اسکریپت ساده بنویسی و خروجی را به متن دلخواه تبدیل کنی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در انتخاب ابزار، به این نکات توجه کن: طول فایل (کوتاه یا بلند)، زبان مورد نیاز (فارسی یا انگلیسی)، و آیا می‌خواهی به‌صورت آنلاین یا آفلاین کار کنی."
+          },
+          {
+            "kind": "quote",
+            "text": "دقت تبدیل صدا به متن معمولاً برای زبان فارسی کمی پایین‌تر از انگلیسی است؛ برای نتایج بهتر می‌توانید فایل را واضح و بدون نویز ضبط کنید.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#ابزارهای_صدا_به_متن",
+          "#محصولیت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"سه ابزار رایگان برای تبدیل صدا به متن در جلسات یا یادداشت‌های صوتی\",\n  \"type\": \"tool_of_day\",\n  \"entities\": [\"CapCut\", \"Hugging Face\", \"OpenRouter\"],\n  \"angle\": \"tool_for_transcription\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر می‌خواهی جلسات یا یادداشت‌های صوتی‌ات را به سرعت به متن تبدیل کنی، چند گزینهٔ رایگان یا با پلن‌های محدود وجود دارد که می‌توانی امتحان کنی.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"CapCut – اپلیکیشن ویرایش ویدیو که قابلیت زیرنویس خودکار دارد؛ برای فایل‌های کوتاه (تا چند دقیقه) مناسب است و هم فارسی و هم انگلیسی را پشتیبانی می‌کند.\",\n        \"Hugging Face – مخزن مدل‌های متن‌باز؛ می‌توانی مدل Whisper را به‌صورت آنلاین اجرا کنی. برای فایل‌های بلند هم کار می‌کند، اما سرعت به اتصال اینترنت وابسته است.\",\n        \"OpenRouter – دروازهٔ API که به مدل‌های صوتی‑به‑متن (مانند Whisper) دسترسی می‌دهد. اگر برنامه‌نویس هستی می‌توانی یک اسکریپت ساده بنویسی و خروجی را به متن دلخواه تبدیل کنی.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"در انتخاب ابزار، به این نکات توجه کن: طول فایل (کوتاه یا بلند)، زبان مورد نیاز (فارسی یا انگلیسی)، و آیا می‌خواهی به‌صورت آنلاین یا آفلاین کار کنی.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"دقت تبدیل صدا به متن معمولاً برای زبان فارسی کمی پایین‌تر از انگلیسی است؛ برای نتایج بهتر می‌توانید فایل را واضح و بدون نویز ضبط کنید.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#ابزارهای_صدا_به_متن\", \"#محصولیت\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    "dd692b5e17f52975a637b4a407e37b40c5545854": {
+      "data": {
+        "title": "چند گزینهٔ رایگان برای تبدیل صدا به متن در جلسات و یادداشت‌های صوتی",
+        "type": "tool_of_day",
+        "entities": [
+          "Google Docs",
+          "Otter.ai",
+          "Vosk"
+        ],
+        "angle": "tool_for_transcription",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تبدیل گفتار به متن می‌تونه زمان یادداشت‌برداری تو جلسات یا مصاحبه‌ها رو به‌طرز چشمگیری کاهش بده. در ادامه سه ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه و بلند، فارسی و انگلیسی مناسب هستند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Google Docs Voice typing – در داخل مرورگر گوگل‌داکس فعال می‌شود؛ برای فایل‌های کوتاه تا متوسط (چند دقیقه تا نیم ساعت) خوبه و از فارسی و انگلیسی پشتیبانی می‌کنه. فقط نیاز به میکروفن و اتصال اینترنت دارید.",
+              "Otter.ai (پلن رایگان) – می‌تواند تا 600 دقیقه صدا در ماه را به‌صورت خودکار به متن تبدیل کند؛ برای جلسات طولانی مناسب است و قابلیت شناسایی گوینده‌ها را دارد. نسخهٔ رایگان فقط به زبان انگلیسی دقیق‌ترین نتایج را می‌دهد.",
+              "Vosk offline model – مدل متن‌باز که می‌تونی روی کامپیوتر یا گوشی نصب کنی و بدون اتصال به اینترنت استفاده کنی. برای فایل‌های بلند مناسب است و از فارسی پشتیبانی می‌کند، اما نیاز به کمی تنظیم اولیه دارد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در انتخاب ابزار به این موارد توجه کن: طول فایل (کوتاه یا بلند)، زبان هدف (فارسی یا انگلیسی)، و آیا می‌خوای آنلاین کار کنی یا نیاز به حریم خصوصی دارید و می‌خواهید آفلاین اجرا شود."
+          },
+          {
+            "kind": "quote",
+            "text": "دقت تبدیل صدا به متن برای فارسی معمولاً پایین‌تر از انگلیسی است؛ ضبط واضح و بدون نویز می‌تواند کیفیت خروجی را بهبود بخشد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#صدا_به_متن",
+          "#محصولیت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چند گزینهٔ رایگان برای تبدیل صدا به متن در جلسات و یادداشت‌های صوتی\",\"type\":\"tool_of_day\",\"entities\":[\"Google Docs\",\"Otter.ai\",\"Vosk\"],\"angle\":\"tool_for_transcription\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"تبدیل گفتار به متن می‌تونه زمان یادداشت‌برداری تو جلسات یا مصاحبه‌ها رو به‌طرز چشمگیری کاهش بده. در ادامه سه ابزار رایگان یا با پلن محدود معرفی می‌کنیم که برای فایل‌های کوتاه و بلند، فارسی و انگلیسی مناسب هستند.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"Google Docs Voice typing – در داخل مرورگر گوگل‌داکس فعال می‌شود؛ برای فایل‌های کوتاه تا متوسط (چند دقیقه تا نیم ساعت) خوبه و از فارسی و انگلیسی پشتیبانی می‌کنه. فقط نیاز به میکروفن و اتصال اینترنت دارید.\",\"Otter.ai (پلن رایگان) – می‌تواند تا 600 دقیقه صدا در ماه را به‌صورت خودکار به متن تبدیل کند؛ برای جلسات طولانی مناسب است و قابلیت شناسایی گوینده‌ها را دارد. نسخهٔ رایگان فقط به زبان انگلیسی دقیق‌ترین نتایج را می‌دهد.\",\"Vosk offline model – مدل متن‌باز که می‌تونی روی کامپیوتر یا گوشی نصب کنی و بدون اتصال به اینترنت استفاده کنی. برای فایل‌های بلند مناسب است و از فارسی پشتیبانی می‌کند، اما نیاز به کمی تنظیم اولیه دارد.\"]},{\"kind\":\"paragraph\",\"text\":\"در انتخاب ابزار به این موارد توجه کن: طول فایل (کوتاه یا بلند)، زبان هدف (فارسی یا انگلیسی)، و آیا می‌خوای آنلاین کار کنی یا نیاز به حریم خصوصی دارید و می‌خواهید آفلاین اجرا شود.\"},{\"kind\":\"quote\",\"text\":\"دقت تبدیل صدا به متن برای فارسی معمولاً پایین‌تر از انگلیسی است؛ ضبط واضح و بدون نویز می‌تواند کیفیت خروجی را بهبود بخشد.\"}],\"facts\":[],\"hashtags\":[\"#صدا_به_متن\",\"#محصولیت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    "e225f8d48d7a7685cbbd6c35bb22d7a4fd00505b": {
+      "data": {
+        "title": "Timothée Chalamet urges AI guardrails on SNL finale",
+        "type": "news",
+        "entities": [
+          "Timothée Chalamet",
+          "AI industry"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "During his fourth appearance as host of Saturday Night Live, Timothée Chalamet closed the show with a strong reminder that the AI industry needs clear guardrails."
+          },
+          {
+            "kind": "paragraph",
+            "text": "He used an explicit F‑word to stress his frustration, turning a comedy stage into a platform for a serious call to action."
+          },
+          {
+            "kind": "heading",
+            "text": "Why it matters for you"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "AI systems are becoming more visible in everyday media, so public pressure can shape policy.",
+              "Developers and regulators are listening to high‑profile voices when they demand safety measures.",
+              "For Iranian readers, the discussion highlights the global push for responsible AI, which may affect local adoption and regulation."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "What you can do today: follow reputable AI news sources, share the clip with a brief comment, and consider joining online discussions about AI ethics."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Timothée Chalamet ended his fourth stint hosting “Saturday Night Live” with an F‑bomb and a plea to the AI industry.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#Ethics"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Timothée Chalamet urges AI guardrails on SNL finale\",\"type\":\"news\",\"entities\":[\"Timothée Chalamet\",\"AI industry\"],\"angle\":\"global_ai_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"During his fourth appearance as host of Saturday Night Live, Timothée Chalamet closed the show with a strong reminder that the AI industry needs clear guardrails.\"},{\"kind\":\"paragraph\",\"text\":\"He used an explicit F‑word to stress his frustration, turning a comedy stage into a platform for a serious call to action.\"},{\"kind\":\"heading\",\"text\":\"Why it matters for you\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"AI systems are becoming more visible in everyday media, so public pressure can shape policy.\",\"Developers and regulators are listening to high‑profile voices when they demand safety measures.\",\"For Iranian readers, the discussion highlights the global push for responsible AI, which may affect local adoption and regulation.\" ]},{\"kind\":\"paragraph\",\"text\":\"What you can do today: follow reputable AI news sources, share the clip with a brief comment, and consider joining online discussions about AI ethics.\"}],\"facts\":[{\"claim\":\"Timothée Chalamet ended his fourth stint hosting “Saturday Night Live” with an F‑bomb and a plea to the AI industry.\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#Ethics\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    "fe83313a0cc004d19eba1dd6a1eed62242dc7777": {
+      "data": {
+        "title": "Timothée Chalamet urges AI guardrails on SNL finale",
+        "type": "news",
+        "entities": [
+          "Timothée Chalamet",
+          "AI industry"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "During his fourth stint as host of Saturday Night Live, Timothée Chalamet closed the show with a blunt reminder that the AI industry needs clear guardrails."
+          },
+          {
+            "kind": "paragraph",
+            "text": "He used an explicit F‑word to emphasize his frustration, turning a comedy stage into a platform for a serious call to action."
+          },
+          {
+            "kind": "heading",
+            "text": "Why it matters for you"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "AI systems are becoming more visible in everyday media, so public pressure can shape policy.",
+              "Developers and regulators pay attention when high‑profile voices demand safety measures.",
+              "For Iranian readers, the global push for responsible AI may influence local adoption and regulation."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "What you can do today: follow reputable AI news sources, share the clip with a brief comment, and consider joining online discussions about AI ethics."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F‑bomb and a plea to the AI industry.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#Ethics"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Timothée Chalamet urges AI guardrails on SNL finale\",\"type\":\"news\",\"entities\":[\"Timothée Chalamet\",\"AI industry\"],\"angle\":\"global_ai_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"During his fourth stint as host of Saturday Night Live, Timothée Chalamet closed the show with a blunt reminder that the AI industry needs clear guardrails.\"},{\"kind\":\"paragraph\",\"text\":\"He used an explicit F‑word to emphasize his frustration, turning a comedy stage into a platform for a serious call to action.\"},{\"kind\":\"heading\",\"text\":\"Why it matters for you\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"AI systems are becoming more visible in everyday media, so public pressure can shape policy.\",\"Developers and regulators pay attention when high‑profile voices demand safety measures.\",\"For Iranian readers, the global push for responsible AI may influence local adoption and regulation.\"]},{\"kind\":\"paragraph\",\"text\":\"What you can do today: follow reputable AI news sources, share the clip with a brief comment, and consider joining online discussions about AI ethics.\"}],\"facts\":[{\"claim\":\"Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F‑bomb and a plea to the AI industry.\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#Ethics\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    "c78b6351bf2669748af29eeb3eec9e340cc6d606": {
+      "data": {
+        "title": "Avoid vague prompts: make your chatbot understand you",
+        "type": "short_tip",
+        "entities": [
+          "Claude"
+        ],
+        "angle": "en_common_mistake",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A frequent mistake is asking a chatbot something like “Explain AI” – the request is too vague, so the answer can be generic or miss the point you need."
+          },
+          {
+            "kind": "heading",
+            "text": "Fix it in two lines"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Add context: \"Explain how transformer models work in simple terms for a beginner who knows basic Python.\"",
+              "Specify the format you want, e.g., \"Give me a 3‑bullet summary.\""
+            ]
+          },
+          {
+            "kind": "code",
+            "text": "# Before\nresponse = chatbot.ask(\"Explain AI\")\n\n# After\nprompt = \"Explain how transformer models work in simple terms for a beginner who knows basic Python. Provide a 3‑bullet summary.\"\nresponse = chatbot.ask(prompt)"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#prompting",
+          "#chatbots"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Avoid vague prompts: make your chatbot understand you\",\"type\":\"short_tip\",\"entities\":[\"Claude\"],\"angle\":\"en_common_mistake\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"A frequent mistake is asking a chatbot something like “Explain AI” – the request is too vague, so the answer can be generic or miss the point you need.\"},{\"kind\":\"heading\",\"text\":\"Fix it in two lines\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Add context: \\\"Explain how transformer models work in simple terms for a beginner who knows basic Python.\\\"\",\"Specify the format you want, e.g., \\\"Give me a 3‑bullet summary.\\\"\"]},{\"kind\":\"code\",\"text\":\"# Before\\nresponse = chatbot.ask(\\\"Explain AI\\\")\\n\\n# After\\nprompt = \\\"Explain how transformer models work in simple terms for a beginner who knows basic Python. Provide a 3‑bullet summary.\\\"\\nresponse = chatbot.ask(prompt)\"}],\"facts\":[],\"hashtags\":[\"#prompting\",\"#chatbots\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    "c58ca491dd9ca39f494b618996b79b35ea10db93": {
+      "data": {
+        "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "mistake_to_fix",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "بسیاری از کاربران فارسی‌زبان وقتی با هوش مصنوعی کار می‌کنن، سؤال یا درخواستشون رو به صورت کلی می‌نویسن مثل «یک متن خوب بنویس» یا «به من کد بده». این «دستورات کلی» باعث می‌شه مدل پاسخ‌های عمومی و گاهی نامربوط بده که زمان اصلاح و تصحیح می‌برد."
+          },
+          {
+            "kind": "heading",
+            "text": "چرا این کار دردسر می‌سازد"
+          },
+          {
+            "kind": "paragraph",
+            "text": "مدل‌های زبانی برای تولید دقیق محتوا نیاز به زمینه و جزئیات دارند. وقتی جزئیات کم باشه، خروجی ممکنه خیلی کوتاه، تکراری یا حتی نادرست باشه؛ مثلاً یک مقاله کوتاه به جای گزارش کامل یا کدی که توابع اصلیش گمشده."
+          },
+          {
+            "kind": "heading",
+            "text": "راه‌حل: پرامپت واضح و مرحله‌ای"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "هدف واضح: بگو دقیقاً چه می‌خوای (مثلاً «یک مقاله ۳۰۰ کلمه‌ای دربارهٔ مزایای انرژی خورشیدی برای خانه‌های شهری»).",
+              "ساختار درخواست: «مقدمه ۲ جمله، بدنه ۳ نکته با مثال، نتیجه‌گیری ۱ جمله».",
+              "محدودیت‌ها: اگر می‌خوای متن رسمی یا دوستانه باشه، صراحتاً بگو (مثلاً «لحن رسمی»)."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "مثال قبل/بعد:\nقبل: «یک متن دربارهٔ هوش مصنوعی بنویس». \nبعد: «یک مقاله ۴۰۰ کلمه‌ای دربارهٔ کاربردهای هوش مصنوعی در آموزش، شامل مقدمه ۲ جمله، ۳ مثال عملی در مدارس، و نتیجه‌گیری ۲ جمله؛ لحن ساده و برای معلمین دبیرستان»."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#پرامپت",
+          "#آموزش"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده\",\n  \"type\": \"tutorial\",\n  \"entities\": [],\n  \"angle\": \"mistake_to_fix\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"بسیاری از کاربران فارسی‌زبان وقتی با هوش مصنوعی کار می‌کنن، سؤال یا درخواستشون رو به صورت کلی می‌نویسن مثل «یک متن خوب بنویس» یا «به من کد بده». این «دستورات کلی» باعث می‌شه مدل پاسخ‌های عمومی و گاهی نامربوط بده که زمان اصلاح و تصحیح می‌برد.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"چرا این کار دردسر می‌سازد\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"مدل‌های زبانی برای تولید دقیق محتوا نیاز به زمینه و جزئیات دارند. وقتی جزئیات کم باشه، خروجی ممکنه خیلی کوتاه، تکراری یا حتی نادرست باشه؛ مثلاً یک مقاله کوتاه به جای گزارش کامل یا کدی که توابع اصلیش گمشده.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"راه‌حل: پرامپت واضح و مرحله‌ای\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": true,\n      \"items\": [\n        \"هدف واضح: بگو دقیقاً چه می‌خوای (مثلاً «یک مقاله ۳۰۰ کلمه‌ای دربارهٔ مزایای انرژی خورشیدی برای خانه‌های شهری»).\",\n        \"ساختار درخواست: «مقدمه ۲ جمله، بدنه ۳ نکته با مثال، نتیجه‌گیری ۱ جمله».\",\n        \"محدودیت‌ها: اگر می‌خوای متن رسمی یا دوستانه باشه، صراحتاً بگو (مثلاً «لحن رسمی»).\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"مثال قبل/بعد:\\nقبل: «یک متن دربارهٔ هوش مصنوعی بنویس». \\nبعد: «یک مقاله ۴۰۰ کلمه‌ای دربارهٔ کاربردهای هوش مصنوعی در آموزش، شامل مقدمه ۲ جمله، ۳ مثال عملی در مدارس، و نتیجه‌گیری ۲ جمله؛ لحن ساده و برای معلمین دبیرستان».\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#پرامپت\", \"#آموزش\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-20T23:02:11+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T20:18:19+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-    },
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
-    },
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-18T20:38:35+00:00",
       "kind": "request_failed",
@@ -2157,32 +2420,74 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T23:02:11+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T23:02:11+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T23:02:11+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T23:02:11+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T23:02:11+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-20T23:02:11+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 8,
+      "items": 7,
       "error": "",
-      "checked_at": "2026-12-20T09:53:50+00:00"
+      "checked_at": "2026-12-20T23:02:12+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-20T09:53:50+00:00"
+      "checked_at": "2026-12-20T23:02:12+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 4,
+      "items": 2,
       "error": "",
-      "checked_at": "2026-12-20T09:53:50+00:00"
+      "checked_at": "2026-12-20T23:02:12+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-20T09:53:50+00:00"
+      "checked_at": "2026-12-20T23:02:12+00:00"
+    },
+    "arstechnica-ai": {
+      "status": "ok",
+      "items": 4,
+      "error": "",
+      "checked_at": "2026-12-20T23:02:12+00:00"
     }
   },
   "sources_daily": {
@@ -2278,6 +2583,44 @@
           "source": "techcrunch-ai",
           "status": "ok",
           "items": 8,
+          "error": ""
+        }
+      ]
+    },
+    "2026-12-21": {
+      "worked": 5,
+      "failed": 0,
+      "blocked": 0,
+      "items": 21,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 7,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 2,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 4,
           "error": ""
         }
       ]
@@ -2454,6 +2797,41 @@
           "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
           "platforms": {
             "telegram": "2026-12-20T10:10:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-21": {
+      "generated_at": "2026-12-20T23:02:11+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261220_13a2ce",
+          "language": "fa",
+          "angle": "tool_for_transcription",
+          "title": "چند گزینهٔ رایگان برای تبدیل صدا به متن در جلسات و یادداشت‌های صوتی",
+          "platforms": {
+            "telegram": "2026-12-21T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261220_625048",
+          "language": "en",
+          "angle": "en_common_mistake",
+          "title": "Avoid vague prompts: make your chatbot understand you",
+          "platforms": {
+            "telegram": "2026-12-21T05:21:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261220_da72d6",
+          "language": "fa",
+          "angle": "mistake_to_fix",
+          "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+          "platforms": {
+            "telegram": "2026-12-21T06:17:00+00:00"
           },
           "score": 10.0
         }
@@ -2866,6 +3244,97 @@
           }
         ]
       }
+    },
+    "2026-12-21": {
+      "at": "2026-12-20T23:02:11+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261220_13a2ce",
+          "language": "fa",
+          "angle": "tool_for_transcription",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-21T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261220_625048",
+          "language": "en",
+          "angle": "en_common_mistake",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-21T05:21:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261220_da72d6",
+          "language": "fa",
+          "angle": "mistake_to_fix",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-21T06:17:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [
+        {
+          "language": "en",
+          "angle": "global_ai_update",
+          "score": 9.65,
+          "issue_codes": [
+            "unsupported_date"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 5,
+        "ok": 5,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 13,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 7,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 2,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 4,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -2878,8 +3347,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 251,
-    "generated": 16,
+    "collected": 264,
+    "generated": 19,
     "commands": 16
   },
   "daily": {
@@ -2914,6 +3383,11 @@
       },
       "published": {
         "telegram": 1
+      }
+    },
+    "2026-12-21": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -3134,198 +3608,6 @@
     "news_study_explained": "2026-12-20"
   },
   "proposed_angles": [
-    {
-      "id": "trend_18716959ec",
-      "label": "Trending topic: chatgpt",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «chatgpt» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Global post-election report | How we built Intelligent UI in ChatGPT | Introducing GPT-Live-1.2 with full-duplex video",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 12.0,
-      "created_at": "2026-12-18T20:56:51+00:00"
-    },
-    {
-      "id": "trend_eca7cd6bc8",
-      "label": "Trending topic: models",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «models» در 3 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How Deutsche Telekom turns conversation into connection | Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch | Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:huggingface,openai,techcrunch-ai",
-      "breaking": true,
-      "score": 11.0,
-      "created_at": "2026-12-18T20:56:51+00:00"
-    },
-    {
-      "id": "trend_92928743e8",
-      "label": "Trending topic: researchers",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «researchers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Staying in the loop: Measuring human oversight of agent-mediated AI research | Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-18T20:56:51+00:00"
-    },
-    {
-      "id": "gap_fa_tutorial",
-      "label": "شکاف محتوایی: tutorial (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "tutorial",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tutorial نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "tutorial"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-18T20:56:51+00:00"
-    },
-    {
-      "id": "prop_90526c48d6",
-      "label": "Source angle: From better models to faster inference with Etched",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/faster-inference-with-etched",
-      "source_title": "From better models to faster inference with Etched",
-      "source": "openai",
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "prop_52270233f3",
-      "label": "Source angle: How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "source": "openai",
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "prop_92c5dfee41",
-      "label": "Source angle: Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/business/customer-stories/qodo",
-      "source_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "source": "openai",
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "prop_ff9fa9c6a0",
-      "label": "Source angle: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source_title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "source": "huggingface",
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "prop_7c0b11573e",
-      "label": "Source angle: SmolSwarm: learning to collaborate through self-distillation",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: SmolSwarm: learning to collaborate through self-distillation",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/smolswarm",
-      "source_title": "SmolSwarm: learning to collaborate through self-distillation",
-      "source": "huggingface",
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "trend_e74b412081",
-      "label": "Trending topic: turn",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «turn» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
     {
       "id": "trend_09f0e15745",
       "label": "Trending topic: built",
@@ -3703,6 +3985,201 @@
       "breaking": false,
       "score": 6.5,
       "created_at": "2026-12-20T09:53:49+00:00"
+    },
+    {
+      "id": "prop_ddc1edcdb1",
+      "label": "Source angle: Anthropic wants to solve biology. It needs scientists’ help.",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source_title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "prop_a305dc8ef9",
+      "label": "Source angle: Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "source_title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "prop_4236eb1039",
+      "label": "Source angle: Mom sues Google, says Gemini urged teen daughter to run away",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "source_title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "prop_87fda8f6c8",
+      "label": "Source angle: Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "prop_6a226e2a23",
+      "label": "Source angle: US Senate passes new chip export controls",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: The House could take up the bill on Monday.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source_title": "US Senate passes new chip export controls",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "trend_951a29696c",
+      "label": "Trending topic: says",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «says» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Mom sues Google, says Gemini urged teen daughter to run away | FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 9.95,
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "trend_557d76cd12",
+      "label": "Trending topic: build",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «build» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How a small wealth firm puts ChatGPT, Codex, and dots to work | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "trend_f972aa5359",
+      "label": "Trending topic: human",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «human» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Staying in the loop: Measuring human oversight of agent-mediated AI research | ‘Dune’ director says ‘there’s no AI in the film’",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "trend_7740963d12",
+      "label": "Trending topic: his",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «his» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ | Timothée Chalamet closes SNL with a plea for AI guardrails | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:techcrunch-ai",
+      "breaking": false,
+      "score": 7.95,
+      "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "trend_2aefd12807",
+      "label": "Trending topic: while",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «while» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing GPT-Live-1.2 with full-duplex video | Qodo reviews code 1.5x as fast with 50% fewer tokens | Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,openai",
+      "breaking": false,
+      "score": 7.5,
+      "created_at": "2026-12-20T23:02:11+00:00"
     }
   ],
   "owner_inputs": [],
@@ -3882,59 +4359,72 @@
     }
   ],
   "trending": {
-    "day": "2026-12-20",
-    "updated_at": "2026-12-20T09:53:49+00:00",
+    "day": "2026-12-21",
+    "updated_at": "2026-12-20T23:02:11+00:00",
     "topics": [
       {
-        "topic": "chatgpt",
-        "count": 6,
+        "topic": "says",
+        "count": 4,
+        "sources": [
+          "arstechnica-ai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 9.95,
+        "sample_titles": [
+          "Mom sues Google, says Gemini urged teen daughter to run away",
+          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+        ]
+      },
+      {
+        "topic": "build",
+        "count": 2,
         "sources": [
           "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 10.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
-          "Global post-election report",
           "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "How we built Intelligent UI in ChatGPT"
+          "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
         ]
       },
       {
-        "topic": "openai",
-        "count": 6,
+        "topic": "human",
+        "count": 2,
         "sources": [
           "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 10.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
-          "From better models to faster inference with Etched",
-          "Global post-election report",
-          "How we built Intelligent UI in ChatGPT"
+          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "‘Dune’ director says ‘there’s no AI in the film’"
         ]
       },
       {
-        "topic": "models",
-        "count": 3,
+        "topic": "his",
+        "count": 4,
         "sources": [
-          "huggingface",
-          "openai",
           "techcrunch-ai"
         ],
-        "source_count": 3,
-        "fresh": false,
+        "source_count": 1,
+        "fresh": true,
         "breaking": false,
-        "score": 9.5,
+        "score": 7.95,
         "sample_titles": [
-          "From better models to faster inference with Etched",
-          "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
         ]
       },
       {
@@ -3955,67 +4445,52 @@
         ]
       },
       {
-        "topic": "means",
-        "count": 2,
+        "topic": "while",
+        "count": 3,
         "sources": [
-          "openai",
-          "techcrunch-ai"
+          "arstechnica-ai",
+          "openai"
         ],
         "source_count": 2,
         "fresh": false,
         "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Market beyond your means",
-          "OpenAI adds live video chat to ChatGPT"
-        ]
-      },
-      {
-        "topic": "real",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
+        "score": 7.5,
         "sample_titles": [
           "Introducing GPT-Live-1.2 with full-duplex video",
-          "Thinking Machines launches its real-time AI model in limited preview"
+          "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+          "Drone swarm talks like dolphins to hide military comms while hunting subs"
         ]
       },
       {
-        "topic": "researchers",
-        "count": 2,
+        "topic": "chatgpt",
+        "count": 4,
         "sources": [
-          "openai",
-          "techcrunch-ai"
+          "openai"
         ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
-        ]
-      },
-      {
-        "topic": "small",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
+        "source_count": 1,
         "fresh": false,
         "breaking": false,
         "score": 6.5,
         "sample_titles": [
           "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "Thinking Machines launches its real-time AI model in limited preview"
+          "How we built Intelligent UI in ChatGPT",
+          "Introducing GPT-Live-1.2 with full-duplex video"
+        ]
+      },
+      {
+        "topic": "openai",
+        "count": 4,
+        "sources": [
+          "openai"
+        ],
+        "source_count": 1,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "From better models to faster inference with Etched",
+          "How we built Intelligent UI in ChatGPT",
+          "Introducing GPT-Live-1.2 with full-duplex video"
         ]
       }
     ]
