@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T17:28:49+00:00",
+  "updated_at": "2026-12-20T17:29:08+00:00",
   "posts": [
     {
       "id": "p_20261219_eb3e71",
@@ -700,7 +700,7 @@
       "variants": {
         "telegram": {
           "platform": "telegram",
-          "status": "awaiting_approval",
+          "status": "skipped",
           "scheduled_at": "2026-12-20T07:46:00+00:00",
           "title": "",
           "text": "",
@@ -709,7 +709,7 @@
           "media": null,
           "attempts": 0,
           "next_attempt_at": null,
-          "last_error": "",
+          "last_error": "rejected by dashboard",
           "error_kind": "",
           "external_id": "",
           "published_at": null,
@@ -720,7 +720,7 @@
         }
       },
       "created_at": "2026-12-20T03:29:39+00:00",
-      "updated_at": "2026-12-20T03:29:39+00:00"
+      "updated_at": "2026-12-20T17:29:08+00:00"
     },
     {
       "id": "p_20261220_e89401",
@@ -831,7 +831,7 @@
       "variants": {
         "telegram": {
           "platform": "telegram",
-          "status": "awaiting_approval",
+          "status": "skipped",
           "scheduled_at": "2026-12-20T08:31:00+00:00",
           "title": "",
           "text": "",
@@ -840,7 +840,7 @@
           "media": null,
           "attempts": 0,
           "next_attempt_at": null,
-          "last_error": "",
+          "last_error": "rejected by dashboard",
           "error_kind": "",
           "external_id": "",
           "published_at": null,
@@ -851,7 +851,7 @@
         }
       },
       "created_at": "2026-12-20T03:29:39+00:00",
-      "updated_at": "2026-12-20T03:29:39+00:00"
+      "updated_at": "2026-12-20T17:29:08+00:00"
     },
     {
       "id": "p_20261220_29498e",
@@ -985,7 +985,7 @@
         }
       },
       "created_at": "2026-12-20T09:53:49+00:00",
-      "updated_at": "2026-12-20T17:28:49+00:00"
+      "updated_at": "2026-12-20T17:29:08+00:00"
     },
     {
       "id": "p_20261218_77762d",
