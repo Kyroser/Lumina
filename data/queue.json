@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T17:29:27+00:00",
+  "updated_at": "2026-12-20T17:29:46+00:00",
   "posts": [
     {
       "id": "p_20261219_eb3e71",
@@ -107,7 +107,7 @@
       "variants": {
         "telegram": {
           "platform": "telegram",
-          "status": "awaiting_approval",
+          "status": "queued",
           "scheduled_at": "2026-12-19T09:30:00+00:00",
           "title": "",
           "text": "",
@@ -122,12 +122,12 @@
           "published_at": null,
           "published_url": "",
           "assisted_pack_id": "",
-          "approved_by": "",
+          "approved_by": "dashboard",
           "meta": {}
         }
       },
       "created_at": "2026-12-19T09:11:09+00:00",
-      "updated_at": "2026-12-19T09:11:09+00:00"
+      "updated_at": "2026-12-20T17:29:46+00:00"
     },
     {
       "id": "p_20261219_0c028a",
@@ -226,7 +226,7 @@
       "variants": {
         "telegram": {
           "platform": "telegram",
-          "status": "awaiting_approval",
+          "status": "queued",
           "scheduled_at": "2026-12-20T04:30:00+00:00",
           "title": "",
           "text": "",
@@ -241,12 +241,12 @@
           "published_at": null,
           "published_url": "",
           "assisted_pack_id": "",
-          "approved_by": "",
+          "approved_by": "dashboard",
           "meta": {}
         }
       },
       "created_at": "2026-12-19T22:45:19+00:00",
-      "updated_at": "2026-12-19T22:45:19+00:00"
+      "updated_at": "2026-12-20T17:29:46+00:00"
     },
     {
       "id": "p_20261219_ca296f",
@@ -367,7 +367,7 @@
         }
       },
       "created_at": "2026-12-19T22:45:19+00:00",
-      "updated_at": "2026-12-20T17:29:27+00:00"
+      "updated_at": "2026-12-20T17:29:46+00:00"
     },
     {
       "id": "p_20261219_315806",
@@ -486,7 +486,7 @@
         }
       },
       "created_at": "2026-12-19T22:45:19+00:00",
-      "updated_at": "2026-12-20T17:29:27+00:00"
+      "updated_at": "2026-12-20T17:29:46+00:00"
     },
     {
       "id": "p_20261220_0456d0",
