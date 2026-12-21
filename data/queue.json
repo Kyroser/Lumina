@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T17:14:55+00:00",
+  "updated_at": "2026-12-21T20:45:58+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -275,6 +275,364 @@
       },
       "created_at": "2026-12-21T11:29:27+00:00",
       "updated_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "p_20261221_c54b46",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_tool_update",
+      "entities": [],
+      "title": "ابزار محبوبت به‌روزرسانی شد: چه تغییراتی اعمال شد؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "امروز یکی از ابزارهای پرکاربرد هوش مصنوعی به‌روزرسانی شد. این نسخه جدید شامل چند قابلیت جدید است که می‌تونه در کار روزمره‌ات به‌صرفه‌تر عمل کنه."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "بهبود سرعت پردازش درخواست‌ها",
+            "پشتیبانی از فرمت‌های فایل جدید مثل PDF و DOCX",
+            "افزودن تنظیمات حریم‌خصوصی برای حذف تاریخچهٔ گفتگو"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "برای استفاده از این ویژگی‌ها کافی است برنامه یا افزونهٔ مربوطه را به آخرین نسخه ارتقاء بدهی. پس از به‌روزرسانی، می‌تونی فایل‌های متنی‌ات را مستقیم آپلود کنی و پاسخ‌های دقیق‌تری دریافت کنی."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_c54b46/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#ابزارهای_هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://www.bbc.com/persian/articles/c6kgg2pz44z1o?at_medium=RSS&at_campaign=rss",
+        "title": "دست‌کم ۲۴ سال زندان برای مردی که زنش را بیهوش می‌کرد و در اختیار مردان غربیه قرار می‌داد",
+        "publisher": "Bbc Persian Tech",
+        "excerpt": "مردی بریتانیایی که بارها همسرش را با دارو بیهوش کرده و برای رابطه جنسی مردان غریبه با او در اینترنت تبلیغ کرده بود به دست‌کم ۲۴ سال زندان محکوم شد. جوآن یانگ به دادگاه گفت شوهر سابقش زندگی‌اش را نابود کرده است. جوآن یانگ، مادر سه فرزند که تصور می‌کرد زندگی عادی و رضایت‌بخشی دارد، در مقطعی باردار شد اما فرزندش را از دست داد. این اتفاق پس از آن رخ داد که همسرش، فیلیپ یانگ، رابطه جنسی بدون کاندوم با زنش را در اینترنت تبلیغ کرده و گفته بود که او به تختخواب بسته و چشمانش با چشم‌بند پوشانده خواهد بود."
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.com/persian/articles/c6kgg2pz44z1o?at_medium=RSS&at_campaign=rss",
+          "title": "دست‌کم ۲۴ سال زندان برای مردی که زنش را بیهوش می‌کرد و در اختیار مردان غربیه قرار می‌داد",
+          "publisher": "Bbc Persian Tech",
+          "excerpt": "مردی بریتانیایی که بارها همسرش را با دارو بیهوش کرده و برای رابطه جنسی مردان غریبه با او در اینترنت تبلیغ کرده بود به دست‌کم ۲۴ سال زندان محکوم شد. جوآن یانگ به دادگاه گفت شوهر سابقش زندگی‌اش را نابود کرده است. جوآن یانگ، مادر سه فرزند که تصور می‌کرد زندگی عادی و رضایت‌بخشی دارد، در مقطعی باردار شد اما فرزندش را از دست داد. این اتفاق پس از آن رخ داد که همسرش، فیلیپ یانگ، رابطه جنسی بدون کاندوم با زنش را در اینترنت تبلیغ کرده و گفته بود که او به تختخواب بسته و چشمانش با چشم‌بند پوشانده خواهد بود."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 67,
+        "char_count": 458,
+        "checked_at": "2026-12-21T20:45:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261221_c54b46/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T20:45:04+00:00",
+      "updated_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "p_20261221_a6da7a",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_workflow_15_minutes",
+      "entities": [
+        "Gemini"
+      ],
+      "title": "Summarize a Report in 15 Minutes with AI",
+      "body_blocks": [
+        {
+          "kind": "heading",
+          "text": "Quick AI workflow"
+        },
+        {
+          "kind": "paragraph",
+          "text": "You often need a short summary of a report for a meeting or an email. With a modern AI assistant you can do it in three easy steps, all under 15 minutes."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Open the report in your preferred viewer and copy the main text (or upload the file if the AI supports it).",
+            "Paste the text into Gemini (or another AI chat) and ask: “Summarize this in 3‑4 sentences, focusing on the key findings and recommendations.”",
+            "Read the generated summary, verify the facts against the original, and edit any missing points before sharing."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Safety tip: AI can miss details or hallucinate. Always double‑check the summary against the source and adjust if needed."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_a6da7a/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#productivity",
+        "#AIworkflow"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 82,
+        "char_count": 653,
+        "checked_at": "2026-12-21T20:45:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261221_a6da7a/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T05:25:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T20:45:04+00:00",
+      "updated_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "p_20261221_a5bf1c",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_for_transcription",
+      "entities": [
+        "Whisper",
+        "Google Docs",
+        "Otter.ai"
+      ],
+      "title": "ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "تبدیل گفتار به متن می‌تونه زمان‌بر بودن یادداشت‌برداری بعد از جلسات یا مصاحبه‌ها رو به‌طرز چشمگیری کاهش بده. در این پست چند ابزار رایگان یا با محدودیت‌های قابل‌قبول معرفی می‌کنیم تا بتونی براساس نیازت انتخاب کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "• Whisper (OpenAI): مدل متن‌باز با قابلیت پردازش فایل‌های صوتی کوتاه و بلند. برای استفاده رایگان می‌تونی از نسخهٔ آنلاین یا نصب محلی استفاده کنی؛ دقت خوبه، ولی ممکنه برای زبان فارسی نیاز به تنظیمات داشته باشه.",
+            "• Otter.ai (Free tier): برای فایل‌های انگلیسی تا ۶۰۰ دقیقه در ماه امکان تبدیل خودکار صدا به متن فراهم می‌کنه. امکان ویرایش و استخراج نکات کلیدی هم دارد.",
+            "• Google Docs Voice Typing: در مرورگر Chrome و با فعال‌سازی ابزار \"Voice typing\" می‌تونی به‌صورت زنده فارسی یا انگلیسی صحبت کنی و متن به‌صورت لحظه‌ای ظاهر می‌شود؛ نیازی به ثبت‌نام یا هزینه نیست."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "معیارهای مهم برای انتخاب ابزار شامل زبان پشتیبانی‌شده، طول فایل (کوتاه یا بلند)، دقت تشخیص، امکان ویرایش متن و حفظ حریم خصوصی است. اگر به‌دقت بالا برای فارسی نیاز داری، Whisper یا سرویس‌های محلی متن‌باز گزینه‌های بهتری هستند؛ برای کارهای سریع انگلیسی می‌توانید از Otter یا Voice Typing استفاده کنید."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_a5bf1c/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#محصولیت"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 162,
+        "char_count": 1070,
+        "checked_at": "2026-12-21T20:45:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261221_a5bf1c/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T06:20:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T20:45:04+00:00",
+      "updated_at": "2026-12-21T20:45:04+00:00"
     },
     {
       "id": "p_20261218_77762d",

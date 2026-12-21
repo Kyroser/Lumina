@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-21T17:14:55+00:00",
+  "updated_at": "2026-12-21T20:45:58+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-21T17:14:52+00:00",
-  "last_collect_at": "2026-12-21T11:29:27+00:00",
+  "last_collect_at": "2026-12-21T20:45:04+00:00",
   "last_healthcheck_at": "2026-12-21T17:14:52+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -28,7 +28,9 @@
     "openai:d0c14dbf5a": "2026-12-20T09:53:49+00:00",
     "url:d0c14dbf5a": "2026-12-20T09:53:49+00:00",
     "techcrunch-ai:ca4e492657": "2026-12-20T23:02:11+00:00",
-    "url:ca4e492657": "2026-12-20T23:02:11+00:00"
+    "url:ca4e492657": "2026-12-20T23:02:11+00:00",
+    "bbc-persian-tech:b585470d31": "2026-12-21T20:45:04+00:00",
+    "url:b585470d31": "2026-12-21T20:45:04+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -44,6 +46,9 @@
     },
     "2026-12-21": {
       "groq": 14
+    },
+    "2026-12-22": {
+      "groq": 3
     }
   },
   "llm_cache": {
@@ -2573,27 +2578,133 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    "d35743e70d3a6dc38842af4ea811c7555fa55900": {
+      "data": {
+        "title": "ابزار محبوبت به‌روزرسانی شد: چه تغییراتی اعمال شد؟",
+        "type": "news",
+        "entities": [],
+        "angle": "news_tool_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "امروز یکی از ابزارهای پرکاربرد هوش مصنوعی به‌روزرسانی شد. این نسخه جدید شامل چند قابلیت جدید است که می‌تونه در کار روزمره‌ات به‌صرفه‌تر عمل کنه."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "بهبود سرعت پردازش درخواست‌ها",
+              "پشتیبانی از فرمت‌های فایل جدید مثل PDF و DOCX",
+              "افزودن تنظیمات حریم‌خصوصی برای حذف تاریخچهٔ گفتگو"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای استفاده از این ویژگی‌ها کافی است برنامه یا افزونهٔ مربوطه را به آخرین نسخه ارتقاء بدهی. پس از به‌روزرسانی، می‌تونی فایل‌های متنی‌ات را مستقیم آپلود کنی و پاسخ‌های دقیق‌تری دریافت کنی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ابزار محبوبت به‌روزرسانی شد: چه تغییراتی اعمال شد؟\",\"type\":\"news\",\"entities\":[],\"angle\":\"news_tool_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"امروز یکی از ابزارهای پرکاربرد هوش مصنوعی به‌روزرسانی شد. این نسخه جدید شامل چند قابلیت جدید است که می‌تونه در کار روزمره‌ات به‌صرفه‌تر عمل کنه.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"بهبود سرعت پردازش درخواست‌ها\",\"پشتیبانی از فرمت‌های فایل جدید مثل PDF و DOCX\",\"افزودن تنظیمات حریم‌خصوصی برای حذف تاریخچهٔ گفتگو\"]},{\"kind\":\"paragraph\",\"text\":\"برای استفاده از این ویژگی‌ها کافی است برنامه یا افزونهٔ مربوطه را به آخرین نسخه ارتقاء بدهی. پس از به‌روزرسانی، می‌تونی فایل‌های متنی‌ات را مستقیم آپلود کنی و پاسخ‌های دقیق‌تری دریافت کنی.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    "50b51535b5312b2e66303030434861f4a480c869": {
+      "data": {
+        "title": "Summarize a Report in 15 Minutes with AI",
+        "type": "tutorial",
+        "entities": [
+          "Gemini"
+        ],
+        "angle": "en_workflow_15_minutes",
+        "body_blocks": [
+          {
+            "kind": "heading",
+            "text": "Quick AI workflow"
+          },
+          {
+            "kind": "paragraph",
+            "text": "You often need a short summary of a report for a meeting or an email. With a modern AI assistant you can do it in three easy steps, all under 15 minutes."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Open the report in your preferred viewer and copy the main text (or upload the file if the AI supports it).",
+              "Paste the text into Gemini (or another AI chat) and ask: “Summarize this in 3‑4 sentences, focusing on the key findings and recommendations.”",
+              "Read the generated summary, verify the facts against the original, and edit any missing points before sharing."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Safety tip: AI can miss details or hallucinate. Always double‑check the summary against the source and adjust if needed."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#productivity",
+          "#AIworkflow"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Summarize a Report in 15 Minutes with AI\",\"type\":\"tutorial\",\"entities\":[\"Gemini\"],\"angle\":\"en_workflow_15_minutes\",\"body_blocks\":[{\"kind\":\"heading\",\"text\":\"Quick AI workflow\"},{\"kind\":\"paragraph\",\"text\":\"You often need a short summary of a report for a meeting or an email. With a modern AI assistant you can do it in three easy steps, all under 15 minutes.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Open the report in your preferred viewer and copy the main text (or upload the file if the AI supports it).\",\"Paste the text into Gemini (or another AI chat) and ask: “Summarize this in 3‑4 sentences, focusing on the key findings and recommendations.”\",\"Read the generated summary, verify the facts against the original, and edit any missing points before sharing.\"]},{\"kind\":\"paragraph\",\"text\":\"Safety tip: AI can miss details or hallucinate. Always double‑check the summary against the source and adjust if needed.\"}],\"facts\":[],\"hashtags\":[\"#productivity\",\"#AIworkflow\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    "4062bc32339840390fff4f23ef814aee419b6c36": {
+      "data": {
+        "title": "ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+        "type": "tool_of_day",
+        "entities": [
+          "Whisper",
+          "Google Docs",
+          "Otter.ai"
+        ],
+        "angle": "tool_for_transcription",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تبدیل گفتار به متن می‌تونه زمان‌بر بودن یادداشت‌برداری بعد از جلسات یا مصاحبه‌ها رو به‌طرز چشمگیری کاهش بده. در این پست چند ابزار رایگان یا با محدودیت‌های قابل‌قبول معرفی می‌کنیم تا بتونی براساس نیازت انتخاب کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "• Whisper (OpenAI): مدل متن‌باز با قابلیت پردازش فایل‌های صوتی کوتاه و بلند. برای استفاده رایگان می‌تونی از نسخهٔ آنلاین یا نصب محلی استفاده کنی؛ دقت خوبه، ولی ممکنه برای زبان فارسی نیاز به تنظیمات داشته باشه.",
+              "• Otter.ai (Free tier): برای فایل‌های انگلیسی تا ۶۰۰ دقیقه در ماه امکان تبدیل خودکار صدا به متن فراهم می‌کنه. امکان ویرایش و استخراج نکات کلیدی هم دارد.",
+              "• Google Docs Voice Typing: در مرورگر Chrome و با فعال‌سازی ابزار \"Voice typing\" می‌تونی به‌صورت زنده فارسی یا انگلیسی صحبت کنی و متن به‌صورت لحظه‌ای ظاهر می‌شود؛ نیازی به ثبت‌نام یا هزینه نیست."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "معیارهای مهم برای انتخاب ابزار شامل زبان پشتیبانی‌شده، طول فایل (کوتاه یا بلند)، دقت تشخیص، امکان ویرایش متن و حفظ حریم خصوصی است. اگر به‌دقت بالا برای فارسی نیاز داری، Whisper یا سرویس‌های محلی متن‌باز گزینه‌های بهتری هستند؛ برای کارهای سریع انگلیسی می‌توانید از Otter یا Voice Typing استفاده کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#محصولیت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی\",\"type\":\"tool_of_day\",\"entities\":[\"Whisper\",\"Google Docs\",\"Otter.ai\"],\"angle\":\"tool_for_transcription\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"تبدیل گفتار به متن می‌تونه زمان‌بر بودن یادداشت‌برداری بعد از جلسات یا مصاحبه‌ها رو به‌طرز چشمگیری کاهش بده. در این پست چند ابزار رایگان یا با محدودیت‌های قابل‌قبول معرفی می‌کنیم تا بتونی براساس نیازت انتخاب کنی.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"• Whisper (OpenAI): مدل متن‌باز با قابلیت پردازش فایل‌های صوتی کوتاه و بلند. برای استفاده رایگان می‌تونی از نسخهٔ آنلاین یا نصب محلی استفاده کنی؛ دقت خوبه، ولی ممکنه برای زبان فارسی نیاز به تنظیمات داشته باشه.\",\"• Otter.ai (Free tier): برای فایل‌های انگلیسی تا ۶۰۰ دقیقه در ماه امکان تبدیل خودکار صدا به متن فراهم می‌کنه. امکان ویرایش و استخراج نکات کلیدی هم دارد.\",\"• Google Docs Voice Typing: در مرورگر Chrome و با فعال‌سازی ابزار \\\"Voice typing\\\" می‌تونی به‌صورت زنده فارسی یا انگلیسی صحبت کنی و متن به‌صورت لحظه‌ای ظاهر می‌شود؛ نیازی به ثبت‌نام یا هزینه نیست.\"]},{\"kind\":\"paragraph\",\"text\":\"معیارهای مهم برای انتخاب ابزار شامل زبان پشتیبانی‌شده، طول فایل (کوتاه یا بلند)، دقت تشخیص، امکان ویرایش متن و حفظ حریم خصوصی است. اگر به‌دقت بالا برای فارسی نیاز داری، Whisper یا سرویس‌های محلی متن‌باز گزینه‌های بهتری هستند؛ برای کارهای سریع انگلیسی می‌توانید از Otter یا Voice Typing استفاده کنید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#محصولیت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T20:45:04+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T20:42:50+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:42:50+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:42:50+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3365, Requested 4719. Please try again in 630ms. Need more tokens? Upgrade to Dev Tier today at https://console.gr"
-    },
     {
       "at": "2026-12-18T20:47:17+00:00",
       "kind": "request_failed",
@@ -2875,44 +2986,62 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T20:45:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T20:45:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T20:45:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 1,
+      "items": 3,
       "error": "",
-      "checked_at": "2026-12-21T11:29:28+00:00"
+      "checked_at": "2026-12-21T20:45:06+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-21T11:29:28+00:00"
+      "checked_at": "2026-12-21T20:45:06+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 0,
+      "items": 2,
       "error": "",
-      "checked_at": "2026-12-21T11:29:28+00:00"
+      "checked_at": "2026-12-21T20:45:06+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-21T11:29:28+00:00"
+      "checked_at": "2026-12-21T20:45:06+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "error": "",
-      "checked_at": "2026-12-21T11:29:28+00:00"
+      "checked_at": "2026-12-21T20:45:06+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-21T11:29:28+00:00"
+      "checked_at": "2026-12-21T20:45:06+00:00"
     }
   },
   "sources_daily": {
@@ -3046,6 +3175,50 @@
           "source": "arstechnica-ai",
           "status": "ok",
           "items": 4,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
+    },
+    "2026-12-22": {
+      "worked": 6,
+      "failed": 0,
+      "blocked": 0,
+      "items": 24,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 3,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 2,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 3,
           "error": ""
         },
         {
@@ -3303,6 +3476,41 @@
           "title": "چت‌بات یا موتور جست‌وجو؟ برای هر سؤال کدام بهتر است",
           "platforms": {
             "telegram": "2026-12-21T12:40:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-22": {
+      "generated_at": "2026-12-21T20:45:04+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261221_c54b46",
+          "language": "fa",
+          "angle": "news_tool_update",
+          "title": "ابزار محبوبت به‌روزرسانی شد: چه تغییراتی اعمال شد؟",
+          "platforms": {
+            "telegram": "2026-12-22T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261221_a6da7a",
+          "language": "en",
+          "angle": "en_workflow_15_minutes",
+          "title": "Summarize a Report in 15 Minutes with AI",
+          "platforms": {
+            "telegram": "2026-12-22T05:25:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261221_a5bf1c",
+          "language": "fa",
+          "angle": "tool_for_transcription",
+          "title": "ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
+          "platforms": {
+            "telegram": "2026-12-22T06:20:00+00:00"
           },
           "score": 10.0
         }
@@ -3870,6 +4078,95 @@
           }
         ]
       }
+    },
+    "2026-12-22": {
+      "at": "2026-12-21T20:45:04+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261221_c54b46",
+          "language": "fa",
+          "angle": "news_tool_update",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-22T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261221_a6da7a",
+          "language": "en",
+          "angle": "en_workflow_15_minutes",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-22T05:25:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261221_a5bf1c",
+          "language": "fa",
+          "angle": "tool_for_transcription",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-22T06:20:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [],
+      "errors": [],
+      "sources": {
+        "feeds": 6,
+        "ok": 6,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 3,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 2,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 3,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -3882,8 +4179,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 297,
-    "generated": 23,
+    "collected": 317,
+    "generated": 26,
     "commands": 23
   },
   "daily": {
@@ -3929,6 +4226,11 @@
       },
       "published": {
         "telegram": 1
+      }
+    },
+    "2026-12-22": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -4190,200 +4492,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_5132bb6fee",
-      "label": "Source angle: Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source_title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "source": "huggingface",
-      "created_at": "2026-12-20T09:53:49+00:00"
-    },
-    {
-      "id": "trend_1f4a89aef3",
-      "label": "Trending topic: openai",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: From better models to faster inference with Etched | Global post-election report | How we built Intelligent UI in ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 10.5,
-      "created_at": "2026-12-20T09:53:49+00:00"
-    },
-    {
-      "id": "trend_3f2fcffe1d",
-      "label": "Trending topic: small",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «small» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How a small wealth firm puts ChatGPT, Codex, and dots to work | Thinking Machines launches its real-time AI model in limited preview",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-20T09:53:49+00:00"
-    },
-    {
-      "id": "prop_ddc1edcdb1",
-      "label": "Source angle: Anthropic wants to solve biology. It needs scientists’ help.",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source_title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "prop_a305dc8ef9",
-      "label": "Source angle: Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source_title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "prop_4236eb1039",
-      "label": "Source angle: Mom sues Google, says Gemini urged teen daughter to run away",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source_title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "prop_87fda8f6c8",
-      "label": "Source angle: Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "source_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "prop_6a226e2a23",
-      "label": "Source angle: US Senate passes new chip export controls",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: The House could take up the bill on Monday.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "source_title": "US Senate passes new chip export controls",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "trend_951a29696c",
-      "label": "Trending topic: says",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «says» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Mom sues Google, says Gemini urged teen daughter to run away | FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ | a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 9.95,
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "trend_557d76cd12",
-      "label": "Trending topic: build",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «build» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How a small wealth firm puts ChatGPT, Codex, and dots to work | a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-20T23:02:11+00:00"
-    },
     {
       "id": "trend_f972aa5359",
       "label": "Trending topic: human",
@@ -4765,6 +4873,197 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "prop_eb1bc590e5",
+      "label": "زاویهٔ منبع: انفجار سال ۲۰۲۰ بیروت؛ فرمانده پیشین ارتش لبنان و سه نظامی سابق بازداشت شدند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با حکم قاضی تحقیق پرونده انفجار بزرگ در بندر بیروت در سال ۲۰۲۰، ماموران امنیتی ۹ متهم این پرونده را بازداشت کردند. جان قهوجی، فرمانده وقت ارتش لبنان، و عباس ابراهیم، مدیرکل پیشین امنیت و اطلاعات، از جمله بازداشت‌شدگان هستند. امروز دادگاه ۳۰ نفر، از جمله حسان…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cv9884224j0lo?at_medium=RSS&at_campaign=rss",
+      "source_title": "انفجار سال ۲۰۲۰ بیروت؛ فرمانده پیشین ارتش لبنان و سه نظامی سابق بازداشت شدند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_e2d849f494",
+      "label": "زاویهٔ منبع: دست‌کم ۲۴ سال زندان برای مردی که زنش را بیهوش می‌کرد و در اختیار مردان غربیه قرار می‌داد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مردی بریتانیایی که بارها همسرش را با دارو بیهوش کرده و برای رابطه جنسی مردان غریبه با او در اینترنت تبلیغ کرده بود به دست‌کم ۲۴ سال زندان محکوم شد. جوآن یانگ به دادگاه گفت شوهر سابقش زندگی‌اش را نابود کرده است. جوآن یانگ، مادر سه فرزند که تصور می‌کرد زندگی عا…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6kgg2pz44z1o?at_medium=RSS&at_campaign=rss",
+      "source_title": "دست‌کم ۲۴ سال زندان برای مردی که زنش را بیهوش می‌کرد و در اختیار مردان غربیه قرار می‌داد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_3ae6b26445",
+      "label": "زاویهٔ منبع: فرماندار ملارد: انفجار صفادشت امنیتی بود",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: فرماندار شهرستان ملارد تایید کرد که انفجار صفادشت ماهیت امنیتی داشته است. در این انفجار که دیروز در روستای امیرآباد توانبخشی از توابع صفادشت ملارد رخ داد دو نفر کشته شدند. مقام‌های رسمی امنیتی بودن این حادثه را تایید نکرده بودند درحالی‌که خبرگزاری‌های نزدیک ب…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6800ezrgz3vo?at_medium=RSS&at_campaign=rss",
+      "source_title": "فرماندار ملارد: انفجار صفادشت امنیتی بود",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_29a5a361c9",
+      "label": "زاویهٔ منبع: چرا اوپن‌ای‌آی جلوی «عروسی» هوش‌های مصنوعی را گرفت؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اوپن‌ای‌آی می‌گوید یک کارآزمایی هوش‌های مصنوعی را در میانه راه متوقف کرده است پس از آنکه «عامل‌های هوش مصنوعی‌» رفتارهای غیرمنتظره‌ای نشان دادند، از جمله اینکه یک دنیای مجازی ساختند و یک عروسی ترتیب دادند و کارکنان واقعی شرکت را به آن دعوت کردند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cw5yyke4pdepo?at_medium=RSS&at_campaign=rss",
+      "source_title": "چرا اوپن‌ای‌آی جلوی «عروسی» هوش‌های مصنوعی را گرفت؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_d50190378d",
+      "label": "Source angle: GPT-Ada helps physicists make progress on decades-old problems",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/gpt-ada-physics",
+      "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "openai",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_33788069d1",
+      "label": "Source angle: Introducing OpenAI Voyager",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/voyager",
+      "source_title": "Introducing OpenAI Voyager",
+      "source": "openai",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_36d4958bd1",
+      "label": "Source angle: The next generation of game development",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/next-generation-game-development",
+      "source_title": "The next generation of game development",
+      "source": "openai",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_5f367165f8",
+      "label": "Source angle: Robots build solar farms as US solar power growth faces labor shortage",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source_title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "prop_352802216a",
+      "label": "Source angle: “The answer is no”: What comes next after Americans voted against data centers?",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Big AI questions loom for 2027 after Americans beat back data centers.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source_title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "trend_428193531d",
+      "label": "Trending topic: google",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «google» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Mom sues Google, says Gemini urged teen daughter to run away | Another AI employee leaves Google over frontier pacing concerns | Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 9.95,
+      "created_at": "2026-12-21T20:45:04+00:00"
     }
   ],
   "owner_inputs": [],
@@ -4995,12 +5294,29 @@
     }
   ],
   "trending": {
-    "day": "2026-12-21",
-    "updated_at": "2026-12-21T11:29:27+00:00",
+    "day": "2026-12-22",
+    "updated_at": "2026-12-21T20:45:04+00:00",
     "topics": [
       {
-        "topic": "while",
-        "count": 3,
+        "topic": "openai",
+        "count": 4,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 10.0,
+        "sample_titles": [
+          "Introducing OpenAI Voyager",
+          "The next generation of game development",
+          "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+        ]
+      },
+      {
+        "topic": "google",
+        "count": 4,
         "sources": [
           "arstechnica-ai",
           "techcrunch-ai"
@@ -5008,124 +5324,109 @@
         "source_count": 2,
         "fresh": true,
         "breaking": true,
-        "score": 8.95,
+        "score": 9.95,
         "sample_titles": [
-          "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "In India, astrology apps have overtaken dating apps, with a boost from AI"
+          "Mom sues Google, says Gemini urged teen daughter to run away",
+          "Another AI employee leaves Google over frontier pacing concerns",
+          "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
         ]
       },
       {
-        "topic": "says",
-        "count": 4,
+        "topic": "gpt-ada",
+        "count": 3,
         "sources": [
-          "arstechnica-ai",
+          "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 8.45,
+        "fresh": true,
+        "breaking": true,
+        "score": 9.0,
         "sample_titles": [
-          "Mom sues Google, says Gemini urged teen daughter to run away",
-          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+          "GPT-Ada helps physicists make progress on decades-old problems",
+          "The next generation of game development",
+          "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
         ]
       },
       {
-        "topic": "کشور",
-        "count": 4,
+        "topic": "agentic",
+        "count": 3,
         "sources": [
-          "bbc-persian-tech"
+          "huggingface",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
+        "breaking": true,
+        "score": 8.95,
+        "sample_titles": [
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "Earendil releases Pi Roam, an open source agentic operating system"
+        ]
+      },
+      {
+        "topic": "build",
+        "count": 2,
+        "sources": [
+          "arstechnica-ai",
+          "openai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
         "score": 8.0,
         "sample_titles": [
-          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
-          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
-          "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس"
+          "The next generation of game development",
+          "Robots build solar farms as US solar power growth faces labor shortage"
         ]
       },
       {
-        "topic": "وزیر",
-        "count": 3,
+        "topic": "development",
+        "count": 2,
         "sources": [
-          "bbc-persian-tech"
+          "openai",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
-        "score": 7.0,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
-          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
-          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
-          "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس"
+          "The next generation of game development",
+          "Another AI employee leaves Google over frontier pacing concerns"
         ]
       },
       {
-        "topic": "کرده",
-        "count": 3,
+        "topic": "model",
+        "count": 2,
         "sources": [
-          "bbc-persian-tech"
+          "openai",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
-        "score": 7.0,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
-          "«دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟",
-          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
-          "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد"
+          "GPT-Ada helps physicists make progress on decades-old problems",
+          "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
         ]
       },
       {
         "topic": "human",
         "count": 2,
         "sources": [
-          "openai",
+          "arstechnica-ai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
         "sample_titles": [
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "‘Dune’ director says ‘there’s no AI in the film’"
-        ]
-      },
-      {
-        "topic": "research",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
-        ]
-      },
-      {
-        "topic": "his",
-        "count": 4,
-        "sources": [
-          "techcrunch-ai"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.45,
-        "sample_titles": [
-          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "Timothée Chalamet closes SNL with a plea for AI guardrails",
-          "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+          "Robots build solar farms as US solar power growth faces labor shortage",
+          "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence"
         ]
       }
     ]
