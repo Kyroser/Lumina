@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-21T01:16:47+00:00",
+  "updated_at": "2026-12-21T03:51:38+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-21T01:16:47+00:00",
-  "last_collect_at": "2026-12-20T23:02:11+00:00",
+  "last_collect_at": "2026-12-21T03:49:15+00:00",
   "last_healthcheck_at": "2026-12-20T22:09:14+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -43,7 +43,7 @@
       "groq": 11
     },
     "2026-12-21": {
-      "groq": 6
+      "groq": 12
     }
   },
   "llm_cache": {
@@ -2154,45 +2154,301 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    "b7bb600a0ff7f84a1fc1367bd391aa97f8c4bcbd": {
+      "data": {
+        "title": "تمرین آخر هفته: ویدیو کوتاه با زیرنویس هوشمند بساز",
+        "type": "challenge",
+        "entities": [
+          "CapCut"
+        ],
+        "angle": "weekend_practice",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تو این آخر هفته یک ویدیو ۳۰‑ثانیه‌ای از لحظهٔ دل‌خواهت می‌گیری و با CapCut زیرنویس هوش مصنوعی می‌زنی. این کار نه فقط سرگرم‌کننده است، بلکه مهارت ویرایش و استفاده از AI را تقویت می‌کنه."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "ویدیو را با گوشی یا دوربین‌ات ضبط کن؛ صدا واضح باشد",
+              "CapCut را نصب کن (اگر در ایران در دسترس نباشد، می‌تونی از VPN استفاده کنی و وضعیت دسترسی را بررسی کن)",
+              "در بخش \"Subtitles\" گزینهٔ \"Auto‑Subtitle\" را فعال کن و صبر کن تا متن تولید شود",
+              "متن را ویرایش کن، زمان‌بندی را تنظیم کن و ویدیو را ذخیره کن"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "یک ویدیو کوتاه می‌تونه حس لحظه را برای همیشه ثبت کند",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#تمرین_آخر_هفته"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"تمرین آخر هفته: ویدیو کوتاه با زیرنویس هوشمند بساز\",\"type\":\"challenge\",\"entities\":[\"CapCut\"],\"angle\":\"weekend_practice\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"تو این آخر هفته یک ویدیو ۳۰‑ثانیه‌ای از لحظهٔ دل‌خواهت می‌گیری و با CapCut زیرنویس هوش مصنوعی می‌زنی. این کار نه فقط سرگرم‌کننده است، بلکه مهارت ویرایش و استفاده از AI را تقویت می‌کنه.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"ویدیو را با گوشی یا دوربین‌ات ضبط کن؛ صدا واضح باشد\",\"CapCut را نصب کن (اگر در ایران در دسترس نباشد، می‌تونی از VPN استفاده کنی و وضعیت دسترسی را بررسی کن)\",\"در بخش \\\"Subtitles\\\" گزینهٔ \\\"Auto‑Subtitle\\\" را فعال کن و صبر کن تا متن تولید شود\",\"متن را ویرایش کن، زمان‌بندی را تنظیم کن و ویدیو را ذخیره کن\"]},{\"kind\":\"quote\",\"text\":\"یک ویدیو کوتاه می‌تونه حس لحظه را برای همیشه ثبت کند\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#تمرین_آخر_هفته\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    "70e7ee29333cf11a1f48c1856b5fe03ecc523814": {
+      "data": {
+        "title": "Myth check: Bigger model isn’t always better",
+        "type": "explainer",
+        "entities": [
+          "Gemini"
+        ],
+        "angle": "en_ai_myth",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A common myth is that a larger AI model automatically means higher quality output. In reality, model size is just one factor; data quality, fine‑tuning, and the specific task matter a lot."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For example, a 7‑billion‑parameter model fine‑tuned on legal documents can outperform a 70‑billion‑parameter general‑purpose model when you need precise contract language."
+          },
+          {
+            "kind": "heading",
+            "text": "How to verify model suitability"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Check the model’s training data and fine‑tuning details (often listed in the provider’s docs).",
+              "Run a quick test on a small, representative sample of your own data.",
+              "Compare the results against a baseline or a known‑good reference."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "Always test before you trust the output."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIaccuracy",
+          "#MythBusting"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Myth check: Bigger model isn’t always better\",\"type\":\"explainer\",\"entities\":[\"Gemini\"],\"angle\":\"en_ai_myth\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"A common myth is that a larger AI model automatically means higher quality output. In reality, model size is just one factor; data quality, fine‑tuning, and the specific task matter a lot.\"},{\"kind\":\"paragraph\",\"text\":\"For example, a 7‑billion‑parameter model fine‑tuned on legal documents can outperform a 70‑billion‑parameter general‑purpose model when you need precise contract language.\"},{\"kind\":\"heading\",\"text\":\"How to verify model suitability\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Check the model’s training data and fine‑tuning details (often listed in the provider’s docs).\",\"Run a quick test on a small, representative sample of your own data.\",\"Compare the results against a baseline or a known‑good reference.\"]},{\"kind\":\"quote\",\"text\":\"Always test before you trust the output.\"}],\"facts\":[],\"hashtags\":[\"#AIaccuracy\",\"#MythBusting\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    "f1d10ee6bc93d69edc7830170aa149bd31c5eeb9": {
+      "data": {
+        "title": "دسترسی ابزارهای هوش مصنوعی از داخل ایران: چه‌کار کنیم؟",
+        "type": "guide",
+        "entities": [
+          "ChatGPT",
+          "Gemini",
+          "Claude",
+          "DeepSeek"
+        ],
+        "angle": "iran_access_reality",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در ایران دسترسی به برخی سرویس‌های هوش مصنوعی ممکنه به‌دلیل فیلتر یا محدودیت‌های مالی متغیر باشد. قبل از شروع، وضعیت فعلی هر سرویس را بررسی کن؛ اطلاعات ممکنه به‌سرعت تغییر کنه."
+          },
+          {
+            "kind": "heading",
+            "text": "چند گزینهٔ قابل‌دسترس"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر ChatGPT یا Gemini برایت مشکل‌ساز شد، می‌تونی از مدل‌های متن‌باز مثل دیپ‌سیک یا سرویس‌های استنتاجی گروک (Groq) استفاده کنی؛ این سرویس‌ها معمولاً دسترسی مستقیم بدون فیلترشکن دارند.",
+              "برای جستجوی پاسخ‌های دقیق می‌تونی از پرپلکسیتی یا اوپن‌روتر استفاده کنی؛ هر دو امکان استفاده از مدل‌های مختلف را در یک API فراهم می‌کنند.",
+              "اگر به ابزارهای کدنویسی نیاز داری، گیت‌هاب کوپایلوت یا کرسر گزینه‌های خوبی هستند؛ در اکثر موارد می‌تونی با یک VPN ساده به آنها وصل بشی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "همیشه قبل از خرید یا ثبت‌نام، صفحهٔ رسمی سرویس را چک کن و ببین وضعیت دسترسی از ایران در بخش «FAQs» یا «Support» ذکر شده یا نه. اگر اطلاعات واضح نیست، از یک VPN یا سرویس پروکسی موقت استفاده کن و عملکرد را تست کن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#دسترسی_ایران",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دسترسی ابزارها ممکن است تغییر کند؛ برای هر سرویس وضعیت فعلی را بررسی کنید."
+      },
+      "text": "{\"title\":\"دسترسی ابزارهای هوش مصنوعی از داخل ایران: چه‌کار کنیم؟\",\"type\":\"guide\",\"entities\":[\"ChatGPT\",\"Gemini\",\"Claude\",\"DeepSeek\"],\"angle\":\"iran_access_reality\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در ایران دسترسی به برخی سرویس‌های هوش مصنوعی ممکنه به‌دلیل فیلتر یا محدودیت‌های مالی متغیر باشد. قبل از شروع، وضعیت فعلی هر سرویس را بررسی کن؛ اطلاعات ممکنه به‌سرعت تغییر کنه.\"},{\"kind\":\"heading\",\"text\":\"چند گزینهٔ قابل‌دسترس\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر ChatGPT یا Gemini برایت مشکل‌ساز شد، می‌تونی از مدل‌های متن‌باز مثل دیپ‌سیک یا سرویس‌های استنتاجی گروک (Groq) استفاده کنی؛ این سرویس‌ها معمولاً دسترسی مستقیم بدون فیلترشکن دارند.\",\"برای جستجوی پاسخ‌های دقیق می‌تونی از پرپلکسیتی یا اوپن‌روتر استفاده کنی؛ هر دو امکان استفاده از مدل‌های مختلف را در یک API فراهم می‌کنند.\",\"اگر به ابزارهای کدنویسی نیاز داری، گیت‌هاب کوپایلوت یا کرسر گزینه‌های خوبی هستند؛ در اکثر موارد می‌تونی با یک VPN ساده به آنها وصل بشی.\"]},{\"kind\":\"paragraph\",\"text\":\"همیشه قبل از خرید یا ثبت‌نام، صفحهٔ رسمی سرویس را چک کن و ببین وضعیت دسترسی از ایران در بخش «FAQs» یا «Support» ذکر شده یا نه. اگر اطلاعات واضح نیست، از یک VPN یا سرویس پروکسی موقت استفاده کن و عملکرد را تست کن.\"}],\"facts\":[],\"hashtags\":[\"#دسترسی_ایران\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دسترسی ابزارها ممکن است تغییر کند؛ برای هر سرویس وضعیت فعلی را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    "4ce3bfb9086a4a4e3e5d7c650143fdeeb6792709": {
+      "data": {
+        "title": "دسترسی به ابزارهای هوش مصنوعی از داخل ایران: چه‌کار کنیم؟",
+        "type": "guide",
+        "entities": [
+          "Claude",
+          "DeepSeek",
+          "Groq",
+          "Perplexity",
+          "OpenRouter"
+        ],
+        "angle": "iran_access_reality",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در ایران ممکنه بعضی سرویس‌های هوش مصنوعی به‌دلیل فیلتر یا محدودیت‌های مالی دسترسی‌پذیر نباشند. پیش از استفاده، وضعیت فعلی هر سرویس را بررسی کن؛ شرایط می‌تونه سریع تغییر کند."
+          },
+          {
+            "kind": "heading",
+            "text": "گزینه‌های جایگزین قابل‌دسترس"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر دسترسی به سرویس‌های بزرگ مثل ChatGPT یا Gemini مشکل‌ساز شد، می‌تونی به مدل‌های متن‌باز مثل DeepSeek یا سرویس‌های استنتاجی مثل Groq مراجعه کنی؛ این سرویس‌ها معمولاً بدون نیاز به فیلترشکن کار می‌کنن (اما وضعیت دقیق را خودت تأیید کن).",
+              "برای دریافت پاسخ‌های دقیق و همراه با منبع، Perplexity یا OpenRouter گزینه‌های مناسبی هستند؛ هر دو امکان استفاده از مدل‌های مختلف را از طریق یک API فراهم می‌کنن.",
+              "اگر به ابزارهای کدنویسی نیاز داری، می‌تونی از Claude یا Cursor استفاده کنی؛ در بسیاری از موارد می‌توانی با یک VPN ساده به این سرویس‌ها وصل بشی (در صورت نیاز تست کن)."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "قبل از ثبت‌نام یا خرید، صفحهٔ رسمی سرویس را چک کن و ببین آیا بخش «دسترسی از ایران» توضیح داده شده یا نه. اگر اطلاعات واضح نیست، با یک VPN یا پروکسی موقت تست کن و عملکرد را ارزیابی کن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#دسترسی_ایران",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "وضعیت دسترسی ابزارها ممکن است تغییر کند؛ برای هر سرویس وضعیت فعلی را به‌صورت مستقیم بررسی کنید."
+      },
+      "text": "{\"title\":\"دسترسی به ابزارهای هوش مصنوعی از داخل ایران: چه‌کار کنیم؟\",\"type\":\"guide\",\"entities\":[\"Claude\",\"DeepSeek\",\"Groq\",\"Perplexity\",\"OpenRouter\"],\"angle\":\"iran_access_reality\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در ایران ممکنه بعضی سرویس‌های هوش مصنوعی به‌دلیل فیلتر یا محدودیت‌های مالی دسترسی‌پذیر نباشند. پیش از استفاده، وضعیت فعلی هر سرویس را بررسی کن؛ شرایط می‌تونه سریع تغییر کند.\"},{\"kind\":\"heading\",\"text\":\"گزینه‌های جایگزین قابل‌دسترس\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر دسترسی به سرویس‌های بزرگ مثل ChatGPT یا Gemini مشکل‌ساز شد، می‌تونی به مدل‌های متن‌باز مثل DeepSeek یا سرویس‌های استنتاجی مثل Groq مراجعه کنی؛ این سرویس‌ها معمولاً بدون نیاز به فیلترشکن کار می‌کنن (اما وضعیت دقیق را خودت تأیید کن).\",\"برای دریافت پاسخ‌های دقیق و همراه با منبع، Perplexity یا OpenRouter گزینه‌های مناسبی هستند؛ هر دو امکان استفاده از مدل‌های مختلف را از طریق یک API فراهم می‌کنن.\",\"اگر به ابزارهای کدنویسی نیاز داری، می‌تونی از Claude یا Cursor استفاده کنی؛ در بسیاری از موارد می‌توانی با یک VPN ساده به این سرویس‌ها وصل بشی (در صورت نیاز تست کن).\"]},{\"kind\":\"paragraph\",\"text\":\"قبل از ثبت‌نام یا خرید، صفحهٔ رسمی سرویس را چک کن و ببین آیا بخش «دسترسی از ایران» توضیح داده شده یا نه. اگر اطلاعات واضح نیست، با یک VPN یا پروکسی موقت تست کن و عملکرد را ارزیابی کن.\"}],\"facts\":[],\"hashtags\":[\"#دسترسی_ایران\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"وضعیت دسترسی ابزارها ممکن است تغییر کند؛ برای هر سرویس وضعیت فعلی را به‌صورت مستقیم بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    "78f928366eb3b65f4685e4f46d8d344f6d368be3": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان Cursor برای برنامه‌نویس‌های تازه‌کار کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Cursor"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Cursor یک ویرایشگر کد هوشمند با قابلیت تکمیل خودکار و توضیح کد است. نسخهٔ رایگان به‌صورت پایهٔ کامل کار می‌کند اما محدودیت‌هایی دارد که برای پروژه‌های بزرگ یا تیم‌ها می‌تونه مهم بشه."
+          },
+          {
+            "kind": "heading",
+            "text": "کدهای ساده و یادگیری"
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر تازه‌کار هستی و فقط می‌خوای توی تمرین‌های روزانه یا پروژه‌های کوچک کد بنویسی، نسخهٔ رایگان کافی است؛ می‌تونی از تکمیل هوشمند، توضیح خط به خط و جستجوی سریع در کد استفاده کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "پروژه‌های حرفه‌ای و تیمی"
+          },
+          {
+            "kind": "paragraph",
+            "text": "وقتی به قابلیت‌های پیشرفته مثل ادغام با مخازن تیمی، تنظیمات سفارشی‌سازی پیشرفته یا پردازش بزرگتر نیاز داری، ممکنه به پلن پرداختی فکر کنی. این پلن‌ها معمولاً امکان دسترسی به مدل‌های بزرگتر و اولویت پشتیبانی را فراهم می‌کنن."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "نسخهٔ رایگان: مناسب برای یادگیری، اسکریپت‌های کوتاه، تست ایده‌ها.",
+              "نسخهٔ پرداختی: برای تیم‌های توسعه، پروژه‌های بزرگ، نیاز به پشتیبانی سریع."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخهٔ رایگان می‌تونه برای اکثر کارهای روزمره کافی باشد؛ اما برای استفادهٔ مداوم در محیط‌های تجاری بهتر است گزینهٔ پولی را بررسی کنید.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#ابزارهای_کدنویسی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"آیا نسخهٔ رایگان Cursor برای برنامه‌نویس‌های تازه‌کار کافی است؟\",\n  \"type\": \"comparison\",\n  \"entities\": [\"Cursor\"],\n  \"angle\": \"free_vs_paid_verdict\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"Cursor یک ویرایشگر کد هوشمند با قابلیت تکمیل خودکار و توضیح کد است. نسخهٔ رایگان به‌صورت پایهٔ کامل کار می‌کند اما محدودیت‌هایی دارد که برای پروژه‌های بزرگ یا تیم‌ها می‌تونه مهم بشه.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"کدهای ساده و یادگیری\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر تازه‌کار هستی و فقط می‌خوای توی تمرین‌های روزانه یا پروژه‌های کوچک کد بنویسی، نسخهٔ رایگان کافی است؛ می‌تونی از تکمیل هوشمند، توضیح خط به خط و جستجوی سریع در کد استفاده کنی.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"پروژه‌های حرفه‌ای و تیمی\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"وقتی به قابلیت‌های پیشرفته مثل ادغام با مخازن تیمی، تنظیمات سفارشی‌سازی پیشرفته یا پردازش بزرگتر نیاز داری، ممکنه به پلن پرداختی فکر کنی. این پلن‌ها معمولاً امکان دسترسی به مدل‌های بزرگتر و اولویت پشتیبانی را فراهم می‌کنن.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"نسخهٔ رایگان: مناسب برای یادگیری، اسکریپت‌های کوتاه، تست ایده‌ها.\",\n        \"نسخهٔ پرداختی: برای تیم‌های توسعه، پروژه‌های بزرگ، نیاز به پشتیبانی سریع.\"\n      ]\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"نسخهٔ رایگان می‌تونه برای اکثر کارهای روزمره کافی باشد؛ اما برای استفادهٔ مداوم در محیط‌های تجاری بهتر است گزینهٔ پولی را بررسی کنید.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#ابزارهای_کدنویسی\", \"#هوش_مصنوعی\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    "35cf62cf4c063deac4d3c3cf352e4cccb809381b": {
+      "data": {
+        "title": "نسخهٔ رایگان Cursor کافی است یا باید به پلن پرداختی فکر کرد؟",
+        "type": "comparison",
+        "entities": [
+          "Cursor"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Cursor یک ویرایشگر کد هوشمند با تکمیل خودکار و توضیح خط به خط است. نسخهٔ رایگان امکانات پایه را فراهم می‌کند، ولی برخی قابلیت‌های پیشرفته ممکن است در پلن‌های پولی موجود باشد."
+          },
+          {
+            "kind": "heading",
+            "text": "استفاده برای یادگیری و پروژه‌های کوچک"
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر تازه‌کار هستید و فقط می‌خواهید کدهای کوتاه یا تمرین‌های روزانه بنویسید، نسخهٔ رایگان می‌تواند نیازهای شما را پوشش دهد؛ می‌توانید از تکمیل هوشمند، جستجوی سریع در کد و توضیح خط به خط بهره ببرید."
+          },
+          {
+            "kind": "heading",
+            "text": "وقتی به قابلیت‌های پیشرفته نیاز دارید"
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای پروژه‌های بزرگ‌تر، ادغام با مخازن تیمی یا دسترسی به مدل‌های بزرگ‌تر، ممکن است به پلن پرداختی فکر کنید. این گزینه‌ها می‌توانند سرعت کار را بالا ببرند، اما وضعیت دقیق آن‌ها بسته به برنامهٔ ارائه‌شده توسط تیم Cursor متفاوت است؛ بهتر است صفحهٔ رسمی را بررسی کنید."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "نسخهٔ رایگان: مناسب برای یادگیری، اسکریپت‌های کوتاه، تست ایده‌ها.",
+              "نسخهٔ پرداختی: ممکن است برای تیم‌های توسعه، پروژه‌های بزرگ یا نیاز به پشتیبانی سریع‌تر مفید باشد."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#کدنویسی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دربارهٔ پلن‌های پرداختی Cursor هنوز تأیید نشده؛ برای جزئیات قیمت و دسترسی به‌روز، صفحهٔ رسمی را بررسی کنید."
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان Cursor کافی است یا باید به پلن پرداختی فکر کرد؟\",\"type\":\"comparison\",\"entities\":[\"Cursor\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Cursor یک ویرایشگر کد هوشمند با تکمیل خودکار و توضیح خط به خط است. نسخهٔ رایگان امکانات پایه را فراهم می‌کند، ولی برخی قابلیت‌های پیشرفته ممکن است در پلن‌های پولی موجود باشد.\"},{\"kind\":\"heading\",\"text\":\"استفاده برای یادگیری و پروژه‌های کوچک\"},{\"kind\":\"paragraph\",\"text\":\"اگر تازه‌کار هستید و فقط می‌خواهید کدهای کوتاه یا تمرین‌های روزانه بنویسید، نسخهٔ رایگان می‌تواند نیازهای شما را پوشش دهد؛ می‌توانید از تکمیل هوشمند، جستجوی سریع در کد و توضیح خط به خط بهره ببرید.\"},{\"kind\":\"heading\",\"text\":\"وقتی به قابلیت‌های پیشرفته نیاز دارید\"},{\"kind\":\"paragraph\",\"text\":\"برای پروژه‌های بزرگ‌تر، ادغام با مخازن تیمی یا دسترسی به مدل‌های بزرگ‌تر، ممکن است به پلن پرداختی فکر کنید. این گزینه‌ها می‌توانند سرعت کار را بالا ببرند، اما وضعیت دقیق آن‌ها بسته به برنامهٔ ارائه‌شده توسط تیم Cursor متفاوت است؛ بهتر است صفحهٔ رسمی را بررسی کنید.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"نسخهٔ رایگان: مناسب برای یادگیری، اسکریپت‌های کوتاه، تست ایده‌ها.\",\"نسخهٔ پرداختی: ممکن است برای تیم‌های توسعه، پروژه‌های بزرگ یا نیاز به پشتیبانی سریع‌تر مفید باشد.\"]}],\"facts\":[],\"hashtags\":[\"#کدنویسی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دربارهٔ پلن‌های پرداختی Cursor هنوز تأیید نشده؛ برای جزئیات قیمت و دسترسی به‌روز، صفحهٔ رسمی را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T03:49:15+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
-    },
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:38:35+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7759, Requested 3984. Please try again in 28.0724…"
-    },
-    {
-      "at": "2026-12-18T20:42:50+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
-    },
     {
       "at": "2026-12-18T20:42:50+00:00",
       "kind": "ok",
@@ -2456,38 +2712,80 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T03:49:15+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T03:49:15+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T03:49:15+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T03:49:15+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T03:49:15+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T03:49:15+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 7,
+      "items": 3,
       "error": "",
-      "checked_at": "2026-12-20T23:02:12+00:00"
+      "checked_at": "2026-12-21T03:49:17+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-20T23:02:12+00:00"
+      "checked_at": "2026-12-21T03:49:17+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 2,
+      "items": 1,
       "error": "",
-      "checked_at": "2026-12-20T23:02:12+00:00"
+      "checked_at": "2026-12-21T03:49:17+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-20T23:02:12+00:00"
+      "checked_at": "2026-12-21T03:49:17+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2026-12-20T23:02:12+00:00"
+      "checked_at": "2026-12-21T03:49:17+00:00"
+    },
+    "bbc-persian-tech": {
+      "status": "ok",
+      "items": 8,
+      "error": "",
+      "checked_at": "2026-12-21T03:49:17+00:00"
     }
   },
   "sources_daily": {
@@ -2588,15 +2886,15 @@
       ]
     },
     "2026-12-21": {
-      "worked": 5,
+      "worked": 6,
       "failed": 0,
       "blocked": 0,
-      "items": 21,
+      "items": 24,
       "details": [
         {
           "source": "openai",
           "status": "ok",
-          "items": 7,
+          "items": 3,
           "error": ""
         },
         {
@@ -2608,7 +2906,7 @@
         {
           "source": "huggingface",
           "status": "ok",
-          "items": 2,
+          "items": 1,
           "error": ""
         },
         {
@@ -2621,6 +2919,12 @@
           "source": "arstechnica-ai",
           "status": "ok",
           "items": 4,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
           "error": ""
         }
       ]
@@ -2803,7 +3107,7 @@
       ]
     },
     "2026-12-21": {
-      "generated_at": "2026-12-20T23:02:11+00:00",
+      "generated_at": "2026-12-21T03:49:15+00:00",
       "posts": [
         {
           "post_id": "p_20261220_13a2ce",
@@ -2832,6 +3136,26 @@
           "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
           "platforms": {
             "telegram": "2026-12-21T06:17:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261221_8b67c0",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "title": "تمرین آخر هفته: ویدیو کوتاه با زیرنویس هوشمند بساز",
+          "platforms": {
+            "telegram": "2026-12-21T07:06:00+00:00"
+          },
+          "score": 9.3
+        },
+        {
+          "post_id": "p_20261221_e8f889",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "title": "Myth check: Bigger model isn’t always better",
+          "platforms": {
+            "telegram": "2026-12-21T07:56:00+00:00"
           },
           "score": 10.0
         }
@@ -3246,7 +3570,7 @@
       }
     },
     "2026-12-21": {
-      "at": "2026-12-20T23:02:11+00:00",
+      "at": "2026-12-21T03:49:15+00:00",
       "generated": [
         {
           "post_id": "p_20261220_13a2ce",
@@ -3277,6 +3601,26 @@
             "telegram": "2026-12-21T06:17:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261221_8b67c0",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "score": 9.3,
+          "platforms": {
+            "telegram": "2026-12-21T07:06:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261221_e8f889",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-21T07:56:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -3287,21 +3631,38 @@
           "issue_codes": [
             "unsupported_date"
           ]
+        },
+        {
+          "language": "fa",
+          "angle": "iran_access_reality",
+          "score": 7.55,
+          "issue_codes": [
+            "entity_cooldown",
+            "unverified_claim"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.6,
+          "issue_codes": [
+            "unverified_claim"
+          ]
         }
       ],
       "errors": [],
       "sources": {
-        "feeds": 5,
-        "ok": 5,
+        "feeds": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 13,
+        "new_items": 15,
         "results": [
           {
             "source": "openai",
             "status": "ok",
-            "items": 7,
+            "items": 3,
             "error": "",
             "url": "https://openai.com/news/rss.xml"
           },
@@ -3315,7 +3676,7 @@
           {
             "source": "huggingface",
             "status": "ok",
-            "items": 2,
+            "items": 1,
             "error": "",
             "url": "https://huggingface.co/blog/feed.xml"
           },
@@ -3332,6 +3693,13 @@
             "items": 4,
             "error": "",
             "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
           }
         ]
       }
@@ -3347,8 +3715,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 264,
-    "generated": 19,
+    "collected": 279,
+    "generated": 21,
     "commands": 16
   },
   "daily": {
@@ -3387,7 +3755,7 @@
     },
     "2026-12-21": {
       "planned": {
-        "telegram": 3
+        "telegram": 5
       }
     }
   },
@@ -3608,168 +3976,6 @@
     "news_study_explained": "2026-12-20"
   },
   "proposed_angles": [
-    {
-      "id": "trend_09f0e15745",
-      "label": "Trending topic: built",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «built» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: From better models to faster inference with Etched | How we built Intelligent UI in ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai",
-      "breaking": false,
-      "score": 4.5,
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "gap_fa_explainer",
-      "label": "شکاف محتوایی: explainer (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "explainer",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-19T03:43:17+00:00"
-    },
-    {
-      "id": "prop_e33993edb6",
-      "label": "Source angle: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every…",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source_title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "source": "huggingface",
-      "created_at": "2026-12-19T09:11:09+00:00"
-    },
-    {
-      "id": "gap_en_tool_of_day",
-      "label": "Content gap: tool_of_day (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tool_of_day",
-      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tool_of_day"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-19T09:11:09+00:00"
-    },
-    {
-      "id": "gap_en_short_tip",
-      "label": "Content gap: short_tip (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "No short_tip post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "short_tip"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-19T09:11:09+00:00"
-    },
-    {
-      "id": "gap_en_comparison",
-      "label": "Content gap: comparison (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "comparison",
-      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "comparison"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-19T09:11:09+00:00"
-    },
-    {
-      "id": "gap_en_challenge",
-      "label": "Content gap: challenge (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "challenge",
-      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "challenge"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-19T09:11:09+00:00"
-    },
-    {
-      "id": "prop_d8ad7ea2aa",
-      "label": "Source angle: EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-19T22:45:19+00:00"
-    },
-    {
-      "id": "prop_ec1a8f3751",
-      "label": "Source angle: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-19T22:45:19+00:00"
-    },
     {
       "id": "prop_b0564d8fb9",
       "label": "Source angle: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
@@ -4180,6 +4386,180 @@
       "breaking": false,
       "score": 7.5,
       "created_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "prop_26607a1cea",
+      "label": "زاویهٔ منبع: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: هنوز یک هفته از نخست‌وزیری گادی آیزنکوت نگذشته بود که دو عضو ارشد دولت پیشین اسرائیل او را متهم کردند که فرصت حمله به ایران را از این کشور گرفته است. حزب آیزنکوت هم در دفاع از او به آنچه نخست‌وزیر جدید درباره آمادگی برای حمله به ایران به دونالد ترامپ گفته بود…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cvwyy5pr4ky9o?at_medium=RSS&at_campaign=rss",
+      "source_title": "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "prop_d52009bb9b",
+      "label": "زاویهٔ منبع: با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: ترکیه در قبال دولت جدید اسرائیل به رهبری گادی آیزنکوت، موضعی محتاطانه اتخاذ کرده است. پس از سال‌ها تنش در دوران نخست‌وزیری بنیامین نتانیاهو، انتظار چندانی وجود ندارد که تغییر رهبری اسرائیل به بهبود روابط دو کشور منجر شود.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ck5y1yl5wxzjo?at_medium=RSS&at_campaign=rss",
+      "source_title": "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "prop_6d475e617d",
+      "label": "زاویهٔ منبع: لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: وزارت خارجه بریتانیا اعلام کرده است که «برای دولت عربستان سعودی تصریح کرده است» که همه دیپلمات‌های مستقر در بریتانیا باید به قوانین این کشور احترام بگذارند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmd773ygqx31o?at_medium=RSS&at_campaign=rss",
+      "source_title": "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "prop_dd5603764a",
+      "label": "زاویهٔ منبع: چرا دروغ گفتن کودکان همیشه نشانه بدی نیست؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: والدین ممکن است از اینکه کودکشان دروغ می‌گویند ناراحت باشند، اما کارشناسان می‌گویند این کار برای رشد فردی بچه‌ها اهمیت دارد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c5dj1x77xm7xo?at_medium=RSS&at_campaign=rss",
+      "source_title": "چرا دروغ گفتن کودکان همیشه نشانه بدی نیست؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "prop_e6105c9678",
+      "label": "Source angle: Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source_title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "prop_774d21f837",
+      "label": "Source angle: In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "trend_b028a00796",
+      "label": "موضوع داغ: دولت",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «دولت» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "trend_22efdfb55e",
+      "label": "موضوع داغ: کشور",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کشور» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "trend_cea7bda91c",
+      "label": "Trending topic: anthropic",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «anthropic» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Anthropic wants to solve biology. It needs scientists’ help. | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.45,
+      "created_at": "2026-12-21T03:49:15+00:00"
     }
   ],
   "owner_inputs": [],
@@ -4360,8 +4740,26 @@
   ],
   "trending": {
     "day": "2026-12-21",
-    "updated_at": "2026-12-20T23:02:11+00:00",
+    "updated_at": "2026-12-21T03:49:15+00:00",
     "topics": [
+      {
+        "topic": "while",
+        "count": 4,
+        "sources": [
+          "arstechnica-ai",
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 3,
+        "fresh": true,
+        "breaking": true,
+        "score": 12.0,
+        "sample_titles": [
+          "Introducing GPT-Live-1.2 with full-duplex video",
+          "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+        ]
+      },
       {
         "topic": "says",
         "count": 4,
@@ -4377,22 +4775,6 @@
           "Mom sues Google, says Gemini urged teen daughter to run away",
           "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
           "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
-        ]
-      },
-      {
-        "topic": "build",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld"
         ]
       },
       {
@@ -4428,8 +4810,40 @@
         ]
       },
       {
-        "topic": "research",
+        "topic": "دولت",
         "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
+          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+          "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد"
+        ]
+      },
+      {
+        "topic": "کشور",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
+          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+          "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد"
+        ]
+      },
+      {
+        "topic": "research",
+        "count": 2,
         "sources": [
           "openai",
           "techcrunch-ai"
@@ -4437,60 +4851,26 @@
         "source_count": 2,
         "fresh": false,
         "breaking": false,
-        "score": 7.5,
+        "score": 6.5,
         "sample_titles": [
-          "Market beyond your means",
           "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
         ]
       },
       {
-        "topic": "while",
-        "count": 3,
+        "topic": "anthropic",
+        "count": 2,
         "sources": [
           "arstechnica-ai",
-          "openai"
+          "techcrunch-ai"
         ],
         "source_count": 2,
         "fresh": false,
         "breaking": false,
-        "score": 7.5,
+        "score": 6.45,
         "sample_titles": [
-          "Introducing GPT-Live-1.2 with full-duplex video",
-          "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-          "Drone swarm talks like dolphins to hide military comms while hunting subs"
-        ]
-      },
-      {
-        "topic": "chatgpt",
-        "count": 4,
-        "sources": [
-          "openai"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-          "How we built Intelligent UI in ChatGPT",
-          "Introducing GPT-Live-1.2 with full-duplex video"
-        ]
-      },
-      {
-        "topic": "openai",
-        "count": 4,
-        "sources": [
-          "openai"
-        ],
-        "source_count": 1,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "From better models to faster inference with Etched",
-          "How we built Intelligent UI in ChatGPT",
-          "Introducing GPT-Live-1.2 with full-duplex video"
+          "Anthropic wants to solve biology. It needs scientists’ help.",
+          "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
         ]
       }
     ]

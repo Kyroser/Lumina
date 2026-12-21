@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T01:16:47+00:00",
+  "updated_at": "2026-12-21T03:51:38+00:00",
   "posts": [
     {
       "id": "p_20261220_0456d0",
@@ -474,6 +474,264 @@
       },
       "created_at": "2026-12-20T23:02:11+00:00",
       "updated_at": "2026-12-20T23:02:11+00:00"
+    },
+    {
+      "id": "p_20261221_8b67c0",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "weekend_practice",
+      "entities": [
+        "CapCut"
+      ],
+      "title": "تمرین آخر هفته: ویدیو کوتاه با زیرنویس هوشمند بساز",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "تو این آخر هفته یک ویدیو ۳۰‑ثانیه‌ای از لحظهٔ دل‌خواهت می‌گیری و با CapCut زیرنویس هوش مصنوعی می‌زنی. این کار نه فقط سرگرم‌کننده است، بلکه مهارت ویرایش و استفاده از AI را تقویت می‌کنه."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "ویدیو را با گوشی یا دوربین‌ات ضبط کن؛ صدا واضح باشد",
+            "CapCut را نصب کن (اگر در ایران در دسترس نباشد، می‌تونی از VPN استفاده کنی و وضعیت دسترسی را بررسی کن)",
+            "در بخش \"Subtitles\" گزینهٔ \"Auto‑Subtitle\" را فعال کن و صبر کن تا متن تولید شود",
+            "متن را ویرایش کن، زمان‌بندی را تنظیم کن و ویدیو را ذخیره کن"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "یک ویدیو کوتاه می‌تونه حس لحظه را برای همیشه ثبت کند"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_8b67c0/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#تمرین_آخر_هفته"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.3,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 1.85,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «برای همیشه» x1 (absolute)"
+          },
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "CapCut: CapCut را نصب کن (اگر در ایران در دسترس نباشد، می‌تونی از VPN استفاده کنی و وضعیت دسترسی را بررسی کن)",
+            "tool": "capcut"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [
+          {
+            "rule": "برای همیشه",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 87,
+        "char_count": 530,
+        "checked_at": "2026-12-21T03:49:15+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261221_8b67c0/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T07:06:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T03:49:15+00:00",
+      "updated_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "p_20261221_e8f889",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_ai_myth",
+      "entities": [
+        "Gemini"
+      ],
+      "title": "Myth check: Bigger model isn’t always better",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A common myth is that a larger AI model automatically means higher quality output. In reality, model size is just one factor; data quality, fine‑tuning, and the specific task matter a lot."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, a 7‑billion‑parameter model fine‑tuned on legal documents can outperform a 70‑billion‑parameter general‑purpose model when you need precise contract language."
+        },
+        {
+          "kind": "heading",
+          "text": "How to verify model suitability"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Check the model’s training data and fine‑tuning details (often listed in the provider’s docs).",
+            "Run a quick test on a small, representative sample of your own data.",
+            "Compare the results against a baseline or a known‑good reference."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "Always test before you trust the output."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_e8f889/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AIaccuracy",
+        "#MythBusting"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 90,
+        "char_count": 663,
+        "checked_at": "2026-12-21T03:49:15+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261221_e8f889/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T07:56:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T03:49:15+00:00",
+      "updated_at": "2026-12-21T03:49:15+00:00"
     },
     {
       "id": "p_20261218_77762d",
