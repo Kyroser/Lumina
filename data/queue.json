@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T10:12:58+00:00",
+  "updated_at": "2026-12-21T10:13:19+00:00",
   "posts": [
     {
       "id": "p_20261220_0456d0",
@@ -235,123 +235,6 @@
       "updated_at": "2026-12-20T23:02:11+00:00"
     },
     {
-      "id": "p_20261220_625048",
-      "language": "en",
-      "type": "short_tip",
-      "angle": "en_common_mistake",
-      "entities": [
-        "Claude"
-      ],
-      "title": "Avoid vague prompts: make your chatbot understand you",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A frequent mistake is asking a chatbot something like “Explain AI” – the request is too vague, so the answer can be generic or miss the point you need."
-        },
-        {
-          "kind": "heading",
-          "text": "Fix it in two lines"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Add context: \"Explain how transformer models work in simple terms for a beginner who knows basic Python.\"",
-            "Specify the format you want, e.g., \"Give me a 3‑bullet summary.\""
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "code",
-          "text": "# Before response = chatbot.ask(\"Explain AI\") # After prompt = \"Explain how transformer models work in simple terms for a beginner who knows basic Python. Provide a 3‑bullet summary.\" response = chatbot.ask(prompt)"
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261220_625048/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#prompting",
-        "#chatbots"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 78,
-        "char_count": 557,
-        "checked_at": "2026-12-20T23:02:11+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261220_625048/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "awaiting_approval",
-          "scheduled_at": "2026-12-21T05:21:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-20T23:02:11+00:00",
-      "updated_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
       "id": "p_20261220_da72d6",
       "language": "fa",
       "type": "tutorial",
@@ -453,7 +336,7 @@
       "variants": {
         "telegram": {
           "platform": "telegram",
-          "status": "awaiting_approval",
+          "status": "queued",
           "scheduled_at": "2026-12-21T06:17:00+00:00",
           "title": "",
           "text": "",
@@ -468,134 +351,12 @@
           "published_at": null,
           "published_url": "",
           "assisted_pack_id": "",
-          "approved_by": "",
+          "approved_by": "dashboard",
           "meta": {}
         }
       },
       "created_at": "2026-12-20T23:02:11+00:00",
-      "updated_at": "2026-12-20T23:02:11+00:00"
-    },
-    {
-      "id": "p_20261221_e8f889",
-      "language": "en",
-      "type": "explainer",
-      "angle": "en_ai_myth",
-      "entities": [
-        "Gemini"
-      ],
-      "title": "Myth check: Bigger model isn’t always better",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "A common myth is that a larger AI model automatically means higher quality output. In reality, model size is just one factor; data quality, fine‑tuning, and the specific task matter a lot."
-        },
-        {
-          "kind": "paragraph",
-          "text": "For example, a 7‑billion‑parameter model fine‑tuned on legal documents can outperform a 70‑billion‑parameter general‑purpose model when you need precise contract language."
-        },
-        {
-          "kind": "heading",
-          "text": "How to verify model suitability"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Check the model’s training data and fine‑tuning details (often listed in the provider’s docs).",
-            "Run a quick test on a small, representative sample of your own data.",
-            "Compare the results against a baseline or a known‑good reference."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "quote",
-          "text": "Always test before you trust the output."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261221_e8f889/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#AIaccuracy",
-        "#MythBusting"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 90,
-        "char_count": 663,
-        "checked_at": "2026-12-21T03:49:15+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261221_e8f889/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "awaiting_approval",
-          "scheduled_at": "2026-12-21T07:56:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-21T03:49:15+00:00",
-      "updated_at": "2026-12-21T03:49:15+00:00"
+      "updated_at": "2026-12-21T10:13:19+00:00"
     },
     {
       "id": "p_20261218_77762d",
@@ -2523,6 +2284,245 @@
       },
       "created_at": "2026-12-20T09:53:49+00:00",
       "updated_at": "2026-12-20T18:52:06+00:00"
+    },
+    {
+      "id": "p_20261220_625048",
+      "language": "en",
+      "type": "short_tip",
+      "angle": "en_common_mistake",
+      "entities": [
+        "Claude"
+      ],
+      "title": "Avoid vague prompts: make your chatbot understand you",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A frequent mistake is asking a chatbot something like “Explain AI” – the request is too vague, so the answer can be generic or miss the point you need."
+        },
+        {
+          "kind": "heading",
+          "text": "Fix it in two lines"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Add context: \"Explain how transformer models work in simple terms for a beginner who knows basic Python.\"",
+            "Specify the format you want, e.g., \"Give me a 3‑bullet summary.\""
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "code",
+          "text": "# Before response = chatbot.ask(\"Explain AI\") # After prompt = \"Explain how transformer models work in simple terms for a beginner who knows basic Python. Provide a 3‑bullet summary.\" response = chatbot.ask(prompt)"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_625048/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#prompting",
+        "#chatbots"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 78,
+        "char_count": 557,
+        "checked_at": "2026-12-20T23:02:11+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261220_625048/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-21T05:21:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T23:02:11+00:00",
+      "updated_at": "2026-12-21T10:13:19+00:00"
+    },
+    {
+      "id": "p_20261221_e8f889",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_ai_myth",
+      "entities": [
+        "Gemini"
+      ],
+      "title": "Myth check: Bigger model isn’t always better",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A common myth is that a larger AI model automatically means higher quality output. In reality, model size is just one factor; data quality, fine‑tuning, and the specific task matter a lot."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, a 7‑billion‑parameter model fine‑tuned on legal documents can outperform a 70‑billion‑parameter general‑purpose model when you need precise contract language."
+        },
+        {
+          "kind": "heading",
+          "text": "How to verify model suitability"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Check the model’s training data and fine‑tuning details (often listed in the provider’s docs).",
+            "Run a quick test on a small, representative sample of your own data.",
+            "Compare the results against a baseline or a known‑good reference."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "Always test before you trust the output."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_e8f889/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AIaccuracy",
+        "#MythBusting"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 90,
+        "char_count": 663,
+        "checked_at": "2026-12-21T03:49:15+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261221_e8f889/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-21T07:56:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T03:49:15+00:00",
+      "updated_at": "2026-12-21T10:13:19+00:00"
     },
     {
       "id": "p_20261221_8b67c0",

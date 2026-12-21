@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-21T10:12:58+00:00",
+  "updated_at": "2026-12-21T10:13:19+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-21T07:39:48+00:00",
   "last_collect_at": "2026-12-21T03:49:15+00:00",
@@ -3717,7 +3717,7 @@
     "assisted": 0,
     "collected": 279,
     "generated": 21,
-    "commands": 17
+    "commands": 20
   },
   "daily": {
     "2026-12-18": {
@@ -3758,7 +3758,7 @@
         "telegram": 5
       },
       "skipped": {
-        "telegram": 1
+        "telegram": 3
       }
     }
   },
@@ -4746,6 +4746,30 @@
       "action": "reject",
       "ok": true,
       "message": "🚫 پست <code>p_20261221_8b67c0</code> رد شد (1 مورد).",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-21T10:13:19+00:00",
+      "id": "cmd_20261221T101244Z_p5m7o",
+      "action": "reject",
+      "ok": true,
+      "message": "🚫 پست <code>p_20261221_e8f889</code> رد شد (1 مورد).",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-21T10:13:19+00:00",
+      "id": "cmd_20261221T101253Z_kx5t1",
+      "action": "ok",
+      "ok": true,
+      "message": "✅ پست <code>p_20261220_da72d6</code> تأیید شد (1 مورد) و طبق زمان‌بندی منتشر می‌شود.",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-21T10:13:19+00:00",
+      "id": "cmd_20261221T101300Z_1ciij",
+      "action": "reject",
+      "ok": true,
+      "message": "🚫 پست <code>p_20261220_625048</code> رد شد (1 مورد).",
       "by": "dashboard"
     }
   ],
