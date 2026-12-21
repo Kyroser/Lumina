@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-21T10:14:02+00:00",
+  "updated_at": "2026-12-21T11:30:24+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-21T07:39:48+00:00",
-  "last_collect_at": "2026-12-21T03:49:15+00:00",
+  "last_collect_at": "2026-12-21T11:29:27+00:00",
   "last_healthcheck_at": "2026-12-21T07:39:48+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -43,7 +43,7 @@
       "groq": 11
     },
     "2026-12-21": {
-      "groq": 12
+      "groq": 14
     }
   },
   "llm_cache": {
@@ -2446,21 +2446,136 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    "757e257801e321c8359ba764550b3868012ef25f": {
+      "data": {
+        "title": "چه مهارت‌هایی برای اولین شغل هوش مصنوعی لازم داری؟",
+        "type": "guide",
+        "entities": [
+          "AI",
+          "Data Literacy"
+        ],
+        "angle": "career_first_ai_job_skills",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "شروع یک نقش هوش مصنوعی نیاز به سه دستهٔ مهارت پایه دارد: سواد داده و متن، نوشتن و تست پرامپت، و درک محدودیت‌های مدل‌ها."
+          },
+          {
+            "kind": "heading",
+            "text": "۱. سواد داده و متن"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "آمار توصیفی و پایه‌ای (میانگین، واریانس)",
+              "پیش‌پردازش متن: توکن‌سازی، حذف stop‑words، lemmatization",
+              "آشنایی با فرمت‌های داده رایج (CSV, JSON)"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "۲. نوشتن و تست پرامپت"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "قالب‌بندی واضح و کوتاه سؤال",
+              "استفاده از مثال‌های مشخص برای راهنمایی مدل",
+              "آزمون چندین نسخهٔ پرامپت و مقایسهٔ خروجی"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "۳. درک محدودیت‌های مدل‌ها"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "آگاهی از حقایق Hallucination (توهم) مدل‌ها",
+              "شناخت حوزه‌های قوی/ضعیف (متن vs کد)",
+              "درک تأثیر داده‌های آموزشی بر خروجی"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "یک مسیر خودآموزی چهار هفته‌ای پیشنهادی:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "هفته ۱: مبانی داده‌کاوی با دورهٔ رایگان Coursera/edX؛ تمرین استخراج و پاک‌سازی داده‌های متنی",
+              "هفته ۲: کار با پرامپت‌های ساده در یک ابزار عمومی مثل Gemini یا Claude؛ نوشتن ۱۰ پرامپت و ارزیابی نتایج",
+              "هفته ۳: مطالعهٔ مقالات کوتاه دربارهٔ محدودیت‌های مدل‌های زبانی؛ تست توهم با پرسیدن سوالات گمراه‌کننده",
+              "هفته ۴: ترکیب مهارت‌ها؛ یک پروژهٔ کوچک بساز (مثلاً خلاصه‌کردن مقالات خبری با پرامپت و ارزیابی کیفیت)"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مهارت_شغلی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چه مهارت‌هایی برای اولین شغل هوش مصنوعی لازم داری؟\",\"type\":\"guide\",\"entities\":[\"AI\",\"Data Literacy\"],\"angle\":\"career_first_ai_job_skills\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"شروع یک نقش هوش مصنوعی نیاز به سه دستهٔ مهارت پایه دارد: سواد داده و متن، نوشتن و تست پرامپت، و درک محدودیت‌های مدل‌ها.\"},{\"kind\":\"heading\",\"text\":\"۱. سواد داده و متن\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"آمار توصیفی و پایه‌ای (میانگین، واریانس)\",\"پیش‌پردازش متن: توکن‌سازی، حذف stop‑words، lemmatization\",\"آشنایی با فرمت‌های داده رایج (CSV, JSON)\"]},{\"kind\":\"heading\",\"text\":\"۲. نوشتن و تست پرامپت\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"قالب‌بندی واضح و کوتاه سؤال\",\"استفاده از مثال‌های مشخص برای راهنمایی مدل\",\"آزمون چندین نسخهٔ پرامپت و مقایسهٔ خروجی\"]},{\"kind\":\"heading\",\"text\":\"۳. درک محدودیت‌های مدل‌ها\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"آگاهی از حقایق Hallucination (توهم) مدل‌ها\",\"شناخت حوزه‌های قوی/ضعیف (متن vs کد)\",\"درک تأثیر داده‌های آموزشی بر خروجی\"]},{\"kind\":\"paragraph\",\"text\":\"یک مسیر خودآموزی چهار هفته‌ای پیشنهادی:\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"هفته ۱: مبانی داده‌کاوی با دورهٔ رایگان Coursera/edX؛ تمرین استخراج و پاک‌سازی داده‌های متنی\",\"هفته ۲: کار با پرامپت‌های ساده در یک ابزار عمومی مثل Gemini یا Claude؛ نوشتن ۱۰ پرامپت و ارزیابی نتایج\",\"هفته ۳: مطالعهٔ مقالات کوتاه دربارهٔ محدودیت‌های مدل‌های زبانی؛ تست توهم با پرسیدن سوالات گمراه‌کننده\",\"هفته ۴: ترکیب مهارت‌ها؛ یک پروژهٔ کوچک بساز (مثلاً خلاصه‌کردن مقالات خبری با پرامپت و ارزیابی کیفیت)\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#مهارت_شغلی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    "335b30bfd53fbff3ab67a52f525d87fbc97867c1": {
+      "data": {
+        "title": "چت‌بات یا موتور جست‌وجو؟ برای هر سؤال کدام بهتر است",
+        "type": "comparison",
+        "entities": [
+          "Gemini",
+          "Perplexity"
+        ],
+        "angle": "compare_chatbot_vs_search",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی می‌خوای یک سؤال بپرسی، انتخاب ابزار مناسب می‌تواند جواب دقیق‌تری بدهد. در اینجا سه نوع سؤال رایج را مثال می‌زنیم و می‌بینیم کدام ابزار (چت‌بات یا جست‌وجو) برای هرکدوم مناسب‌تر است. 😊"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "سؤال تعریف ساده: «هوش مصنوعی چیست؟» – برای این نوع سؤال، چت‌بات‌های عمومی مثل جمینا یا کلود می‌توانند یک توضیح کوتاه و روان بدهند.",
+              "سؤال پیدا کردن لینک رسمی: «آدرس مستندات رسمی TensorFlow کجاست؟» – در این حالت موتور جست‌وجو پاسخ‌محور مثل پرپلکسیتی بهتر عمل می‌کند چون لینک‌های معتبر را همراه با منبع نشان می‌دهد.",
+              "سؤال تصمیم‌گیری شخصی: «کدام سرویس ترجمه آنلاین برای متون فنی مناسب‌تر است؟» – ترکیب دو ابزار مفید است: ابتدا چت‌بات یک مقایسه کلی بدهد، سپس با جست‌وجو لینک‌های نقد و بررسی واقعی را پیدا کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر جواب چت‌بات کافی نبود، می‌توانید همان سؤال را در موتور جست‌وجو بگذارید و از لینک‌های ارائه‌شده برای جزئیات بیشتر استفاده کنید. این ترکیب به شما کمک می‌کند هم سرعت دریافت اطلاعات و هم دقت منبع را داشته باشید."
+          },
+          {
+            "kind": "quote",
+            "text": "بهترین راه برای یافتن جواب، ترکیب هوش انسانی، چت‌بات و جست‌وجوست.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزارهای_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"چت‌بات یا موتور جست‌وجو؟ برای هر سؤال کدام بهتر است\",\n  \"type\": \"comparison\",\n  \"entities\": [\"Gemini\", \"Perplexity\"],\n  \"angle\": \"compare_chatbot_vs_search\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"وقتی می‌خوای یک سؤال بپرسی، انتخاب ابزار مناسب می‌تواند جواب دقیق‌تری بدهد. در اینجا سه نوع سؤال رایج را مثال می‌زنیم و می‌بینیم کدام ابزار (چت‌بات یا جست‌وجو) برای هرکدوم مناسب‌تر است. 😊\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"سؤال تعریف ساده: «هوش مصنوعی چیست؟» – برای این نوع سؤال، چت‌بات‌های عمومی مثل جمینا یا کلود می‌توانند یک توضیح کوتاه و روان بدهند.\",\n        \"سؤال پیدا کردن لینک رسمی: «آدرس مستندات رسمی TensorFlow کجاست؟» – در این حالت موتور جست‌وجو پاسخ‌محور مثل پرپلکسیتی بهتر عمل می‌کند چون لینک‌های معتبر را همراه با منبع نشان می‌دهد.\",\n        \"سؤال تصمیم‌گیری شخصی: «کدام سرویس ترجمه آنلاین برای متون فنی مناسب‌تر است؟» – ترکیب دو ابزار مفید است: ابتدا چت‌بات یک مقایسه کلی بدهد، سپس با جست‌وجو لینک‌های نقد و بررسی واقعی را پیدا کنید.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر جواب چت‌بات کافی نبود، می‌توانید همان سؤال را در موتور جست‌وجو بگذارید و از لینک‌های ارائه‌شده برای جزئیات بیشتر استفاده کنید. این ترکیب به شما کمک می‌کند هم سرعت دریافت اطلاعات و هم دقت منبع را داشته باشید.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"بهترین راه برای یافتن جواب، ترکیب هوش انسانی، چت‌بات و جست‌وجوست.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#ابزارهای_دیجیتال\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-21T11:29:27+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T20:42:50+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:42:50+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=25.0))"
-    },
     {
       "at": "2026-12-18T20:42:50+00:00",
       "kind": "ok",
@@ -2748,44 +2863,56 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T11:29:27+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-21T11:29:27+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 3,
+      "items": 1,
       "error": "",
-      "checked_at": "2026-12-21T03:49:17+00:00"
+      "checked_at": "2026-12-21T11:29:28+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-21T03:49:17+00:00"
+      "checked_at": "2026-12-21T11:29:28+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-21T03:49:17+00:00"
+      "checked_at": "2026-12-21T11:29:28+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-21T03:49:17+00:00"
+      "checked_at": "2026-12-21T11:29:28+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2026-12-21T03:49:17+00:00"
+      "checked_at": "2026-12-21T11:29:28+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-21T03:49:17+00:00"
+      "checked_at": "2026-12-21T11:29:28+00:00"
     }
   },
   "sources_daily": {
@@ -2889,12 +3016,12 @@
       "worked": 6,
       "failed": 0,
       "blocked": 0,
-      "items": 24,
+      "items": 21,
       "details": [
         {
           "source": "openai",
           "status": "ok",
-          "items": 3,
+          "items": 1,
           "error": ""
         },
         {
@@ -2906,7 +3033,7 @@
         {
           "source": "huggingface",
           "status": "ok",
-          "items": 1,
+          "items": 0,
           "error": ""
         },
         {
@@ -3107,7 +3234,7 @@
       ]
     },
     "2026-12-21": {
-      "generated_at": "2026-12-21T03:49:15+00:00",
+      "generated_at": "2026-12-21T11:29:27+00:00",
       "posts": [
         {
           "post_id": "p_20261220_13a2ce",
@@ -3156,6 +3283,26 @@
           "title": "Myth check: Bigger model isn’t always better",
           "platforms": {
             "telegram": "2026-12-21T07:56:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261221_4e816b",
+          "language": "fa",
+          "angle": "career_first_ai_job_skills",
+          "title": "چه مهارت‌هایی برای اولین شغل هوش مصنوعی لازم داری؟",
+          "platforms": {
+            "telegram": "2026-12-21T11:45:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261221_51ed92",
+          "language": "fa",
+          "angle": "compare_chatbot_vs_search",
+          "title": "چت‌بات یا موتور جست‌وجو؟ برای هر سؤال کدام بهتر است",
+          "platforms": {
+            "telegram": "2026-12-21T12:40:00+00:00"
           },
           "score": 10.0
         }
@@ -3570,7 +3717,7 @@
       }
     },
     "2026-12-21": {
-      "at": "2026-12-21T03:49:15+00:00",
+      "at": "2026-12-21T11:29:27+00:00",
       "generated": [
         {
           "post_id": "p_20261220_13a2ce",
@@ -3621,6 +3768,26 @@
             "telegram": "2026-12-21T07:56:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261221_4e816b",
+          "language": "fa",
+          "angle": "career_first_ai_job_skills",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-21T11:45:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261221_51ed92",
+          "language": "fa",
+          "angle": "compare_chatbot_vs_search",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-21T12:40:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -3657,12 +3824,12 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 15,
+        "new_items": 18,
         "results": [
           {
             "source": "openai",
             "status": "ok",
-            "items": 3,
+            "items": 1,
             "error": "",
             "url": "https://openai.com/news/rss.xml"
           },
@@ -3676,7 +3843,7 @@
           {
             "source": "huggingface",
             "status": "ok",
-            "items": 1,
+            "items": 0,
             "error": "",
             "url": "https://huggingface.co/blog/feed.xml"
           },
@@ -3715,8 +3882,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 279,
-    "generated": 21,
+    "collected": 297,
+    "generated": 23,
     "commands": 23
   },
   "daily": {
@@ -3755,7 +3922,7 @@
     },
     "2026-12-21": {
       "planned": {
-        "telegram": 5
+        "telegram": 7
       },
       "skipped": {
         "telegram": 4
@@ -3979,163 +4146,6 @@
     "news_study_explained": "2026-12-20"
   },
   "proposed_angles": [
-    {
-      "id": "prop_b0564d8fb9",
-      "label": "Source angle: Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Anthropic said, \"We expect this approach to be unpopular.\"",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-19T22:45:19+00:00"
-    },
-    {
-      "id": "trend_5f661b9535",
-      "label": "Trending topic: research",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «research» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | Staying in the loop: Measuring human oversight of agent-mediated AI research | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 9.0,
-      "created_at": "2026-12-19T22:45:19+00:00"
-    },
-    {
-      "id": "trend_c446b86038",
-      "label": "Trending topic: means",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «means» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Market beyond your means | OpenAI adds live video chat to ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-19T22:45:19+00:00"
-    },
-    {
-      "id": "trend_371635fb4d",
-      "label": "Trending topic: users",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «users» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Qodo reviews code 1.5x as fast with 50% fewer tokens | OpenAI adds live video chat to ChatGPT",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-19T22:45:19+00:00"
-    },
-    {
-      "id": "prop_3cb3e75d70",
-      "label": "Source angle: India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source_title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-20T03:29:39+00:00"
-    },
-    {
-      "id": "prop_4612f51e39",
-      "label": "Source angle: Thinking Machines launches its real-time AI model in limited preview",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source_title": "Thinking Machines launches its real-time AI model in limited preview",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-20T03:29:39+00:00"
-    },
-    {
-      "id": "trend_9e0c9816d6",
-      "label": "Trending topic: said",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «said» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? | Thinking Machines launches its real-time AI model in limited preview",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:techcrunch-ai",
-      "breaking": false,
-      "score": 6.95,
-      "created_at": "2026-12-20T03:29:39+00:00"
-    },
-    {
-      "id": "trend_dd6b37ed84",
-      "label": "Trending topic: real",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «real» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing GPT-Live-1.2 with full-duplex video | Thinking Machines launches its real-time AI model in limited preview",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-20T03:29:39+00:00"
-    },
     {
       "id": "prop_5132bb6fee",
       "label": "Source angle: Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -4563,6 +4573,154 @@
       "breaking": false,
       "score": 6.45,
       "created_at": "2026-12-21T03:49:15+00:00"
+    },
+    {
+      "id": "prop_10387967b4",
+      "label": "زاویهٔ منبع: «دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: موجی بی‌سابقه از حملات سایبری، از بانک‌ها و شرکت‌های بزرگ گرفته تا نهادهای دولتی و مراکز درمانی را در سراسر جهان هدف قرار داده است. کارشناسان می‌گویند ابزارهای جدید هوش مصنوعی، از جمله «آرتکس»، به هکرهای کم‌تجربه امکان می‌دهند حملاتی را که پیشتر روزها یا هفته…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cm4gng2xwzlgo?at_medium=RSS&at_campaign=rss",
+      "source_title": "«دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "prop_36d593449e",
+      "label": "زاویهٔ منبع: جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اختلاف بر سر ادامه عملیات نظامی آمریکا علیه ایران، تصویب لایحه سالانه دفاعی این کشور را که در ۶۵ سال گذشته بی‌وقفه به تصویب کنگره رسیده، به بن‌بست کشانده است. همزمان، مارکو روبیو، وزیر خارجه آمریکا، می‌گوید هیچ پیشرفتی در تلاش‌ها برای یافتن راهی به منظور پایا…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c5n447834vngo?at_medium=RSS&at_campaign=rss",
+      "source_title": "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "prop_9a84ddca36",
+      "label": "زاویهٔ منبع: زن ترک‌تباری که نئونازی‌ها تهدید به مرگ کردند، حالا نامزد ریاست‌جمهوری آلمان است",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: سدا باشای ییلدیز، وکیل ترک‌تبار، نامزد انتخابات ریاست‌جمهوری آلمان شده که قرار است ماه آینده برگزار شود.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cq2ddgpg1wzwo?at_medium=RSS&at_campaign=rss",
+      "source_title": "زن ترک‌تباری که نئونازی‌ها تهدید به مرگ کردند، حالا نامزد ریاست‌جمهوری آلمان است",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "trend_f552dfd31e",
+      "label": "موضوع داغ: وزیر",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «وزیر» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "trend_62a0239369",
+      "label": "موضوع داغ: کرده",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: «دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "gap_fa_explainer",
+      "label": "شکاف محتوایی: explainer (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "explainer",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "explainer"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "gap_en_tool_of_day",
+      "label": "Content gap: tool_of_day (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "tool_of_day",
+      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "tool_of_day"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "gap_en_challenge",
+      "label": "Content gap: challenge (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "challenge",
+      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "challenge"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-21T11:29:27+00:00"
     }
   ],
   "owner_inputs": [],
@@ -4791,24 +4949,23 @@
   ],
   "trending": {
     "day": "2026-12-21",
-    "updated_at": "2026-12-21T03:49:15+00:00",
+    "updated_at": "2026-12-21T11:29:27+00:00",
     "topics": [
       {
         "topic": "while",
-        "count": 4,
+        "count": 3,
         "sources": [
           "arstechnica-ai",
-          "openai",
           "techcrunch-ai"
         ],
-        "source_count": 3,
+        "source_count": 2,
         "fresh": true,
         "breaking": true,
-        "score": 12.0,
+        "score": 8.95,
         "sample_titles": [
-          "Introducing GPT-Live-1.2 with full-duplex video",
           "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+          "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "In India, astrology apps have overtaken dating apps, with a boost from AI"
         ]
       },
       {
@@ -4819,13 +4976,61 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 9.95,
+        "fresh": false,
+        "breaking": false,
+        "score": 8.45,
         "sample_titles": [
           "Mom sues Google, says Gemini urged teen daughter to run away",
           "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
           "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+        ]
+      },
+      {
+        "topic": "کشور",
+        "count": 4,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 8.0,
+        "sample_titles": [
+          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
+          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+          "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس"
+        ]
+      },
+      {
+        "topic": "وزیر",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
+          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+          "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس"
+        ]
+      },
+      {
+        "topic": "کرده",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "«دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟",
+          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
+          "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد"
         ]
       },
       {
@@ -4836,60 +5041,12 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
         "sample_titles": [
           "Staying in the loop: Measuring human oversight of agent-mediated AI research",
           "‘Dune’ director says ‘there’s no AI in the film’"
-        ]
-      },
-      {
-        "topic": "his",
-        "count": 4,
-        "sources": [
-          "techcrunch-ai"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.95,
-        "sample_titles": [
-          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "Timothée Chalamet closes SNL with a plea for AI guardrails",
-          "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
-        ]
-      },
-      {
-        "topic": "دولت",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
-          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
-          "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد"
-        ]
-      },
-      {
-        "topic": "کشور",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟",
-          "با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟",
-          "لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد"
         ]
       },
       {
@@ -4909,19 +5066,19 @@
         ]
       },
       {
-        "topic": "anthropic",
-        "count": 2,
+        "topic": "his",
+        "count": 4,
         "sources": [
-          "arstechnica-ai",
           "techcrunch-ai"
         ],
-        "source_count": 2,
+        "source_count": 1,
         "fresh": false,
         "breaking": false,
         "score": 6.45,
         "sample_titles": [
-          "Anthropic wants to solve biology. It needs scientists’ help.",
-          "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+          "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
         ]
       }
     ]

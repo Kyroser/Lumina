@@ -1,119 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T10:14:02+00:00",
+  "updated_at": "2026-12-21T11:30:24+00:00",
   "posts": [
-    {
-      "id": "p_20261220_0456d0",
-      "language": "fa",
-      "type": "short_tip",
-      "angle": "iran_persian_prompt_tips",
-      "entities": [],
-      "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "برای اینکه مدل‌های هوش مصنوعی فارسی‌ات نتایج دقیق‌تری بدهند، فقط کافی است سه اصل ساده را در پرامپت‌ات رعایت کنی."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "هدف‌ات را به‌صورت واضح و مختصر بنویس؛ مثلا «یک متن تبلیغاتی ۵۰ کلمه‌ای بنویس».",
-            "از جملات کوتاه و بدون ابهام استفاده کن؛ هر بخش را در یک جمله بیان کن.",
-            "در انتها درخواست خروجی فارسی روان بده؛ مثل «نتیجه را به‌صورت پاراگراف ساده فارسی ارائه بده»."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "code",
-          "text": "قبل: \"یک متن تبلیغاتی بنویس که محصولم را توصیف کند.\" بعد: \"یک متن تبلیغاتی ۵۰ کلمه‌ای برای محصول X بنویس. خروجی را به‌صورت پاراگراف فارسی روان ارائه بده.\""
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261220_0456d0/tip_card.png",
-          "template": "tip_card",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "hashtags": [
-        "#پرامپت",
-        "#هوش_مصنوعی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0043,
-          "closest": {
-            "similarity": 0.004273504273504274,
-            "id": "p_20261219_037c73",
-            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
-            "origin": "history"
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 85,
-        "char_count": 509,
-        "checked_at": "2026-12-20T03:29:39+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tip_card",
-          "files": [
-            "media/generated/p_20261220_0456d0/tip_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "skipped",
-          "scheduled_at": "2026-12-20T06:56:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "rejected by dashboard",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-20T03:29:39+00:00",
-      "updated_at": "2026-12-21T10:14:02+00:00"
-    },
     {
       "id": "p_20261220_13a2ce",
       "language": "fa",
@@ -357,6 +245,280 @@
       },
       "created_at": "2026-12-20T23:02:11+00:00",
       "updated_at": "2026-12-21T10:13:19+00:00"
+    },
+    {
+      "id": "p_20261221_4e816b",
+      "language": "fa",
+      "type": "guide",
+      "angle": "career_first_ai_job_skills",
+      "entities": [
+        "AI",
+        "Data Literacy"
+      ],
+      "title": "چه مهارت‌هایی برای اولین شغل هوش مصنوعی لازم داری؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "شروع یک نقش هوش مصنوعی نیاز به سه دستهٔ مهارت پایه دارد: سواد داده و متن، نوشتن و تست پرامپت، و درک محدودیت‌های مدل‌ها."
+        },
+        {
+          "kind": "heading",
+          "text": "۱. سواد داده و متن"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "آمار توصیفی و پایه‌ای (میانگین، واریانس)",
+            "پیش‌پردازش متن: توکن‌سازی، حذف stop‑words، lemmatization",
+            "آشنایی با فرمت‌های داده رایج (CSV, JSON)"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "۲. نوشتن و تست پرامپت"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "قالب‌بندی واضح و کوتاه سؤال",
+            "استفاده از مثال‌های مشخص برای راهنمایی مدل",
+            "آزمون چندین نسخهٔ پرامپت و مقایسهٔ خروجی"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "۳. درک محدودیت‌های مدل‌ها"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "آگاهی از حقایق Hallucination (توهم) مدل‌ها",
+            "شناخت حوزه‌های قوی/ضعیف (متن vs کد)",
+            "درک تأثیر داده‌های آموزشی بر خروجی"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "یک مسیر خودآموزی چهار هفته‌ای پیشنهادی:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هفته ۱: مبانی داده‌کاوی با دورهٔ رایگان Coursera/edX؛ تمرین استخراج و پاک‌سازی داده‌های متنی",
+            "هفته ۲: کار با پرامپت‌های ساده در یک ابزار عمومی مثل Gemini یا Claude؛ نوشتن ۱۰ پرامپت و ارزیابی نتایج",
+            "هفته ۳: مطالعهٔ مقالات کوتاه دربارهٔ محدودیت‌های مدل‌های زبانی؛ تست توهم با پرسیدن سوالات گمراه‌کننده",
+            "هفته ۴: ترکیب مهارت‌ها؛ یک پروژهٔ کوچک بساز (مثلاً خلاصه‌کردن مقالات خبری با پرامپت و ارزیابی کیفیت)"
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_4e816b/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#مهارت_شغلی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 159,
+        "char_count": 990,
+        "checked_at": "2026-12-21T11:29:27+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261221_4e816b/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T11:45:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T11:29:27+00:00",
+      "updated_at": "2026-12-21T11:29:27+00:00"
+    },
+    {
+      "id": "p_20261221_51ed92",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_chatbot_vs_search",
+      "entities": [
+        "Gemini",
+        "Perplexity"
+      ],
+      "title": "چت‌بات یا موتور جست‌وجو؟ برای هر سؤال کدام بهتر است",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "وقتی می‌خوای یک سؤال بپرسی، انتخاب ابزار مناسب می‌تواند جواب دقیق‌تری بدهد. در اینجا سه نوع سؤال رایج را مثال می‌زنیم و می‌بینیم کدام ابزار (چت‌بات یا جست‌وجو) برای هرکدوم مناسب‌تر است. 😊"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "سؤال تعریف ساده: «هوش مصنوعی چیست؟» – برای این نوع سؤال، چت‌بات‌های عمومی مثل جمینا یا کلود می‌توانند یک توضیح کوتاه و روان بدهند.",
+            "سؤال پیدا کردن لینک رسمی: «آدرس مستندات رسمی TensorFlow کجاست؟» – در این حالت موتور جست‌وجو پاسخ‌محور مثل پرپلکسیتی بهتر عمل می‌کند چون لینک‌های معتبر را همراه با منبع نشان می‌دهد.",
+            "سؤال تصمیم‌گیری شخصی: «کدام سرویس ترجمه آنلاین برای متون فنی مناسب‌تر است؟» – ترکیب دو ابزار مفید است: ابتدا چت‌بات یک مقایسه کلی بدهد، سپس با جست‌وجو لینک‌های نقد و بررسی واقعی را پیدا کنید."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "اگر جواب چت‌بات کافی نبود، می‌توانید همان سؤال را در موتور جست‌وجو بگذارید و از لینک‌های ارائه‌شده برای جزئیات بیشتر استفاده کنید. این ترکیب به شما کمک می‌کند هم سرعت دریافت اطلاعات و هم دقت منبع را داشته باشید."
+        },
+        {
+          "kind": "quote",
+          "text": "بهترین راه برای یافتن جواب، ترکیب هوش انسانی، چت‌بات و جست‌وجوست."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261221_51ed92/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#ابزارهای_دیجیتال"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 153,
+        "char_count": 969,
+        "checked_at": "2026-12-21T11:29:27+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261221_51ed92/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-21T12:40:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-21T11:29:27+00:00",
+      "updated_at": "2026-12-21T11:29:27+00:00"
     },
     {
       "id": "p_20261218_77762d",
@@ -1889,6 +2051,118 @@
       },
       "created_at": "2026-12-19T22:45:19+00:00",
       "updated_at": "2026-12-20T17:29:46+00:00"
+    },
+    {
+      "id": "p_20261220_0456d0",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "iran_persian_prompt_tips",
+      "entities": [],
+      "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "برای اینکه مدل‌های هوش مصنوعی فارسی‌ات نتایج دقیق‌تری بدهند، فقط کافی است سه اصل ساده را در پرامپت‌ات رعایت کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هدف‌ات را به‌صورت واضح و مختصر بنویس؛ مثلا «یک متن تبلیغاتی ۵۰ کلمه‌ای بنویس».",
+            "از جملات کوتاه و بدون ابهام استفاده کن؛ هر بخش را در یک جمله بیان کن.",
+            "در انتها درخواست خروجی فارسی روان بده؛ مثل «نتیجه را به‌صورت پاراگراف ساده فارسی ارائه بده»."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "code",
+          "text": "قبل: \"یک متن تبلیغاتی بنویس که محصولم را توصیف کند.\" بعد: \"یک متن تبلیغاتی ۵۰ کلمه‌ای برای محصول X بنویس. خروجی را به‌صورت پاراگراف فارسی روان ارائه بده.\""
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261220_0456d0/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0043,
+          "closest": {
+            "similarity": 0.004273504273504274,
+            "id": "p_20261219_037c73",
+            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 85,
+        "char_count": 509,
+        "checked_at": "2026-12-20T03:29:39+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261220_0456d0/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "skipped",
+          "scheduled_at": "2026-12-20T06:56:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "rejected by dashboard",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-20T03:29:39+00:00",
+      "updated_at": "2026-12-21T10:14:02+00:00"
     },
     {
       "id": "p_20261220_b6f43e",
