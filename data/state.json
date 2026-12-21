@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-21T07:39:50+00:00",
+  "updated_at": "2026-12-21T10:12:58+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-21T07:39:48+00:00",
   "last_collect_at": "2026-12-21T03:49:15+00:00",
@@ -3717,7 +3717,7 @@
     "assisted": 0,
     "collected": 279,
     "generated": 21,
-    "commands": 16
+    "commands": 17
   },
   "daily": {
     "2026-12-18": {
@@ -3756,6 +3756,9 @@
     "2026-12-21": {
       "planned": {
         "telegram": 5
+      },
+      "skipped": {
+        "telegram": 1
       }
     }
   },
@@ -4735,6 +4738,14 @@
       "action": "ok",
       "ok": true,
       "message": "✅ پست <code>p_20261219_eb3e71</code> تأیید شد (1 مورد) و طبق زمان‌بندی منتشر می‌شود.",
+      "by": "dashboard"
+    },
+    {
+      "at": "2026-12-21T10:12:58+00:00",
+      "id": "cmd_20261221T101202Z_d83d5",
+      "action": "reject",
+      "ok": true,
+      "message": "🚫 پست <code>p_20261221_8b67c0</code> رد شد (1 مورد).",
       "by": "dashboard"
     }
   ],
