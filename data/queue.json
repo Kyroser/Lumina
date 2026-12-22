@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T11:57:19+00:00",
+  "updated_at": "2026-12-22T15:32:21+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -871,6 +871,255 @@
       },
       "created_at": "2026-12-22T05:23:38+00:00",
       "updated_at": "2026-12-22T05:23:38+00:00"
+    },
+    {
+      "id": "p_20261222_08e476",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "weekend_practice",
+      "entities": [
+        "ElevenLabs"
+      ],
+      "title": "یک تمرین سرگرم‌کننده آخر هفته: صدای متن خودتو بساز!",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در این آخر هفته می‌تونی یک متن کوتاه (مثلاً یک شعر یا یک پیام تشویقی) رو به صدای طبیعی تبدیل کنی و یک فایل صوتی ملموس داشته باشی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "متن دلخواهت رو در یک فایل متنی ساده بنویس یا در ذهن داشته باش",
+            "به وب‌سایت ElevenLabs (الون‌لبز) برو و در بخش \"Text‑to‑Speech\" متن‌تو وارد کن",
+            "صوت دلخواه (مذکر/مونث) و سبک گفتار رو انتخاب کن؛ سرویس رایگان یک تعداد محدود تبدیل روزانه رو ارائه می‌ده",
+            "روی \"Generate\" کلیک کن و فایل صوتی تولید شده رو دانلود کن"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا می‌تونی این فایل صوتی رو برای ویدیوهای کوتاه، پادکست شخصی یا حتی پیام‌های صوتی برای دوستانت استفاده کنی. فقط کافی‌ست یک پلیر یا برنامه ویرایش صوتی ساده داشته باشید."
+        },
+        {
+          "kind": "quote",
+          "text": "صداهای تولیدشده توسط هوش مصنوعی می‌تونن حس شخصی به محتوای شما بدهند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261222_08e476/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#تمرین_آخر_هفته"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0037,
+          "closest": {
+            "similarity": 0.0037313432835820895,
+            "id": "p_20261219_037c73",
+            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 115,
+        "char_count": 671,
+        "checked_at": "2026-12-22T15:32:05+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261222_08e476/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T15:50:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-22T15:32:05+00:00",
+      "updated_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "p_20261222_f4cba1",
+      "language": "fa",
+      "type": "guide",
+      "angle": "tool_for_research_papers",
+      "entities": [
+        "NotebookLM",
+        "Claude"
+      ],
+      "title": "چگونه با هوش مصنوعی مقاله علمی‌ات را به‌صورت ایمن خلاصه کنی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "خلاصه‌کردن مقاله بدون نگاه دقیق به متن اصلی می‌تونه منجر به برداشت‌های نادرست بشه. در این راهنما قدم‌های ساده‌ای را می‌کشیم تا با کمک ابزارهای هوش مصنوعی، ولی با حفظ ارجاع دقیق، خلاصه‌ای مفید داشته باشی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "کدومین بخش (چکیده) و نتیجه‌گیری مقاله را بخوان و نکات کلیدی را یادداشت کن؛ این دو بخش معمولاً مهم‌ترین اطلاعات را در خود دارند.",
+            "درخواست یک خلاصهٔ روش و محدودیت‌ها از ابزار هوش مصنوعی (مثلاً NotebookLM یا Claude) کنید؛ در متن درخواست واضح بگویید که می‌خواهید فقط بخش روش و محدودیت‌ها را دریافت کنید و منبع را نیز ذکر کنید.",
+            "استخراج نقل‌قول‌های دقیق از متن اصلی؛ برای هر جمله‌ای که در خلاصه استفاده می‌کنید، شماره صفحه یا بخش مربوطه را بنویسید تا در صورت نیاز بتوانید به منبع اصلی رجوع کنید."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "بعد از دریافت خروجی، حتماً متن خلاصه را با متن اصلی مقایسه کن. اگر جایی مبهم یا ناقص بود، دوباره سؤال بپرس و بخش مورد نظر را دقیق‌تر بخوان. این کار باعث می‌شود که هیچ نکتهٔ مهمی از دست ندهی و در نهایت یک خلاصهٔ دقیق و قابل استناد داشته باشی."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261222_f4cba1/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#تحقیق",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «از دست نده» x1 (clickbait)"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [
+          {
+            "rule": "از دست نده",
+            "kind": "phrase",
+            "category": "clickbait",
+            "severity": "medium",
+            "count": 1,
+            "note": "engagement bait"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 144,
+        "char_count": 934,
+        "checked_at": "2026-12-22T15:32:05+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261222_f4cba1/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T16:42:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-22T15:32:05+00:00",
+      "updated_at": "2026-12-22T15:32:05+00:00"
     },
     {
       "id": "p_20261218_77762d",

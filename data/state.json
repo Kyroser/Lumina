@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-22T11:57:19+00:00",
+  "updated_at": "2026-12-22T15:32:21+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-22T11:57:18+00:00",
-  "last_collect_at": "2026-12-22T05:23:38+00:00",
+  "last_collect_at": "2026-12-22T15:32:05+00:00",
   "last_healthcheck_at": "2026-12-22T11:57:18+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -48,7 +48,7 @@
       "groq": 14
     },
     "2026-12-22": {
-      "groq": 9
+      "groq": 11
     }
   },
   "llm_cache": {
@@ -2991,21 +2991,95 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-22T05:23:38+00:00"
+    },
+    "081caec87f5b38da01bab1661489ee24b1b9e5f4": {
+      "data": {
+        "title": "یک تمرین سرگرم‌کننده آخر هفته: صدای متن خودتو بساز!",
+        "type": "challenge",
+        "entities": [
+          "ElevenLabs"
+        ],
+        "angle": "weekend_practice",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در این آخر هفته می‌تونی یک متن کوتاه (مثلاً یک شعر یا یک پیام تشویقی) رو به صدای طبیعی تبدیل کنی و یک فایل صوتی ملموس داشته باشی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "متن دلخواهت رو در یک فایل متنی ساده بنویس یا در ذهن داشته باش",
+              "به وب‌سایت ElevenLabs (الون‌لبز) برو و در بخش \"Text‑to‑Speech\" متن‌تو وارد کن",
+              "صوت دلخواه (مذکر/مونث) و سبک گفتار رو انتخاب کن؛ سرویس رایگان یک تعداد محدود تبدیل روزانه رو ارائه می‌ده",
+              "روی \"Generate\" کلیک کن و فایل صوتی تولید شده رو دانلود کن"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا می‌تونی این فایل صوتی رو برای ویدیوهای کوتاه، پادکست شخصی یا حتی پیام‌های صوتی برای دوستانت استفاده کنی. فقط کافی‌ست یک پلیر یا برنامه ویرایش صوتی ساده داشته باشید."
+          },
+          {
+            "kind": "quote",
+            "text": "صداهای تولیدشده توسط هوش مصنوعی می‌تونن حس شخصی به محتوای شما بدهند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#تمرین_آخر_هفته"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"یک تمرین سرگرم‌کننده آخر هفته: صدای متن خودتو بساز!\",\"type\":\"challenge\",\"entities\":[\"ElevenLabs\"],\"angle\":\"weekend_practice\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در این آخر هفته می‌تونی یک متن کوتاه (مثلاً یک شعر یا یک پیام تشویقی) رو به صدای طبیعی تبدیل کنی و یک فایل صوتی ملموس داشته باشی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"متن دلخواهت رو در یک فایل متنی ساده بنویس یا در ذهن داشته باش\",\"به وب‌سایت ElevenLabs (الون‌لبز) برو و در بخش \\\"Text‑to‑Speech\\\" متن‌تو وارد کن\",\"صوت دلخواه (مذکر/مونث) و سبک گفتار رو انتخاب کن؛ سرویس رایگان یک تعداد محدود تبدیل روزانه رو ارائه می‌ده\",\"روی \\\"Generate\\\" کلیک کن و فایل صوتی تولید شده رو دانلود کن\"]},{\"kind\":\"paragraph\",\"text\":\"حالا می‌تونی این فایل صوتی رو برای ویدیوهای کوتاه، پادکست شخصی یا حتی پیام‌های صوتی برای دوستانت استفاده کنی. فقط کافی‌ست یک پلیر یا برنامه ویرایش صوتی ساده داشته باشید.\"},{\"kind\":\"quote\",\"text\":\"صداهای تولیدشده توسط هوش مصنوعی می‌تونن حس شخصی به محتوای شما بدهند.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#تمرین_آخر_هفته\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    "dc6bdec49b7fdc43f2251c7e8116dabce1908dc3": {
+      "data": {
+        "title": "چگونه با هوش مصنوعی مقاله علمی‌ات را به‌صورت ایمن خلاصه کنی",
+        "type": "guide",
+        "entities": [
+          "NotebookLM",
+          "Claude"
+        ],
+        "angle": "tool_for_research_papers",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "خلاصه‌کردن مقاله بدون نگاه دقیق به متن اصلی می‌تونه منجر به برداشت‌های نادرست بشه. در این راهنما قدم‌های ساده‌ای را می‌کشیم تا با کمک ابزارهای هوش مصنوعی، ولی با حفظ ارجاع دقیق، خلاصه‌ای مفید داشته باشی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "کدومین بخش (چکیده) و نتیجه‌گیری مقاله را بخوان و نکات کلیدی را یادداشت کن؛ این دو بخش معمولاً مهم‌ترین اطلاعات را در خود دارند.",
+              "درخواست یک خلاصهٔ روش و محدودیت‌ها از ابزار هوش مصنوعی (مثلاً NotebookLM یا Claude) کنید؛ در متن درخواست واضح بگویید که می‌خواهید فقط بخش روش و محدودیت‌ها را دریافت کنید و منبع را نیز ذکر کنید.",
+              "استخراج نقل‌قول‌های دقیق از متن اصلی؛ برای هر جمله‌ای که در خلاصه استفاده می‌کنید، شماره صفحه یا بخش مربوطه را بنویسید تا در صورت نیاز بتوانید به منبع اصلی رجوع کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "بعد از دریافت خروجی، حتماً متن خلاصه را با متن اصلی مقایسه کن. اگر جایی مبهم یا ناقص بود، دوباره سؤال بپرس و بخش مورد نظر را دقیق‌تر بخوان. این کار باعث می‌شود که هیچ نکتهٔ مهمی از دست ندهی و در نهایت یک خلاصهٔ دقیق و قابل استناد داشته باشی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#تحقیق",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه با هوش مصنوعی مقاله علمی‌ات را به‌صورت ایمن خلاصه کنی\",\"type\":\"guide\",\"entities\":[\"NotebookLM\",\"Claude\"],\"angle\":\"tool_for_research_papers\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"خلاصه‌کردن مقاله بدون نگاه دقیق به متن اصلی می‌تونه منجر به برداشت‌های نادرست بشه. در این راهنما قدم‌های ساده‌ای را می‌کشیم تا با کمک ابزارهای هوش مصنوعی، ولی با حفظ ارجاع دقیق، خلاصه‌ای مفید داشته باشی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"\\u06a9دومین بخش (چکیده) و نتیجه‌گیری مقاله را بخوان و نکات کلیدی را یادداشت کن؛ این دو بخش معمولاً مهم‌ترین اطلاعات را در خود دارند.\",\"\\u062fرخواست یک خلاصهٔ روش و محدودیت‌ها از ابزار هوش مصنوعی (مثلاً NotebookLM یا Claude) کنید؛ در متن درخواست واضح بگویید که می‌خواهید فقط بخش روش و محدودیت‌ها را دریافت کنید و منبع را نیز ذکر کنید.\",\"\\u0627ستخراج نقل‌قول‌های دقیق از متن اصلی؛ برای هر جمله‌ای که در خلاصه استفاده می‌کنید، شماره صفحه یا بخش مربوطه را بنویسید تا در صورت نیاز بتوانید به منبع اصلی رجوع کنید.\"]},{\"kind\":\"paragraph\",\"text\":\"بعد از دریافت خروجی، حتماً متن خلاصه را با متن اصلی مقایسه کن. اگر جایی مبهم یا ناقص بود، دوباره سؤال بپرس و بخش مورد نظر را دقیق‌تر بخوان. این کار باعث می‌شود که هیچ نکتهٔ مهمی از دست ندهی و در نهایت یک خلاصهٔ دقیق و قابل استناد داشته باشی.\"}],\"facts\":[],\"hashtags\":[\"#تحقیق\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T15:32:05+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-18T20:47:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:47:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-18T20:56:51+00:00",
       "kind": "ok",
@@ -3293,38 +3367,50 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T15:32:05+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T15:32:05+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 5,
+      "items": 6,
       "error": "",
-      "checked_at": "2026-12-22T05:23:40+00:00"
+      "checked_at": "2026-12-22T15:32:06+00:00"
     },
     "deepmind": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": "",
-      "checked_at": "2026-12-22T05:23:40+00:00"
+      "checked_at": "2026-12-22T15:32:06+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-22T05:23:40+00:00"
+      "checked_at": "2026-12-22T15:32:06+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-22T05:23:40+00:00"
+      "checked_at": "2026-12-22T15:32:06+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2026-12-22T05:23:40+00:00"
+      "checked_at": "2026-12-22T15:32:06+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
@@ -3475,21 +3561,21 @@
       ]
     },
     "2026-12-22": {
-      "worked": 6,
+      "worked": 5,
       "failed": 0,
       "blocked": 0,
-      "items": 27,
+      "items": 21,
       "details": [
         {
           "source": "openai",
           "status": "ok",
-          "items": 5,
+          "items": 6,
           "error": ""
         },
         {
           "source": "deepmind",
           "status": "ok",
-          "items": 0,
+          "items": 1,
           "error": ""
         },
         {
@@ -3508,12 +3594,6 @@
           "source": "arstechnica-ai",
           "status": "ok",
           "items": 4,
-          "error": ""
-        },
-        {
-          "source": "bbc-persian-tech",
-          "status": "ok",
-          "items": 8,
           "error": ""
         }
       ]
@@ -3771,7 +3851,7 @@
       ]
     },
     "2026-12-22": {
-      "generated_at": "2026-12-22T05:23:38+00:00",
+      "generated_at": "2026-12-22T15:32:05+00:00",
       "posts": [
         {
           "post_id": "p_20261221_c54b46",
@@ -3822,6 +3902,26 @@
             "telegram": "2026-12-22T08:07:00+00:00"
           },
           "score": 10.0
+        },
+        {
+          "post_id": "p_20261222_08e476",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "title": "یک تمرین سرگرم‌کننده آخر هفته: صدای متن خودتو بساز!",
+          "platforms": {
+            "telegram": "2026-12-22T15:50:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261222_f4cba1",
+          "language": "fa",
+          "angle": "tool_for_research_papers",
+          "title": "چگونه با هوش مصنوعی مقاله علمی‌ات را به‌صورت ایمن خلاصه کنی",
+          "platforms": {
+            "telegram": "2026-12-22T16:42:00+00:00"
+          },
+          "score": 9.45
         }
       ]
     }
@@ -4389,7 +4489,7 @@
       }
     },
     "2026-12-22": {
-      "at": "2026-12-22T05:23:38+00:00",
+      "at": "2026-12-22T15:32:05+00:00",
       "generated": [
         {
           "post_id": "p_20261221_c54b46",
@@ -4440,6 +4540,26 @@
             "telegram": "2026-12-22T08:07:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261222_08e476",
+          "language": "fa",
+          "angle": "weekend_practice",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-22T15:50:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261222_f4cba1",
+          "language": "fa",
+          "angle": "tool_for_research_papers",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2026-12-22T16:42:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -4463,8 +4583,8 @@
       ],
       "errors": [],
       "sources": {
-        "feeds": 6,
-        "ok": 6,
+        "feeds": 5,
+        "ok": 5,
         "failed": 0,
         "blocked": 0,
         "items": 20,
@@ -4473,14 +4593,14 @@
           {
             "source": "openai",
             "status": "ok",
-            "items": 5,
+            "items": 6,
             "error": "",
             "url": "https://openai.com/news/rss.xml"
           },
           {
             "source": "deepmind",
             "status": "ok",
-            "items": 0,
+            "items": 1,
             "error": "",
             "url": "https://deepmind.google/blog/rss.xml"
           },
@@ -4504,13 +4624,6 @@
             "items": 4,
             "error": "",
             "url": "https://arstechnica.com/ai/feed/"
-          },
-          {
-            "source": "bbc-persian-tech",
-            "status": "ok",
-            "items": 8,
-            "error": "",
-            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
           }
         ]
       }
@@ -4526,8 +4639,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 337,
-    "generated": 28,
+    "collected": 357,
+    "generated": 30,
     "commands": 23
   },
   "daily": {
@@ -4577,7 +4690,7 @@
     },
     "2026-12-22": {
       "planned": {
-        "telegram": 5
+        "telegram": 7
       }
     }
   },
@@ -4840,143 +4953,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_b028a00796",
-      "label": "موضوع داغ: دولت",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «دولت» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-21T03:49:15+00:00"
-    },
-    {
-      "id": "trend_22efdfb55e",
-      "label": "موضوع داغ: کشور",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کشور» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-21T03:49:15+00:00"
-    },
-    {
-      "id": "trend_cea7bda91c",
-      "label": "Trending topic: anthropic",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «anthropic» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Anthropic wants to solve biology. It needs scientists’ help. | Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.45,
-      "created_at": "2026-12-21T03:49:15+00:00"
-    },
-    {
-      "id": "prop_10387967b4",
-      "label": "زاویهٔ منبع: «دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: موجی بی‌سابقه از حملات سایبری، از بانک‌ها و شرکت‌های بزرگ گرفته تا نهادهای دولتی و مراکز درمانی را در سراسر جهان هدف قرار داده است. کارشناسان می‌گویند ابزارهای جدید هوش مصنوعی، از جمله «آرتکس»، به هکرهای کم‌تجربه امکان می‌دهند حملاتی را که پیشتر روزها یا هفته…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cm4gng2xwzlgo?at_medium=RSS&at_campaign=rss",
-      "source_title": "«دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "prop_36d593449e",
-      "label": "زاویهٔ منبع: جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اختلاف بر سر ادامه عملیات نظامی آمریکا علیه ایران، تصویب لایحه سالانه دفاعی این کشور را که در ۶۵ سال گذشته بی‌وقفه به تصویب کنگره رسیده، به بن‌بست کشانده است. همزمان، مارکو روبیو، وزیر خارجه آمریکا، می‌گوید هیچ پیشرفتی در تلاش‌ها برای یافتن راهی به منظور پایا…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c5n447834vngo?at_medium=RSS&at_campaign=rss",
-      "source_title": "جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "prop_9a84ddca36",
-      "label": "زاویهٔ منبع: زن ترک‌تباری که نئونازی‌ها تهدید به مرگ کردند، حالا نامزد ریاست‌جمهوری آلمان است",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: سدا باشای ییلدیز، وکیل ترک‌تبار، نامزد انتخابات ریاست‌جمهوری آلمان شده که قرار است ماه آینده برگزار شود.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cq2ddgpg1wzwo?at_medium=RSS&at_campaign=rss",
-      "source_title": "زن ترک‌تباری که نئونازی‌ها تهدید به مرگ کردند، حالا نامزد ریاست‌جمهوری آلمان است",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "trend_f552dfd31e",
-      "label": "موضوع داغ: وزیر",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «وزیر» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از نتانیاهو به آیزنکوت؛ جمهوری اسلامی می‌تواند خوشحال باشد؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | جنگ ایران؛ از نارضایتی ترامپ از نتانیاهو تا اعتراض تند محافظه‌کاران به ونس",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
     {
       "id": "trend_62a0239369",
       "label": "موضوع داغ: کرده",
@@ -5414,6 +5390,144 @@
       "breaking": true,
       "score": 9.0,
       "created_at": "2026-12-22T05:23:38+00:00"
+    },
+    {
+      "id": "prop_4ca50f5ee5",
+      "label": "Source angle: Bringing real-time security oversight to AI agents",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source_title": "Bringing real-time security oversight to AI agents",
+      "source": "deepmind",
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "prop_7169a9b8b4",
+      "label": "Source angle: Opening an OpenAI Office in Canada",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_title": "Opening an OpenAI Office in Canada",
+      "source": "openai",
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "trend_406e814822",
+      "label": "Trending topic: deepmind",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «deepmind» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Another AI employee leaves Google over frontier pacing concerns",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "trend_94713b5371",
+      "label": "Trending topic: early",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «early» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,openai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "trend_5e4c649ca6",
+      "label": "Trending topic: longstanding",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «longstanding» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Are we in the middle of the next crypto war?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "trend_65cb6e1a25",
+      "label": "Trending topic: major",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «major» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Are we in the middle of the next crypto war?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "trend_18ce17a35e",
+      "label": "Trending topic: see",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «see» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Opening an OpenAI Office in Canada | Are we in the middle of the next crypto war?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T15:32:05+00:00"
     }
   ],
   "owner_inputs": [],
@@ -5645,23 +5759,40 @@
   ],
   "trending": {
     "day": "2026-12-22",
-    "updated_at": "2026-12-22T05:23:38+00:00",
+    "updated_at": "2026-12-22T15:32:05+00:00",
     "topics": [
       {
         "topic": "openai",
-        "count": 5,
+        "count": 6,
         "sources": [
           "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 11.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 10.5,
         "sample_titles": [
           "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
           "Introducing OpenAI Voyager",
-          "The next generation of game development"
+          "Opening an OpenAI Office in Canada"
+        ]
+      },
+      {
+        "topic": "google",
+        "count": 3,
+        "sources": [
+          "deepmind",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 9.0,
+        "sample_titles": [
+          "Bringing real-time security oversight to AI agents",
+          "Another AI employee leaves Google over frontier pacing concerns",
+          "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
         ]
       },
       {
@@ -5672,9 +5803,9 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 10.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 8.5,
         "sample_titles": [
           "GPT-Ada helps physicists make progress on decades-old problems",
           "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -5682,61 +5813,26 @@
         ]
       },
       {
-        "topic": "models",
-        "count": 4,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 10.0,
-        "sample_titles": [
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros"
-        ]
-      },
-      {
-        "topic": "cybersecurity",
-        "count": 3,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 9.0,
-        "sample_titles": [
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros"
-        ]
-      },
-      {
-        "topic": "gpt-ada",
-        "count": 3,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 9.0,
-        "sample_titles": [
-          "GPT-Ada helps physicists make progress on decades-old problems",
-          "The next generation of game development",
-          "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
-        ]
-      },
-      {
-        "topic": "build",
+        "topic": "deepmind",
         "count": 2,
         "sources": [
-          "arstechnica-ai",
+          "deepmind",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Bringing real-time security oversight to AI agents",
+          "Another AI employee leaves Google over frontier pacing concerns"
+        ]
+      },
+      {
+        "topic": "early",
+        "count": 2,
+        "sources": [
+          "deepmind",
           "openai"
         ],
         "source_count": 2,
@@ -5744,12 +5840,12 @@
         "breaking": true,
         "score": 8.0,
         "sample_titles": [
-          "The next generation of game development",
-          "Robots build solar farms as US solar power growth faces labor shortage"
+          "Bringing real-time security oversight to AI agents",
+          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
         ]
       },
       {
-        "topic": "development",
+        "topic": "longstanding",
         "count": 2,
         "sources": [
           "openai",
@@ -5760,24 +5856,40 @@
         "breaking": true,
         "score": 8.0,
         "sample_titles": [
-          "The next generation of game development",
-          "Another AI employee leaves Google over frontier pacing concerns"
+          "Introducing OpenAI Voyager",
+          "Are we in the middle of the next crypto war?"
         ]
       },
       {
-        "topic": "google",
-        "count": 3,
+        "topic": "major",
+        "count": 2,
         "sources": [
+          "openai",
           "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
-        "score": 6.95,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
-          "Another AI employee leaves Google over frontier pacing concerns",
-          "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-          "Proton takes on Google Translate with a privacy-focused translation service"
+          "Introducing OpenAI Voyager",
+          "Are we in the middle of the next crypto war?"
+        ]
+      },
+      {
+        "topic": "see",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Opening an OpenAI Office in Canada",
+          "Are we in the middle of the next crypto war?"
         ]
       }
     ]
