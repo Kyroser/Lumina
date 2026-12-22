@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T04:17:11+00:00",
+  "updated_at": "2026-12-22T05:25:20+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -633,6 +633,244 @@
       },
       "created_at": "2026-12-21T20:45:04+00:00",
       "updated_at": "2026-12-21T20:45:04+00:00"
+    },
+    {
+      "id": "p_20261222_ff7cab",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "iran_persian_prompt_tips",
+      "entities": [],
+      "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی روان",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "برای اینکه هوش مصنوعی دقیقاً همان‌چیزی که می‌خواهید بدهد، پرامپت‌تان را با سه اصل اساسی بنویسید."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هدف را به‌صورت واضح بیان کنید؛ مثلاً «یک مقالهٔ کوتاه دربارهٔ مزایای انرژی خورشیدی بنویس».",
+            "جملات را کوتاه و بدون ابهام نگه دارید؛ هر بخش مهم را در یک خط جدا بنویسید.",
+            "در انتها درخواست خروجی به‌صورت فارسی روان کنید؛ می‌توانید بگویید «نتیجه را به‌صورت پاراگراف‌های کوتاه و قابل‌فهم بنویس»."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "heading",
+          "text": "مثال قبل/بعد"
+        },
+        {
+          "kind": "code",
+          "text": "قبل: «یک متن طولانی و کلی دربارهٔ هوش مصنوعی بنویس». بعد: «یک پاراگراف کوتاه دربارهٔ کاربردهای هوش مصنوعی در آموزش، به‌صورت فارسی ساده بنویس»."
+        },
+        {
+          "kind": "paragraph",
+          "text": "اگر پرامپت‌تان به‌صورت مستقیم ترجمهٔ ماشینی باشد، خروجی ممکن است نامفهوم یا غیرطبیعی باشد؛ بهتر است همان‌جا به فارسی بنویسید تا کیفیت متن حفظ شود."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261222_ff7cab/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0447,
+          "closest": {
+            "similarity": 0.044715447154471545,
+            "id": "p_20261220_da72d6",
+            "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 104,
+        "char_count": 686,
+        "checked_at": "2026-12-22T05:23:38+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261222_ff7cab/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T07:16:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-22T05:23:38+00:00",
+      "updated_at": "2026-12-22T05:23:38+00:00"
+    },
+    {
+      "id": "p_20261222_29dccc",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_explain_concept",
+      "entities": [
+        "Hallucination"
+      ],
+      "title": "Understanding AI Hallucinations with a Simple Analogy",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When an AI model generates text that sounds plausible but isn’t grounded in reality, we call it a “hallucination.” Think of it like a friend who tells you a vivid story about a movie they never actually watched – the details feel real, yet they’re invented."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Why does this happen? The model predicts the next word based on patterns it has seen, not on factual verification. If the training data contains conflicting or sparse information, the model may fill the gap with plausible‑sounding filler."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Identify when the output feels too confident but uncertain",
+            "Cross‑check the claim with a reliable source or a search tool",
+            "If the information is critical, ask the model to cite its source or provide references"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "AI can be creative, but it’s not always accurate – treat its output like a draft, not a final fact."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261222_29dccc/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AIConcept",
+        "#MachineLearning"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 107,
+        "char_count": 804,
+        "checked_at": "2026-12-22T05:23:38+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261222_29dccc/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-22T08:07:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-22T05:23:38+00:00",
+      "updated_at": "2026-12-22T05:23:38+00:00"
     },
     {
       "id": "p_20261218_77762d",
