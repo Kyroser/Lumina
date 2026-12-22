@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T18:59:30+00:00",
+  "updated_at": "2026-12-22T21:17:48+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -1120,6 +1120,257 @@
       },
       "created_at": "2026-12-22T15:32:05+00:00",
       "updated_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "p_20261222_a337ec",
+      "language": "en",
+      "type": "news",
+      "angle": "global_ai_update",
+      "entities": [
+        "OpenAI"
+      ],
+      "title": "OpenAI creates two games in two weeks using its own model",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "OpenAI announced that it built two games in a two‑week span with one of its own models. The team adapted the existing game CRITTERZ together with filmmakers, and they also built a brand‑new game called Bite Size Town from scratch."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For Iranian developers this shows that AI‑assisted game prototyping can be fast and affordable, even without large compute resources. You can experiment with similar workflows to speed up concept testing."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Read the OpenAI blog post for more details",
+            "Try the OpenAI API with a small model to prototype a simple game mechanic",
+            "Share your prototype in local AI‑gaming forums to get feedback"
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [
+        {
+          "claim": "OpenAI used its model to build two games in two weeks, adapting CRITTERZ and creating Bite Size Town from scratch",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261222_a337ec/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AI",
+        "#GameDev"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://openai.com/index/next-generation-game-development",
+        "title": "The next generation of game development",
+        "publisher": "Openai",
+        "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/next-generation-game-development",
+          "title": "The next generation of game development",
+          "publisher": "Openai",
+          "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 84,
+        "char_count": 615,
+        "checked_at": "2026-12-22T21:14:13+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261222_a337ec/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-22T21:14:13+00:00",
+      "updated_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "p_20261222_46f95c",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_two_tools_same_job",
+      "entities": [
+        "Claude",
+        "Gemini"
+      ],
+      "title": "چطور بین دو ابزار هوش مصنوعی مشابه انتخاب کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "وقتی دو ابزار هوش مصنوعی برای یک کار مثل نوشتن متن یا تولید کد به‌دست می‌آیند، تصمیم‌گیری می‌تونه سخت باشه. در اینجا یک چارچوب چهارمعیاری ساده معرفی می‌کنیم تا به‌سرعت به نتیجه برسید."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "کیفیت خروجی روی نمونهٔ واقعی: یک متن یا کد کوتاه با موضوع دلخواه تولید کنید و نتیجه را با نیازهای خود مقایسه کنید.",
+            "سهولت استفاده: زمان موردنیاز برای راه‌اندازی، دستورات مورد نیاز و وجود رابط کاربری واضح را ارزیابی کنید.",
+            "هزینهٔ قابل پیش‌بینی: بررسی کنید آیا هزینهٔ استفاده ثابت یا متغیر است و آیا برای پروژهٔ شما قابل تحمل است (اگر وضعیت دسترسی یا قیمت تغییر کرده باشد، صفحهٔ رسمی ابزار را چک کنید).",
+            "حریم خصوصی: سیاست‌های ذخیره‌سازی داده و امکان حذف تاریخچهٔ مکالمه را بررسی کنید."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "تست پنج‌دقیقه‌ای عملی: یک موضوع ساده (مثلاً «چگونه یک لیست خرید در پایتون بنویسیم») را به هر دو ابزار بدهید، زمان دریافت پاسخ، طول کد و خوانایی آن را یادداشت کنید. سپس با معیارهای بالا مقایسه کنید و ابزار مناسب‌تر را انتخاب کنید."
+        },
+        {
+          "kind": "quote",
+          "text": "به‌جای دنبال کردن تبلیغات، خودت تست کن و تصمیم بگیر."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261222_46f95c/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#ابزار_دیجیتال"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0035,
+          "closest": {
+            "similarity": 0.0035087719298245615,
+            "id": "p_20261222_f4cba1",
+            "title": "چگونه با هوش مصنوعی مقاله علمی‌ات را به‌صورت ایمن خلاصه کنی",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 148,
+        "char_count": 946,
+        "checked_at": "2026-12-22T21:14:13+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261222_46f95c/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T05:20:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-22T21:14:13+00:00",
+      "updated_at": "2026-12-22T21:14:13+00:00"
     },
     {
       "id": "p_20261218_77762d",

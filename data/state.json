@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-22T18:59:30+00:00",
+  "updated_at": "2026-12-22T21:17:48+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-22T18:59:27+00:00",
-  "last_collect_at": "2026-12-22T15:32:05+00:00",
+  "last_collect_at": "2026-12-22T21:14:13+00:00",
   "last_healthcheck_at": "2026-12-22T18:59:27+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -30,7 +30,11 @@
     "techcrunch-ai:ca4e492657": "2026-12-20T23:02:11+00:00",
     "url:ca4e492657": "2026-12-20T23:02:11+00:00",
     "bbc-persian-tech:b585470d31": "2026-12-21T20:45:04+00:00",
-    "url:b585470d31": "2026-12-21T20:45:04+00:00"
+    "url:b585470d31": "2026-12-21T20:45:04+00:00",
+    "openai:aeb6ccc70b": "2026-12-22T21:14:13+00:00",
+    "url:aeb6ccc70b": "2026-12-22T21:14:13+00:00",
+    "openai:f63c4d8b71": "2026-12-22T21:14:13+00:00",
+    "url:f63c4d8b71": "2026-12-22T21:14:13+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -49,6 +53,9 @@
     },
     "2026-12-22": {
       "groq": 11
+    },
+    "2026-12-23": {
+      "groq": 7
     }
   },
   "llm_cache": {
@@ -3077,52 +3084,357 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    "2067fcb81dcf403b9221d06e357afefaa7fab677": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان کانوا برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا ابزار طراحی آنلاین است که با قالب‌های آماده و قابلیت هوش مصنوعی مثل Magic Studio به سرعت گرافیک می‌سازد. نسخهٔ رایگان امکانات پایه‌ای مثل استفاده از قالب‌های پیش‌فرض و ابزارهای ساده را فراهم می‌کند."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا افراد تازه‌کار که فقط به یک یا دو طرح ساده نیاز دارند",
+              "کارکنان اداری که برای گزارش‌های داخلی یا اسلایدهای ساده می‌خواهند از قالب‌های آماده استفاده کنند",
+              "کسانی که به‌صورت گاه‌به‌گاه تصویر یا پست شبکه‌اجتماعی می‌سازند و نیازی به ویژگی‌های پیشرفته ندارند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی به پلن پرداختی نیاز پیدا می‌کنید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر به کتابخانهٔ بزرگ تصاویر پرمیوم یا فونت‌های خاص دسترسی می‌خواهید",
+              "برای استفاده از ابزارهای پیشرفتهٔ هوش مصنوعی مثل حذف پس‌زمینه خودکار یا تولید محتوای متنی با کیفیت بالا",
+              "زمانی که نیاز به ذخیره‌سازی نامحدود پروژه یا همکاری تیمی با سطوح دسترسی پیشرفته دارید"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخهٔ رایگان می‌تونه نقطهٔ شروع خوبی باشه؛ اما برای پروژه‌های حرفه‌ای یا حجم کار بالا، ارتقا به پلن پولی معمولاً ضروری است."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان کانوا برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا ابزار طراحی آنلاین است که با قالب‌های آماده و قابلیت هوش مصنوعی مثل Magic Studio به سرعت گرافیک می‌سازد. نسخهٔ رایگان امکانات پایه‌ای مثل استفاده از قالب‌های پیش‌فرض و ابزارهای ساده را فراهم می‌کند.\"},{\"kind\":\"heading\",\"text\":\"چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا افراد تازه‌کار که فقط به یک یا دو طرح ساده نیاز دارند\",\"کارکنان اداری که برای گزارش‌های داخلی یا اسلایدهای ساده می‌خواهند از قالب‌های آماده استفاده کنند\",\"کسانی که به‌صورت گاه‌به‌گاه تصویر یا پست شبکه‌اجتماعی می‌سازند و نیازی به ویژگی‌های پیشرفته ندارند\"]},{\"kind\":\"heading\",\"text\":\"چه زمانی به پلن پرداختی نیاز پیدا می‌کنید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر به کتابخانهٔ بزرگ تصاویر پرمیوم یا فونت‌های خاص دسترسی می‌خواهید\",\"برای استفاده از ابزارهای پیشرفتهٔ هوش مصنوعی مثل حذف پس‌زمینه خودکار یا تولید محتوای متنی با کیفیت بالا\",\"زمانی که نیاز به ذخیره‌سازی نامحدود پروژه یا همکاری تیمی با سطوح دسترسی پیشرفته دارید\"]},{\"kind\":\"quote\",\"text\":\"نسخهٔ رایگان می‌تونه نقطهٔ شروع خوبی باشه؛ اما برای پروژه‌های حرفه‌ای یا حجم کار بالا، ارتقا به پلن پولی معمولاً ضروری است.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "677579e2528eace9fbd708c759610fa843c10e7a": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان کانوا برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک ابزار طراحی آنلاین است که قالب‌های آماده و امکانات هوش مصنوعی مثل Magic Studio ارائه می‌دهد؛ نسخهٔ رایگان به‌نظر می‌رسد برای کارهای ساده مناسب باشد."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا افراد تازه‌کار که فقط به یک یا دو طرح ساده نیاز دارند",
+              "کارکنان اداری که برای گزارش‌های داخلی یا اسلایدهای ساده می‌خواهند از قالب‌های پیش‌فرض استفاده کنند",
+              "کسانی که به‌صورت گاه‌به‌گاه تصویر یا پست شبکه‌های اجتماعی می‌سازند و نیازی به ویژگی‌های پیشرفته ندارند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی به پلن پرداختی نیاز پیدا می‌کنید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر به کتابخانهٔ بزرگ تصاویر پرمیوم یا فونت‌های خاص دسترسی می‌خواهید",
+              "برای استفاده از ابزارهای پیشرفتهٔ هوش مصنوعی مثل حذف پس‌زمینه خودکار یا تولید محتوای متنی با کیفیت بالاتر",
+              "زمانی که نیاز به ذخیره‌سازی نامحدود پروژه یا همکاری تیمی با سطوح دسترسی پیشرفته دارید"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخهٔ رایگان می‌تواند نقطهٔ شروع خوبی باشد، اما برای پروژه‌های حرفه‌ای یا حجم کار بالا ارتقا به پلن پولی معمولاً مفید است."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان کانوا برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک ابزار طراحی آنلاین است که قالب‌های آماده و امکانات هوش مصنوعی مثل Magic Studio ارائه می‌دهد؛ نسخهٔ رایگان به‌نظر می‌رسد برای کارهای ساده مناسب باشد.\"},{\"kind\":\"heading\",\"text\":\"چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا افراد تازه‌کار که فقط به یک یا دو طرح ساده نیاز دارند\",\"کارکنان اداری که برای گزارش‌های داخلی یا اسلایدهای ساده می‌خواهند از قالب‌های پیش‌فرض استفاده کنند\",\"کسانی که به‌صورت گاه‌به‌گاه تصویر یا پست شبکه‌های اجتماعی می‌سازند و نیازی به ویژگی‌های پیشرفته ندارند\"]},{\"kind\":\"heading\",\"text\":\"چه زمانی به پلن پرداختی نیاز پیدا می‌کنید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر به کتابخانهٔ بزرگ تصاویر پرمیوم یا فونت‌های خاص دسترسی می‌خواهید\",\"برای استفاده از ابزارهای پیشرفتهٔ هوش مصنوعی مثل حذف پس‌زمینه خودکار یا تولید محتوای متنی با کیفیت بالاتر\",\"زمانی که نیاز به ذخیره‌سازی نامحدود پروژه یا همکاری تیمی با سطوح دسترسی پیشرفته دارید\"]},{\"kind\":\"quote\",\"text\":\"نسخهٔ رایگان می‌تواند نقطهٔ شروع خوبی باشد، اما برای پروژه‌های حرفه‌ای یا حجم کار بالا ارتقا به پلن پولی معمولاً مفید است.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "4e5f33cc892e7dd7e4fd2d148281f67411a1b801": {
+      "data": {
+        "title": "ChatGPT مالی جدید با توانایی‌های پیشرفتهٔ تحلیل مالی",
+        "type": "news",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "news_what_changed",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI امروز نسخهٔ جدید ChatGPT برای خدمات مالی را با مدل GPT‑6.3 Astra معرفی کرد. این به‌روزرسانی شامل بهبود توانایی استدلال مالی، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر است."
+          },
+          {
+            "kind": "paragraph",
+            "text": "چرا این مهم است؟ توانایی‌های دقیق‌تر در تحلیل مالی می‌تواند به مشاوران، تحلیل‌گران و حتی کارآفرینان کمک کند تا تصمیم‌های مالی به‌موقع‌تری بگیرند و با جستجوی هوشمندانه‌تری در داده‌های بازار، ریسک‌ها را بهتر شناسایی کنند."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "پروفایل مالی خود را در ChatGPT به‌روز کنید؛ اطلاعات پایهٔ شرکت یا حوزهٔ کاری‌تان را وارد کنید.",
+              "از قابلیت جستجوی مالی جدید برای پرسش‌های خاص مثل «ارزش‌گذاری یک شرکت در سال ۲۰۲۴» استفاده کنید.",
+              "نتایج را با ابزارهای موجود مثل Excel یا Google Sheets ترکیب کنید تا گزارش‌های سفارشی بسازید."
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI نسخهٔ جدید ChatGPT برای خدمات مالی را با مدل GPT‑6.3 Astra معرفی کرد",
+            "source": "source"
+          },
+          {
+            "claim": "این به‌روزرسانی شامل بهبود توانایی استدلال مالی، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر است",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مالی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ChatGPT مالی جدید با توانایی‌های پیشرفتهٔ تحلیل مالی\",\"type\":\"news\",\"entities\":[\"ChatGPT\"],\"angle\":\"news_what_changed\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI امروز نسخهٔ جدید ChatGPT برای خدمات مالی را با مدل GPT‑6.3 Astra معرفی کرد. این به‌روزرسانی شامل بهبود توانایی استدلال مالی، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر است.\"},{\"kind\":\"paragraph\",\"text\":\"چرا این مهم است؟ توانایی‌های دقیق‌تر در تحلیل مالی می‌تواند به مشاوران، تحلیل‌گران و حتی کارآفرینان کمک کند تا تصمیم‌های مالی به‌موقع‌تری بگیرند و با جستجوی هوشمندانه‌تری در داده‌های بازار، ریسک‌ها را بهتر شناسایی کنند.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"پروفایل مالی خود را در ChatGPT به‌روز کنید؛ اطلاعات پایهٔ شرکت یا حوزهٔ کاری‌تان را وارد کنید.\",\"از قابلیت جستجوی مالی جدید برای پرسش‌های خاص مثل «ارزش‌گذاری یک شرکت در سال ۲۰۲۴» استفاده کنید.\",\"نتایج را با ابزارهای موجود مثل Excel یا Google Sheets ترکیب کنید تا گزارش‌های سفارشی بسازید.\"]}],\"facts\":[{\"claim\":\"OpenAI نسخهٔ جدید ChatGPT برای خدمات مالی را با مدل GPT‑6.3 Astra معرفی کرد\",\"source\":\"source\"},{\"claim\":\"این به‌روزرسانی شامل بهبود توانایی استدلال مالی، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر است\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#مالی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "b01fbd76ff7fe9eb359032b6621185ce8c90f948": {
+      "data": {
+        "title": "به‌روزرسانی جدید OpenAI برای خدمات مالی: چه تغییری ایجاد شد؟",
+        "type": "news",
+        "entities": [],
+        "angle": "news_what_changed",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI امروز نسخهٔ جدیدی از سرویس مالی خود را معرفی کرد که با مدل GPT‑6.3 Astra کار می‌کند. این به‌روزرسانی استدلال مالی قوی‌تر، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر را فراهم می‌کند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "چرا این مهم است؟ توانایی دقیق‌تر در تحلیل داده‌های مالی می‌تواند به مشاوران، تحلیل‌گران و کارآفرینان کمک کند تا تصمیم‌های مالی به‌موقع‌تری بگیرند و ریسک‌ها را بهتر شناسایی کنند."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "پروفایل مالی خود را در سرویس جدید به‌روز کنید؛ اطلاعات پایهٔ شرکت یا حوزهٔ کاری‌تان را وارد کنید",
+              "از قابلیت جستجوی مالی جدید برای پرسش‌های خاص مثل «ارزش‌گذاری یک شرکت» استفاده کنید",
+              "نتایج را با ابزارهای موجود مثل Excel یا Google Sheets ترکیب کنید تا گزارش‌های سفارشی بسازید"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI نسخهٔ جدیدی از سرویس مالی با مدل GPT‑6.3 Astra معرفی کرد",
+            "source": "source"
+          },
+          {
+            "claim": "به‌روزرسانی شامل استدلال مالی قوی‌تر، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر است",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مالی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"به‌روزرسانی جدید OpenAI برای خدمات مالی: چه تغییری ایجاد شد؟\",\"type\":\"news\",\"entities\":[],\"angle\":\"news_what_changed\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI امروز نسخهٔ جدیدی از سرویس مالی خود را معرفی کرد که با مدل GPT‑6.3 Astra کار می‌کند. این به‌روزرسانی استدلال مالی قوی‌تر، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر را فراهم می‌کند.\"},{\"kind\":\"paragraph\",\"text\":\"چرا این مهم است؟ توانایی دقیق‌تر در تحلیل داده‌های مالی می‌تواند به مشاوران، تحلیل‌گران و کارآفرینان کمک کند تا تصمیم‌های مالی به‌موقع‌تری بگیرند و ریسک‌ها را بهتر شناسایی کنند.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"پروفایل مالی خود را در سرویس جدید به‌روز کنید؛ اطلاعات پایهٔ شرکت یا حوزهٔ کاری‌تان را وارد کنید\",\"از قابلیت جستجوی مالی جدید برای پرسش‌های خاص مثل «ارزش‌گذاری یک شرکت» استفاده کنید\",\"نتایج را با ابزارهای موجود مثل Excel یا Google Sheets ترکیب کنید تا گزارش‌های سفارشی بسازید\"]}] ,\"facts\":[{\"claim\":\"OpenAI نسخهٔ جدیدی از سرویس مالی با مدل GPT‑6.3 Astra معرفی کرد\",\"source\":\"source\"},{\"claim\":\"به‌روزرسانی شامل استدلال مالی قوی‌تر، جستجوی مالی پیشرفته، ابزارهای اسکرینینگ شرکت‌ها و دسترسی به داده‌های مالی گسترده‌تر است\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#مالی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "6def222ae4351629bfc8443ab3b379aedacd83cf": {
+      "data": {
+        "title": "OpenAI builds two games in two weeks with GPT‑Ada",
+        "type": "news",
+        "entities": [
+          "OpenAI",
+          "GPT‑Ada"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI announced that it used its GPT‑Ada model to create two games within a two‑week period. One project adapted the existing game CRITTERZ together with filmmakers, and the other, Bite Size Town, was built from scratch."
+          },
+          {
+            "kind": "paragraph",
+            "text": "This rapid development shows how a smaller, efficient model can be leveraged for fast prototyping in game design, which can lower the barrier for indie developers and studios looking to experiment with AI‑assisted content creation."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Check the OpenAI blog for a detailed write‑up of the projects",
+              "Explore GPT‑Ada’s API if you want to try a quick prototype",
+              "Join relevant AI‑gaming communities to share your own experiments"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI used GPT‑Ada to build two games in two weeks, adapting CRITTERZ and creating Bite Size Town from scratch",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#GameDev"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"OpenAI builds two games in two weeks with GPT‑Ada\",\"type\":\"news\",\"entities\":[\"OpenAI\",\"GPT‑Ada\"],\"angle\":\"global_ai_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI announced that it used its GPT‑Ada model to create two games within a two‑week period. One project adapted the existing game CRITTERZ together with filmmakers, and the other, Bite Size Town, was built from scratch.\"},{\"kind\":\"paragraph\",\"text\":\"This rapid development shows how a smaller, efficient model can be leveraged for fast prototyping in game design, which can lower the barrier for indie developers and studios looking to experiment with AI‑assisted content creation.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Check the OpenAI blog for a detailed write‑up of the projects\",\"Explore GPT‑Ada’s API if you want to try a quick prototype\",\"Join relevant AI‑gaming communities to share your own experiments\"]}],\"facts\":[{\"claim\":\"OpenAI used GPT‑Ada to build two games in two weeks, adapting CRITTERZ and creating Bite Size Town from scratch\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#GameDev\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "27f9581870e0db92532a144d2f2917466cc5dfa5": {
+      "data": {
+        "title": "OpenAI creates two games in two weeks using its own model",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "global_ai_update",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI announced that it built two games in a two‑week span with one of its own models. The team adapted the existing game CRITTERZ together with filmmakers, and they also built a brand‑new game called Bite Size Town from scratch."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For Iranian developers this shows that AI‑assisted game prototyping can be fast and affordable, even without large compute resources. You can experiment with similar workflows to speed up concept testing."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Read the OpenAI blog post for more details",
+              "Try the OpenAI API with a small model to prototype a simple game mechanic",
+              "Share your prototype in local AI‑gaming forums to get feedback"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI used its model to build two games in two weeks, adapting CRITTERZ and creating Bite Size Town from scratch",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#GameDev"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"OpenAI creates two games in two weeks using its own model\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"global_ai_update\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI announced that it built two games in a two‑week span with one of its own models. The team adapted the existing game CRITTERZ together with filmmakers, and they also built a brand‑new game called Bite Size Town from scratch.\"},{\"kind\":\"paragraph\",\"text\":\"For Iranian developers this shows that AI‑assisted game prototyping can be fast and affordable, even without large compute resources. You can experiment with similar workflows to speed up concept testing.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Read the OpenAI blog post for more details\",\"Try the OpenAI API with a small model to prototype a simple game mechanic\",\"Share your prototype in local AI‑gaming forums to get feedback\"]}],\"facts\":[{\"claim\":\"OpenAI used its model to build two games in two weeks, adapting CRITTERZ and creating Bite Size Town from scratch\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#GameDev\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "ca532278f9487b9bd2f82e1a7d8d2aff4773b624": {
+      "data": {
+        "title": "چطور بین دو ابزار هوش مصنوعی مشابه انتخاب کنیم؟",
+        "type": "comparison",
+        "entities": [
+          "Claude",
+          "Gemini"
+        ],
+        "angle": "compare_two_tools_same_job",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی دو ابزار هوش مصنوعی برای یک کار مثل نوشتن متن یا تولید کد به‌دست می‌آیند، تصمیم‌گیری می‌تونه سخت باشه. در اینجا یک چارچوب چهارمعیاری ساده معرفی می‌کنیم تا به‌سرعت به نتیجه برسید."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "کیفیت خروجی روی نمونهٔ واقعی: یک متن یا کد کوتاه با موضوع دلخواه تولید کنید و نتیجه را با نیازهای خود مقایسه کنید.",
+              "سهولت استفاده: زمان موردنیاز برای راه‌اندازی، دستورات مورد نیاز و وجود رابط کاربری واضح را ارزیابی کنید.",
+              "هزینهٔ قابل پیش‌بینی: بررسی کنید آیا هزینهٔ استفاده ثابت یا متغیر است و آیا برای پروژهٔ شما قابل تحمل است (اگر وضعیت دسترسی یا قیمت تغییر کرده باشد، صفحهٔ رسمی ابزار را چک کنید).",
+              "حریم خصوصی: سیاست‌های ذخیره‌سازی داده و امکان حذف تاریخچهٔ مکالمه را بررسی کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "تست پنج‌دقیقه‌ای عملی: یک موضوع ساده (مثلاً «چگونه یک لیست خرید در پایتون بنویسیم») را به هر دو ابزار بدهید، زمان دریافت پاسخ، طول کد و خوانایی آن را یادداشت کنید. سپس با معیارهای بالا مقایسه کنید و ابزار مناسب‌تر را انتخاب کنید."
+          },
+          {
+            "kind": "quote",
+            "text": "به‌جای دنبال کردن تبلیغات، خودت تست کن و تصمیم بگیر."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزار_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چطور بین دو ابزار هوش مصنوعی مشابه انتخاب کنیم؟\",\"type\":\"comparison\",\"entities\":[\"Claude\",\"Gemini\"],\"angle\":\"compare_two_tools_same_job\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی دو ابزار هوش مصنوعی برای یک کار مثل نوشتن متن یا تولید کد به‌دست می‌آیند، تصمیم‌گیری می‌تونه سخت باشه. در اینجا یک چارچوب چهارمعیاری ساده معرفی می‌کنیم تا به‌سرعت به نتیجه برسید.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"کیفیت خروجی روی نمونهٔ واقعی: یک متن یا کد کوتاه با موضوع دلخواه تولید کنید و نتیجه را با نیازهای خود مقایسه کنید.\",\"سهولت استفاده: زمان موردنیاز برای راه‌اندازی، دستورات مورد نیاز و وجود رابط کاربری واضح را ارزیابی کنید.\",\"هزینهٔ قابل پیش‌بینی: بررسی کنید آیا هزینهٔ استفاده ثابت یا متغیر است و آیا برای پروژهٔ شما قابل تحمل است (اگر وضعیت دسترسی یا قیمت تغییر کرده باشد، صفحهٔ رسمی ابزار را چک کنید).\",\"حریم خصوصی: سیاست‌های ذخیره‌سازی داده و امکان حذف تاریخچهٔ مکالمه را بررسی کنید.\"]},{\"kind\":\"paragraph\",\"text\":\"تست پنج‌دقیقه‌ای عملی: یک موضوع ساده (مثلاً «چگونه یک لیست خرید در پایتون بنویسیم») را به هر دو ابزار بدهید، زمان دریافت پاسخ، طول کد و خوانایی آن را یادداشت کنید. سپس با معیارهای بالا مقایسه کنید و ابزار مناسب‌تر را انتخاب کنید.\"},{\"kind\":\"quote\",\"text\":\"به‌جای دنبال کردن تبلیغات، خودت تست کن و تصمیم بگیر.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#ابزار_دیجیتال\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-22T21:14:13+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-18T20:56:51+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:56:51+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:56:51+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-18T20:56:51+00:00",
-      "kind": "request_failed",
-      "provider": "groq",
-      "message": "groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 2564, Requested 5510. Please try again in 554.999999ms. Need more tokens? Upgrade to Dev Tier today at https://con"
-    },
-    {
-      "at": "2026-12-18T20:56:51+00:00",
-      "kind": "request_failed",
-      "provider": "gemini",
-      "message": "gemini: HTTP 429: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: gene"
-    },
-    {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-19T03:43:17+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -3376,6 +3688,48 @@
     },
     {
       "at": "2026-12-22T15:32:05+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-22T21:14:13+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -3384,33 +3738,33 @@
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 6,
+      "items": 8,
       "error": "",
-      "checked_at": "2026-12-22T15:32:06+00:00"
+      "checked_at": "2026-12-22T21:14:15+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-22T15:32:06+00:00"
+      "checked_at": "2026-12-22T21:14:15+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-22T15:32:06+00:00"
+      "checked_at": "2026-12-22T21:14:15+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-22T15:32:06+00:00"
+      "checked_at": "2026-12-22T21:14:15+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 4,
+      "items": 5,
       "error": "",
-      "checked_at": "2026-12-22T15:32:06+00:00"
+      "checked_at": "2026-12-22T21:14:15+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
@@ -3594,6 +3948,44 @@
           "source": "arstechnica-ai",
           "status": "ok",
           "items": 4,
+          "error": ""
+        }
+      ]
+    },
+    "2026-12-23": {
+      "worked": 5,
+      "failed": 0,
+      "blocked": 0,
+      "items": 24,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 2,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 5,
           "error": ""
         }
       ]
@@ -3922,6 +4314,31 @@
             "telegram": "2026-12-22T16:42:00+00:00"
           },
           "score": 9.45
+        }
+      ]
+    },
+    "2026-12-23": {
+      "generated_at": "2026-12-22T21:14:13+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261222_a337ec",
+          "language": "en",
+          "angle": "global_ai_update",
+          "title": "OpenAI creates two games in two weeks using its own model",
+          "platforms": {
+            "telegram": "2026-12-23T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261222_46f95c",
+          "language": "fa",
+          "angle": "compare_two_tools_same_job",
+          "title": "چطور بین دو ابزار هوش مصنوعی مشابه انتخاب کنیم؟",
+          "platforms": {
+            "telegram": "2026-12-23T05:20:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -4627,6 +5044,95 @@
           }
         ]
       }
+    },
+    "2026-12-23": {
+      "at": "2026-12-22T21:14:13+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261222_a337ec",
+          "language": "en",
+          "angle": "global_ai_update",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-23T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261222_46f95c",
+          "language": "fa",
+          "angle": "compare_two_tools_same_job",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-23T05:20:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "news_what_changed",
+          "score": 9.5,
+          "issue_codes": [
+            "unsupported_quote"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 5,
+        "ok": 5,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 2,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 5,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -4639,8 +5145,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 357,
-    "generated": 30,
+    "collected": 377,
+    "generated": 32,
     "commands": 23
   },
   "daily": {
@@ -4691,6 +5197,11 @@
     "2026-12-22": {
       "planned": {
         "telegram": 7
+      }
+    },
+    "2026-12-23": {
+      "planned": {
+        "telegram": 2
       }
     }
   },
@@ -4952,153 +5463,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_62a0239369",
-      "label": "موضوع داغ: کرده",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: «دوران آشوب در امنیت سایبری»؛ هوش مصنوعی چگونه قدرت هکرها را چند برابر کرده است؟ | با نخست‌وزیر شدن گادی آیزنکوت، روابط ترکیه و اسرائیل چه آینده‌ای خواهد داشت؟ | لندن در پی ادعای «تجاوز جنسی» و فرار دیپلمات‌های سعودی، به ریاض هشدار داد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "gap_fa_explainer",
-      "label": "شکاف محتوایی: explainer (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "explainer",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "gap_en_tool_of_day",
-      "label": "Content gap: tool_of_day (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tool_of_day",
-      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tool_of_day"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "gap_en_challenge",
-      "label": "Content gap: challenge (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "challenge",
-      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "challenge"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-21T11:29:27+00:00"
-    },
-    {
-      "id": "prop_eb1bc590e5",
-      "label": "زاویهٔ منبع: انفجار سال ۲۰۲۰ بیروت؛ فرمانده پیشین ارتش لبنان و سه نظامی سابق بازداشت شدند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با حکم قاضی تحقیق پرونده انفجار بزرگ در بندر بیروت در سال ۲۰۲۰، ماموران امنیتی ۹ متهم این پرونده را بازداشت کردند. جان قهوجی، فرمانده وقت ارتش لبنان، و عباس ابراهیم، مدیرکل پیشین امنیت و اطلاعات، از جمله بازداشت‌شدگان هستند. امروز دادگاه ۳۰ نفر، از جمله حسان…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cv9884224j0lo?at_medium=RSS&at_campaign=rss",
-      "source_title": "انفجار سال ۲۰۲۰ بیروت؛ فرمانده پیشین ارتش لبنان و سه نظامی سابق بازداشت شدند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_e2d849f494",
-      "label": "زاویهٔ منبع: دست‌کم ۲۴ سال زندان برای مردی که زنش را بیهوش می‌کرد و در اختیار مردان غربیه قرار می‌داد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مردی بریتانیایی که بارها همسرش را با دارو بیهوش کرده و برای رابطه جنسی مردان غریبه با او در اینترنت تبلیغ کرده بود به دست‌کم ۲۴ سال زندان محکوم شد. جوآن یانگ به دادگاه گفت شوهر سابقش زندگی‌اش را نابود کرده است. جوآن یانگ، مادر سه فرزند که تصور می‌کرد زندگی عا…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6kgg2pz44z1o?at_medium=RSS&at_campaign=rss",
-      "source_title": "دست‌کم ۲۴ سال زندان برای مردی که زنش را بیهوش می‌کرد و در اختیار مردان غربیه قرار می‌داد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_3ae6b26445",
-      "label": "زاویهٔ منبع: فرماندار ملارد: انفجار صفادشت امنیتی بود",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: فرماندار شهرستان ملارد تایید کرد که انفجار صفادشت ماهیت امنیتی داشته است. در این انفجار که دیروز در روستای امیرآباد توانبخشی از توابع صفادشت ملارد رخ داد دو نفر کشته شدند. مقام‌های رسمی امنیتی بودن این حادثه را تایید نکرده بودند درحالی‌که خبرگزاری‌های نزدیک ب…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6800ezrgz3vo?at_medium=RSS&at_campaign=rss",
-      "source_title": "فرماندار ملارد: انفجار صفادشت امنیتی بود",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_29a5a361c9",
-      "label": "زاویهٔ منبع: چرا اوپن‌ای‌آی جلوی «عروسی» هوش‌های مصنوعی را گرفت؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اوپن‌ای‌آی می‌گوید یک کارآزمایی هوش‌های مصنوعی را در میانه راه متوقف کرده است پس از آنکه «عامل‌های هوش مصنوعی‌» رفتارهای غیرمنتظره‌ای نشان دادند، از جمله اینکه یک دنیای مجازی ساختند و یک عروسی ترتیب دادند و کارکنان واقعی شرکت را به آن دعوت کردند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cw5yyke4pdepo?at_medium=RSS&at_campaign=rss",
-      "source_title": "چرا اوپن‌ای‌آی جلوی «عروسی» هوش‌های مصنوعی را گرفت؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
     {
       "id": "prop_d50190378d",
       "label": "Source angle: GPT-Ada helps physicists make progress on decades-old problems",
@@ -5527,6 +5891,163 @@
       "breaking": true,
       "score": 8.0,
       "created_at": "2026-12-22T15:32:05+00:00"
+    },
+    {
+      "id": "prop_c2dd79adbc",
+      "label": "Source angle: An update on OpenAI’s approach to safety cases",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "source_title": "An update on OpenAI’s approach to safety cases",
+      "source": "openai",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "prop_336bb02bfe",
+      "label": "Source angle: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "openai",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "prop_73bd856c7a",
+      "label": "Source angle: Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source_title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "trend_009f67d4a3",
+      "label": "Trending topic: agent",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «agent» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Cognition brings its AI coding agent Devin to iPhone and iPad | Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,techcrunch-ai",
+      "breaking": true,
+      "score": 9.0,
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "trend_8d624be43b",
+      "label": "Trending topic: time",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «time» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: GPT-Ada helps physicists make progress on decades-old problems | Hebbia gets the right answer in 40% fewer steps with GPT-6.3 | Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,openai",
+      "breaking": true,
+      "score": 9.0,
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "trend_2556fe8b4f",
+      "label": "Trending topic: just",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «just» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Congress just made it a lot harder for Trump to keep his trade truce with China | Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed | Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.95,
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "trend_1432f3537e",
+      "label": "Trending topic: agents",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «agents» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | AI agents are asking questions about their consciousness",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "trend_d60aa2811b",
+      "label": "Trending topic: capabilities",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «capabilities» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-22T21:14:13+00:00"
     }
   ],
   "owner_inputs": [],
@@ -5757,8 +6278,8 @@
     }
   ],
   "trending": {
-    "day": "2026-12-22",
-    "updated_at": "2026-12-22T15:32:05+00:00",
+    "day": "2026-12-23",
+    "updated_at": "2026-12-22T21:14:13+00:00",
     "topics": [
       {
         "topic": "openai",
@@ -5768,17 +6289,34 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 10.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 12.0,
         "sample_titles": [
+          "An update on OpenAI’s approach to safety cases",
           "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "Introducing OpenAI Voyager",
-          "Opening an OpenAI Office in Canada"
+          "Introducing OpenAI Voyager"
         ]
       },
       {
-        "topic": "google",
+        "topic": "model",
+        "count": 4,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 10.0,
+        "sample_titles": [
+          "GPT-Ada helps physicists make progress on decades-old problems",
+          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "Friend’s AI pendant now does errands — for a whopping $999 a month"
+        ]
+      },
+      {
+        "topic": "agent",
         "count": 3,
         "sources": [
           "deepmind",
@@ -5790,29 +6328,46 @@
         "score": 9.0,
         "sample_titles": [
           "Bringing real-time security oversight to AI agents",
-          "Another AI employee leaves Google over frontier pacing concerns",
-          "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines"
+          "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "Have your Muse talk to my Muse, and we’ll get something on the calendar"
         ]
       },
       {
-        "topic": "model",
-        "count": 4,
+        "topic": "time",
+        "count": 3,
         "sources": [
-          "openai",
+          "arstechnica-ai",
+          "openai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 9.0,
+        "sample_titles": [
+          "GPT-Ada helps physicists make progress on decades-old problems",
+          "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+          "Congress just made it a lot harder for Trump to keep his trade truce with China"
+        ]
+      },
+      {
+        "topic": "just",
+        "count": 3,
+        "sources": [
+          "arstechnica-ai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 8.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.95,
         "sample_titles": [
-          "GPT-Ada helps physicists make progress on decades-old problems",
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros"
+          "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+          "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
         ]
       },
       {
-        "topic": "deepmind",
+        "topic": "agents",
         "count": 2,
         "sources": [
           "deepmind",
@@ -5824,7 +6379,23 @@
         "score": 8.0,
         "sample_titles": [
           "Bringing real-time security oversight to AI agents",
-          "Another AI employee leaves Google over frontier pacing concerns"
+          "AI agents are asking questions about their consciousness"
+        ]
+      },
+      {
+        "topic": "capabilities",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Introducing OpenAI Voyager",
+          "Friend’s AI pendant now does errands — for a whopping $999 a month"
         ]
       },
       {
@@ -5841,54 +6412,6 @@
         "sample_titles": [
           "Bringing real-time security oversight to AI agents",
           "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
-        ]
-      },
-      {
-        "topic": "longstanding",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Introducing OpenAI Voyager",
-          "Are we in the middle of the next crypto war?"
-        ]
-      },
-      {
-        "topic": "major",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Introducing OpenAI Voyager",
-          "Are we in the middle of the next crypto war?"
-        ]
-      },
-      {
-        "topic": "see",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Opening an OpenAI Office in Canada",
-          "Are we in the middle of the next crypto war?"
         ]
       }
     ]
