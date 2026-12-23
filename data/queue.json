@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T18:56:00+00:00",
+  "updated_at": "2026-12-23T21:05:27+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -1954,6 +1954,256 @@
       },
       "created_at": "2026-12-23T15:28:14+00:00",
       "updated_at": "2026-12-23T15:28:14+00:00"
+    },
+    {
+      "id": "p_20261223_be61f1",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_assistant_vs_editor",
+      "entities": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "title": "دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "دستیارهای هوش مصنوعی مثل چت‌جی‌پی‌تی یا کلود می‌تونن به سرعت یک پیش‌نویس یا ایده اولیه بنویسند؛ این کار برای شروع پروژه یا غلبه بر مانع خالی صفحه خیلی مفیده."
+        },
+        {
+          "kind": "paragraph",
+          "text": "اما وقتی متن حساس به صحت اطلاعات، لحن دقیق یا نیاز به مسئولیت‌پذیری قانونی داشته باشد، ویراستار انسانی همچنان ضروری است؛ انسان می‌تونه منابع را چک کند، اشتباهات مفهومی را تصحیح کند و لحن را با مخاطب هماهنگ کند."
+        },
+        {
+          "kind": "heading",
+          "text": "تقسیم کار پیشنهادی"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "1️⃣ پیش‌نویس: از دستیار هوش مصنوعی برای جمع‌آوری نکات کلیدی و ساختار کلی استفاده کن.",
+            "2️⃣ بازبینی: متن را به یک ویراستار انسانی بده تا صحت اطلاعات و لحن را بررسی کند.",
+            "3️⃣ نهایی‌سازی: پس از تایید نهایی، متن را منتشر یا ارسال کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "هوش مصنوعی می‌تواند ایده بدهد، ولی اعتبار نهایی همیشه به دست انسان می‌ماند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_be61f1/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#نوشتن",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «همیشه» x1 (absolute)"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [
+          {
+            "rule": "همیشه",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0049,
+          "closest": {
+            "similarity": 0.0048543689320388345,
+            "id": "p_20261219_b10471",
+            "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 113,
+        "char_count": 690,
+        "checked_at": "2026-12-23T21:01:43+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261223_be61f1/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T21:01:43+00:00",
+      "updated_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "p_20261223_f7da5e",
+      "language": "en",
+      "type": "challenge",
+      "angle": "en_learning_habit",
+      "entities": [],
+      "title": "Create a 7‑day AI habit: 20 minutes a day to learn a new skill",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Want to turn AI learning into a simple daily habit? Spend just 20 minutes each day for a week and finish a small, usable skill."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Day 1‑3: Read a short article or tutorial (5 min) on a beginner‑friendly AI topic, such as prompt basics or a quick overview of an image generator.",
+            "Day 4‑5: Follow a hands‑on example (10 min). Pick a free online demo, enter a prompt, and observe the output.",
+            "Day 6‑7: Write a brief note (5 min) summarizing what you tried, what worked, and one idea for the next step."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "At the end of the week you’ll have a concrete example in your toolbox and a habit that only takes 20 minutes a day. Ready to start? Choose a tool, set a timer, and enjoy the progress."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_f7da5e/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#AIlearning",
+        "#HabitBuilding"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 104,
+        "char_count": 678,
+        "checked_at": "2026-12-23T21:01:43+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261223_f7da5e/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T05:21:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T21:01:43+00:00",
+      "updated_at": "2026-12-23T21:01:43+00:00"
     },
     {
       "id": "p_20261218_77762d",

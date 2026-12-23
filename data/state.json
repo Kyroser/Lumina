@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-23T18:56:00+00:00",
+  "updated_at": "2026-12-23T21:05:27+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-23T18:55:59+00:00",
-  "last_collect_at": "2026-12-23T15:28:14+00:00",
+  "last_collect_at": "2026-12-23T21:01:43+00:00",
   "last_healthcheck_at": "2026-12-23T18:55:59+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -36,7 +36,11 @@
     "openai:f63c4d8b71": "2026-12-22T21:14:13+00:00",
     "url:f63c4d8b71": "2026-12-22T21:14:13+00:00",
     "openai:161319e6b5": "2026-12-23T04:39:04+00:00",
-    "url:161319e6b5": "2026-12-23T04:39:04+00:00"
+    "url:161319e6b5": "2026-12-23T04:39:04+00:00",
+    "openai:47c8b33940": "2026-12-23T21:01:43+00:00",
+    "url:47c8b33940": "2026-12-23T21:01:43+00:00",
+    "deepmind:05b4320b4b": "2026-12-23T21:01:43+00:00",
+    "url:05b4320b4b": "2026-12-23T21:01:43+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -58,6 +62,9 @@
     },
     "2026-12-23": {
       "groq": 16
+    },
+    "2026-12-24": {
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -3825,58 +3832,387 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-23T15:28:14+00:00"
+    },
+    "328921639c35cfc32af2f30df24474242107b873": {
+      "data": {
+        "title": "آیا نسخه رایگان کانوا برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک ابزار طراحی آنلاین است که هم نسخه رایگان و هم پلن‌های پولی دارد. نسخه رایگان برای کارهای ساده مثل ساخت پست‌های اینستاگرام یا اسلایدهای کوتاه مناسب است، ولی وقتی به ویژگی‌های پیشرفته‌تر مثل حذف پس‌زمینه، کتابخانهٔ بزرگتر تصاویر و قالب‌های حرفه‌ای نیاز داری، شاید به پلن پرداختی فکر کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کاربری‌ها می‌تونن با نسخه رایگان کارشون راه بیفته؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجو یا فریلنسر که به‌صورت گاه‌به‌گاه نیاز به گرافیک ساده دارد",
+              "استارتاپ‌های کوچک که فقط می‌خواهند محتواهای پایه‌ای تولید کنند",
+              "معلمی که می‌خواهد اسلایدهای آموزشی سریع بسازد"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع باید به نسخه پولی ارتقا بدهی؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر نیاز به حذف پس‌زمینهٔ تصویر یا استفاده از تصاویر بدون واترمارک داری",
+              "برای دسترسی به قالب‌های مارکتینگ پیشرفته و ابزارهای هوش مصنوعی مثل Magic Studio",
+              "وقتی می‌خواهی تیمی از همکاران داشته باشی و قابلیت‌های همکاری در زمان واقعی مهم باشد"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخه رایگان ابزارهای طراحی می‌تونه برای شروع کافی باشه؛ اما برای رشد و برندینگ حرفه‌ای، امکانات پولی ارزش افزوده می‌دهند.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخه رایگان کانوا برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک ابزار طراحی آنلاین است که هم نسخه رایگان و هم پلن‌های پولی دارد. نسخه رایگان برای کارهای ساده مثل ساخت پست‌های اینستاگرام یا اسلایدهای کوتاه مناسب است، ولی وقتی به ویژگی‌های پیشرفته‌تر مثل حذف پس‌زمینه، کتابخانهٔ بزرگتر تصاویر و قالب‌های حرفه‌ای نیاز داری، شاید به پلن پرداختی فکر کنی.\"},{\"kind\":\"heading\",\"text\":\"چه کاربری‌ها می‌تونن با نسخه رایگان کارشون راه بیفته؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجو یا فریلنسر که به‌صورت گاه‌به‌گاه نیاز به گرافیک ساده دارد\",\"استارتاپ‌های کوچک که فقط می‌خواهند محتواهای پایه‌ای تولید کنند\",\"معلمی که می‌خواهد اسلایدهای آموزشی سریع بسازد\"]},{\"kind\":\"heading\",\"text\":\"چه موقع باید به نسخه پولی ارتقا بدهی؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر نیاز به حذف پس‌زمینهٔ تصویر یا استفاده از تصاویر بدون واترمارک داری\",\"برای دسترسی به قالب‌های مارکتینگ پیشرفته و ابزارهای هوش مصنوعی مثل Magic Studio\",\"وقتی می‌خواهی تیمی از همکاران داشته باشی و قابلیت‌های همکاری در زمان واقعی مهم باشد\"]},{\"kind\":\"quote\",\"text\":\"نسخه رایگان ابزارهای طراحی می‌تونه برای شروع کافی باشه؛ اما برای رشد و برندینگ حرفه‌ای، امکانات پولی ارزش افزوده می‌دهند.\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "69620db1eeebfa97cdc8da8dfe5aeee37d2c7888": {
+      "data": {
+        "title": "نسخهٔ رایگان Canva تا چه حد می‌تونه نیازهای تو رو پوشش بده؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Canva یک پلتفرم طراحی آنلاین است که امکان استفادهٔ رایگان را فراهم می‌کنه. برای کارهای ساده مثل پست‌های اینستاگرام یا اسلایدهای کوتاه، نسخهٔ رایگان می‌تونه کافی باشد؛ اما اگر به ابزارهای پیشرفته‌تر مثل حذف پس‌زمینه یا کتابخانهٔ بزرگتر تصاویر نیاز داری، ممکنه بخوای به گزینهٔ پولی فکر کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کاربرانی می‌تونند با نسخهٔ رایگان ادامه بدن؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجو یا فریلنسر که گاهی به گرافیک ساده نیاز دارد",
+              "استارتاپ کوچک که فقط محتوای پایه‌ای تولید می‌کند",
+              "معلمی که می‌خواهد اسلایدهای آموزشی سریع بسازد"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع ارتقا به نسخهٔ پولی مفید است؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "زمانی که حذف پس‌زمینهٔ تصویر یا استفاده از تصاویر بدون واترمارک برای تو مهم است",
+              "اگر به قالب‌های تخصصی‌تر یا ابزارهای هوش مصنوعی برای بهبود طراحی نیاز داری",
+              "وقتی می‌خواهی تیمی از همکاران همزمان روی یک پروژه کار کنند"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخهٔ رایگان می‌تواند نقطهٔ شروع خوبی باشد؛ اما برای پروژه‌های حرفه‌ای‌تر، امکانات پولی می‌توانند ارزش افزوده ایجاد کنند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان Canva تا چه حد می‌تونه نیازهای تو رو پوشش بده؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Canva یک پلتفرم طراحی آنلاین است که امکان استفادهٔ رایگان را فراهم می‌کنه. برای کارهای ساده مثل پست‌های اینستاگرام یا اسلایدهای کوتاه، نسخهٔ رایگان می‌تونه کافی باشد؛ اما اگر به ابزارهای پیشرفته‌تر مثل حذف پس‌زمینه یا کتابخانهٔ بزرگتر تصاویر نیاز داری، ممکنه بخوای به گزینهٔ پولی فکر کنی.\"},{\"kind\":\"heading\",\"text\":\"چه کاربرانی می‌تونند با نسخهٔ رایگان ادامه بدن؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجو یا فریلنسر که گاهی به گرافیک ساده نیاز دارد\",\"استارتاپ کوچک که فقط محتوای پایه‌ای تولید می‌کند\",\"معلمی که می‌خواهد اسلایدهای آموزشی سریع بسازد\"]},{\"kind\":\"heading\",\"text\":\"چه موقع ارتقا به نسخهٔ پولی مفید است؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"زمانی که حذف پس‌زمینهٔ تصویر یا استفاده از تصاویر بدون واترمارک برای تو مهم است\",\"اگر به قالب‌های تخصصی‌تر یا ابزارهای هوش مصنوعی برای بهبود طراحی نیاز داری\",\"وقتی می‌خواهی تیمی از همکاران همزمان روی یک پروژه کار کنند\"]},{\"kind\":\"quote\",\"text\":\"نسخهٔ رایگان می‌تواند نقطهٔ شروع خوبی باشد؛ اما برای پروژه‌های حرفه‌ای‌تر، امکانات پولی می‌توانند ارزش افزوده ایجاد کنند.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "487e7dc19fbbfb0dad7e943c4ccd85d9789b5cd7": {
+      "data": {
+        "title": "دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT",
+          "Claude"
+        ],
+        "angle": "compare_assistant_vs_editor",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دستیارهای هوش مصنوعی مثل چت‌جی‌پی‌تی یا کلود می‌تونن به سرعت یک پیش‌نویس یا ایده اولیه بنویسند؛ این کار برای شروع پروژه یا غلبه بر مانع خالی صفحه خیلی مفیده."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اما وقتی متن حساس به صحت اطلاعات، لحن دقیق یا نیاز به مسئولیت‌پذیری قانونی داشته باشد، ویراستار انسانی همچنان ضروری است؛ انسان می‌تونه منابع را چک کند، اشتباهات مفهومی را تصحیح کند و لحن را با مخاطب هماهنگ کند."
+          },
+          {
+            "kind": "heading",
+            "text": "تقسیم کار پیشنهادی"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "1️⃣ پیش‌نویس: از دستیار هوش مصنوعی برای جمع‌آوری نکات کلیدی و ساختار کلی استفاده کن.",
+              "2️⃣ بازبینی: متن را به یک ویراستار انسانی بده تا صحت اطلاعات و لحن را بررسی کند.",
+              "3️⃣ نهایی‌سازی: پس از تایید نهایی، متن را منتشر یا ارسال کن."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "هوش مصنوعی می‌تواند ایده بدهد، ولی اعتبار نهایی همیشه به دست انسان می‌ماند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#نوشتن",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\",\"Claude\"],\"angle\":\"compare_assistant_vs_editor\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دستیارهای هوش مصنوعی مثل چت‌جی‌پی‌تی یا کلود می‌تونن به سرعت یک پیش‌نویس یا ایده اولیه بنویسند؛ این کار برای شروع پروژه یا غلبه بر مانع خالی صفحه خیلی مفیده.\"},{\"kind\":\"paragraph\",\"text\":\"اما وقتی متن حساس به صحت اطلاعات، لحن دقیق یا نیاز به مسئولیت‌پذیری قانونی داشته باشد، ویراستار انسانی همچنان ضروری است؛ انسان می‌تونه منابع را چک کند، اشتباهات مفهومی را تصحیح کند و لحن را با مخاطب هماهنگ کند.\"},{\"kind\":\"heading\",\"text\":\"تقسیم کار پیشنهادی\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"1️⃣ پیش‌نویس: از دستیار هوش مصنوعی برای جمع‌آوری نکات کلیدی و ساختار کلی استفاده کن.\",\"2️⃣ بازبینی: متن را به یک ویراستار انسانی بده تا صحت اطلاعات و لحن را بررسی کند.\",\"3️⃣ نهایی‌سازی: پس از تایید نهایی، متن را منتشر یا ارسال کن.\"]},{\"kind\":\"quote\",\"text\":\"هوش مصنوعی می‌تواند ایده بدهد، ولی اعتبار نهایی همیشه به دست انسان می‌ماند.\"}],\"facts\":[],\"hashtags\":[\"#نوشتن\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "43b853e3f8dc38cf486c2d6e855f3e467d623f01": {
+      "data": {
+        "title": "Build a 7‑day AI habit: 20 minutes a day to learn a new skill",
+        "type": "challenge",
+        "entities": [],
+        "angle": "en_learning_habit",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Want to make AI learning a regular part of your routine without feeling overwhelmed? Spend just 20 minutes each day for a week, and you’ll finish a small, useful skill you can actually use."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Day 1‑3: Read a short article or tutorial (5 min) about the chosen AI tool or concept. Choose something beginner‑friendly like prompt engineering or a quick demo of an image generator.",
+              "Day 4‑5: Follow a hands‑on example (10 min). For instance, type a prompt into ChatGPT or try a free online AI image creator and see the result.",
+              "Day 6‑7: Write a brief note (5 min) summarizing what you tried, what worked, and one idea for the next step."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "After the week you’ll have a concrete example in your toolbox and a habit that only takes 20 minutes a day. Ready to start? Pick a tool, set a timer, and enjoy the progress."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIlearning",
+          "#HabitBuilding"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Build a 7‑day AI habit: 20 minutes a day to learn a new skill\",\"type\":\"challenge\",\"entities\":[],\"angle\":\"en_learning_habit\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Want to make AI learning a regular part of your routine without feeling overwhelmed? Spend just 20 minutes each day for a week, and you’ll finish a small, useful skill you can actually use.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Day 1‑3: Read a short article or tutorial (5 min) about the chosen AI tool or concept. Choose something beginner‑friendly like prompt engineering or a quick demo of an image generator.\",\"Day 4‑5: Follow a hands‑on example (10 min). For instance, type a prompt into ChatGPT or try a free online AI image creator and see the result.\",\"Day 6‑7: Write a brief note (5 min) summarizing what you tried, what worked, and one idea for the next step.\"]},{\"kind\":\"paragraph\",\"text\":\"After the week you’ll have a concrete example in your toolbox and a habit that only takes 20 minutes a day. Ready to start? Pick a tool, set a timer, and enjoy the progress.\"}],\"facts\":[],\"hashtags\":[\"#AIlearning\",\"#HabitBuilding\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "3a82f267f8627940d2f6a6b9f8839949261dbf2e": {
+      "data": {
+        "title": "Create a 7‑day AI habit: 20 minutes a day to learn a new skill",
+        "type": "challenge",
+        "entities": [],
+        "angle": "en_learning_habit",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Want to turn AI learning into a simple daily habit? Spend just 20 minutes each day for a week and finish a small, usable skill."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Day 1‑3: Read a short article or tutorial (5 min) on a beginner‑friendly AI topic, such as prompt basics or a quick overview of an image generator.",
+              "Day 4‑5: Follow a hands‑on example (10 min). Pick a free online demo, enter a prompt, and observe the output.",
+              "Day 6‑7: Write a brief note (5 min) summarizing what you tried, what worked, and one idea for the next step."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "At the end of the week you’ll have a concrete example in your toolbox and a habit that only takes 20 minutes a day. Ready to start? Choose a tool, set a timer, and enjoy the progress."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIlearning",
+          "#HabitBuilding"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Create a 7‑day AI habit: 20 minutes a day to learn a new skill\",\"type\":\"challenge\",\"entities\":[],\"angle\":\"en_learning_habit\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Want to turn AI learning into a simple daily habit? Spend just 20 minutes each day for a week and finish a small, usable skill.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Day 1‑3: Read a short article or tutorial (5 min) on a beginner‑friendly AI topic, such as prompt basics or a quick overview of an image generator.\",\"Day 4‑5: Follow a hands‑on example (10 min). Pick a free online demo, enter a prompt, and observe the output.\",\"Day 6‑7: Write a brief note (5 min) summarizing what you tried, what worked, and one idea for the next step.\"]},{\"kind\":\"paragraph\",\"text\":\"At the end of the week you’ll have a concrete example in your toolbox and a habit that only takes 20 minutes a day. Ready to start? Choose a tool, set a timer, and enjoy the progress.\"}],\"facts\":[],\"hashtags\":[\"#AIlearning\",\"#HabitBuilding\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "26d77e61773709e62c14aac1d8afb4fb6424b9bb": {
+      "data": {
+        "title": "قانون جدید داده‌های هوش مصنوعی: چه تغییراتی برای کاربران به‌وجود می‌آید؟",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "news_policy_impact",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دولت اخیراً پیشنهادی برای تنظیم استفاده از داده‌های تولیدشده توسط هوش مصنوعی ارائه کرد. این قانون قصد دارد شفافیت در استفاده از محتوای AI را افزایش دهد و مسئولیت‌پذیری پلتفرم‌ها را تقویت کند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "چه‌چیزی قطعی است؟ طبق متن پیشنهادی، همه سرویس‌های عمومی AI باید منبع داده‌های ورودی را مشخص کنند و در صورت استفاده از محتوای شخصی، رضایت کاربر را دریافت کنند. چه چیز هنوز نامشخص است؟ جزئیات اجرایی مانند جریمه‌ها و روش‌های نظارت هنوز در مرحله مشورت عمومی هستند."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "اگر از ابزارهای هوش مصنوعی برای تولید محتوا استفاده می‌کنی، همیشه منبع داده‌ها را بررسی کن؛ در صورت نیاز به رضایت، آن را بگیر.",
+              "در صورتی که سرویس مورد نظرت این الزام‌ها را نادیده می‌گیرد، به‌جای آن از ابزارهای با شفافیت بیشتر یا سرویس‌های متن‌باز که مستندات واضح‌تری دارند، استفاده کن."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "شفافیت، کلید اعتماد در عصر هوش مصنوعی است."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#قانون"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"قانون جدید داده‌های هوش مصنوعی: چه تغییراتی برای کاربران به‌وجود می‌آید؟\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"news_policy_impact\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دولت اخیراً پیشنهادی برای تنظیم استفاده از داده‌های تولیدشده توسط هوش مصنوعی ارائه کرد. این قانون قصد دارد شفافیت در استفاده از محتوای AI را افزایش دهد و مسئولیت‌پذیری پلتفرم‌ها را تقویت کند.\"},{\"kind\":\"paragraph\",\"text\":\"چه‌چیزی قطعی است؟ طبق متن پیشنهادی، همه سرویس‌های عمومی AI باید منبع داده‌های ورودی را مشخص کنند و در صورت استفاده از محتوای شخصی، رضایت کاربر را دریافت کنند. چه چیز هنوز نامشخص است؟ جزئیات اجرایی مانند جریمه‌ها و روش‌های نظارت هنوز در مرحله مشورت عمومی هستند.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"اگر از ابزارهای هوش مصنوعی برای تولید محتوا استفاده می‌کنی، همیشه منبع داده‌ها را بررسی کن؛ در صورت نیاز به رضایت، آن را بگیر.\",\"در صورتی که سرویس مورد نظرت این الزام‌ها را نادیده می‌گیرد، به‌جای آن از ابزارهای با شفافیت بیشتر یا سرویس‌های متن‌باز که مستندات واضح‌تری دارند، استفاده کن.\"]},{\"kind\":\"quote\",\"text\":\"شفافیت، کلید اعتماد در عصر هوش مصنوعی است.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#قانون\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "069c2d006fb66da7090c8c7fed183ecc46fa198e": {
+      "data": {
+        "title": "قانون جدید شفافیت داده‌های هوش مصنوعی: چه‌تغییراتی برای کاربران ابزارهای خلاقانه می‌آید؟",
+        "type": "news",
+        "entities": [
+          "ChatGPT",
+          "Canva"
+        ],
+        "angle": "news_policy_impact",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دولت پیشنهادی برای الزام شفافیت در استفاده از داده‌های تولیدشده توسط هوش مصنوعی ارائه کرده. این قانون می‌خواهد سرویس‌های هوش مصنوعی، به‌ویژه ابزارهای خلاقانه مثل تولید انیمیشن یا گرافیک، منبع داده‌های ورودی را اعلام کنند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "چه‌چیزی قطعی است؟ بر اساس متن پیشنهادی، همه پلتفرم‌های عمومی هوش مصنوعی باید در صورت استفاده از محتوای شخصی، رضایت کاربر را دریافت کنند. چه‌چیزی هنوز نامشخص است؟ جزئیات اجرایی مثل میزان جریمه‌ها و روش‌های نظارت هنوز در مرحله مشورت عمومی هستند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر از ابزارهای هوش مصنوعی برای خلق انیمیشن یا گرافیک استفاده می‌کنی، منبع داده‌ها را بررسی کن؛ در صورت نیاز، رضایت کاربران را بگیر.",
+              "در صورت عدم رعایت این الزامات، می‌تونی به ابزارهای متن‌باز یا سرویس‌هایی که مستندات واضح‌تری دارند، مهاجرت کنی."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "شفافیت، کلید اعتماد در عصر هوش مصنوعی است."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Artists can use AI to create and refine fully editable animations",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#قانون"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"قانون جدید شفافیت داده‌های هوش مصنوعی: چه‌تغییراتی برای کاربران ابزارهای خلاقانه می‌آید؟\",\"type\":\"news\",\"entities\":[\"ChatGPT\",\"Canva\"],\"angle\":\"news_policy_impact\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دولت پیشنهادی برای الزام شفافیت در استفاده از داده‌های تولیدشده توسط هوش مصنوعی ارائه کرده. این قانون می‌خواهد سرویس‌های هوش مصنوعی، به‌ویژه ابزارهای خلاقانه مثل تولید انیمیشن یا گرافیک، منبع داده‌های ورودی را اعلام کنند.\"},{\"kind\":\"paragraph\",\"text\":\"چه‌چیزی قطعی است؟ بر اساس متن پیشنهادی، همه پلتفرم‌های عمومی هوش مصنوعی باید در صورت استفاده از محتوای شخصی، رضایت کاربر را دریافت کنند. چه‌چیزی هنوز نامشخص است؟ جزئیات اجرایی مثل میزان جریمه‌ها و روش‌های نظارت هنوز در مرحله مشورت عمومی هستند.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر از ابزارهای هوش مصنوعی برای خلق انیمیشن یا گرافیک استفاده می‌کنی، منبع داده‌ها را بررسی کن؛ در صورت نیاز، رضایت کاربران را بگیر.\",\"در صورت عدم رعایت این الزامات، می‌تونی به ابزارهای متن‌باز یا سرویس‌هایی که مستندات واضح‌تری دارند، مهاجرت کنی.\"]},{\"kind\":\"quote\",\"text\":\"شفافیت، کلید اعتماد در عصر هوش مصنوعی است.\"}],\"facts\":[{\"claim\":\"Artists can use AI to create and refine fully editable animations\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#قانون\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "2970db79c8939c1a77bf94375177d91cad6aef06": {
+      "data": {
+        "title": "شایعه یا خبر؟ ۳ قدم برای راستی‌آزمایی سریع",
+        "type": "news",
+        "entities": [
+          "DeepMind"
+        ],
+        "angle": "news_rumor_vs_fact",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی یک خبر داغ می‌رسه، اولین کار باید بررسی منبع اصلی باشه؛ نه فقط عناوین جذاب."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "منبع اصلی را پیدا کن: لینک یا ناشر رسمی را بررسی کن (مثلاً وب‌سایت DeepMind).",
+              "تاریخ انتشار را چک کن: تاریخ‌سازهای معتبر نشان می‌دهند خبر تازه یا قدیمی است.",
+              "از یک منبع مستقل تأیید بگیر: وب‌سایت‌های خبری معتبر یا مقالات علمی که به همان موضوع اشاره دارند."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+            "attribution": "DeepMind"
+          }
+        ],
+        "facts": [
+          {
+            "claim": "An early assessment of Google DeepMind’s built‑in security oversight agent.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#دقت_خبر"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"شایعه یا خبر؟ ۳ قدم برای راستی‌آزمایی سریع\",\"type\":\"news\",\"entities\":[\"DeepMind\"],\"angle\":\"news_rumor_vs_fact\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی یک خبر داغ می‌رسه، اولین کار باید بررسی منبع اصلی باشه؛ نه فقط عناوین جذاب.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"منبع اصلی را پیدا کن: لینک یا ناشر رسمی را بررسی کن (مثلاً وب‌سایت DeepMind).\",\"تاریخ انتشار را چک کن: تاریخ‌سازهای معتبر نشان می‌دهند خبر تازه یا قدیمی است.\",\"از یک منبع مستقل تأیید بگیر: وب‌سایت‌های خبری معتبر یا مقالات علمی که به همان موضوع اشاره دارند.\"]},{\"kind\":\"quote\",\"text\":\"An early assessment of Google DeepMind’s built-in security oversight agent.\",\"attribution\":\"DeepMind\"}] ,\"facts\":[{\"claim\":\"An early assessment of Google DeepMind’s built‑in security oversight agent.\",\"source\":\"source\"}],\"hashtags\":[\"#دقت_خبر\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T21:01:43+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-19T22:45:19+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T22:45:19+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T03:29:39+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T03:29:39+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T03:29:39+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T03:29:39+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T03:29:39+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T09:53:49+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-20T09:53:49+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -4124,6 +4460,54 @@
     },
     {
       "at": "2026-12-23T15:28:14+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T21:01:43+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -4134,31 +4518,31 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-23T15:28:15+00:00"
+      "checked_at": "2026-12-23T21:01:45+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-23T15:28:15+00:00"
+      "checked_at": "2026-12-23T21:01:45+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-23T15:28:15+00:00"
+      "checked_at": "2026-12-23T21:01:45+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-23T15:28:15+00:00"
+      "checked_at": "2026-12-23T21:01:45+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 5,
+      "items": 8,
       "error": "",
-      "checked_at": "2026-12-23T15:28:15+00:00"
+      "checked_at": "2026-12-23T21:01:45+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
@@ -4380,6 +4764,44 @@
           "source": "arstechnica-ai",
           "status": "ok",
           "items": 5,
+          "error": ""
+        }
+      ]
+    },
+    "2026-12-24": {
+      "worked": 5,
+      "failed": 0,
+      "blocked": 0,
+      "items": 27,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 2,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 8,
           "error": ""
         }
       ]
@@ -4781,6 +5203,31 @@
           "title": "چطور با هوش مصنوعی اسلایدهای اولیه‌تو بسازی؟",
           "platforms": {
             "telegram": "2026-12-23T16:35:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-24": {
+      "generated_at": "2026-12-23T21:01:43+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261223_be61f1",
+          "language": "fa",
+          "angle": "compare_assistant_vs_editor",
+          "title": "دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره",
+          "platforms": {
+            "telegram": "2026-12-24T04:30:00+00:00"
+          },
+          "score": 9.45
+        },
+        {
+          "post_id": "p_20261223_f7da5e",
+          "language": "en",
+          "angle": "en_learning_habit",
+          "title": "Create a 7‑day AI habit: 20 minutes a day to learn a new skill",
+          "platforms": {
+            "telegram": "2026-12-24T05:21:00+00:00"
           },
           "score": 10.0
         }
@@ -5644,6 +6091,105 @@
           }
         ]
       }
+    },
+    "2026-12-24": {
+      "at": "2026-12-23T21:01:43+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261223_be61f1",
+          "language": "fa",
+          "angle": "compare_assistant_vs_editor",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2026-12-24T04:30:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261223_f7da5e",
+          "language": "en",
+          "angle": "en_learning_habit",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-24T05:21:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "news_policy_impact",
+          "score": 9.2,
+          "issue_codes": [
+            "unsupported_entity"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "news_rumor_vs_fact",
+          "score": 9.5,
+          "issue_codes": [
+            "unsupported_number"
+          ]
+        }
+      ],
+      "errors": [
+        "rewrite failed (fa/news_rumor_vs_fact): all LLM providers failed or hit their limits: max_requests_per_run (8) reached"
+      ],
+      "sources": {
+        "feeds": 5,
+        "ok": 5,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 17,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 2,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -5656,8 +6202,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 412,
-    "generated": 37,
+    "collected": 429,
+    "generated": 39,
     "commands": 23
   },
   "daily": {
@@ -5713,6 +6259,11 @@
     "2026-12-23": {
       "planned": {
         "telegram": 7
+      }
+    },
+    "2026-12-24": {
+      "planned": {
+        "telegram": 2
       }
     }
   },
@@ -5974,202 +6525,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_fb6a7e176f",
-      "label": "Source angle: Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Developers are turning free data export into shareable cards.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "source_title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "prop_3182350e83",
-      "label": "Source angle: When AI can outthink us, what still makes humans special?",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "source_title": "When AI can outthink us, what still makes humans special?",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "trend_1f4a89aef3",
-      "label": "Trending topic: openai",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | Introducing OpenAI Voyager | The next generation of game development",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 11.0,
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "trend_dcf1f91aa4",
-      "label": "Trending topic: model",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «model» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: GPT-Ada helps physicists make progress on decades-old problems | Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 10.0,
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "trend_eca7cd6bc8",
-      "label": "Trending topic: models",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «models» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | Anthropic releases new Sonnet and Opus models with enhanced 3D skills | OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 10.0,
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "trend_9dbfe4e08d",
-      "label": "Trending topic: cybersecurity",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «cybersecurity» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak | Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it | OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 9.0,
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "trend_bcc27ffb02",
-      "label": "Trending topic: gpt-ada",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «gpt-ada» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: GPT-Ada helps physicists make progress on decades-old problems | The next generation of game development | OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 9.0,
-      "created_at": "2026-12-22T05:23:38+00:00"
-    },
-    {
-      "id": "prop_4ca50f5ee5",
-      "label": "Source angle: Bringing real-time security oversight to AI agents",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source_title": "Bringing real-time security oversight to AI agents",
-      "source": "deepmind",
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
-    {
-      "id": "prop_7169a9b8b4",
-      "label": "Source angle: Opening an OpenAI Office in Canada",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source_title": "Opening an OpenAI Office in Canada",
-      "source": "openai",
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
-    {
-      "id": "trend_406e814822",
-      "label": "Trending topic: deepmind",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «deepmind» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Another AI employee leaves Google over frontier pacing concerns",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
     {
       "id": "trend_94713b5371",
       "label": "Trending topic: early",
@@ -6553,6 +6908,203 @@
       "source_title": "AI agents are asking questions about their consciousness",
       "source": "techcrunch-ai",
       "created_at": "2026-12-23T15:28:14+00:00"
+    },
+    {
+      "id": "prop_82e1523e05",
+      "label": "Source angle: Animating worlds",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/animating-worlds",
+      "source_title": "Animating worlds",
+      "source": "openai",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "prop_1d2bde9914",
+      "label": "Source angle: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "openai",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "prop_701c7cb210",
+      "label": "Source angle: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Without good prompts, AI writes too many words too quickly.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source_title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_221b2bf80d",
+      "label": "Trending topic: company",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «company» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Inside Anthropic, AI agents run the show and humans try to catch up",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_92928743e8",
+      "label": "Trending topic: researchers",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «researchers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Inside Anthropic, AI agents run the show and humans try to catch up",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_f2058a451b",
+      "label": "Trending topic: run",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «run» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: An update on OpenAI’s approach to safety cases | Inside Anthropic, AI agents run the show and humans try to catch up",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_69acf40502",
+      "label": "Trending topic: security",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «security» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_0cf6dc4736",
+      "label": "Trending topic: tools",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «tools» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_55086704d8",
+      "label": "Trending topic: many",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «many» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts | Are we in the middle of the next crypto war?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "trend_8876384840",
+      "label": "Trending topic: without",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «without» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts | Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-23T21:01:43+00:00"
     }
   ],
   "owner_inputs": [],
@@ -6783,141 +7335,136 @@
     }
   ],
   "trending": {
-    "day": "2026-12-23",
-    "updated_at": "2026-12-23T15:28:14+00:00",
+    "day": "2026-12-24",
+    "updated_at": "2026-12-23T21:01:43+00:00",
     "topics": [
       {
-        "topic": "openai",
-        "count": 6,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 10.5,
-        "sample_titles": [
-          "An update on OpenAI’s approach to safety cases",
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "Introducing OpenAI Voyager"
-        ]
-      },
-      {
-        "topic": "model",
-        "count": 4,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 8.5,
-        "sample_titles": [
-          "GPT-Ada helps physicists make progress on decades-old problems",
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "Friend’s AI pendant now does errands — for a whopping $999 a month"
-        ]
-      },
-      {
-        "topic": "agent",
-        "count": 3,
-        "sources": [
-          "deepmind",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
-        "sample_titles": [
-          "Bringing real-time security oversight to AI agents",
-          "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "Have your Muse talk to my Muse, and we’ll get something on the calendar"
-        ]
-      },
-      {
-        "topic": "cybersecurity",
-        "count": 3,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
-        "sample_titles": [
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "OpenAI is loosening restrictions on its models for cybersecurity pros"
-        ]
-      },
-      {
-        "topic": "time",
-        "count": 3,
-        "sources": [
-          "arstechnica-ai",
-          "openai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
-        "sample_titles": [
-          "GPT-Ada helps physicists make progress on decades-old problems",
-          "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "Congress just made it a lot harder for Trump to keep his trade truce with China"
-        ]
-      },
-      {
-        "topic": "just",
-        "count": 3,
-        "sources": [
-          "arstechnica-ai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.45,
-        "sample_titles": [
-          "Congress just made it a lot harder for Trump to keep his trade truce with China",
-          "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-          "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
-        ]
-      },
-      {
         "topic": "agents",
-        "count": 2,
+        "count": 3,
         "sources": [
           "deepmind",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 9.0,
         "sample_titles": [
           "Bringing real-time security oversight to AI agents",
-          "AI agents are asking questions about their consciousness"
+          "AI agents are asking questions about their consciousness",
+          "Inside Anthropic, AI agents run the show and humans try to catch up"
         ]
       },
       {
-        "topic": "capabilities",
+        "topic": "company",
         "count": 2,
         "sources": [
           "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "Inside Anthropic, AI agents run the show and humans try to catch up"
+        ]
+      },
+      {
+        "topic": "researchers",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
           "Introducing OpenAI Voyager",
-          "Friend’s AI pendant now does errands — for a whopping $999 a month"
+          "Inside Anthropic, AI agents run the show and humans try to catch up"
+        ]
+      },
+      {
+        "topic": "run",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "An update on OpenAI’s approach to safety cases",
+          "Inside Anthropic, AI agents run the show and humans try to catch up"
+        ]
+      },
+      {
+        "topic": "security",
+        "count": 2,
+        "sources": [
+          "deepmind",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Bringing real-time security oversight to AI agents",
+          "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        ]
+      },
+      {
+        "topic": "tools",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        ]
+      },
+      {
+        "topic": "many",
+        "count": 2,
+        "sources": [
+          "arstechnica-ai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "Are we in the middle of the next crypto war?"
+        ]
+      },
+      {
+        "topic": "without",
+        "count": 2,
+        "sources": [
+          "arstechnica-ai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "Cognition brings its AI coding agent Devin to iPhone and iPad"
         ]
       }
     ]
