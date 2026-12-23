@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "date": "2026-12-22",
+  "period_start": "2026-12-22",
+  "period_end": "2026-12-22",
+  "generated_at": "2026-12-23T00:18:43+00:00",
+  "timezone": "Asia/Tehran",
+  "summary": "📊 گزارش روزانه لومینا — 2026-12-22\n✅ منتشرشده: 0 | ❌ ناموفق: 0 | ⏭ حذف‌شده: 0 | 🤝 دستی: 0 | 🗓 برنامه‌ریزی: 7\n✍️ تولید: 7 | رد: 2 | خطا: 0 | نیازمند راستی‌آزمایی: 3\n📰 منابع: سالم 5 | ناموفق 0 | مسدود 0 | موارد 21\n⚠️ نکته‌ها:\n• 2 پیش‌نویس در کنترل کیفیت رد شد.\n• 3 پست برچسب «نیازمند راستی‌آزمایی» دارد؛ ابزارها را با /verify تأیید کن.\n• 11 نسخه در انتظار تأیید است.\n• در این روز پستی منتشر نشد؛ شاید پست‌ها در انتظار تأیید یا زمان‌بندی آینده‌اند.",
+  "metrics": {
+    "published": 0,
+    "failed": 0,
+    "skipped": 0,
+    "assisted": 0,
+    "planned": 7,
+    "generated": 7,
+    "rejected": 2,
+    "editor_errors": 0,
+    "needs_verification": 3,
+    "sources_worked": 5,
+    "sources_failed": 0,
+    "sources_blocked": 0,
+    "source_items": 21
+  },
+  "platforms": {
+    "telegram": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 7,
+      "health": {
+        "status": "ok",
+        "ok": true,
+        "checked_at": "2026-12-22T18:59:27+00:00",
+        "message": "ok"
+      },
+      "growth": null,
+      "events": {}
+    },
+    "bale": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "eitaa": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "rubika": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "x": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "instagram": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    }
+  },
+  "editorial": {
+    "generated": 7,
+    "rejected": 2,
+    "errors": 0,
+    "needs_verification": 3,
+    "languages": {
+      "fa": 5,
+      "en": 2
+    },
+    "types": {},
+    "angles": {},
+    "entities": {},
+    "issue_codes": {
+      "unverified_access_claim": 1,
+      "hedged_unverified_claim": 1,
+      "unverified_claim": 1
+    },
+    "days": {
+      "2026-12-22": {
+        "generated": 7,
+        "rejected": 2,
+        "errors": 0
+      }
+    },
+    "published_posts": 0,
+    "published_types": {},
+    "published_languages": {}
+  },
+  "variety": {
+    "score": 100.0,
+    "types": {},
+    "published_types": {},
+    "published_languages": {},
+    "top_type_share": 0.0,
+    "angles_generated": 0,
+    "entities": {},
+    "repeated_entities": {},
+    "source_mix": {},
+    "needs_more_variety": false
+  },
+  "sources": {
+    "worked": 5,
+    "failed": 0,
+    "blocked": 0,
+    "items": 21,
+    "sources": {
+      "openai": {
+        "ok": 1,
+        "failed": 0,
+        "blocked": 0,
+        "items": 6
+      },
+      "deepmind": {
+        "ok": 1,
+        "failed": 0,
+        "blocked": 0,
+        "items": 1
+      },
+      "huggingface": {
+        "ok": 1,
+        "failed": 0,
+        "blocked": 0,
+        "items": 2
+      },
+      "techcrunch-ai": {
+        "ok": 1,
+        "failed": 0,
+        "blocked": 0,
+        "items": 8
+      },
+      "arstechnica-ai": {
+        "ok": 1,
+        "failed": 0,
+        "blocked": 0,
+        "items": 4
+      }
+    }
+  },
+  "events": {},
+  "growth": {
+    "platforms": {},
+    "recorded_days": []
+  },
+  "alerts": [
+    {
+      "code": "rejected",
+      "level": "info",
+      "message": "2 پیش‌نویس در کنترل کیفیت رد شد."
+    },
+    {
+      "code": "needs_verification",
+      "level": "warn",
+      "message": "3 پست برچسب «نیازمند راستی‌آزمایی» دارد؛ ابزارها را با /verify تأیید کن."
+    },
+    {
+      "code": "awaiting_approval",
+      "level": "info",
+      "message": "11 نسخه در انتظار تأیید است."
+    },
+    {
+      "code": "no_publish",
+      "level": "info",
+      "message": "در این روز پستی منتشر نشد؛ شاید پست‌ها در انتظار تأیید یا زمان‌بندی آینده‌اند."
+    }
+  ],
+  "links": [],
+  "published_links": [],
+  "failures": [],
+  "skipped_reasons": [],
+  "llm": {
+    "used": {
+      "groq": 11
+    },
+    "limits": {
+      "groq": 500,
+      "gemini": 15
+    },
+    "per_day": {
+      "2026-12-22": {
+        "groq": 11
+      }
+    },
+    "events": {
+      "ok": 11
+    },
+    "fallbacks": 0,
+    "failures": []
+  },
+  "engagement": {
+    "available": false,
+    "reactions": [],
+    "poll_results": [],
+    "note": "دادهٔ واکنش‌ها و نتایج نظرسنجی از API پلتفرم‌ها دریافت نمی‌شود؛ این بخش فقط جای آماده برای ورود دستی/آینده است."
+  },
+  "trending": [],
+  "tomorrow_plan": {
+    "day": "2026-12-24",
+    "posts": []
+  },
+  "pending_verification": {
+    "count": 17,
+    "items": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "name_fa": "چت‌جی‌پی‌تی",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "name_fa": "جمینای",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "name_fa": "کلود",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "deepseek",
+        "name": "DeepSeek",
+        "name_fa": "دیپ‌سیک",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "perplexity",
+        "name": "Perplexity",
+        "name_fa": "پرپلکسیتی",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "microsoft-copilot",
+        "name": "Microsoft Copilot",
+        "name_fa": "مایکروسافت کوپایلوت",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "notebooklm",
+        "name": "NotebookLM",
+        "name_fa": "نوت‌بوک‌ال‌ام",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "cursor",
+        "name": "Cursor",
+        "name_fa": "کرسر",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "github-copilot",
+        "name": "GitHub Copilot",
+        "name_fa": "گیت‌هاب کوپایلوت",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "name_fa": "هاگینگ‌فیس",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "groq",
+        "name": "Groq",
+        "name_fa": "گروک",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "openrouter",
+        "name": "OpenRouter",
+        "name_fa": "اوپن‌روتر",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "canva",
+        "name": "Canva",
+        "name_fa": "کانوا",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "capcut",
+        "name": "CapCut",
+        "name_fa": "کپ‌کات",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "elevenlabs",
+        "name": "ElevenLabs",
+        "name_fa": "الون‌لبز",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "notion-ai",
+        "name": "Notion AI",
+        "name_fa": "نوشن ای‌آی",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "n8n",
+        "name": "n8n",
+        "name_fa": "ان‌هشت‌ان",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      }
+    ]
+  },
+  "assisted_packs": [],
+  "suggestions": [
+    "ابزارهای تأییدنشده/کهنه را با /verify بررسی و تاریخ تأییدشان را به‌روز کن.",
+    "فیدهای ناموفق یا مسدود را بررسی کن و یادداشت برنامه‌ریزی برای موضوع‌های جایگزین ثبت کن.",
+    "پست‌های «نیازمند راستی‌آزمایی» را پیش از تأیید بازبینی کن."
+  ],
+  "queue": {
+    "live": 11,
+    "statuses": {
+      "awaiting_approval": 11,
+      "skipped": 15,
+      "published": 6
+    }
+  },
+  "file": "2026-12-22.json"
+}
