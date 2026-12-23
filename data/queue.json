@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T12:00:07+00:00",
+  "updated_at": "2026-12-23T15:28:30+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -1722,6 +1722,238 @@
       },
       "created_at": "2026-12-23T04:39:04+00:00",
       "updated_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "p_20261223_436258",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_context_window",
+      "entities": [
+        "LLM"
+      ],
+      "title": "چرا در گفت‌وگوهای طولانی مدل‌ها جزئیات اولی را می‌فهمند؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "مدل‌های زبانی برای تولید پاسخ، فقط به متنی که در پنجرهٔ زمینه (context window) قرار می‌گیرد نگاه می‌کنند. این پنجره حداکثر تعداد توکن (واحدهای متن) را دارد و هرچه طول گفتگو بیشتر شود، توکن‌های قدیمی‌تر از پنجره خارج می‌شوند."
+        },
+        {
+          "kind": "paragraph",
+          "text": "به همین دلیل در یک چت طولانی، جزئیات اولیه ممکن است برای مدل «ناپدید» شود و پاسخ‌ها به‌صورت کلی یا گمراه‌کننده ظاهر شوند. این رفتار طبیعی است و به محدودیت حافظهٔ کوتاه‌مدت مدل مرتبط است."
+        },
+        {
+          "kind": "heading",
+          "text": "راه‌حل عملی"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "در هر چند پیام یک‌بار خلاصهٔ مهم‌ترین نکات را به مدل بگویید (مثلاً «خلاصه: هدف ما X است و محدودیت‌ها Y و Z هستند»).",
+            "از قابلیت‌های «system prompt» یا «instruction» استفاده کنید و خلاصهٔ قبلی را به‌عنوان پیش‌زمینهٔ جدید اضافه کنید.",
+            "اگر ابزار شما اجازهٔ حافظهٔ طولانی‌تر را می‌دهد (مانند مدل‌های با context window بزرگ)، آن‌ها را انتخاب کنید؛ در غیر این صورت، گفت‌وگو را به بخش‌های جداگانه تقسیم کنید."
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_436258/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#مدل_زبان"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0036,
+          "closest": {
+            "similarity": 0.0036496350364963502,
+            "id": "p_20261220_da72d6",
+            "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 122,
+        "char_count": 822,
+        "checked_at": "2026-12-23T15:28:14+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261223_436258/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T15:45:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T15:28:14+00:00",
+      "updated_at": "2026-12-23T15:28:14+00:00"
+    },
+    {
+      "id": "p_20261223_088bb4",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_for_slides",
+      "entities": [
+        "Canva"
+      ],
+      "title": "چطور با هوش مصنوعی اسلایدهای اولیه‌تو بسازی؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هوش مصنوعی می‌تونه کارهای تکراری مثل چیدمان اولیه و نوشتن متن‌های ساده رو خیلی سریع انجام بده، ولی برای طراحی نهایی و استفاده از داده‌های واقعی باید خودت دست بگیری."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "1️⃣ ایده و ساختار کلی اسلایدها رو در یک سند خالی بنویس؛ می‌تونی از ChatGPT یا Claude برای نوشتن نکات کلیدی استفاده کنی.",
+            "2️⃣ متن‌ها و عناوین را به Canva بفرست و از قابلیت Magic Write برای تنظیم قالب و چیدمان اولیه بهره ببر.",
+            "3️⃣ پس از تولید قالب، رنگ‌ها، فونت‌ها و گرافیک‌های خاص پروژه‌تو اضافه کن؛ این مرحله باید توسط خودت انجام بشه تا هماهنگ با برند یا داده‌های واقعی باشد."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "هوش مصنوعی ابزار تسریع‌کننده‌ست، نه جایگزین خلاقیت انسانی"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_088bb4/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#طراحی_اسلاید",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.005,
+          "closest": {
+            "similarity": 0.0049504950495049506,
+            "id": "p_20261223_1d2ee0",
+            "title": "چرا اشتراک‌گذاری حساب هوش مصنوعی می‌تونه خطرناک باشه؟",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 95,
+        "char_count": 596,
+        "checked_at": "2026-12-23T15:28:14+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261223_088bb4/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T16:35:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T15:28:14+00:00",
+      "updated_at": "2026-12-23T15:28:14+00:00"
     },
     {
       "id": "p_20261218_77762d",
