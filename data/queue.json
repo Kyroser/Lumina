@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T23:46:09+00:00",
+  "updated_at": "2026-12-23T04:40:58+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -1371,6 +1371,357 @@
       },
       "created_at": "2026-12-22T21:14:13+00:00",
       "updated_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "p_20261223_b78c31",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "automation_idea",
+      "entities": [
+        "n8n"
+      ],
+      "title": "چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "اگر هر روز چند ایمیل مهم دریافت می‌کنی و می‌خواهی محتوا یا پیوست‌هایشان را به یک پوشهٔ Google Drive یا Dropbox ذخیره کنی، می‌تونی این کار رو با n8n در چند دقیقه خودکار کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "n8n را روی کامپیوتر یا سرور خود نصب کن (دستورات نصب در وب‌سایت رسمی موجود است).",
+            "در n8n یک \"Workflow\" جدید بساز و گرهٔ \"IMAP Email\" را اضافه کن؛ تنظیمات ایمیل خودت (سرور، پورت، نام کاربری و رمز) را وارد کن.",
+            "یک گرهٔ \"Google Drive\" (یا \"Dropbox\") اضافه کن و مسیر مقصد را مشخص کن؛ می‌تونی با یک فیلتر فقط پیوست‌های خاص را ذخیره کنی.",
+            "اتصالات بین گره‌ها را وصل کن، زمان‌بندی (مثلاً هر ۱۰ دقیقه) را تنظیم کن و ورک‌فلو را فعال کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "بعد از فعال شدن، هر ایمیل جدیدی که معیارهای تو را داشته باشد به‌صورت خودکار در فضای ابری ذخیره می‌شود؛ دیگر نیازی به کپی‑پیست دستی نیست."
+        },
+        {
+          "kind": "quote",
+          "text": "اتوماتیک کردن کارهای تکراری، وقت‌تو آزاد می‌کنه و انرژی‌ات رو برای کارهای خلاقانه‌تر می‌ذاره."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_b78c31/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#اتوماسیون",
+        "#n8n"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 132,
+        "char_count": 826,
+        "checked_at": "2026-12-23T04:39:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261223_b78c31/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T06:12:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T04:39:04+00:00",
+      "updated_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "p_20261223_1e8e39",
+      "language": "en",
+      "type": "short_tip",
+      "angle": "en_common_mistake",
+      "entities": [],
+      "title": "Don’t trust vague prompts – be specific",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A frequent mistake with chatbots is giving a vague prompt and expecting a precise answer. The model tries to guess what you need, which often leads to irrelevant or incomplete responses."
+        },
+        {
+          "kind": "heading",
+          "text": "Quick fix"
+        },
+        {
+          "kind": "code",
+          "text": "# Before (vague) Ask: \"Tell me about climate change.\" # After (specific) Ask: \"Give me three recent statistics on global CO₂ emissions and their main sources, with links to the data.\""
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_1e8e39/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#prompting",
+        "#AItips"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 52,
+        "char_count": 380,
+        "checked_at": "2026-12-23T04:39:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261223_1e8e39/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T06:58:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T04:39:04+00:00",
+      "updated_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "p_20261223_1d2ee0",
+      "language": "fa",
+      "type": "guide",
+      "angle": "iran_shared_accounts_risks",
+      "entities": [],
+      "title": "چرا اشتراک‌گذاری حساب هوش مصنوعی می‌تونه خطرناک باشه؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "استفادهٔ مشترک از یک حساب هوش مصنوعی مثل ChatGPT یا Gemini راحت به نظر می‌رسه، اما می‌تونه مشکلات جدی به همراه داشته باشد."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "داده‌های شخصی یا پروژه‌های حساس در تاریخچهٔ حساب ذخیره می‌شود و دیگران می‌توانند به آن دسترسی پیدا کنند؛",
+            "اگر تعداد درخواست‌ها بیش از حد مجاز باشد، سرویس ممکن است حساب را قفل یا محدود کند؛",
+            "برخی سرویس‌ها شرایط استفاده‌شان را برای حساب‌های مشترک ممنوع می‌سازند و در صورت نقض، حساب ممکن است بسته شود."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "برای جلوگیری از این ریسک‌ها، گزینه‌های امن‌تری وجود دارد:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "ایجاد حساب شخصی و نگهداری رمز عبور به‌صورت خصوصی؛",
+            "استفاده از نسخهٔ تیمی یا سازمانی که دسترسی‌ها را می‌توان مدیریت کرد؛",
+            "در صورت نیاز به اشتراک‌گذاری، از ابزارهای مدیریت دسترسی مثل Google Workspace یا Microsoft 365 استفاده کنید."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "امنیت داده‌ها اولین اولویت است، به‌خصوص وقتی از هوش مصنوعی برای کارهای مهم استفاده می‌کنیم."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261223_1d2ee0/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#امنیت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0038,
+          "closest": {
+            "similarity": 0.003787878787878788,
+            "id": "p_20261220_da72d6",
+            "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 113,
+        "char_count": 796,
+        "checked_at": "2026-12-23T04:39:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261223_1d2ee0/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-23T07:45:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-23T04:39:04+00:00",
+      "updated_at": "2026-12-23T04:39:04+00:00"
     },
     {
       "id": "p_20261218_77762d",

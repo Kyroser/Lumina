@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-23T00:18:43+00:00",
+  "updated_at": "2026-12-23T04:40:58+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-22T23:46:08+00:00",
-  "last_collect_at": "2026-12-22T21:14:13+00:00",
+  "last_collect_at": "2026-12-23T04:39:04+00:00",
   "last_healthcheck_at": "2026-12-22T18:59:27+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -34,7 +34,9 @@
     "openai:aeb6ccc70b": "2026-12-22T21:14:13+00:00",
     "url:aeb6ccc70b": "2026-12-22T21:14:13+00:00",
     "openai:f63c4d8b71": "2026-12-22T21:14:13+00:00",
-    "url:f63c4d8b71": "2026-12-22T21:14:13+00:00"
+    "url:f63c4d8b71": "2026-12-22T21:14:13+00:00",
+    "openai:161319e6b5": "2026-12-23T04:39:04+00:00",
+    "url:161319e6b5": "2026-12-23T04:39:04+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -55,7 +57,7 @@
       "groq": 11
     },
     "2026-12-23": {
-      "groq": 7
+      "groq": 14
     }
   },
   "llm_cache": {
@@ -3431,52 +3433,317 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    "0e9d991063035b8d5eeae166a1f6c99048fa50eb": {
+      "data": {
+        "title": "چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟",
+        "type": "tutorial",
+        "entities": [
+          "n8n"
+        ],
+        "angle": "automation_idea",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اگر هر روز چند ایمیل مهم دریافت می‌کنی و می‌خواهی محتوا یا پیوست‌هایشان را به یک پوشهٔ Google Drive یا Dropbox ذخیره کنی، می‌تونی این کار رو با n8n در چند دقیقه خودکار کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "n8n را روی کامپیوتر یا سرور خود نصب کن (دستورات نصب در وب‌سایت رسمی موجود است).",
+              "در n8n یک \"Workflow\" جدید بساز و گرهٔ \"IMAP Email\" را اضافه کن؛ تنظیمات ایمیل خودت (سرور، پورت، نام کاربری و رمز) را وارد کن.",
+              "یک گرهٔ \"Google Drive\" (یا \"Dropbox\") اضافه کن و مسیر مقصد را مشخص کن؛ می‌تونی با یک فیلتر فقط پیوست‌های خاص را ذخیره کنی.",
+              "اتصالات بین گره‌ها را وصل کن، زمان‌بندی (مثلاً هر ۱۰ دقیقه) را تنظیم کن و ورک‌فلو را فعال کن."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "بعد از فعال شدن، هر ایمیل جدیدی که معیارهای تو را داشته باشد به‌صورت خودکار در فضای ابری ذخیره می‌شود؛ دیگر نیازی به کپی‑پیست دستی نیست."
+          },
+          {
+            "kind": "quote",
+            "text": "اتوماتیک کردن کارهای تکراری، وقت‌تو آزاد می‌کنه و انرژی‌ات رو برای کارهای خلاقانه‌تر می‌ذاره."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#اتوماسیون",
+          "#n8n"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟\",\"type\":\"tutorial\",\"entities\":[\"n8n\"],\"angle\":\"automation_idea\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"اگر هر روز چند ایمیل مهم دریافت می‌کنی و می‌خواهی محتوا یا پیوست‌هایشان را به یک پوشهٔ Google Drive یا Dropbox ذخیره کنی، می‌تونی این کار رو با n8n در چند دقیقه خودکار کنی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"n8n را روی کامپیوتر یا سرور خود نصب کن (دستورات نصب در وب‌سایت رسمی موجود است).\",\"در n8n یک \\\"Workflow\\\" جدید بساز و گرهٔ \\\"IMAP Email\\\" را اضافه کن؛ تنظیمات ایمیل خودت (سرور، پورت، نام کاربری و رمز) را وارد کن.\",\"یک گرهٔ \\\"Google Drive\\\" (یا \\\"Dropbox\\\") اضافه کن و مسیر مقصد را مشخص کن؛ می‌تونی با یک فیلتر فقط پیوست‌های خاص را ذخیره کنی.\",\"اتصالات بین گره‌ها را وصل کن، زمان‌بندی (مثلاً هر ۱۰ دقیقه) را تنظیم کن و ورک‌فلو را فعال کن.\"]},{\"kind\":\"paragraph\",\"text\":\"بعد از فعال شدن، هر ایمیل جدیدی که معیارهای تو را داشته باشد به‌صورت خودکار در فضای ابری ذخیره می‌شود؛ دیگر نیازی به کپی‑پیست دستی نیست.\"},{\"kind\":\"quote\",\"text\":\"اتوماتیک کردن کارهای تکراری، وقت‌تو آزاد می‌کنه و انرژی‌ات رو برای کارهای خلاقانه‌تر می‌ذاره.\"}],\"facts\":[],\"hashtags\":[\"#اتوماسیون\",\"#n8n\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    "6a91253579ce5f9fefb5e236a96f32292ad25435": {
+      "data": {
+        "title": "GPT‑Ada assists physicists in tackling long‑standing problems",
+        "type": "news",
+        "entities": [
+          "GPT‑Ada"
+        ],
+        "angle": "en_news_weekly_roundup",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Researchers released two preprints showing that OpenAI’s GPT‑Ada model helped them model an accelerating universe and move closer to real‑time simulations of the Standard Model, marking a concrete step for AI in fundamental physics."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Read the preprints on the arXiv to see the detailed methodology",
+              "Try GPT‑Ada yourself via the OpenAI API to explore similar scientific prompts",
+              "Share any promising results with your research group to spark collaboration"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "GPT‑Ada helped physicists model an accelerating universe and advance real‑time Standard Model simulations",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#Physics"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"GPT‑Ada assists physicists in tackling long‑standing problems\",\"type\":\"news\",\"entities\":[\"GPT‑Ada\"],\"angle\":\"en_news_weekly_roundup\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Researchers released two preprints showing that OpenAI’s GPT‑Ada model helped them model an accelerating universe and move closer to real‑time simulations of the Standard Model, marking a concrete step for AI in fundamental physics.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"Read the preprints on the arXiv to see the detailed methodology\",\"Try GPT‑Ada yourself via the OpenAI API to explore similar scientific prompts\",\"Share any promising results with your research group to spark collaboration\"]}],\"facts\":[{\"claim\":\"GPT‑Ada helped physicists model an accelerating universe and advance real‑time Standard Model simulations\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#Physics\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    "76ff148892671939e839f75a5c0a650563d420da": {
+      "data": {
+        "title": "AI aids physicists in modeling the expanding universe",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "en_news_weekly_roundup",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "In two recent preprints, researchers report that an OpenAI model helped them create a better model of an accelerating universe and brought them closer to simulating the Standard Model in real time."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Read the preprints on arXiv to see the methodology",
+              "Experiment with the OpenAI API using similar scientific prompts",
+              "Discuss the findings with your research team to explore collaborative ideas"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Physicists describe how an OpenAI model helped them model an accelerating universe and move closer to real‑time Standard Model simulations",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AI",
+          "#Physics"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"AI aids physicists in modeling the expanding universe\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"en_news_weekly_roundup\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"In two recent preprints, researchers report that an OpenAI model helped them create a better model of an accelerating universe and brought them closer to simulating the Standard Model in real time.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Read the preprints on arXiv to see the methodology\",\"Experiment with the OpenAI API using similar scientific prompts\",\"Discuss the findings with your research team to explore collaborative ideas\"]}],\"facts\":[{\"claim\":\"Physicists describe how an OpenAI model helped them model an accelerating universe and move closer to real‑time Standard Model simulations\",\"source\":\"source\"}],\"hashtags\":[\"#AI\",\"#Physics\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    "2a7b62064ca399b864fb2940056a662b10ac0f05": {
+      "data": {
+        "title": "Don’t trust vague prompts – be specific",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "en_common_mistake",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A frequent mistake with chatbots is giving a vague prompt and expecting a precise answer. The model tries to guess what you need, which often leads to irrelevant or incomplete responses."
+          },
+          {
+            "kind": "heading",
+            "text": "Quick fix"
+          },
+          {
+            "kind": "code",
+            "text": "# Before (vague)\nAsk: \"Tell me about climate change.\"\n# After (specific)\nAsk: \"Give me three recent statistics on global CO₂ emissions and their main sources, with links to the data.\""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#prompting",
+          "#AItips"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Don’t trust vague prompts – be specific\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"en_common_mistake\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"A frequent mistake with chatbots is giving a vague prompt and expecting a precise answer. The model tries to guess what you need, which often leads to irrelevant or incomplete responses.\"},{\"kind\":\"heading\",\"text\":\"Quick fix\"},{\"kind\":\"code\",\"text\":\"# Before (vague)\\nAsk: \\\"Tell me about climate change.\\\"\\n# After (specific)\\nAsk: \\\"Give me three recent statistics on global CO₂ emissions and their main sources, with links to the data.\\\"\"}],\"facts\":[],\"hashtags\":[\"#prompting\",\"#AItips\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    "ba87a895f02c1fb4c3c4e2dd705c5936cd4fb106": {
+      "data": {
+        "title": "دسترس‌پذیری ابزارهای هوش مصنوعی از داخل ایران و گزینه‌های جایگزین",
+        "type": "guide",
+        "entities": [
+          "OpenRouter",
+          "Hugging Face",
+          "Groq",
+          "Canva"
+        ],
+        "angle": "iran_access_reality",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دسترسی به برخی سرویس‌های هوش مصنوعی از داخل ایران ممکن است به‌دلیل تحریم‌ها یا محدودیت‌های فنی متفاوت باشد. اگر سرویس خاصی برایت مسدود است، نگران نباش؛ گزینه‌های جایگزینی وجود دارد که می‌توانی به‌سرعت امتحان کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چند سرویس که معمولاً دسترسی‌پذیرتر هستند"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "OpenRouter – دروازهٔ یکپارچه برای مدل‌های مختلف؛ برخی مدل‌ها رایگان و بدون نیاز به VPN در دسترسند.",
+              "Hugging Face – مخزن بزرگ مدل‌های متن‌باز؛ می‌توانی مدل‌ها را مستقیماً روی سرور یا رایانش ابری خود میزبانی کنی.",
+              "Groq – سرویس استنتاج سریع با پلن رایگان برای توسعه‌دهندگان؛ معمولاً نیاز به فیلترشکن ندارد.",
+              "Canva – ابزار طراحی گرافیک آنلاین با قابلیت‌های هوش مصنوعی؛ برای اکثر کاربران داخل ایران بدون مشکل کار می‌کند."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر می‌خواهی مطمئن شوی که سرویس مورد نظرت در حال حاضر در دسترس است، بهتر است یک درخواست ساده (مثلاً یک پرسش کوتاه) از طریق وب‌سایت یا API آن انجام بده و پاسخ را بررسی کن. در صورتی که خطای دسترسی دریافت کردی، از VPN یا پروکسی معتبر استفاده کن یا به یکی از گزینه‌های بالا سوئیچ کن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#دسترسی_از_ایران"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"دسترس‌پذیری ابزارهای هوش مصنوعی از داخل ایران و گزینه‌های جایگزین\",\n  \"type\": \"guide\",\n  \"entities\": [\"OpenRouter\", \"Hugging Face\", \"Groq\", \"Canva\"],\n  \"angle\": \"iran_access_reality\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"دسترسی به برخی سرویس‌های هوش مصنوعی از داخل ایران ممکن است به‌دلیل تحریم‌ها یا محدودیت‌های فنی متفاوت باشد. اگر سرویس خاصی برایت مسدود است، نگران نباش؛ گزینه‌های جایگزینی وجود دارد که می‌توانی به‌سرعت امتحان کنی.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"چند سرویس که معمولاً دسترسی‌پذیرتر هستند\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"OpenRouter – دروازهٔ یکپارچه برای مدل‌های مختلف؛ برخی مدل‌ها رایگان و بدون نیاز به VPN در دسترسند.\",\n        \"Hugging Face – مخزن بزرگ مدل‌های متن‌باز؛ می‌توانی مدل‌ها را مستقیماً روی سرور یا رایانش ابری خود میزبانی کنی.\",\n        \"Groq – سرویس استنتاج سریع با پلن رایگان برای توسعه‌دهندگان؛ معمولاً نیاز به فیلترشکن ندارد.\",\n        \"Canva – ابزار طراحی گرافیک آنلاین با قابلیت‌های هوش مصنوعی؛ برای اکثر کاربران داخل ایران بدون مشکل کار می‌کند.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر می‌خواهی مطمئن شوی که سرویس مورد نظرت در حال حاضر در دسترس است، بهتر است یک درخواست ساده (مثلاً یک پرسش کوتاه) از طریق وب‌سایت یا API آن انجام بده و پاسخ را بررسی کن. در صورتی که خطای دسترسی دریافت کردی، از VPN یا پروکسی معتبر استفاده کن یا به یکی از گزینه‌های بالا سوئیچ کن.\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#دسترسی_از_ایران\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    "3c812008f4d59dd0e647ca5c507c56c2768c41e6": {
+      "data": {
+        "title": "دسترس‌پذیری ابزارهای هوش مصنوعی در ایران و راه‌حل‌های جایگزین",
+        "type": "guide",
+        "entities": [
+          "Hugging Face",
+          "DeepSeek",
+          "Perplexity",
+          "Canva"
+        ],
+        "angle": "iran_access_reality",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "دسترسی به برخی سرویس‌های هوش مصنوعی از داخل ایران می‌تواند به‌دلیل تحریم‌ها یا فیلترهای شبکه متفاوت باشد. اگر سرویس مورد نظرت در دسترس نیست، نگران نباش؛ گزینه‌های جایگزین وجود دارند که می‌توانی امتحان کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "گزینه‌های جایگزین قابل‌استفاده"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Hugging Face – مخزن بزرگی از مدل‌های متن‌باز؛ می‌توانی مدل‌ها را روی سرور یا سرویس ابری خود میزبانی کنی (دسترسی ممکن است نیاز به VPN داشته باشد).",
+              "DeepSeek – مدل چینی متن‌باز با تمرکز روی استدلال و کدنویسی؛ می‌توانید به‌صورت مستقیم از وب‌سایت یا API آن استفاده کنید (وضعیت دسترسی ممکن است تغییر کند).",
+              "Perplexity – موتور جستجوی پاسخ‌محور که منابع را نشان می‌دهد؛ برای استفاده ساده می‌توانید از وب‌سایت آن بهره ببرید (ممکن است برای برخی کاربران ایرانی محدودیت داشته باشد).",
+              "Canva – ابزار طراحی گرافیک آنلاین با قابلیت‌های هوش مصنوعی؛ معمولاً برای کاربران داخل ایران قابل‌استفاده است، اما در صورت مشکل می‌توانید از VPN استفاده کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "قبل از تصمیم‌گیری، یک درخواست تستی (مثلاً یک پرسش کوتاه) به سرویس بفرست و پاسخ را بررسی کن. اگر خطای دسترسی دریافت کردی، ابتدا وضعیت سرویس را از طریق وب‌سایت رسمی یا شبکه‌های اجتماعی چک کن، سپس در صورت نیاز از VPN یا پروکسی معتبر استفاده کن یا به یکی از ابزارهای بالا سوئیچ کن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#دسترسی_از_ایران"
+        ],
+        "cta": null,
+        "editorial_note": "دسترسی ابزارها ممکن است تغییر کند؛ برای اطمینان وضعیت فعلی را بررسی کنید."
+      },
+      "text": "{\"title\":\"دسترس‌پذیری ابزارهای هوش مصنوعی در ایران و راه‌حل‌های جایگزین\",\"type\":\"guide\",\"entities\":[\"Hugging Face\",\"DeepSeek\",\"Perplexity\",\"Canva\"],\"angle\":\"iran_access_reality\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"دسترسی به برخی سرویس‌های هوش مصنوعی از داخل ایران می‌تواند به‌دلیل تحریم‌ها یا فیلترهای شبکه متفاوت باشد. اگر سرویس مورد نظرت در دسترس نیست، نگران نباش؛ گزینه‌های جایگزین وجود دارند که می‌توانی امتحان کنی.\"},{\"kind\":\"heading\",\"text\":\"گزینه‌های جایگزین قابل‌استفاده\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"Hugging Face – مخزن بزرگی از مدل‌های متن‌باز؛ می‌توانی مدل‌ها را روی سرور یا سرویس ابری خود میزبانی کنی (دسترسی ممکن است نیاز به VPN داشته باشد).\",\"DeepSeek – مدل چینی متن‌باز با تمرکز روی استدلال و کدنویسی؛ می‌توانید به‌صورت مستقیم از وب‌سایت یا API آن استفاده کنید (وضعیت دسترسی ممکن است تغییر کند).\",\"Perplexity – موتور جستجوی پاسخ‌محور که منابع را نشان می‌دهد؛ برای استفاده ساده می‌توانید از وب‌سایت آن بهره ببرید (ممکن است برای برخی کاربران ایرانی محدودیت داشته باشد).\",\"Canva – ابزار طراحی گرافیک آنلاین با قابلیت‌های هوش مصنوعی؛ معمولاً برای کاربران داخل ایران قابل‌استفاده است، اما در صورت مشکل می‌توانید از VPN استفاده کنید.\"]},{\"kind\":\"paragraph\",\"text\":\"قبل از تصمیم‌گیری، یک درخواست تستی (مثلاً یک پرسش کوتاه) به سرویس بفرست و پاسخ را بررسی کن. اگر خطای دسترسی دریافت کردی، ابتدا وضعیت سرویس را از طریق وب‌سایت رسمی یا شبکه‌های اجتماعی چک کن، سپس در صورت نیاز از VPN یا پروکسی معتبر استفاده کن یا به یکی از ابزارهای بالا سوئیچ کن.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#دسترسی_از_ایران\"],\"cta\":null,\"editorial_note\":\"دسترسی ابزارها ممکن است تغییر کند؛ برای اطمینان وضعیت فعلی را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    "7cb0c65a67352ea0913625645f3e2e8249cd0d9e": {
+      "data": {
+        "title": "چرا اشتراک‌گذاری حساب هوش مصنوعی می‌تونه خطرناک باشه؟",
+        "type": "guide",
+        "entities": [],
+        "angle": "iran_shared_accounts_risks",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "استفادهٔ مشترک از یک حساب هوش مصنوعی مثل ChatGPT یا Gemini راحت به نظر می‌رسه، اما می‌تونه مشکلات جدی به همراه داشته باشد."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "داده‌های شخصی یا پروژه‌های حساس در تاریخچهٔ حساب ذخیره می‌شود و دیگران می‌توانند به آن دسترسی پیدا کنند؛",
+              "اگر تعداد درخواست‌ها بیش از حد مجاز باشد، سرویس ممکن است حساب را قفل یا محدود کند؛",
+              "برخی سرویس‌ها شرایط استفاده‌شان را برای حساب‌های مشترک ممنوع می‌سازند و در صورت نقض، حساب ممکن است بسته شود."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای جلوگیری از این ریسک‌ها، گزینه‌های امن‌تری وجود دارد:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "ایجاد حساب شخصی و نگهداری رمز عبور به‌صورت خصوصی؛",
+              "استفاده از نسخهٔ تیمی یا سازمانی که دسترسی‌ها را می‌توان مدیریت کرد؛",
+              "در صورت نیاز به اشتراک‌گذاری، از ابزارهای مدیریت دسترسی مثل Google Workspace یا Microsoft 365 استفاده کنید."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "امنیت داده‌ها اولین اولویت است، به‌خصوص وقتی از هوش مصنوعی برای کارهای مهم استفاده می‌کنیم."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#امنیت",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چرا اشتراک‌گذاری حساب هوش مصنوعی می‌تونه خطرناک باشه؟\",\"type\":\"guide\",\"entities\":[],\"angle\":\"iran_shared_accounts_risks\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"استفادهٔ مشترک از یک حساب هوش مصنوعی مثل ChatGPT یا Gemini راحت به نظر می‌رسه، اما می‌تونه مشکلات جدی به همراه داشته باشد.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"داده‌های شخصی یا پروژه‌های حساس در تاریخچهٔ حساب ذخیره می‌شود و دیگران می‌توانند به آن دسترسی پیدا کنند؛\",\"اگر تعداد درخواست‌ها بیش از حد مجاز باشد، سرویس ممکن است حساب را قفل یا محدود کند؛\",\"برخی سرویس‌ها شرایط استفاده‌شان را برای حساب‌های مشترک ممنوع می‌سازند و در صورت نقض، حساب ممکن است بسته شود.\"]},{\"kind\":\"paragraph\",\"text\":\"برای جلوگیری از این ریسک‌ها، گزینه‌های امن‌تری وجود دارد:\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"ایجاد حساب شخصی و نگهداری رمز عبور به‌صورت خصوصی؛\",\"استفاده از نسخهٔ تیمی یا سازمانی که دسترسی‌ها را می‌توان مدیریت کرد؛\",\"در صورت نیاز به اشتراک‌گذاری، از ابزارهای مدیریت دسترسی مثل Google Workspace یا Microsoft 365 استفاده کنید.\"]},{\"kind\":\"quote\",\"text\":\"امنیت داده‌ها اولین اولویت است، به‌خصوص وقتی از هوش مصنوعی برای کارهای مهم استفاده می‌کنیم.\"}],\"facts\":[],\"hashtags\":[\"#امنیت\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-23T04:39:04+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T03:43:17+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T09:11:09+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-19T09:11:09+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-19T22:45:19+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -3730,6 +3997,48 @@
     },
     {
       "at": "2026-12-22T21:14:13+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-23T04:39:04+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -3740,31 +4049,31 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-22T21:14:15+00:00"
+      "checked_at": "2026-12-23T04:39:05+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-22T21:14:15+00:00"
+      "checked_at": "2026-12-23T04:39:05+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-22T21:14:15+00:00"
+      "checked_at": "2026-12-23T04:39:05+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-22T21:14:15+00:00"
+      "checked_at": "2026-12-23T04:39:05+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 5,
       "error": "",
-      "checked_at": "2026-12-22T21:14:15+00:00"
+      "checked_at": "2026-12-23T04:39:05+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
@@ -4318,7 +4627,7 @@
       ]
     },
     "2026-12-23": {
-      "generated_at": "2026-12-22T21:14:13+00:00",
+      "generated_at": "2026-12-23T04:39:04+00:00",
       "posts": [
         {
           "post_id": "p_20261222_a337ec",
@@ -4337,6 +4646,36 @@
           "title": "چطور بین دو ابزار هوش مصنوعی مشابه انتخاب کنیم؟",
           "platforms": {
             "telegram": "2026-12-23T05:20:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261223_b78c31",
+          "language": "fa",
+          "angle": "automation_idea",
+          "title": "چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟",
+          "platforms": {
+            "telegram": "2026-12-23T06:12:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261223_1e8e39",
+          "language": "en",
+          "angle": "en_common_mistake",
+          "title": "Don’t trust vague prompts – be specific",
+          "platforms": {
+            "telegram": "2026-12-23T06:58:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261223_1d2ee0",
+          "language": "fa",
+          "angle": "iran_shared_accounts_risks",
+          "title": "چرا اشتراک‌گذاری حساب هوش مصنوعی می‌تونه خطرناک باشه؟",
+          "platforms": {
+            "telegram": "2026-12-23T07:45:00+00:00"
           },
           "score": 10.0
         }
@@ -5046,7 +5385,7 @@
       }
     },
     "2026-12-23": {
-      "at": "2026-12-22T21:14:13+00:00",
+      "at": "2026-12-23T04:39:04+00:00",
       "generated": [
         {
           "post_id": "p_20261222_a337ec",
@@ -5067,6 +5406,36 @@
             "telegram": "2026-12-23T05:20:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261223_b78c31",
+          "language": "fa",
+          "angle": "automation_idea",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-23T06:12:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261223_1e8e39",
+          "language": "en",
+          "angle": "en_common_mistake",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-23T06:58:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261223_1d2ee0",
+          "language": "fa",
+          "angle": "iran_shared_accounts_risks",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-23T07:45:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -5085,6 +5454,23 @@
           "issue_codes": [
             "unsupported_quote"
           ]
+        },
+        {
+          "language": "en",
+          "angle": "en_news_weekly_roundup",
+          "score": 9.6,
+          "issue_codes": [
+            "unsupported_entity"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "iran_access_reality",
+          "score": 8.3,
+          "issue_codes": [
+            "hedged_unverified_claim",
+            "unverified_claim"
+          ]
         }
       ],
       "errors": [],
@@ -5094,7 +5480,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 20,
+        "new_items": 18,
         "results": [
           {
             "source": "openai",
@@ -5145,8 +5531,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 377,
-    "generated": 32,
+    "collected": 395,
+    "generated": 35,
     "commands": 23
   },
   "daily": {
@@ -5201,7 +5587,7 @@
     },
     "2026-12-23": {
       "planned": {
-        "telegram": 2
+        "telegram": 5
       }
     }
   },
@@ -5463,121 +5849,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_d50190378d",
-      "label": "Source angle: GPT-Ada helps physicists make progress on decades-old problems",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/gpt-ada-physics",
-      "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "openai",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_33788069d1",
-      "label": "Source angle: Introducing OpenAI Voyager",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/voyager",
-      "source_title": "Introducing OpenAI Voyager",
-      "source": "openai",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_36d4958bd1",
-      "label": "Source angle: The next generation of game development",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/next-generation-game-development",
-      "source_title": "The next generation of game development",
-      "source": "openai",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_5f367165f8",
-      "label": "Source angle: Robots build solar farms as US solar power growth faces labor shortage",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: One robot can install 600 solar panels per day in tandem with a human coworker.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "source_title": "Robots build solar farms as US solar power growth faces labor shortage",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "prop_352802216a",
-      "label": "Source angle: “The answer is no”: What comes next after Americans voted against data centers?",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Big AI questions loom for 2027 after Americans beat back data centers.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "source_title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
-    {
-      "id": "trend_428193531d",
-      "label": "Trending topic: google",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «google» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Mom sues Google, says Gemini urged teen daughter to run away | Another AI employee leaves Google over frontier pacing concerns | Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 9.95,
-      "created_at": "2026-12-21T20:45:04+00:00"
-    },
     {
       "id": "prop_f644feefd7",
       "label": "Source angle: Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -6048,6 +6319,115 @@
       "breaking": true,
       "score": 8.0,
       "created_at": "2026-12-22T21:14:13+00:00"
+    },
+    {
+      "id": "prop_2a1204af38",
+      "label": "Source angle: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "huggingface",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "prop_f86eec9bbd",
+      "label": "Source angle: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "huggingface",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "trend_aa633ea77d",
+      "label": "Trending topic: controls",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «controls» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Congress just made it a lot harder for Trump to keep his trade truce with China | Are we in the middle of the next crypto war?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "gap_fa_explainer",
+      "label": "شکاف محتوایی: explainer (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "explainer",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "explainer"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "gap_en_tool_of_day",
+      "label": "Content gap: tool_of_day (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "tool_of_day",
+      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "tool_of_day"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-23T04:39:04+00:00"
+    },
+    {
+      "id": "gap_en_challenge",
+      "label": "Content gap: challenge (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "challenge",
+      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "challenge"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-23T04:39:04+00:00"
     }
   ],
   "owner_inputs": [],
@@ -6279,7 +6659,7 @@
   ],
   "trending": {
     "day": "2026-12-23",
-    "updated_at": "2026-12-22T21:14:13+00:00",
+    "updated_at": "2026-12-23T04:39:04+00:00",
     "topics": [
       {
         "topic": "openai",
@@ -6289,9 +6669,9 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 12.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 10.5,
         "sample_titles": [
           "An update on OpenAI’s approach to safety cases",
           "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
@@ -6399,19 +6779,19 @@
         ]
       },
       {
-        "topic": "early",
+        "topic": "controls",
         "count": 2,
         "sources": [
-          "deepmind",
-          "openai"
+          "arstechnica-ai",
+          "techcrunch-ai"
         ],
         "source_count": 2,
         "fresh": true,
         "breaking": true,
-        "score": 8.0,
+        "score": 7.95,
         "sample_titles": [
-          "Bringing real-time security oversight to AI agents",
-          "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+          "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "Are we in the middle of the next crypto war?"
         ]
       }
     ]
