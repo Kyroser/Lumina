@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T17:37:25+00:00",
+  "updated_at": "2026-12-24T21:00:53+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -2859,6 +2859,377 @@
       },
       "created_at": "2026-12-24T15:23:04+00:00",
       "updated_at": "2026-12-24T15:23:04+00:00"
+    },
+    {
+      "id": "p_20261224_cc3833",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_model_release",
+      "entities": [
+        "OpenAI"
+      ],
+      "title": "مدل جدید هوش مصنوعی OpenAI منتشر شد: چه خبر؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "OpenAI اخیراً یک مدل هوش مصنوعی جدید معرفی کرد. این مدل در چارچوب فرآیندهای ایمنی جدید شرکت آموزش می‌بیند."
+        },
+        {
+          "kind": "paragraph",
+          "text": "شرکت می‌گوید برای هر دورهٔ آموزشی، یک \"safety case\" تهیه می‌شود تا تصمیم بگیرد آیا آموزش را شروع یا متوقف کند. در این بررسی‌ها، تیم‌ها به سه حوزهٔ اصلی می‌پردازند: هم‌راستایی (alignment)، مهار (containment) و نظارت (monitoring)."
+        },
+        {
+          "kind": "paragraph",
+          "text": "تا به امروز جزئیات فنی مدل هنوز به‌صورت عمومی منتشر نشده و مواردی مثل اندازهٔ پارامترها یا عملکرد دقیق آن تأیید نشده است. بنابراین، بهتر است منتظر اعلام رسمی جزئیات بیشتری باشید."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "یک متن کوتاه به زبان فارسی یا انگلیسی بنویسید؛",
+            "در وب‌سایت OpenAI یا صفحهٔ رسمی مدل، این متن را به‌عنوان ورودی آزمایش کنید؛",
+            "نتیجهٔ خروجی را بررسی کنید و ببینید آیا رفتار مدل با انتظار شما هم‌راستاست یا نه."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "OpenAI uses safety cases to decide when to start or pause a training run."
+        }
+      ],
+      "facts": [
+        {
+          "claim": "OpenAI از safety cases برای تصمیم‌گیری درباره شروع یا توقف یک دورهٔ آموزش استفاده می‌کند",
+          "source": "source"
+        },
+        {
+          "claim": "در این safety cases تیم‌ها به ارزیابی alignment، containment و monitoring می‌پردازند",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_cc3833/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#مدل_جدید"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "title": "An update on OpenAI’s approach to safety cases",
+        "publisher": "Openai",
+        "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "publisher": "Openai",
+          "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0038,
+          "closest": {
+            "similarity": 0.0037593984962406013,
+            "id": "p_20261219_037c73",
+            "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+            "origin": "history"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 113,
+        "char_count": 793,
+        "checked_at": "2026-12-24T21:00:01+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261224_cc3833/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T04:34:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T21:00:01+00:00",
+      "updated_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "p_20261224_3a0151",
+      "language": "en",
+      "type": "short_tip",
+      "angle": "en_bilingual_workflow",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "Draft in Persian, translate to English, then verify manually",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you need a Persian‑English text, start by writing the draft in the language you’re most comfortable with. Let the AI expand or polish it, then ask for a natural translation."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Write the original draft (e.g., Persian) in ChatGPT or your favorite AI writer.",
+            "Prompt: \"Translate this text into natural English, keeping the tone and style. Highlight any names, dates, or numbers for review.\"",
+            "Check the translation, especially proper nouns, dates and numbers, and correct them if needed."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "code",
+          "text": "# Prompt pattern Draft: <your Persian text> --- Translate to English, preserve tone, flag names/dates/numbers."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_3a0151/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#bilingual",
+        "#workflow"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 76,
+        "char_count": 595,
+        "checked_at": "2026-12-24T21:00:01+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261224_3a0151/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T05:24:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T21:00:01+00:00",
+      "updated_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "p_20261224_eae029",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "challenge_teach_a_friend",
+      "entities": [],
+      "title": "چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "امروز یک مفهوم تازه که توی دنیای هوش مصنوعی یا فناوری یاد گرفتی رو انتخاب کن و سعی کن در حداکثر پنج جمله به زبانی ساده برای دوستی که شاید با این موضوع آشنا نیست، توضیح بده."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "موضوع را مشخص کن (مثلاً «شبکه‌های عصبی» یا «پایگاه داده NoSQL»)",
+            "یک مثال روزمره بزن تا مفهوم ملموس شود",
+            "به‌صورت گام به گام توضیح بده که این مفهوم چه کاری انجام می‌دهد",
+            "از اصطلاحات فنی فقط در صورت لزوم استفاده کن و با مثال بسط بده",
+            "پرسش باز بگذار تا دوستت بتواند نکات مبهم را بپرسد"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "بعد از ارسال توضیح، از دوستت بخواه که بازخورد بده: کدام جمله برایش سخت بود؟ کجا احساس کرد که توضیحت واضح نیست؟ این بازخورد به تو کمک می‌کنه تا یادگیری‌ات رو تثبیت کنی و در آینده بهتر توضیح بدهی."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_eae029/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#یادگیری",
+        "#چالش"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 107,
+        "char_count": 644,
+        "checked_at": "2026-12-24T21:00:01+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261224_eae029/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T06:09:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T21:00:01+00:00",
+      "updated_at": "2026-12-24T21:00:01+00:00"
     },
     {
       "id": "p_20261218_77762d",

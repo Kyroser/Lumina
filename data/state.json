@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-24T17:37:25+00:00",
+  "updated_at": "2026-12-24T21:00:53+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-24T17:37:22+00:00",
-  "last_collect_at": "2026-12-24T15:23:04+00:00",
+  "last_collect_at": "2026-12-24T21:00:01+00:00",
   "last_healthcheck_at": "2026-12-24T17:37:22+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -42,7 +42,9 @@
     "deepmind:05b4320b4b": "2026-12-23T21:01:43+00:00",
     "url:05b4320b4b": "2026-12-23T21:01:43+00:00",
     "openai:11af01232a": "2026-12-24T04:44:57+00:00",
-    "url:11af01232a": "2026-12-24T04:44:57+00:00"
+    "url:11af01232a": "2026-12-24T04:44:57+00:00",
+    "openai:c0efd3bb69": "2026-12-24T21:00:01+00:00",
+    "url:c0efd3bb69": "2026-12-24T21:00:01+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -67,6 +69,9 @@
     },
     "2026-12-24": {
       "groq": 14
+    },
+    "2026-12-25": {
+      "groq": 3
     }
   },
   "llm_cache": {
@@ -4502,28 +4507,147 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-24T15:23:04+00:00"
+    },
+    "47599d0da46040f929d79d5f5a79641c8337fa47": {
+      "data": {
+        "title": "مدل جدید هوش مصنوعی OpenAI منتشر شد: چه خبر؟",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "news_model_release",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI اخیراً یک مدل هوش مصنوعی جدید معرفی کرد. این مدل در چارچوب فرآیندهای ایمنی جدید شرکت آموزش می‌بیند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "شرکت می‌گوید برای هر دورهٔ آموزشی، یک \"safety case\" تهیه می‌شود تا تصمیم بگیرد آیا آموزش را شروع یا متوقف کند. در این بررسی‌ها، تیم‌ها به سه حوزهٔ اصلی می‌پردازند: هم‌راستایی (alignment)، مهار (containment) و نظارت (monitoring)."
+          },
+          {
+            "kind": "paragraph",
+            "text": "تا به امروز جزئیات فنی مدل هنوز به‌صورت عمومی منتشر نشده و مواردی مثل اندازهٔ پارامترها یا عملکرد دقیق آن تأیید نشده است. بنابراین، بهتر است منتظر اعلام رسمی جزئیات بیشتری باشید."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "یک متن کوتاه به زبان فارسی یا انگلیسی بنویسید؛",
+              "در وب‌سایت OpenAI یا صفحهٔ رسمی مدل، این متن را به‌عنوان ورودی آزمایش کنید؛",
+              "نتیجهٔ خروجی را بررسی کنید و ببینید آیا رفتار مدل با انتظار شما هم‌راستاست یا نه."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "OpenAI uses safety cases to decide when to start or pause a training run."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI از safety cases برای تصمیم‌گیری درباره شروع یا توقف یک دورهٔ آموزش استفاده می‌کند",
+            "source": "source"
+          },
+          {
+            "claim": "در این safety cases تیم‌ها به ارزیابی alignment، containment و monitoring می‌پردازند",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مدل_جدید"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"مدل جدید هوش مصنوعی OpenAI منتشر شد: چه خبر؟\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"news_model_release\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI اخیراً یک مدل هوش مصنوعی جدید معرفی کرد. این مدل در چارچوب فرآیندهای ایمنی جدید شرکت آموزش می‌بیند.\"},{\"kind\":\"paragraph\",\"text\":\"شرکت می‌گوید برای هر دورهٔ آموزشی، یک \\\"safety case\\\" تهیه می‌شود تا تصمیم بگیرد آیا آموزش را شروع یا متوقف کند. در این بررسی‌ها، تیم‌ها به سه حوزهٔ اصلی می‌پردازند: هم‌راستایی (alignment)، مهار (containment) و نظارت (monitoring).\"},{\"kind\":\"paragraph\",\"text\":\"تا به امروز جزئیات فنی مدل هنوز به‌صورت عمومی منتشر نشده و مواردی مثل اندازهٔ پارامترها یا عملکرد دقیق آن تأیید نشده است. بنابراین، بهتر است منتظر اعلام رسمی جزئیات بیشتری باشید.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"یک متن کوتاه به زبان فارسی یا انگلیسی بنویسید؛\",\"در وب‌سایت OpenAI یا صفحهٔ رسمی مدل، این متن را به‌عنوان ورودی آزمایش کنید؛\",\"نتیجهٔ خروجی را بررسی کنید و ببینید آیا رفتار مدل با انتظار شما هم‌راستاست یا نه.\"]},{\"kind\":\"quote\",\"text\":\"OpenAI uses safety cases to decide when to start or pause a training run.\"}],\"facts\":[{\"claim\":\"OpenAI از safety cases برای تصمیم‌گیری درباره شروع یا توقف یک دورهٔ آموزش استفاده می‌کند\",\"source\":\"source\"},{\"claim\":\"در این safety cases تیم‌ها به ارزیابی alignment، containment و monitoring می‌پردازند\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#مدل_جدید\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    "3f9a25b3e9b750c7a3c8e50e2a516522f10badfe": {
+      "data": {
+        "title": "Draft in Persian, translate to English, then verify manually",
+        "type": "short_tip",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "en_bilingual_workflow",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "When you need a Persian‑English text, start by writing the draft in the language you’re most comfortable with. Let the AI expand or polish it, then ask for a natural translation."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Write the original draft (e.g., Persian) in ChatGPT or your favorite AI writer.",
+              "Prompt: \"Translate this text into natural English, keeping the tone and style. Highlight any names, dates, or numbers for review.\"",
+              "Check the translation, especially proper nouns, dates and numbers, and correct them if needed."
+            ]
+          },
+          {
+            "kind": "code",
+            "text": "# Prompt pattern\nDraft: <your Persian text>\n---\nTranslate to English, preserve tone, flag names/dates/numbers."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#bilingual",
+          "#workflow"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Draft in Persian, translate to English, then verify manually\",\"type\":\"short_tip\",\"entities\":[\"ChatGPT\"],\"angle\":\"en_bilingual_workflow\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"When you need a Persian‑English text, start by writing the draft in the language you’re most comfortable with. Let the AI expand or polish it, then ask for a natural translation.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Write the original draft (e.g., Persian) in ChatGPT or your favorite AI writer.\",\"Prompt: \\\"Translate this text into natural English, keeping the tone and style. Highlight any names, dates, or numbers for review.\\\"\",\"Check the translation, especially proper nouns, dates and numbers, and correct them if needed.\"]},{\"kind\":\"code\",\"text\":\"# Prompt pattern\\nDraft: <your Persian text>\\n---\\nTranslate to English, preserve tone, flag names/dates/numbers.\"}],\"facts\":[],\"hashtags\":[\"#bilingual\",\"#workflow\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    "fe1795523be892ef41cb25d7744f4c2d0f0d35ec": {
+      "data": {
+        "title": "چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده",
+        "type": "challenge",
+        "entities": [],
+        "angle": "challenge_teach_a_friend",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "امروز یک مفهوم تازه که توی دنیای هوش مصنوعی یا فناوری یاد گرفتی رو انتخاب کن و سعی کن در حداکثر پنج جمله به زبانی ساده برای دوستی که شاید با این موضوع آشنا نیست، توضیح بده."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "موضوع را مشخص کن (مثلاً «شبکه‌های عصبی» یا «پایگاه داده NoSQL»)",
+              "یک مثال روزمره بزن تا مفهوم ملموس شود",
+              "به‌صورت گام به گام توضیح بده که این مفهوم چه کاری انجام می‌دهد",
+              "از اصطلاحات فنی فقط در صورت لزوم استفاده کن و با مثال بسط بده",
+              "پرسش باز بگذار تا دوستت بتواند نکات مبهم را بپرسد"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "بعد از ارسال توضیح، از دوستت بخواه که بازخورد بده: کدام جمله برایش سخت بود؟ کجا احساس کرد که توضیحت واضح نیست؟ این بازخورد به تو کمک می‌کنه تا یادگیری‌ات رو تثبیت کنی و در آینده بهتر توضیح بدهی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#یادگیری",
+          "#چالش"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده\",\"type\":\"challenge\",\"entities\":[],\"angle\":\"challenge_teach_a_friend\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"امروز یک مفهوم تازه که توی دنیای هوش مصنوعی یا فناوری یاد گرفتی رو انتخاب کن و سعی کن در حداکثر پنج جمله به زبانی ساده برای دوستی که شاید با این موضوع آشنا نیست، توضیح بده.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"موضوع را مشخص کن (مثلاً «شبکه‌های عصبی» یا «پایگاه داده NoSQL»)\",\"یک مثال روزمره بزن تا مفهوم ملموس شود\",\"به‌صورت گام به گام توضیح بده که این مفهوم چه کاری انجام می‌دهد\",\"از اصطلاحات فنی فقط در صورت لزوم استفاده کن و با مثال بسط بده\",\"پرسش باز بگذار تا دوستت بتواند نکات مبهم را بپرسد\"]},{\"kind\":\"paragraph\",\"text\":\"بعد از ارسال توضیح، از دوستت بخواه که بازخورد بده: کدام جمله برایش سخت بود؟ کجا احساس کرد که توضیحت واضح نیست؟ این بازخورد به تو کمک می‌کنه تا یادگیری‌ات رو تثبیت کنی و در آینده بهتر توضیح بدهی.\"}],\"facts\":[],\"hashtags\":[\"#یادگیری\",\"#چالش\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-24T21:00:01+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-20T23:02:11+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T03:49:15+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T03:49:15+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-21T03:49:15+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -4801,6 +4925,24 @@
     },
     {
       "at": "2026-12-24T15:23:04+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-24T21:00:01+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-24T21:00:01+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-24T21:00:01+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -4811,31 +4953,31 @@
       "status": "ok",
       "items": 5,
       "error": "",
-      "checked_at": "2026-12-24T15:23:05+00:00"
+      "checked_at": "2026-12-24T21:00:02+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-24T15:23:05+00:00"
+      "checked_at": "2026-12-24T21:00:02+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 2,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-24T15:23:05+00:00"
+      "checked_at": "2026-12-24T21:00:02+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-24T15:23:05+00:00"
+      "checked_at": "2026-12-24T21:00:02+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 7,
+      "items": 6,
       "error": "",
-      "checked_at": "2026-12-24T15:23:05+00:00"
+      "checked_at": "2026-12-24T21:00:02+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
@@ -5098,34 +5240,47 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-25": {
+      "worked": 5,
+      "failed": 0,
+      "blocked": 0,
+      "items": 20,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 5,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 6,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-18": {
-      "generated_at": "2026-12-18T14:41:23+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261218_77762d",
-          "language": "fa",
-          "angle": "iran_persian_prompt_tips",
-          "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
-          "platforms": {
-            "telegram": "2026-12-18T14:56:00+00:00"
-          },
-          "score": 9.45
-        },
-        {
-          "post_id": "p_20261218_8c6857",
-          "language": "fa",
-          "angle": "tool_spotlight",
-          "title": "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی",
-          "platforms": {
-            "telegram": "2026-12-18T15:44:00+00:00"
-          },
-          "score": 10.0
-        }
-      ]
-    },
     "2026-12-19": {
       "generated_at": "2026-12-19T09:11:09+00:00",
       "posts": [
@@ -5573,6 +5728,41 @@
             "telegram": "2026-12-24T16:30:00+00:00"
           },
           "score": 9.78
+        }
+      ]
+    },
+    "2026-12-25": {
+      "generated_at": "2026-12-24T21:00:01+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261224_cc3833",
+          "language": "fa",
+          "angle": "news_model_release",
+          "title": "مدل جدید هوش مصنوعی OpenAI منتشر شد: چه خبر؟",
+          "platforms": {
+            "telegram": "2026-12-25T04:34:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261224_3a0151",
+          "language": "en",
+          "angle": "en_bilingual_workflow",
+          "title": "Draft in Persian, translate to English, then verify manually",
+          "platforms": {
+            "telegram": "2026-12-25T05:24:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261224_eae029",
+          "language": "fa",
+          "angle": "challenge_teach_a_friend",
+          "title": "چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده",
+          "platforms": {
+            "telegram": "2026-12-25T06:09:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -6583,6 +6773,88 @@
           }
         ]
       }
+    },
+    "2026-12-25": {
+      "at": "2026-12-24T21:00:01+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261224_cc3833",
+          "language": "fa",
+          "angle": "news_model_release",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-25T04:34:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261224_3a0151",
+          "language": "en",
+          "angle": "en_bilingual_workflow",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-25T05:24:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261224_eae029",
+          "language": "fa",
+          "angle": "challenge_teach_a_friend",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-25T06:09:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [],
+      "errors": [],
+      "sources": {
+        "feeds": 5,
+        "ok": 5,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 16,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 5,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 6,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -6595,8 +6867,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 460,
-    "generated": 44,
+    "collected": 476,
+    "generated": 47,
     "commands": 23
   },
   "daily": {
@@ -6657,6 +6929,11 @@
     "2026-12-24": {
       "planned": {
         "telegram": 7
+      }
+    },
+    "2026-12-25": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -6918,134 +7195,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_2a1204af38",
-      "label": "Source angle: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "source": "huggingface",
-      "created_at": "2026-12-23T04:39:04+00:00"
-    },
-    {
-      "id": "prop_f86eec9bbd",
-      "label": "Source angle: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "huggingface",
-      "created_at": "2026-12-23T04:39:04+00:00"
-    },
-    {
-      "id": "trend_aa633ea77d",
-      "label": "Trending topic: controls",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «controls» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Congress just made it a lot harder for Trump to keep his trade truce with China | Are we in the middle of the next crypto war?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-23T04:39:04+00:00"
-    },
-    {
-      "id": "gap_fa_explainer",
-      "label": "شکاف محتوایی: explainer (fa)",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "explainer",
-      "text": "در ۳۰ پست اخیر زبان fa هیچ پست explainer نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-23T04:39:04+00:00"
-    },
-    {
-      "id": "gap_en_tool_of_day",
-      "label": "Content gap: tool_of_day (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tool_of_day",
-      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tool_of_day"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-23T04:39:04+00:00"
-    },
-    {
-      "id": "gap_en_challenge",
-      "label": "Content gap: challenge (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "challenge",
-      "text": "No challenge post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "challenge"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-23T04:39:04+00:00"
-    },
-    {
-      "id": "prop_33788069d1",
-      "label": "Source angle: Introducing OpenAI Voyager",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/voyager",
-      "source_title": "Introducing OpenAI Voyager",
-      "source": "openai",
-      "created_at": "2026-12-23T15:28:14+00:00"
-    },
     {
       "id": "prop_12cec17b21",
       "label": "Source angle: AI agents are asking questions about their consciousness",
@@ -7490,6 +7639,144 @@
       "breaking": false,
       "score": 6.5,
       "created_at": "2026-12-24T15:23:04+00:00"
+    },
+    {
+      "id": "prop_fb6a7e176f",
+      "label": "Source angle: Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Developers are turning free data export into shareable cards.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source_title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "prop_3182350e83",
+      "label": "Source angle: When AI can outthink us, what still makes humans special?",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source_title": "When AI can outthink us, what still makes humans special?",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "trend_1432f3537e",
+      "label": "Trending topic: agents",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «agents» در 3 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | A Sonnet for Another Machine | AI agents are asking questions about their consciousness",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,openai,techcrunch-ai",
+      "breaking": false,
+      "score": 10.5,
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "trend_18716959ec",
+      "label": "Trending topic: chatgpt",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «chatgpt» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Popular to-do app Things now works with ChatGPT and Claude",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "trend_aba78acbb9",
+      "label": "Trending topic: create",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «create» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Animating worlds | Popular to-do app Things now works with ChatGPT and Claude",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "trend_d0ad8e7354",
+      "label": "Trending topic: manage",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «manage» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Opening an OpenAI Office in Canada | Popular to-do app Things now works with ChatGPT and Claude",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "trend_eb8708175b",
+      "label": "Trending topic: data",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «data» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,openai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-24T21:00:01+00:00"
     }
   ],
   "owner_inputs": [],
@@ -7720,8 +8007,8 @@
     }
   ],
   "trending": {
-    "day": "2026-12-24",
-    "updated_at": "2026-12-24T15:23:04+00:00",
+    "day": "2026-12-25",
+    "updated_at": "2026-12-24T21:00:01+00:00",
     "topics": [
       {
         "topic": "agents",
@@ -7742,20 +8029,51 @@
         ]
       },
       {
-        "topic": "agent",
-        "count": 3,
+        "topic": "chatgpt",
+        "count": 2,
         "sources": [
-          "deepmind",
+          "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 7.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
         "sample_titles": [
-          "Bringing real-time security oversight to AI agents",
-          "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "Have your Muse talk to my Muse, and we’ll get something on the calendar"
+          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "Popular to-do app Things now works with ChatGPT and Claude"
+        ]
+      },
+      {
+        "topic": "create",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Animating worlds",
+          "Popular to-do app Things now works with ChatGPT and Claude"
+        ]
+      },
+      {
+        "topic": "manage",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Opening an OpenAI Office in Canada",
+          "Popular to-do app Things now works with ChatGPT and Claude"
         ]
       },
       {
@@ -7792,10 +8110,10 @@
         ]
       },
       {
-        "topic": "control",
+        "topic": "data",
         "count": 2,
         "sources": [
-          "huggingface",
+          "arstechnica-ai",
           "openai"
         ],
         "source_count": 2,
@@ -7803,8 +8121,8 @@
         "breaking": false,
         "score": 6.5,
         "sample_titles": [
-          "A Sonnet for Another Machine",
-          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
         ]
       },
       {
@@ -7821,38 +8139,6 @@
         "sample_titles": [
           "An update on OpenAI’s approach to safety cases",
           "Inside Anthropic, AI agents run the show and humans try to catch up"
-        ]
-      },
-      {
-        "topic": "safety",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "An update on OpenAI’s approach to safety cases",
-          "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
-        ]
-      },
-      {
-        "topic": "smarter",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
         ]
       }
     ]
