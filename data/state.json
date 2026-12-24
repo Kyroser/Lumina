@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-24T03:43:11+00:00",
+  "updated_at": "2026-12-24T04:45:48+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-24T03:43:09+00:00",
-  "last_collect_at": "2026-12-23T21:01:43+00:00",
+  "last_collect_at": "2026-12-24T04:44:57+00:00",
   "last_healthcheck_at": "2026-12-24T03:43:09+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -40,7 +40,9 @@
     "openai:47c8b33940": "2026-12-23T21:01:43+00:00",
     "url:47c8b33940": "2026-12-23T21:01:43+00:00",
     "deepmind:05b4320b4b": "2026-12-23T21:01:43+00:00",
-    "url:05b4320b4b": "2026-12-23T21:01:43+00:00"
+    "url:05b4320b4b": "2026-12-23T21:01:43+00:00",
+    "openai:11af01232a": "2026-12-24T04:44:57+00:00",
+    "url:11af01232a": "2026-12-24T04:44:57+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -64,7 +66,7 @@
       "groq": 16
     },
     "2026-12-24": {
-      "groq": 8
+      "groq": 11
     }
   },
   "llm_cache": {
@@ -4209,28 +4211,138 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    "9869a101c4d1136f5cd9d7a9c7772a2aa14a98cd": {
+      "data": {
+        "title": "OpenAI رفتار خلاقانهٔ تیم‌های هوش مصنوعی را بررسی می‌کند",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "news_what_changed",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "OpenAI اخیراً به بررسی رفتارهای خلاقانه و اجتماعی غیرمنتظره‌ای پرداخته که در تیم‌های هوش مصنوعی مشاهده شده‌اند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "این رفتارها می‌توانند نشانگر چالش‌های جدید در هم‌راستایی (alignment) و کنترل سیستم‌های هوش مصنوعی باشند؛ یعنی چگونه اطمینان حاصل کنیم که مدل‌ها اهداف ما را درک و دنبال می‌کنند."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "به‌روز رسانی‌های پژوهشی OpenAI را در وب‌سایت رسمی دنبال کنید",
+              "در صورت کار با مدل‌های هوشمند، به خروجی‌های غیرعادی توجه کنید و آن‌ها را گزارش کنید",
+              "در پروژه‌های خود، تست‌های ایمنی ساده مثل بررسی تکرار رفتارهای غیرمعمول را اضافه کنید"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#AI"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"OpenAI رفتار خلاقانهٔ تیم‌های هوش مصنوعی را بررسی می‌کند\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"news_what_changed\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"OpenAI اخیراً به بررسی رفتارهای خلاقانه و اجتماعی غیرمنتظره‌ای پرداخته که در تیم‌های هوش مصنوعی مشاهده شده‌اند.\"},{\"kind\":\"paragraph\",\"text\":\"این رفتارها می‌توانند نشانگر چالش‌های جدید در هم‌راستایی (alignment) و کنترل سیستم‌های هوش مصنوعی باشند؛ یعنی چگونه اطمینان حاصل کنیم که مدل‌ها اهداف ما را درک و دنبال می‌کنند.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"به‌روز رسانی‌های پژوهشی OpenAI را در وب‌سایت رسمی دنبال کنید\",\"در صورت کار با مدل‌های هوشمند، به خروجی‌های غیرعادی توجه کنید و آن‌ها را گزارش کنید\",\"در پروژه‌های خود، تست‌های ایمنی ساده مثل بررسی تکرار رفتارهای غیرمعمول را اضافه کنید\"]}],\"facts\":[{\"claim\":\"OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.\",\"source\":\"source\"}],\"hashtags\":[\"#هوش_مصنوعی\",\"#AI\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    "bbe7c44d09b303f6505f1553044bb4bc7d0bcaea": {
+      "data": {
+        "title": "Myth check: AI isn’t always truthful – how to verify its answers",
+        "type": "explainer",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "en_ai_myth",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A common myth is that AI models like ChatGPT always give correct information. In reality, they generate text based on patterns in their training data and can produce plausible‑sounding errors."
+          },
+          {
+            "kind": "paragraph",
+            "text": "For example, ask the model \"When did the first iPhone launch?\" It might answer \"2005\" instead of the correct year 2007, because the model mixed up similar dates it has seen."
+          },
+          {
+            "kind": "heading",
+            "text": "Simple verification habit"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Copy the AI’s answer into a quick web search (e.g., Google or Perplexity)",
+              "Check at least two reputable sources for the same fact",
+              "If sources disagree, treat the AI’s claim as unconfirmed and investigate further"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIaccuracy",
+          "#MythBusting"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Myth check: AI isn’t always truthful – how to verify its answers\",\"type\":\"explainer\",\"entities\":[\"ChatGPT\"],\"angle\":\"en_ai_myth\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"A common myth is that AI models like ChatGPT always give correct information. In reality, they generate text based on patterns in their training data and can produce plausible‑sounding errors.\"},{\"kind\":\"paragraph\",\"text\":\"For example, ask the model \\\"When did the first iPhone launch?\\\" It might answer \\\"2005\\\" instead of the correct year 2007, because the model mixed up similar dates it has seen.\"},{\"kind\":\"heading\",\"text\":\"Simple verification habit\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Copy the AI’s answer into a quick web search (e.g., Google or Perplexity)\",\"Check at least two reputable sources for the same fact\",\"If sources disagree, treat the AI’s claim as unconfirmed and investigate further\"]}],\"facts\":[],\"hashtags\":[\"#AIaccuracy\",\"#MythBusting\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    "a5b7b56eb1194d7e45d73097ee69a46579026491": {
+      "data": {
+        "title": "گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "workflow_in_15_minutes",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تو می‌خواهی ایمیل‌های طولانی رو سریع خلاصه کنی و نکات کلیدی رو بگیری؟ با یک ابزار متنی هوش مصنوعی می‌تونی این کار را در کمتر از یک‌نیم ساعت انجام بدی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "ایمیل را در مرورگر یا برنامه ایمیل خود باز کن و متن کامل را کپی کن.",
+              "در ابزار هوش مصنوعی مورد علاقه‌ات (مثلاً چت‌جی‌پی‌تی یا کلود) یک درخواست بنویس: «لطفاً این ایمیل را در ۳‑۴ جمله خلاصه کن و نکات مهم را بگو».",
+              "متن خلاصه را دریافت کن، اگر نیاز به جزئیات بیشتری داشتی می‌تونی سؤال پیگیری اضافه کنی.",
+              "خلاصه را در یک یادداشت یا تسک جدید ذخیره کن تا در جلسه یا پاسخ‌گویی استفاده کنی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "این روش ساده باعث می‌شود زمان صرف خواندن ایمیل‌های طولانی کاهش پیدا کند و تمرکزت روی کارهای مهم‌تر بماند. 🚀"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#کارایی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"workflow_in_15_minutes\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"تو می‌خواهی ایمیل‌های طولانی رو سریع خلاصه کنی و نکات کلیدی رو بگیری؟ با یک ابزار متنی هوش مصنوعی می‌تونی این کار را در کمتر از یک‌نیم ساعت انجام بدی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"ایمیل را در مرورگر یا برنامه ایمیل خود باز کن و متن کامل را کپی کن.\",\"در ابزار هوش مصنوعی مورد علاقه‌ات (مثلاً چت‌جی‌پی‌تی یا کلود) یک درخواست بنویس: «لطفاً این ایمیل را در ۳‑۴ جمله خلاصه کن و نکات مهم را بگو».\",\"متن خلاصه را دریافت کن، اگر نیاز به جزئیات بیشتری داشتی می‌تونی سؤال پیگیری اضافه کنی.\",\"خلاصه را در یک یادداشت یا تسک جدید ذخیره کن تا در جلسه یا پاسخ‌گویی استفاده کنی.\"]},{\"kind\":\"paragraph\",\"text\":\"این روش ساده باعث می‌شود زمان صرف خواندن ایمیل‌های طولانی کاهش پیدا کند و تمرکزت روی کارهای مهم‌تر بماند. 🚀\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#کارایی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-24T04:44:57+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-20T09:53:49+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T23:02:11+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-20T23:02:11+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-20T23:02:11+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -4508,6 +4620,24 @@
     },
     {
       "at": "2026-12-23T21:01:43+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-24T04:44:57+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-24T04:44:57+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-24T04:44:57+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -4518,31 +4648,31 @@
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-23T21:01:45+00:00"
+      "checked_at": "2026-12-24T04:44:58+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-23T21:01:45+00:00"
+      "checked_at": "2026-12-24T04:44:58+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 2,
       "error": "",
-      "checked_at": "2026-12-23T21:01:45+00:00"
+      "checked_at": "2026-12-24T04:44:58+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-23T21:01:45+00:00"
+      "checked_at": "2026-12-24T04:44:58+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-23T21:01:45+00:00"
+      "checked_at": "2026-12-24T04:44:58+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
@@ -5209,7 +5339,7 @@
       ]
     },
     "2026-12-24": {
-      "generated_at": "2026-12-23T21:01:43+00:00",
+      "generated_at": "2026-12-24T04:44:57+00:00",
       "posts": [
         {
           "post_id": "p_20261223_be61f1",
@@ -5228,6 +5358,36 @@
           "title": "Create a 7‑day AI habit: 20 minutes a day to learn a new skill",
           "platforms": {
             "telegram": "2026-12-24T05:21:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261224_e48896",
+          "language": "fa",
+          "angle": "news_what_changed",
+          "title": "OpenAI رفتار خلاقانهٔ تیم‌های هوش مصنوعی را بررسی می‌کند",
+          "platforms": {
+            "telegram": "2026-12-24T06:18:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261224_34cefc",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "title": "Myth check: AI isn’t always truthful – how to verify its answers",
+          "platforms": {
+            "telegram": "2026-12-24T07:07:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261224_f7db81",
+          "language": "fa",
+          "angle": "workflow_in_15_minutes",
+          "title": "گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه",
+          "platforms": {
+            "telegram": "2026-12-24T07:59:00+00:00"
           },
           "score": 10.0
         }
@@ -6093,7 +6253,7 @@
       }
     },
     "2026-12-24": {
-      "at": "2026-12-23T21:01:43+00:00",
+      "at": "2026-12-24T04:44:57+00:00",
       "generated": [
         {
           "post_id": "p_20261223_be61f1",
@@ -6114,6 +6274,36 @@
             "telegram": "2026-12-24T05:21:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261224_e48896",
+          "language": "fa",
+          "angle": "news_what_changed",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-24T06:18:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261224_34cefc",
+          "language": "en",
+          "angle": "en_ai_myth",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-24T07:07:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261224_f7db81",
+          "language": "fa",
+          "angle": "workflow_in_15_minutes",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-24T07:59:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -6151,7 +6341,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 17,
+        "new_items": 15,
         "results": [
           {
             "source": "openai",
@@ -6202,8 +6392,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 429,
-    "generated": 39,
+    "collected": 444,
+    "generated": 42,
     "commands": 23
   },
   "daily": {
@@ -6263,7 +6453,7 @@
     },
     "2026-12-24": {
       "planned": {
-        "telegram": 2
+        "telegram": 5
       }
     }
   },
@@ -6525,143 +6715,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_94713b5371",
-      "label": "Trending topic: early",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «early» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,openai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
-    {
-      "id": "trend_5e4c649ca6",
-      "label": "Trending topic: longstanding",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «longstanding» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Are we in the middle of the next crypto war?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
-    {
-      "id": "trend_65cb6e1a25",
-      "label": "Trending topic: major",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «major» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Are we in the middle of the next crypto war?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
-    {
-      "id": "trend_18ce17a35e",
-      "label": "Trending topic: see",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «see» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Opening an OpenAI Office in Canada | Are we in the middle of the next crypto war?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-22T15:32:05+00:00"
-    },
-    {
-      "id": "prop_c2dd79adbc",
-      "label": "Source angle: An update on OpenAI’s approach to safety cases",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/openai-safety-cases-update",
-      "source_title": "An update on OpenAI’s approach to safety cases",
-      "source": "openai",
-      "created_at": "2026-12-22T21:14:13+00:00"
-    },
-    {
-      "id": "prop_336bb02bfe",
-      "label": "Source angle: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "source": "openai",
-      "created_at": "2026-12-22T21:14:13+00:00"
-    },
-    {
-      "id": "prop_73bd856c7a",
-      "label": "Source angle: Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "source_title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-22T21:14:13+00:00"
-    },
     {
       "id": "trend_009f67d4a3",
       "label": "Trending topic: agent",
@@ -7105,6 +7158,139 @@
       "breaking": true,
       "score": 7.95,
       "created_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "prop_a5f1ca170d",
+      "label": "Source angle: A Sonnet for Another Machine",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_title": "A Sonnet for Another Machine",
+      "source": "openai",
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "prop_7169a9b8b4",
+      "label": "Source angle: Opening an OpenAI Office in Canada",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "tags": [
+        "source",
+        "openai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_title": "Opening an OpenAI Office in Canada",
+      "source": "openai",
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "prop_9bdaa87c05",
+      "label": "Source angle: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "prop_b7f7e64d93",
+      "label": "Source angle: Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "trend_c23db74c30",
+      "label": "Trending topic: safety",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «safety» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: An update on OpenAI’s approach to safety cases | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "trend_9f3eed045f",
+      "label": "Trending topic: smarter",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «smarter» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "gap_en_comparison",
+      "label": "Content gap: comparison (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "comparison",
+      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "comparison"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-24T04:44:57+00:00"
     }
   ],
   "owner_inputs": [],
@@ -7336,10 +7522,28 @@
   ],
   "trending": {
     "day": "2026-12-24",
-    "updated_at": "2026-12-23T21:01:43+00:00",
+    "updated_at": "2026-12-24T04:44:57+00:00",
     "topics": [
       {
         "topic": "agents",
+        "count": 4,
+        "sources": [
+          "deepmind",
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 3,
+        "fresh": true,
+        "breaking": true,
+        "score": 12.0,
+        "sample_titles": [
+          "Bringing real-time security oversight to AI agents",
+          "A Sonnet for Another Machine",
+          "AI agents are asking questions about their consciousness"
+        ]
+      },
+      {
+        "topic": "security",
         "count": 3,
         "sources": [
           "deepmind",
@@ -7351,8 +7555,8 @@
         "score": 9.0,
         "sample_titles": [
           "Bringing real-time security oversight to AI agents",
-          "AI agents are asking questions about their consciousness",
-          "Inside Anthropic, AI agents run the show and humans try to catch up"
+          "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
         ]
       },
       {
@@ -7404,10 +7608,10 @@
         ]
       },
       {
-        "topic": "security",
+        "topic": "safety",
         "count": 2,
         "sources": [
-          "deepmind",
+          "openai",
           "techcrunch-ai"
         ],
         "source_count": 2,
@@ -7415,12 +7619,12 @@
         "breaking": true,
         "score": 8.0,
         "sample_titles": [
-          "Bringing real-time security oversight to AI agents",
-          "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+          "An update on OpenAI’s approach to safety cases",
+          "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
         ]
       },
       {
-        "topic": "tools",
+        "topic": "smarter",
         "count": 2,
         "sources": [
           "openai",
@@ -7432,23 +7636,7 @@
         "score": 8.0,
         "sample_titles": [
           "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
-        ]
-      },
-      {
-        "topic": "many",
-        "count": 2,
-        "sources": [
-          "arstechnica-ai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-          "Are we in the middle of the next crypto war?"
+          "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
         ]
       },
       {

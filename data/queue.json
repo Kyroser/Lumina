@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T03:43:11+00:00",
+  "updated_at": "2026-12-24T04:45:48+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -2204,6 +2204,368 @@
       },
       "created_at": "2026-12-23T21:01:43+00:00",
       "updated_at": "2026-12-23T21:01:43+00:00"
+    },
+    {
+      "id": "p_20261224_e48896",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_what_changed",
+      "entities": [
+        "OpenAI"
+      ],
+      "title": "OpenAI رفتار خلاقانهٔ تیم‌های هوش مصنوعی را بررسی می‌کند",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "OpenAI اخیراً به بررسی رفتارهای خلاقانه و اجتماعی غیرمنتظره‌ای پرداخته که در تیم‌های هوش مصنوعی مشاهده شده‌اند."
+        },
+        {
+          "kind": "paragraph",
+          "text": "این رفتارها می‌توانند نشانگر چالش‌های جدید در هم‌راستایی (alignment) و کنترل سیستم‌های هوش مصنوعی باشند؛ یعنی چگونه اطمینان حاصل کنیم که مدل‌ها اهداف ما را درک و دنبال می‌کنند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "به‌روز رسانی‌های پژوهشی OpenAI را در وب‌سایت رسمی دنبال کنید",
+            "در صورت کار با مدل‌های هوشمند، به خروجی‌های غیرعادی توجه کنید و آن‌ها را گزارش کنید",
+            "در پروژه‌های خود، تست‌های ایمنی ساده مثل بررسی تکرار رفتارهای غیرمعمول را اضافه کنید"
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [
+        {
+          "claim": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_e48896/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#AI"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "title": "A Sonnet for Another Machine",
+        "publisher": "Openai",
+        "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+      },
+      "sources": [
+        {
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+          "title": "A Sonnet for Another Machine",
+          "publisher": "Openai",
+          "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.005,
+          "closest": {
+            "similarity": 0.005,
+            "id": "p_20261223_b78c31",
+            "title": "چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 75,
+        "char_count": 518,
+        "checked_at": "2026-12-24T04:44:57+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261224_e48896/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T06:18:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T04:44:57+00:00",
+      "updated_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "p_20261224_34cefc",
+      "language": "en",
+      "type": "explainer",
+      "angle": "en_ai_myth",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "Myth check: AI isn’t always truthful – how to verify its answers",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A common myth is that AI models like ChatGPT always give correct information. In reality, they generate text based on patterns in their training data and can produce plausible‑sounding errors."
+        },
+        {
+          "kind": "paragraph",
+          "text": "For example, ask the model \"When did the first iPhone launch?\" It might answer \"2005\" instead of the correct year 2007, because the model mixed up similar dates it has seen."
+        },
+        {
+          "kind": "heading",
+          "text": "Simple verification habit"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Copy the AI’s answer into a quick web search (e.g., Google or Perplexity)",
+            "Check at least two reputable sources for the same fact",
+            "If sources disagree, treat the AI’s claim as unconfirmed and investigate further"
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_34cefc/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AIaccuracy",
+        "#MythBusting"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 89,
+        "char_count": 602,
+        "checked_at": "2026-12-24T04:44:57+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261224_34cefc/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T07:07:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T04:44:57+00:00",
+      "updated_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "p_20261224_f7db81",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "workflow_in_15_minutes",
+      "entities": [],
+      "title": "گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "تو می‌خواهی ایمیل‌های طولانی رو سریع خلاصه کنی و نکات کلیدی رو بگیری؟ با یک ابزار متنی هوش مصنوعی می‌تونی این کار را در کمتر از یک‌نیم ساعت انجام بدی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "ایمیل را در مرورگر یا برنامه ایمیل خود باز کن و متن کامل را کپی کن.",
+            "در ابزار هوش مصنوعی مورد علاقه‌ات (مثلاً چت‌جی‌پی‌تی یا کلود) یک درخواست بنویس: «لطفاً این ایمیل را در ۳‑۴ جمله خلاصه کن و نکات مهم را بگو».",
+            "متن خلاصه را دریافت کن، اگر نیاز به جزئیات بیشتری داشتی می‌تونی سؤال پیگیری اضافه کنی.",
+            "خلاصه را در یک یادداشت یا تسک جدید ذخیره کن تا در جلسه یا پاسخ‌گویی استفاده کنی."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "این روش ساده باعث می‌شود زمان صرف خواندن ایمیل‌های طولانی کاهش پیدا کند و تمرکزت روی کارهای مهم‌تر بماند. 🚀"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_f7db81/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#کارایی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0142,
+          "closest": {
+            "similarity": 0.014150943396226415,
+            "id": "p_20261223_be61f1",
+            "title": "دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 107,
+        "char_count": 635,
+        "checked_at": "2026-12-24T04:44:57+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261224_f7db81/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T07:59:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T04:44:57+00:00",
+      "updated_at": "2026-12-24T04:44:57+00:00"
     },
     {
       "id": "p_20261218_77762d",
