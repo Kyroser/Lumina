@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T10:57:37+00:00",
+  "updated_at": "2026-12-24T15:23:33+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -2566,6 +2566,299 @@
       },
       "created_at": "2026-12-24T04:44:57+00:00",
       "updated_at": "2026-12-24T04:44:57+00:00"
+    },
+    {
+      "id": "p_20261224_6aff03",
+      "language": "fa",
+      "type": "guide",
+      "angle": "iran_access_reality",
+      "entities": [
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "DeepSeek",
+        "Perplexity"
+      ],
+      "title": "دسترسی به مدل‌های هوش مصنوعی از داخل ایران: چه کارهایی می‌تونی انجام بدی؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "دسترسی به برخی سرویس‌های هوش مصنوعی در ایران می‌تونه متغیر باشه. در این راهنما وضعیت دسترسی هر ابزار را به‌صورت شفاف می‌گیم و اگر نیاز به بررسی داشته باشد، اشاره می‌کنیم."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "چت‌جی‌پی‌تی (ChatGPT): وضعیت دسترسی در ایران هنوز به‌طور رسمی تأیید نشده؛ برای اطمینان می‌تونی از VPN یا سرویس‌های واسط استفاده کنی و وضعیت فعلی را بررسی کن.",
+            "جمینای (Gemini): دسترسی ممکن است متغیر باشد؛ بهتر است صفحهٔ رسمی گوگل را چک کنی.",
+            "کلود (Claude): دسترسی ممکن است به‌دلیل تحریم‌ها محدود باشد؛ می‌تونی از پروکسی یا سرویس‌های میانی استفاده کنی.",
+            "دیپ‌سیک (DeepSeek): مدل متن‌باز است؛ می‌تونی به‌صورت محلی یا روی سرور خودت اجرا کنی و از فیلتر عبور کنی.",
+            "پرپلکسیتی (Perplexity): سرویس جستجوی پاسخ‌محور؛ ممکن است با VPN قابل دسترس باشد."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "اگر ابزار مورد نظرت در دسترس نیست یا وضعیتش نامطمئن است، دو راه‌حل جایگزین ساده وجود دارد:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "مدل‌های متن‌باز را از مخازن عمومی دانلود کن و روی دستگاه یا سرور شخصی اجرا کن؛ این روش وابستگی به سرویس‌های خارجی را حذف می‌کند.",
+            "از سرویس‌های میانی که چندین مدل را در یک API ترکیب می‌کنند استفاده کن، اما قبل از شروع وضعیت دسترسی آن‌ها را بررسی کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "وضعیت دسترسی ممکن است تغییر کند؛ قبل از شروع کار، آخرین اطلاعات را چک کن."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_6aff03/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#دسترسی_ایران"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.4,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 1.4,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "ChatGPT: چت‌جی‌پی‌تی (ChatGPT): وضعیت دسترسی در ایران هنوز به‌طور رسمی تأیید نشده؛ برای اطمینان می‌تونی از VPN یا سرویس‌های واسط…",
+            "tool": "chatgpt"
+          },
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "Gemini: جمینای (Gemini): دسترسی ممکن است متغیر باشد؛ بهتر است صفحهٔ رسمی گوگل را چک کنی.",
+            "tool": "gemini"
+          },
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "Claude: کلود (Claude): دسترسی ممکن است به‌دلیل تحریم‌ها محدود باشد؛ می‌تونی از پروکسی یا سرویس‌های میانی استفاده کنی.",
+            "tool": "claude"
+          },
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "Perplexity: پرپلکسیتی (Perplexity): سرویس جستجوی پاسخ‌محور؛ ممکن است با VPN قابل دسترس باشد.",
+            "tool": "perplexity"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0074,
+          "closest": {
+            "similarity": 0.007380073800738007,
+            "id": "p_20261224_f7db81",
+            "title": "گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 171,
+        "char_count": 1118,
+        "checked_at": "2026-12-24T15:23:04+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261224_6aff03/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T15:45:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T15:23:04+00:00",
+      "updated_at": "2026-12-24T15:23:04+00:00"
+    },
+    {
+      "id": "p_20261224_6ed1e9",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_learning_with_ai_vs_without",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "یادگیری با هوش مصنوعی vs روش سنتی: کدوم بهتره؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هوش مصنوعی مثل چت‌جی‌پی‌تی می‌تونه در لحظه توضیح بده و مثال بزن؛ این باعث می‌شه وقتی توی مسیری جدید می‌روی، سریع پیشرفت کنی. اما فقط تکیه روی پاسخ‌های هوش مصنوعی ممکنه اطلاعات عمیق و ذهن‌سازی طولانی‌مدت رو محدود کنه."
+        },
+        {
+          "kind": "heading",
+          "text": "مزایای هر روش"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هوش مصنوعی: دریافت فوری، مثال‌های متنوع، تمرین تعاملی",
+            "روش سنتی: درک عمیق‌تر، توانایی حل مسئله بدون کمک، حفظ طولانی‌مدت"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "پیشنهاد ترکیبی"
+        },
+        {
+          "kind": "paragraph",
+          "text": "1️⃣ قبل از شروع، یک منبع اصلی (کتاب یا مقاله) بخونید. 2️⃣ وقتی به مانعی می‌خورید، از هوش مصنوعی برای توضیح کوتاه یا مثال استفاده کنید. 3️⃣ سپس خودت دوباره بدون نگاه به ربات، مسئله را حل کن تا مفهومی که یاد گرفتی تثبیت شود."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261224_6ed1e9/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#یادگیری",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.78,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.78,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_low",
+            "severity": "low",
+            "message": "phrase «فوری» x1 (clickbait)"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [
+          {
+            "rule": "فوری",
+            "kind": "phrase",
+            "category": "clickbait",
+            "severity": "low",
+            "count": 1,
+            "note": "use only for verified breaking news"
+          }
+        ],
+        "similarity": {
+          "max": 0.0194,
+          "closest": {
+            "similarity": 0.019417475728155338,
+            "id": "p_20261223_be61f1",
+            "title": "دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 102,
+        "char_count": 587,
+        "checked_at": "2026-12-24T15:23:04+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261224_6ed1e9/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-24T16:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-24T15:23:04+00:00",
+      "updated_at": "2026-12-24T15:23:04+00:00"
     },
     {
       "id": "p_20261218_77762d",
