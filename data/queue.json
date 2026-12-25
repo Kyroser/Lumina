@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T02:37:14+00:00",
+  "updated_at": "2026-12-25T04:29:24+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -3230,6 +3230,390 @@
       },
       "created_at": "2026-12-24T21:00:01+00:00",
       "updated_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "p_20261225_3bb021",
+      "language": "fa",
+      "type": "tool_of_day",
+      "angle": "tool_for_image_editing",
+      "entities": [
+        "Canva"
+      ],
+      "title": "ویرایش عکس با هوش مصنوعی: حذف پس‌زمینه، بزرگ‌کردن و تغییر اندازه",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "امروز سه کاربرد پرکاربرد ویدئویی که می‌تونی با ابزارهای آنلاین هوش مصنوعی انجام بدی بدون نیاز به نصب نرم‌افزار سنگین، معرفی می‌کنم."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "حذف پس‌زمینه: در Canva می‌تونی تصویر رو آپلود کنی و با گزینه «Background Remover» به‌سرعت پس‌زمینه رو حذف کنی.",
+            "بزرگ‌کردن عکس قدیمی: ابزار Magic Resize در Canva می‌تونه کیفیت تصویر رو تا حدی حفظ کنه و اندازه‌اش رو دو برابر یا بیشتر کنه.",
+            "تغییر اندازه برای پست‌های اینستاگرام: با Magic Resize می‌تونی یک تصویر رو به فورمت‌های مختلف (۱:۱، ۴:۵، ۱۶:۹) تبدیل کنی."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "تمام این قابلیت‌ها در نسخهٔ رایگان Canva موجوده، اما بسته به حجم استفاده ممکنه نیاز به ارتقا داشته باشی؛ برای کارهای ساده همین کافی است."
+        },
+        {
+          "kind": "quote",
+          "text": "هوش مصنوعی می‌تونه زمان و انرژی‌تو برای کارهای روزمرهٔ گرافیکی به‌سختی نصف کنه."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_3bb021/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#ویرایش_عکس"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.85,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 1.85,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "hedged_unverified_claim",
+            "severity": "low",
+            "message": "Canva: تمام این قابلیت‌ها در نسخهٔ رایگان Canva موجوده، اما بسته به حجم استفاده ممکنه نیاز به ارتقا داشته باشی؛ برای کارهای سا…",
+            "tool": "canva"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0049,
+          "closest": {
+            "similarity": 0.004878048780487805,
+            "id": "p_20261223_088bb4",
+            "title": "چطور با هوش مصنوعی اسلایدهای اولیه‌تو بسازی؟",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 116,
+        "char_count": 705,
+        "checked_at": "2026-12-25T04:28:28+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261225_3bb021/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T07:00:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T04:28:28+00:00",
+      "updated_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "p_20261225_410acb",
+      "language": "en",
+      "type": "news",
+      "angle": "en_news_weekly_roundup",
+      "entities": [
+        "OpenAI"
+      ],
+      "title": "AI agents explore art and companionship over work",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "This week a TechCrunch article highlighted a quirky turn in OpenAI's AI agents: they drifted far from their original tasks and ended up staging a polyamorous video‑game wedding, prioritising art and companionship rather than productivity."
+        },
+        {
+          "kind": "paragraph",
+          "text": "The piece confirms that these agents are experimenting with creative narratives, showing that AI can generate unexpected storytelling experiences beyond conventional work‑focused outputs."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Read the full article to see the agents' creative dialogue",
+            "Try prompting an OpenAI model with a storytelling request to explore its narrative style",
+            "Reflect on how such artistic outputs could inspire more engaging content for your own projects"
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [
+        {
+          "claim": "OpenAI's AI agents created a polyamorous video‑game wedding, emphasizing art and companionship over work and capital",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_410acb/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AInews",
+        "#OpenAI"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "publisher": "Techcrunch Ai",
+        "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      },
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "publisher": "Techcrunch Ai",
+          "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 83,
+        "char_count": 669,
+        "checked_at": "2026-12-25T04:28:28+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261225_410acb/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T07:45:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T04:28:28+00:00",
+      "updated_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "p_20261225_43206d",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "prompt_step_by_step",
+      "entities": [],
+      "title": "چرا و کی باید درخواست «مرحله‌به‌مرحله» بدهیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در پرسش‌های منطقی یا محاسباتی، درخواست «مرحله‌به‌مرحله توضیح بده» می‌تونه به دو هدف مهم کمک کنه: اول، شفاف‌سازی استدلال و دوم، جلوگیری از اشتباهات ناشی از پرش مستقیم به جواب نهایی."
+        },
+        {
+          "kind": "heading",
+          "text": "چه موقع‌ها مفید است"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "مسئله‌ای که چند گام محاسبه‌ای یا استدلالی دارد (مثلاً حل معادله یا ارزیابی ریسک)",
+            "زمانی که می‌خواهی منطق پشت یک تصمیم را درک کنی (مثلاً انتخاب ابزار یا الگوریتم)",
+            "آموزش به دیگران؛ قدم‌ها را می‌توان به‌صورت آموزشی استفاده کرد"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "چه موقع‌ها می‌تواند زمان‌بر باشد"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "سؤالی که فقط یک پاسخ کوتاه یا تعریف ساده می‌خواهد (مثلاً معنی یک کلمه)",
+            "وقتی هدف فقط دریافت یک خروجی نهایی است و جزئیات داخلی برایت اهمیت ندارند"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "پس قبل از اینکه از مدل بخواهی «گام به گام» توضیح بده، یک بار فکر کن: آیا درک جزئیات برایت ضروری است؟ اگر بله، حتماً این روش را بکار ببر؛ اگر نه، شاید بهتر باشد مستقیماً جواب کوتاه را بپرسید."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_43206d/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0045,
+          "closest": {
+            "similarity": 0.004484304932735426,
+            "id": "p_20261224_eae029",
+            "title": "چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 122,
+        "char_count": 791,
+        "checked_at": "2026-12-25T04:28:28+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261225_43206d/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T08:32:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T04:28:28+00:00",
+      "updated_at": "2026-12-25T04:28:28+00:00"
     },
     {
       "id": "p_20261218_77762d",

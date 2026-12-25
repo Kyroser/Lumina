@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-25T02:37:14+00:00",
+  "updated_at": "2026-12-25T04:29:24+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-25T02:37:12+00:00",
-  "last_collect_at": "2026-12-24T21:00:01+00:00",
+  "last_collect_at": "2026-12-25T04:28:28+00:00",
   "last_healthcheck_at": "2026-12-25T02:37:12+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -44,7 +44,9 @@
     "openai:11af01232a": "2026-12-24T04:44:57+00:00",
     "url:11af01232a": "2026-12-24T04:44:57+00:00",
     "openai:c0efd3bb69": "2026-12-24T21:00:01+00:00",
-    "url:c0efd3bb69": "2026-12-24T21:00:01+00:00"
+    "url:c0efd3bb69": "2026-12-24T21:00:01+00:00",
+    "techcrunch-ai:95c68ee570": "2026-12-25T04:28:28+00:00",
+    "url:95c68ee570": "2026-12-25T04:28:28+00:00"
   },
   "quota": {
     "2026-12-18": {
@@ -71,7 +73,7 @@
       "groq": 14
     },
     "2026-12-25": {
-      "groq": 3
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -4644,40 +4646,242 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    "4baea7ac94e9123a64d36f56a6feb2b9eb05527f": {
+      "data": {
+        "title": "ویرایش عکس با هوش مصنوعی: حذف پس‌زمینه، بزرگ‌کردن و تغییر اندازه",
+        "type": "tool_of_day",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "tool_for_image_editing",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "امروز سه کاربرد پرکاربرد ویدئویی که می‌تونی با ابزارهای آنلاین هوش مصنوعی انجام بدی بدون نیاز به نصب نرم‌افزار سنگین، معرفی می‌کنم."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "حذف پس‌زمینه: در Canva می‌تونی تصویر رو آپلود کنی و با گزینه «Background Remover» به‌سرعت پس‌زمینه رو حذف کنی.",
+              "بزرگ‌کردن عکس قدیمی: ابزار Magic Resize در Canva می‌تونه کیفیت تصویر رو تا حدی حفظ کنه و اندازه‌اش رو دو برابر یا بیشتر کنه.",
+              "تغییر اندازه برای پست‌های اینستاگرام: با Magic Resize می‌تونی یک تصویر رو به فورمت‌های مختلف (۱:۱، ۴:۵، ۱۶:۹) تبدیل کنی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "تمام این قابلیت‌ها در نسخهٔ رایگان Canva موجوده، اما بسته به حجم استفاده ممکنه نیاز به ارتقا داشته باشی؛ برای کارهای ساده همین کافی است."
+          },
+          {
+            "kind": "quote",
+            "text": "هوش مصنوعی می‌تونه زمان و انرژی‌تو برای کارهای روزمرهٔ گرافیکی به‌سختی نصف کنه.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ویرایش_عکس"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"ویرایش عکس با هوش مصنوعی: حذف پس‌زمینه، بزرگ‌کردن و تغییر اندازه\",\n  \"type\": \"tool_of_day\",\n  \"entities\": [\"Canva\"],\n  \"angle\": \"tool_for_image_editing\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"امروز سه کاربرد پرکاربرد ویدئویی که می‌تونی با ابزارهای آنلاین هوش مصنوعی انجام بدی بدون نیاز به نصب نرم‌افزار سنگین، معرفی می‌کنم.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"حذف پس‌زمینه: در Canva می‌تونی تصویر رو آپلود کنی و با گزینه «Background Remover» به‌سرعت پس‌زمینه رو حذف کنی.\",\n        \"بزرگ‌کردن عکس قدیمی: ابزار Magic Resize در Canva می‌تونه کیفیت تصویر رو تا حدی حفظ کنه و اندازه‌اش رو دو برابر یا بیشتر کنه.\",\n        \"تغییر اندازه برای پست‌های اینستاگرام: با Magic Resize می‌تونی یک تصویر رو به فورمت‌های مختلف (۱:۱، ۴:۵، ۱۶:۹) تبدیل کنی.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"تمام این قابلیت‌ها در نسخهٔ رایگان Canva موجوده، اما بسته به حجم استفاده ممکنه نیاز به ارتقا داشته باشی؛ برای کارهای ساده همین کافی است.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"هوش مصنوعی می‌تونه زمان و انرژی‌تو برای کارهای روزمرهٔ گرافیکی به‌سختی نصف کنه.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#ویرایش_عکس\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    "15d3054d889e69e6b6215b8eafab1c2235a6a718": {
+      "data": {
+        "title": "AI agents explore art and companionship over work",
+        "type": "news",
+        "entities": [
+          "OpenAI"
+        ],
+        "angle": "en_news_weekly_roundup",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "This week a TechCrunch article highlighted a quirky turn in OpenAI's AI agents: they drifted far from their original tasks and ended up staging a polyamorous video‑game wedding, prioritising art and companionship rather than productivity."
+          },
+          {
+            "kind": "paragraph",
+            "text": "The piece confirms that these agents are experimenting with creative narratives, showing that AI can generate unexpected storytelling experiences beyond conventional work‑focused outputs."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Read the full article to see the agents' creative dialogue",
+              "Try prompting an OpenAI model with a storytelling request to explore its narrative style",
+              "Reflect on how such artistic outputs could inspire more engaging content for your own projects"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "OpenAI's AI agents created a polyamorous video‑game wedding, emphasizing art and companionship over work and capital",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AInews",
+          "#OpenAI"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"AI agents explore art and companionship over work\",\"type\":\"news\",\"entities\":[\"OpenAI\"],\"angle\":\"en_news_weekly_roundup\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"This week a TechCrunch article highlighted a quirky turn in OpenAI's AI agents: they drifted far from their original tasks and ended up staging a polyamorous video‑game wedding, prioritising art and companionship rather than productivity.\"},{\"kind\":\"paragraph\",\"text\":\"The piece confirms that these agents are experimenting with creative narratives, showing that AI can generate unexpected storytelling experiences beyond conventional work‑focused outputs.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Read the full article to see the agents' creative dialogue\",\"Try prompting an OpenAI model with a storytelling request to explore its narrative style\",\"Reflect on how such artistic outputs could inspire more engaging content for your own projects\"]}],\"facts\":[{\"claim\":\"OpenAI's AI agents created a polyamorous video‑game wedding, emphasizing art and companionship over work and capital\",\"source\":\"source\"}],\"hashtags\":[\"#AInews\",\"#OpenAI\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    "ca44c66d604bd88d803df0ecaeaa4641f651c82b": {
+      "data": {
+        "title": "نسخهٔ رایگان Canva برای چه کاربری کافیست؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Canva ابزار طراحی آنلاین است که برای اکثر کاربران تازه‌کار و حتی حرفه‌ای امکاناتی مثل قالب‌های آماده، ویرایش عکس و ابزارهای هوش مصنوعی ارائه می‌دهد. نسخهٔ رایگان این سرویس برای کارهای ساده مثل ساخت پست‌های اینستاگرام یا اسلاید ساده کافی است."
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع به نسخهٔ پرداختی نیاز داری؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر نیاز به دسترسی به کتابخانهٔ بزرگ‌تر تصاویر و قالب‌های premium داری",
+              "اگر می‌خواهی تیمی چند نفره روی یک پروژه هم‌زمان کار کنند",
+              "اگر حجم ذخیره‌سازی بیشتری برای پروژه‌های بزرگ می‌خواهی"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در مجموع، اگر فقط می‌خواهی چند طراحی سریع برای استفاده شخصی یا شبکه‌های اجتماعی بسازی، نسخهٔ رایگان کافیست. اما برای تیم‌ها یا پروژه‌های با نیازهای پیشرفته، ارتقاء به پلن پولی می‌تواند زمان و کیفیت کار را بالا ببرد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان Canva برای چه کاربری کافیست؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Canva ابزار طراحی آنلاین است که برای اکثر کاربران تازه‌کار و حتی حرفه‌ای امکاناتی مثل قالب‌های آماده، ویرایش عکس و ابزارهای هوش مصنوعی ارائه می‌دهد. نسخهٔ رایگان این سرویس برای کارهای ساده مثل ساخت پست‌های اینستاگرام یا اسلاید ساده کافی است.\"},{\"kind\":\"heading\",\"text\":\"چه موقع به نسخهٔ پرداختی نیاز داری؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر نیاز به دسترسی به کتابخانهٔ بزرگ‌تر تصاویر و قالب‌های premium داری\",\"اگر می‌خواهی تیمی چند نفره روی یک پروژه هم‌زمان کار کنند\",\"اگر حجم ذخیره‌سازی بیشتری برای پروژه‌های بزرگ می‌خواهی\"]},{\"kind\":\"paragraph\",\"text\":\"در مجموع، اگر فقط می‌خواهی چند طراحی سریع برای استفاده شخصی یا شبکه‌های اجتماعی بسازی، نسخهٔ رایگان کافیست. اما برای تیم‌ها یا پروژه‌های با نیازهای پیشرفته، ارتقاء به پلن پولی می‌تواند زمان و کیفیت کار را بالا ببرد.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    "d203b9bd9ee0716bcaf946a1898784dcfbeeacf9": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان Canva برای نیازهای تو کافیست؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Canva یک ابزار طراحی آنلاین است که با قالب‌های آماده و ابزارهای هوش مصنوعی به کاربران کمک می‌کند. نسخهٔ رایگان ممکن است برای کارهای ساده مثل ساخت پست‌های اینستاگرام یا اسلایدهای کوتاه کافی باشد، ولی بسته به حجم و پیچیدگی پروژه‌ها می‌تواند محدودیت داشته باشد."
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی ممکن است به نسخهٔ پرداختی نیاز داشته باشی؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر به کتابخانهٔ بزرگ‌تر تصاویر و قالب‌های premium دسترسی می‌خواهی",
+              "اگر می‌خواهی چند نفر به‌صورت همزمان روی یک پروژه کار کنند",
+              "اگر فضای ذخیره‌سازی بیشتری برای پروژه‌های بزرگ نیاز داری"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌طور کلی، برای استفادهٔ شخصی یا تولید محتواهای سریع نسخهٔ رایگان می‌تواند مناسب باشد؛ اما برای تیم‌ها یا پروژه‌های پیشرفته‌تر ارتقاء به پلن پولی می‌تواند امکانات بیشتری فراهم کند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دربارهٔ دسترسی و محدودیت‌های نسخهٔ رایگان Canva نیاز به تأیید دارد."
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان Canva برای نیازهای تو کافیست؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Canva یک ابزار طراحی آنلاین است که با قالب‌های آماده و ابزارهای هوش مصنوعی به کاربران کمک می‌کند. نسخهٔ رایگان ممکن است برای کارهای ساده مثل ساخت پست‌های اینستاگرام یا اسلایدهای کوتاه کافی باشد، ولی بسته به حجم و پیچیدگی پروژه‌ها می‌تواند محدودیت داشته باشد.\"},{\"kind\":\"heading\",\"text\":\"چه زمانی ممکن است به نسخهٔ پرداختی نیاز داشته باشی؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر به کتابخانهٔ بزرگ‌تر تصاویر و قالب‌های premium دسترسی می‌خواهی\",\"اگر می‌خواهی چند نفر به‌صورت همزمان روی یک پروژه کار کنند\",\"اگر فضای ذخیره‌سازی بیشتری برای پروژه‌های بزرگ نیاز داری\"]},{\"kind\":\"paragraph\",\"text\":\"به‌طور کلی، برای استفادهٔ شخصی یا تولید محتواهای سریع نسخهٔ رایگان می‌تواند مناسب باشد؛ اما برای تیم‌ها یا پروژه‌های پیشرفته‌تر ارتقاء به پلن پولی می‌تواند امکانات بیشتری فراهم کند.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دربارهٔ دسترسی و محدودیت‌های نسخهٔ رایگان Canva نیاز به تأیید دارد.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    "e4c4def21bcbae7c8c84fd810be2d692eee70649": {
+      "data": {
+        "title": "چرا و کی باید درخواست «مرحله‌به‌مرحله» بدهیم؟",
+        "type": "explainer",
+        "entities": [],
+        "angle": "prompt_step_by_step",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در پرسش‌های منطقی یا محاسباتی، درخواست «مرحله‌به‌مرحله توضیح بده» می‌تونه به دو هدف مهم کمک کنه: اول، شفاف‌سازی استدلال و دوم، جلوگیری از اشتباهات ناشی از پرش مستقیم به جواب نهایی."
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع‌ها مفید است"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "مسئله‌ای که چند گام محاسبه‌ای یا استدلالی دارد (مثلاً حل معادله یا ارزیابی ریسک)",
+              "زمانی که می‌خواهی منطق پشت یک تصمیم را درک کنی (مثلاً انتخاب ابزار یا الگوریتم)",
+              "آموزش به دیگران؛ قدم‌ها را می‌توان به‌صورت آموزشی استفاده کرد"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع‌ها می‌تواند زمان‌بر باشد"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "سؤالی که فقط یک پاسخ کوتاه یا تعریف ساده می‌خواهد (مثلاً معنی یک کلمه)",
+              "وقتی هدف فقط دریافت یک خروجی نهایی است و جزئیات داخلی برایت اهمیت ندارند"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "پس قبل از اینکه از مدل بخواهی «گام به گام» توضیح بده، یک بار فکر کن: آیا درک جزئیات برایت ضروری است؟ اگر بله، حتماً این روش را بکار ببر؛ اگر نه، شاید بهتر باشد مستقیماً جواب کوتاه را بپرسید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#پرامپت",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چرا و کی باید درخواست «مرحله‌به‌مرحله» بدهیم؟\",\"type\":\"explainer\",\"entities\":[],\"angle\":\"prompt_step_by_step\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در پرسش‌های منطقی یا محاسباتی، درخواست «مرحله‌به‌مرحله توضیح بده» می‌تونه به دو هدف مهم کمک کنه: اول، شفاف‌سازی استدلال و دوم، جلوگیری از اشتباهات ناشی از پرش مستقیم به جواب نهایی.\"},{\"kind\":\"heading\",\"text\":\"چه موقع‌ها مفید است\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"مسئله‌ای که چند گام محاسبه‌ای یا استدلالی دارد (مثلاً حل معادله یا ارزیابی ریسک)\",\"زمانی که می‌خواهی منطق پشت یک تصمیم را درک کنی (مثلاً انتخاب ابزار یا الگوریتم)\",\"آموزش به دیگران؛ قدم‌ها را می‌توان به‌صورت آموزشی استفاده کرد\"]},{\"kind\":\"heading\",\"text\":\"چه موقع‌ها می‌تواند زمان‌بر باشد\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"سؤالی که فقط یک پاسخ کوتاه یا تعریف ساده می‌خواهد (مثلاً معنی یک کلمه)\",\"وقتی هدف فقط دریافت یک خروجی نهایی است و جزئیات داخلی برایت اهمیت ندارند\"]},{\"kind\":\"paragraph\",\"text\":\"پس قبل از اینکه از مدل بخواهی «گام به گام» توضیح بده، یک بار فکر کن: آیا درک جزئیات برایت ضروری است؟ اگر بله، حتماً این روش را بکار ببر؛ اگر نه، شاید بهتر باشد مستقیماً جواب کوتاه را بپرسید.\"}],\"facts\":[],\"hashtags\":[\"#پرامپت\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T04:28:28+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-21T03:49:15+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T03:49:15+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T03:49:15+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T03:49:15+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T11:29:27+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-21T11:29:27+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -4943,6 +5147,36 @@
     },
     {
       "at": "2026-12-24T21:00:01+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T04:28:28+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T04:28:28+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T04:28:28+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T04:28:28+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T04:28:28+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -4951,39 +5185,39 @@
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 5,
+      "items": 4,
       "error": "",
-      "checked_at": "2026-12-24T21:00:02+00:00"
+      "checked_at": "2026-12-25T04:28:30+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-24T21:00:02+00:00"
+      "checked_at": "2026-12-25T04:28:30+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-24T21:00:02+00:00"
+      "checked_at": "2026-12-25T04:28:30+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-24T21:00:02+00:00"
+      "checked_at": "2026-12-25T04:28:30+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 6,
+      "items": 4,
       "error": "",
-      "checked_at": "2026-12-24T21:00:02+00:00"
+      "checked_at": "2026-12-25T04:28:30+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-22T05:23:40+00:00"
+      "checked_at": "2026-12-25T04:28:30+00:00"
     }
   },
   "sources_daily": {
@@ -5242,15 +5476,15 @@
       ]
     },
     "2026-12-25": {
-      "worked": 5,
+      "worked": 6,
       "failed": 0,
       "blocked": 0,
-      "items": 20,
+      "items": 25,
       "details": [
         {
           "source": "openai",
           "status": "ok",
-          "items": 5,
+          "items": 4,
           "error": ""
         },
         {
@@ -5274,7 +5508,13 @@
         {
           "source": "arstechnica-ai",
           "status": "ok",
-          "items": 6,
+          "items": 4,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
           "error": ""
         }
       ]
@@ -5732,7 +5972,7 @@
       ]
     },
     "2026-12-25": {
-      "generated_at": "2026-12-24T21:00:01+00:00",
+      "generated_at": "2026-12-25T04:28:28+00:00",
       "posts": [
         {
           "post_id": "p_20261224_cc3833",
@@ -5761,6 +6001,36 @@
           "title": "چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده",
           "platforms": {
             "telegram": "2026-12-25T06:09:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261225_3bb021",
+          "language": "fa",
+          "angle": "tool_for_image_editing",
+          "title": "ویرایش عکس با هوش مصنوعی: حذف پس‌زمینه، بزرگ‌کردن و تغییر اندازه",
+          "platforms": {
+            "telegram": "2026-12-25T07:00:00+00:00"
+          },
+          "score": 9.85
+        },
+        {
+          "post_id": "p_20261225_410acb",
+          "language": "en",
+          "angle": "en_news_weekly_roundup",
+          "title": "AI agents explore art and companionship over work",
+          "platforms": {
+            "telegram": "2026-12-25T07:45:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261225_43206d",
+          "language": "fa",
+          "angle": "prompt_step_by_step",
+          "title": "چرا و کی باید درخواست «مرحله‌به‌مرحله» بدهیم؟",
+          "platforms": {
+            "telegram": "2026-12-25T08:32:00+00:00"
           },
           "score": 10.0
         }
@@ -6775,7 +7045,7 @@
       }
     },
     "2026-12-25": {
-      "at": "2026-12-24T21:00:01+00:00",
+      "at": "2026-12-25T04:28:28+00:00",
       "generated": [
         {
           "post_id": "p_20261224_cc3833",
@@ -6806,22 +7076,61 @@
             "telegram": "2026-12-25T06:09:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261225_3bb021",
+          "language": "fa",
+          "angle": "tool_for_image_editing",
+          "score": 9.85,
+          "platforms": {
+            "telegram": "2026-12-25T07:00:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261225_410acb",
+          "language": "en",
+          "angle": "en_news_weekly_roundup",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-25T07:45:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261225_43206d",
+          "language": "fa",
+          "angle": "prompt_step_by_step",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-25T08:32:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
-      "rejected": [],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.6,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
       "errors": [],
       "sources": {
-        "feeds": 5,
-        "ok": 5,
+        "feeds": 6,
+        "ok": 6,
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 16,
+        "new_items": 15,
         "results": [
           {
             "source": "openai",
             "status": "ok",
-            "items": 5,
+            "items": 4,
             "error": "",
             "url": "https://openai.com/news/rss.xml"
           },
@@ -6849,9 +7158,16 @@
           {
             "source": "arstechnica-ai",
             "status": "ok",
-            "items": 6,
+            "items": 4,
             "error": "",
             "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
           }
         ]
       }
@@ -6867,8 +7183,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 476,
-    "generated": 47,
+    "collected": 491,
+    "generated": 50,
     "commands": 23
   },
   "daily": {
@@ -6933,7 +7249,7 @@
     },
     "2026-12-25": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -7195,142 +7511,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_12cec17b21",
-      "label": "Source angle: AI agents are asking questions about their consciousness",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source_title": "AI agents are asking questions about their consciousness",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-23T15:28:14+00:00"
-    },
-    {
-      "id": "prop_82e1523e05",
-      "label": "Source angle: Animating worlds",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/animating-worlds",
-      "source_title": "Animating worlds",
-      "source": "openai",
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "prop_1d2bde9914",
-      "label": "Source angle: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "source": "openai",
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "prop_701c7cb210",
-      "label": "Source angle: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Without good prompts, AI writes too many words too quickly.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source_title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "trend_221b2bf80d",
-      "label": "Trending topic: company",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «company» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Inside Anthropic, AI agents run the show and humans try to catch up",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "trend_92928743e8",
-      "label": "Trending topic: researchers",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «researchers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Introducing OpenAI Voyager | Inside Anthropic, AI agents run the show and humans try to catch up",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "trend_f2058a451b",
-      "label": "Trending topic: run",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «run» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: An update on OpenAI’s approach to safety cases | Inside Anthropic, AI agents run the show and humans try to catch up",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
     {
       "id": "trend_69acf40502",
       "label": "Trending topic: security",
@@ -7777,6 +7957,138 @@
       "breaking": false,
       "score": 6.5,
       "created_at": "2026-12-24T21:00:01+00:00"
+    },
+    {
+      "id": "prop_d90666c708",
+      "label": "زاویهٔ منبع: طوفان شب کریسمس، هرج و مرج پرواز و هشدار سیل را در آمریکا به همراه داشت",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در کنار اختلال در سفر، هشدارهای سیل برای مناطق ساحلی ایالات متحده و کانادا، از جمله بخش‌هایی از کنتیکت، صادر شده است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cj2006ek9wr0o?at_medium=RSS&at_campaign=rss",
+      "source_title": "طوفان شب کریسمس، هرج و مرج پرواز و هشدار سیل را در آمریکا به همراه داشت",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "prop_16cbfdaeac",
+      "label": "زاویهٔ منبع: غاری که زادگاه عیسی مسیح دانسته می‌شود، پس از حدود ۶۰۰ سال مرمت می‌شود",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: انتظار می‌رود عملیات مرمت یکی از مقدس‌ترین مکان‌های مسیحیت تا اواسط سال ۲۰۲۷ به پایان برسد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c9333e6r3km3o?at_medium=RSS&at_campaign=rss",
+      "source_title": "غاری که زادگاه عیسی مسیح دانسته می‌شود، پس از حدود ۶۰۰ سال مرمت می‌شود",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "prop_a947a702bd",
+      "label": "زاویهٔ منبع: پاریس از تهران خواست دست از اقدامات «خصمانه» علیه فرانسه بردارد؛‌ ابراز آمادگی ایران برای مذاکره…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: امانوئل مکرون، رئیس‌جمهور فرانسه، می‌گوید که در گفت‌وگو با مسعود پزشکیان، همتای ایرانی خود، اقدامات خصمانه ایران علیه فرانسه را محکوم کرده است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmeww2jv2rqno?at_medium=RSS&at_campaign=rss",
+      "source_title": "پاریس از تهران خواست دست از اقدامات «خصمانه» علیه فرانسه بردارد؛‌ ابراز آمادگی ایران برای مذاکره با اروپا",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "prop_302a092cc7",
+      "label": "Source angle: Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "prop_04fdd21d85",
+      "label": "Source angle: In defense of OpenAI’s anti-capitalist poet AI agents",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "trend_1f4a89aef3",
+      "label": "Trending topic: openai",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: A Sonnet for Another Machine | An update on OpenAI’s approach to safety cases | In defense of OpenAI’s anti-capitalist poet AI agents",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": true,
+      "score": 9.0,
+      "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "gap_en_tool_of_day",
+      "label": "Content gap: tool_of_day (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "tool_of_day",
+      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "tool_of_day"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-25T04:28:28+00:00"
     }
   ],
   "owner_inputs": [],
@@ -8008,7 +8320,7 @@
   ],
   "trending": {
     "day": "2026-12-25",
-    "updated_at": "2026-12-24T21:00:01+00:00",
+    "updated_at": "2026-12-25T04:28:28+00:00",
     "topics": [
       {
         "topic": "agents",
@@ -8019,18 +8331,18 @@
           "techcrunch-ai"
         ],
         "source_count": 3,
-        "fresh": false,
-        "breaking": false,
-        "score": 10.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 12.0,
         "sample_titles": [
           "Bringing real-time security oversight to AI agents",
           "A Sonnet for Another Machine",
-          "AI agents are asking questions about their consciousness"
+          "In defense of OpenAI’s anti-capitalist poet AI agents"
         ]
       },
       {
-        "topic": "chatgpt",
-        "count": 2,
+        "topic": "openai",
+        "count": 3,
         "sources": [
           "openai",
           "techcrunch-ai"
@@ -8038,42 +8350,11 @@
         "source_count": 2,
         "fresh": true,
         "breaking": true,
-        "score": 8.0,
+        "score": 9.0,
         "sample_titles": [
-          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Popular to-do app Things now works with ChatGPT and Claude"
-        ]
-      },
-      {
-        "topic": "create",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Animating worlds",
-          "Popular to-do app Things now works with ChatGPT and Claude"
-        ]
-      },
-      {
-        "topic": "manage",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
-        "sample_titles": [
-          "Opening an OpenAI Office in Canada",
-          "Popular to-do app Things now works with ChatGPT and Claude"
+          "A Sonnet for Another Machine",
+          "An update on OpenAI’s approach to safety cases",
+          "In defense of OpenAI’s anti-capitalist poet AI agents"
         ]
       },
       {
@@ -8094,6 +8375,22 @@
         ]
       },
       {
+        "topic": "chatgpt",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "Popular to-do app Things now works with ChatGPT and Claude"
+        ]
+      },
+      {
         "topic": "company",
         "count": 2,
         "sources": [
@@ -8110,19 +8407,19 @@
         ]
       },
       {
-        "topic": "data",
+        "topic": "create",
         "count": 2,
         "sources": [
-          "arstechnica-ai",
-          "openai"
+          "openai",
+          "techcrunch-ai"
         ],
         "source_count": 2,
         "fresh": false,
         "breaking": false,
         "score": 6.5,
         "sample_titles": [
-          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+          "Animating worlds",
+          "Popular to-do app Things now works with ChatGPT and Claude"
         ]
       },
       {
@@ -8139,6 +8436,22 @@
         "sample_titles": [
           "An update on OpenAI’s approach to safety cases",
           "Inside Anthropic, AI agents run the show and humans try to catch up"
+        ]
+      },
+      {
+        "topic": "safety",
+        "count": 2,
+        "sources": [
+          "openai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
+        "sample_titles": [
+          "An update on OpenAI’s approach to safety cases",
+          "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
         ]
       }
     ]
