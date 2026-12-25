@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-25T09:31:26+00:00",
+  "updated_at": "2026-12-25T15:26:53+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-25T09:31:24+00:00",
-  "last_collect_at": "2026-12-25T04:28:28+00:00",
+  "last_collect_at": "2026-12-25T15:26:50+00:00",
   "last_healthcheck_at": "2026-12-25T09:31:24+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -73,7 +73,7 @@
       "groq": 14
     },
     "2026-12-25": {
-      "groq": 8
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -4878,16 +4878,52 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    "36fee3aab5284ed18513e75c53bd1fd6e6df54b9": {
+      "data": {
+        "title": "از یک ایده، سه نسخهٔ کپشن متفاوت بگیر",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "workflow_social_caption",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "یک ایدهٔ ساده مثل «عکس از صبحانه» می‌تونه به سه سبک متفاوت تبدیل بشه: آموزشی، کوتاه و داستانی. این روش کمک می‌کنه تا برای هر پلتفرم بهترین لحن رو انتخاب کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "کپشن‌های پیشنهادی"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "آموزشی: 📚 امروز صبح با یک فنجان قهوه و تخم‌مرغ آب‌پز، انرژی‌ات رو بالا ببر. چه نکته‌ای برای شروع روز داری؟",
+              "کوتاه: 🌞 صبحانه‌ات چه بود؟ #صبحانه",
+              "داستانی: 🌅 وقتی خورشید تازه طلوع می‌کرد، من روی میز نشسته بودم و اولین قاشق‌ام را از ماست و عسل می‌چیدم. تو هم لحظه‌ای خاص داری که می‌خوای به اشتراک بذاری؟"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا هر کدوم را امتحان کن و ببین کدوم بیشتر با فالوئرهایت تعامل می‌سازه. نظرتو در کامنت‌ها بنویس!"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#نوشتن_کپشن",
+          "#محتوا"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"از یک ایده، سه نسخهٔ کپشن متفاوت بگیر\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"workflow_social_caption\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"یک ایدهٔ ساده مثل «عکس از صبحانه» می‌تونه به سه سبک متفاوت تبدیل بشه: آموزشی، کوتاه و داستانی. این روش کمک می‌کنه تا برای هر پلتفرم بهترین لحن رو انتخاب کنی.\"},{\"kind\":\"heading\",\"text\":\"کپشن‌های پیشنهادی\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"آموزشی: 📚 امروز صبح با یک فنجان قهوه و تخم‌مرغ آب‌پز، انرژی‌ات رو بالا ببر. چه نکته‌ای برای شروع روز داری؟\",\"کوتاه: 🌞 صبحانه‌ات چه بود؟ #صبحانه\",\"داستانی: 🌅 وقتی خورشید تازه طلوع می‌کرد، من روی میز نشسته بودم و اولین قاشق‌ام را از ماست و عسل می‌چیدم. تو هم لحظه‌ای خاص داری که می‌خوای به اشتراک بذاری؟\"]},{\"kind\":\"paragraph\",\"text\":\"حالا هر کدوم را امتحان کن و ببین کدوم بیشتر با فالوئرهایت تعامل می‌سازه. نظرتو در کامنت‌ها بنویس!\"}],\"facts\":[],\"hashtags\":[\"#نوشتن_کپشن\",\"#محتوا\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T15:26:50+00:00"
     }
   },
   "llm_events": [
     {
-      "at": "2026-12-21T11:29:27+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
       "at": "2026-12-21T20:45:04+00:00",
       "kind": "ok",
       "provider": "groq",
@@ -5177,6 +5213,12 @@
     },
     {
       "at": "2026-12-25T04:28:28+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T15:26:50+00:00",
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
@@ -5185,39 +5227,39 @@
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "error": "",
-      "checked_at": "2026-12-25T04:28:30+00:00"
+      "checked_at": "2026-12-25T15:26:52+00:00"
     },
     "deepmind": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-25T04:28:30+00:00"
+      "checked_at": "2026-12-25T15:26:52+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-25T04:28:30+00:00"
+      "checked_at": "2026-12-25T15:26:52+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-25T04:28:30+00:00"
+      "checked_at": "2026-12-25T15:26:52+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2026-12-25T04:28:30+00:00"
+      "checked_at": "2026-12-25T15:26:52+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-25T04:28:30+00:00"
+      "checked_at": "2026-12-25T15:26:52+00:00"
     }
   },
   "sources_daily": {
@@ -5479,18 +5521,18 @@
       "worked": 6,
       "failed": 0,
       "blocked": 0,
-      "items": 25,
+      "items": 23,
       "details": [
         {
           "source": "openai",
           "status": "ok",
-          "items": 4,
+          "items": 3,
           "error": ""
         },
         {
           "source": "deepmind",
           "status": "ok",
-          "items": 1,
+          "items": 0,
           "error": ""
         },
         {
@@ -5972,7 +6014,7 @@
       ]
     },
     "2026-12-25": {
-      "generated_at": "2026-12-25T04:28:28+00:00",
+      "generated_at": "2026-12-25T15:26:50+00:00",
       "posts": [
         {
           "post_id": "p_20261224_cc3833",
@@ -6031,6 +6073,16 @@
           "title": "چرا و کی باید درخواست «مرحله‌به‌مرحله» بدهیم؟",
           "platforms": {
             "telegram": "2026-12-25T08:32:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261225_8bea05",
+          "language": "fa",
+          "angle": "workflow_social_caption",
+          "title": "از یک ایده، سه نسخهٔ کپشن متفاوت بگیر",
+          "platforms": {
+            "telegram": "2026-12-25T15:47:00+00:00"
           },
           "score": 10.0
         }
@@ -7045,7 +7097,7 @@
       }
     },
     "2026-12-25": {
-      "at": "2026-12-25T04:28:28+00:00",
+      "at": "2026-12-25T15:26:50+00:00",
       "generated": [
         {
           "post_id": "p_20261224_cc3833",
@@ -7106,6 +7158,16 @@
             "telegram": "2026-12-25T08:32:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261225_8bea05",
+          "language": "fa",
+          "angle": "workflow_social_caption",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-25T15:47:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -7125,19 +7187,19 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 15,
+        "new_items": 16,
         "results": [
           {
             "source": "openai",
             "status": "ok",
-            "items": 4,
+            "items": 3,
             "error": "",
             "url": "https://openai.com/news/rss.xml"
           },
           {
             "source": "deepmind",
             "status": "ok",
-            "items": 1,
+            "items": 0,
             "error": "",
             "url": "https://deepmind.google/blog/rss.xml"
           },
@@ -7183,8 +7245,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 491,
-    "generated": 50,
+    "collected": 507,
+    "generated": 51,
     "commands": 23
   },
   "daily": {
@@ -7249,7 +7311,7 @@
     },
     "2026-12-25": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       }
     }
   },
@@ -7511,182 +7573,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_69acf40502",
-      "label": "Trending topic: security",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «security» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Bringing real-time security oversight to AI agents | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "trend_0cf6dc4736",
-      "label": "Trending topic: tools",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «tools» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "trend_55086704d8",
-      "label": "Trending topic: many",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «many» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts | Are we in the middle of the next crypto war?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "trend_8876384840",
-      "label": "Trending topic: without",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «without» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts | Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-23T21:01:43+00:00"
-    },
-    {
-      "id": "prop_a5f1ca170d",
-      "label": "Source angle: A Sonnet for Another Machine",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source_title": "A Sonnet for Another Machine",
-      "source": "openai",
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
-    {
-      "id": "prop_7169a9b8b4",
-      "label": "Source angle: Opening an OpenAI Office in Canada",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source_title": "Opening an OpenAI Office in Canada",
-      "source": "openai",
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
-    {
-      "id": "prop_9bdaa87c05",
-      "label": "Source angle: Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
-    {
-      "id": "prop_b7f7e64d93",
-      "label": "Source angle: Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
-    {
-      "id": "trend_c23db74c30",
-      "label": "Trending topic: safety",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «safety» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: An update on OpenAI’s approach to safety cases | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
     {
       "id": "trend_9f3eed045f",
       "label": "Trending topic: smarter",
@@ -8089,6 +7975,180 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "prop_da3e731ad7",
+      "label": "زاویهٔ منبع: آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: استانداری تهران اعلام کرده است که کلاس‌های درس مدارس این استان روز شنبه ۵ دی به‌صورت حضوری برگزار می‌شود، اما فعالیت‌های ورزشی در فضای باز ممنوع خواهد بود.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c3vggrw85lz5o?at_medium=RSS&at_campaign=rss",
+      "source_title": "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "prop_0bb4534d54",
+      "label": "زاویهٔ منبع: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: تحقیقات درباره انفجار ۱۲ دسامبر در کارخانه مواد منفجره صربستان که دست‌کم ۱۶ کشته و نزدیک به ۱۸۰۰ زخمی بر جای گذاشت و بیش از ۲۰۰۰ ساختمان را تخریب کرد یا به آنها آسیب رساند، تازه آغاز شده است. اما از همین حالا بسیاری در غرب به روسیه مظنون هستند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ckreezx2pwx2o?at_medium=RSS&at_campaign=rss",
+      "source_title": "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "prop_6cc2e3edde",
+      "label": "زاویهٔ منبع: انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در پی گزارش‌ها درباره آتش گرفتن دو خودرو در منطقه جرف‌النصرعراق، سایت خبری نور نیوز در ایران گزارش‌هایی که مدعی «کشته شدن» سرتیپ ایرج مسجدی، معاون هماهنگ‌کننده نیروی قدس سپاه پاسداران و سفیر پیشین ایران در عراق،‌ را در این حادثه تکذیب کرد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cm0qq0e1leqwo?at_medium=RSS&at_campaign=rss",
+      "source_title": "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "prop_b6326d6c82",
+      "label": "زاویهٔ منبع: هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: «کریسمس فقط به بابانوئل خلاصه نمی‌شود! در این گزارش نگاهی می‌اندازیم به اینکه مردم در سراسر جهان چگونه این ایام جشن را برگزار می‌کنند.»",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ckddd0zqml8jo?at_medium=RSS&at_campaign=rss",
+      "source_title": "هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "prop_277660d1b1",
+      "label": "زاویهٔ منبع: پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: پاپ لئون چهاردهم در مراسم عشای ربانی شب کریسمس در واتیکان، برای برقراری صلح در سراسر جهان دعا کرد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c69338plp4z9o?at_medium=RSS&at_campaign=rss",
+      "source_title": "پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "prop_701c7cb210",
+      "label": "Source angle: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Without good prompts, AI writes too many words too quickly.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source_title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "trend_ff2d18a33c",
+      "label": "موضوع داغ: جهان",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «جهان» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان | پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "trend_30b59e24d2",
+      "label": "موضوع داغ: کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کرد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد | پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "trend_221b2bf80d",
+      "label": "Trending topic: company",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «company» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Inside Anthropic, AI agents run the show and humans try to catch up",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:openai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.5,
+      "created_at": "2026-12-25T15:26:50+00:00"
     }
   ],
   "owner_inputs": [],
@@ -8320,48 +8380,13 @@
   ],
   "trending": {
     "day": "2026-12-25",
-    "updated_at": "2026-12-25T04:28:28+00:00",
+    "updated_at": "2026-12-25T15:26:50+00:00",
     "topics": [
       {
         "topic": "agents",
-        "count": 4,
-        "sources": [
-          "deepmind",
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 3,
-        "fresh": true,
-        "breaking": true,
-        "score": 12.0,
-        "sample_titles": [
-          "Bringing real-time security oversight to AI agents",
-          "A Sonnet for Another Machine",
-          "In defense of OpenAI’s anti-capitalist poet AI agents"
-        ]
-      },
-      {
-        "topic": "openai",
         "count": 3,
         "sources": [
           "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 9.0,
-        "sample_titles": [
-          "A Sonnet for Another Machine",
-          "An update on OpenAI’s approach to safety cases",
-          "In defense of OpenAI’s anti-capitalist poet AI agents"
-        ]
-      },
-      {
-        "topic": "security",
-        "count": 3,
-        "sources": [
-          "deepmind",
           "techcrunch-ai"
         ],
         "source_count": 2,
@@ -8369,9 +8394,41 @@
         "breaking": false,
         "score": 7.5,
         "sample_titles": [
-          "Bringing real-time security oversight to AI agents",
-          "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "Palo Alto Networks to acquire Terra Security to tackle AI security threats"
+          "A Sonnet for Another Machine",
+          "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "Inside Anthropic, AI agents run the show and humans try to catch up"
+        ]
+      },
+      {
+        "topic": "جهان",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+          "هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
+          "پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد"
+        ]
+      },
+      {
+        "topic": "کرد",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+          "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
+          "پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد"
         ]
       },
       {
@@ -8423,7 +8480,7 @@
         ]
       },
       {
-        "topic": "run",
+        "topic": "openai",
         "count": 2,
         "sources": [
           "openai",
@@ -8434,12 +8491,12 @@
         "breaking": false,
         "score": 6.5,
         "sample_titles": [
-          "An update on OpenAI’s approach to safety cases",
-          "Inside Anthropic, AI agents run the show and humans try to catch up"
+          "A Sonnet for Another Machine",
+          "In defense of OpenAI’s anti-capitalist poet AI agents"
         ]
       },
       {
-        "topic": "safety",
+        "topic": "smarter",
         "count": 2,
         "sources": [
           "openai",
@@ -8450,7 +8507,7 @@
         "breaking": false,
         "score": 6.5,
         "sample_titles": [
-          "An update on OpenAI’s approach to safety cases",
+          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
         ]
       }

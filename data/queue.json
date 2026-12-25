@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T09:31:26+00:00",
+  "updated_at": "2026-12-25T15:26:53+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -3614,6 +3614,122 @@
       },
       "created_at": "2026-12-25T04:28:28+00:00",
       "updated_at": "2026-12-25T04:28:28+00:00"
+    },
+    {
+      "id": "p_20261225_8bea05",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "workflow_social_caption",
+      "entities": [],
+      "title": "از یک ایده، سه نسخهٔ کپشن متفاوت بگیر",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "یک ایدهٔ ساده مثل «عکس از صبحانه» می‌تونه به سه سبک متفاوت تبدیل بشه: آموزشی، کوتاه و داستانی. این روش کمک می‌کنه تا برای هر پلتفرم بهترین لحن رو انتخاب کنی."
+        },
+        {
+          "kind": "heading",
+          "text": "کپشن‌های پیشنهادی"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "آموزشی: 📚 امروز صبح با یک فنجان قهوه و تخم‌مرغ آب‌پز، انرژی‌ات رو بالا ببر. چه نکته‌ای برای شروع روز داری؟",
+            "کوتاه: 🌞 صبحانه‌ات چه بود؟ #صبحانه",
+            "داستانی: 🌅 وقتی خورشید تازه طلوع می‌کرد، من روی میز نشسته بودم و اولین قاشق‌ام را از ماست و عسل می‌چیدم. تو هم لحظه‌ای خاص داری که می‌خوای به اشتراک بذاری؟"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا هر کدوم را امتحان کن و ببین کدوم بیشتر با فالوئرهایت تعامل می‌سازه. نظرتو در کامنت‌ها بنویس!"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_8bea05/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#نوشتن_کپشن",
+        "#محتوا"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0046,
+          "closest": {
+            "similarity": 0.0045871559633027525,
+            "id": "p_20261223_b78c31",
+            "title": "چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 92,
+        "char_count": 571,
+        "checked_at": "2026-12-25T15:26:50+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261225_8bea05/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-25T15:47:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T15:26:50+00:00",
+      "updated_at": "2026-12-25T15:26:50+00:00"
     },
     {
       "id": "p_20261218_77762d",
