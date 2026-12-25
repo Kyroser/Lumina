@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-25T16:52:03+00:00",
+  "updated_at": "2026-12-25T21:07:45+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-25T16:52:01+00:00",
-  "last_collect_at": "2026-12-25T15:26:50+00:00",
+  "last_collect_at": "2026-12-25T21:05:34+00:00",
   "last_healthcheck_at": "2026-12-25T16:52:01+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -74,6 +74,9 @@
     },
     "2026-12-25": {
       "groq": 9
+    },
+    "2026-12-26": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -4920,39 +4923,239 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    "1b36de47e18744e7bc00f7d5bd01dcc8a6e3e58f": {
+      "data": {
+        "title": "آیا نسخه رایگان چت‌جی‌پی‌تی کافی است یا باید به پلن پرداختی بپیوندید؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو حالت رایگان و پرداختی دارد. نسخه رایگان برای پرسش‌های روزمره، نوشتن متن کوتاه و ایده‌پردازی ساده مناسب است."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر نیاز به پاسخ‌های طولانی، سرعت بالاتر، یا دسترسی به مدل‌های پیشرفته‌تر (مانند GPT‑4‑Turbo) داری، پلن پرداختی می‌تونه گزینه بهتری باشه."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "رایگان: محدودیت روزانه توکن، دسترسی به مدل پایه، مناسب برای دانشجو و کارهای سبک.",
+              "پرداختی: توکن‌های بیشتر، زمان پاسخ سریع‌تر، قابلیت استفاده تجاری و ادغام API."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌طور کلی، اگر فقط برای نوشتن ایمیل، خلاصه‌سازی مقاله یا تست ایده‌ها استفاده می‌کنی، نسخه رایگان کافی است؛ اما برای پروژه‌های بزرگ، تولید محتوا به‌صورت مداوم یا استفاده تجاری، ارتقا به پلن پرداختی را در نظر بگیر."
+          }
+        ],
+        "facts": [
+          {
+            "claim": "چت‌جی‌پی‌تی دو حالت رایگان و پرداختی دارد",
+            "source": "internal"
+          }
+        ],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزار_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"آیا نسخه رایگان چت‌جی‌پی‌تی کافی است یا باید به پلن پرداختی بپیوندید؟\",\n  \"type\": \"comparison\",\n  \"entities\": [\"ChatGPT\"],\n  \"angle\": \"free_vs_paid_verdict\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"چت‌جی‌پی‌تی دو حالت رایگان و پرداختی دارد. نسخه رایگان برای پرسش‌های روزمره، نوشتن متن کوتاه و ایده‌پردازی ساده مناسب است.\"\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر نیاز به پاسخ‌های طولانی، سرعت بالاتر، یا دسترسی به مدل‌های پیشرفته‌تر (مانند GPT‑4‑Turbo) داری، پلن پرداختی می‌تونه گزینه بهتری باشه.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"رایگان: محدودیت روزانه توکن، دسترسی به مدل پایه، مناسب برای دانشجو و کارهای سبک.\",\n        \"پرداختی: توکن‌های بیشتر، زمان پاسخ سریع‌تر، قابلیت استفاده تجاری و ادغام API.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"به‌طور کلی، اگر فقط برای نوشتن ایمیل، خلاصه‌سازی مقاله یا تست ایده‌ها استفاده می‌کنی، نسخه رایگان کافی است؛ اما برای پروژه‌های بزرگ، تولید محتوا به‌صورت مداوم یا استفاده تجاری، ارتقا به پلن پرداختی را در نظر بگیر.\"\n    }\n  ],\n  \"facts\": [\n    {\n      \"claim\": \"چت‌جی‌پی‌تی دو حالت رایگان و پرداختی دارد\",\n      \"source\": \"internal\"\n    }\n  ],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#ابزار_دیجیتال\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    "c7ff365bf1d73ce281ddf02a0533aeaafd5c3ceb": {
+      "data": {
+        "title": "نسخهٔ رایگان چت‌جی‌پی‌تی برای چه کارهایی کافیست؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی یک سرویس عمومی هوش مصنوعی است که نسخهٔ رایگانش برای بسیاری از کارهای روزمره مثل پرسش‌های ساده، نوشتن متن کوتاه یا ایده‌پردازی اولیه کافی است."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کارهایی با نسخهٔ رایگان انجام می‌شود"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پرسش‌های اطلاعاتی کوتاه و عمومی",
+              "نوشتن ایمیل، پیام کوتاه یا خلاصه‌سازی مقالات کوتاه",
+              "تولید ایده‌های خلاقانه برای پروژه‌های کوچک"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی ممکن است به گزینهٔ پولی فکر کنید"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "نیاز به پاسخ‌های طولانی‌تر یا جزئیات فنی عمیق‌تر",
+              "استفادهٔ مداوم در پروژه‌های تجاری یا ادغام در برنامه‌های خود",
+              "نیاز به سرعت پاسخ بالا یا توکن‌های بیشتر در روز"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر در این موارد نیاز دارید، می‌توانید گزینه‌های پولی OpenAI را بررسی کنید؛ شرایط دقیق ممکن است تغییر کند، پس برای اطلاعات به‌روز صفحهٔ رسمی را ببینید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزار_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"نسخهٔ رایگان چت‌جی‌پی‌تی برای چه کارهایی کافیست؟\",\n  \"type\": \"comparison\",\n  \"entities\": [\"ChatGPT\"],\n  \"angle\": \"free_vs_paid_verdict\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"چت‌جی‌پی‌تی یک سرویس عمومی هوش مصنوعی است که نسخهٔ رایگانش برای بسیاری از کارهای روزمره مثل پرسش‌های ساده، نوشتن متن کوتاه یا ایده‌پردازی اولیه کافی است.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"چه کارهایی با نسخهٔ رایگان انجام می‌شود\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"پرسش‌های اطلاعاتی کوتاه و عمومی\",\n        \"نوشتن ایمیل، پیام کوتاه یا خلاصه‌سازی مقالات کوتاه\",\n        \"تولید ایده‌های خلاقانه برای پروژه‌های کوچک\"\n      ]\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"چه زمانی ممکن است به گزینهٔ پولی فکر کنید\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"نیاز به پاسخ‌های طولانی‌تر یا جزئیات فنی عمیق‌تر\",\n        \"استفادهٔ مداوم در پروژه‌های تجاری یا ادغام در برنامه‌های خود\",\n        \"نیاز به سرعت پاسخ بالا یا توکن‌های بیشتر در روز\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر در این موارد نیاز دارید، می‌توانید گزینه‌های پولی OpenAI را بررسی کنید؛ شرایط دقیق ممکن است تغییر کند، پس برای اطلاعات به‌روز صفحهٔ رسمی را ببینید.\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#ابزار_دیجیتال\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    "205d70f0628e82bda9c4098329b7339bc97fed69": {
+      "data": {
+        "title": "نقد صفحهٔ قیمت‌گذاری از نگاه مشتری تازه‌وارد",
+        "type": "guide",
+        "entities": [],
+        "angle": "business_pricing_page_check",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی اولین بار به صفحهٔ قیمت‌گذاری یک سرویس می‌نشینی، معمولاً دنبال این هستی که به‌سرعت بفهمی چه چیزی می‌تونی بخرِ و چه هزینه‌ای می‌پردازی. اما بسیاری از صفحات این اطلاعات را به‌صورت مبهم یا پخش‑پذیر ارائه می‌دهند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "**قیمت‌های کلی**: آیا مبلغ ماهانه یا سالانه است؟ تخفیف‌های ویژه برای سالانه یا تیم‌ها کجا ذکر شده؟",
+              "**سطوح سرویس**: چه تفاوتی بین پلن‌های پایه و پیشرفته دارد؟ آیا ویژگی‌های کلیدی (مثلاً پشتیبانی یا محدودیت استفاده) واضح هستند؟",
+              "**سوالات بی‌جواب**: آیا محدودیت‌های مخفی مثل تعداد درخواست‌ها یا حجم داده وجود دارد؟ آیا امکان تست رایگان یا بازگشت پول وجود دارد؟"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای ساده‌سازی تصمیم‌گیری، صفحهٔ قیمت‌گذاری می‌تونه یک جدول مقایسه‌ای واضح داشته باشد که در هر ردیف یک ویژگی مهم را لیست کند و در هر ستون نشان دهد کدام پلن آن را شامل می‌شود. همچنین یک بخش «سوالات متداول» مخصوص مشتریان تازه‌وارد می‌تونه به‌سرعت به سؤالاتی مثل «آیا می‌توانم بعد از خرید پلن را ارتقا دهم؟» یا «آیا هزینه‌های مخفی وجود دارد؟» پاسخ دهد."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر این نکات در صفحهٔ قیمت‌گذاری شما حضور ندارند، یک به‌روزرسانی ساده می‌تواند حس شفافیت را برای مشتریان تازه‌وارد بالا ببرد و تصمیم خرید را راحت‌تر کند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#قیمت‌گذاری",
+          "#کارآفرینی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"نقد صفحهٔ قیمت‌گذاری از نگاه مشتری تازه‌وارد\",\"type\":\"guide\",\"entities\":[],\"angle\":\"business_pricing_page_check\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی اولین بار به صفحهٔ قیمت‌گذاری یک سرویس می‌نشینی، معمولاً دنبال این هستی که به‌سرعت بفهمی چه چیزی می‌تونی بخرِ و چه هزینه‌ای می‌پردازی. اما بسیاری از صفحات این اطلاعات را به‌صورت مبهم یا پخش‑پذیر ارائه می‌دهند.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"**قیمت‌های کلی**: آیا مبلغ ماهانه یا سالانه است؟ تخفیف‌های ویژه برای سالانه یا تیم‌ها کجا ذکر شده؟\",\"**سطوح سرویس**: چه تفاوتی بین پلن‌های پایه و پیشرفته دارد؟ آیا ویژگی‌های کلیدی (مثلاً پشتیبانی یا محدودیت استفاده) واضح هستند؟\",\"**سوالات بی‌جواب**: آیا محدودیت‌های مخفی مثل تعداد درخواست‌ها یا حجم داده وجود دارد؟ آیا امکان تست رایگان یا بازگشت پول وجود دارد؟\"]},{\"kind\":\"paragraph\",\"text\":\"برای ساده‌سازی تصمیم‌گیری، صفحهٔ قیمت‌گذاری می‌تونه یک جدول مقایسه‌ای واضح داشته باشد که در هر ردیف یک ویژگی مهم را لیست کند و در هر ستون نشان دهد کدام پلن آن را شامل می‌شود. همچنین یک بخش «سوالات متداول» مخصوص مشتریان تازه‌وارد می‌تونه به‌سرعت به سؤالاتی مثل «آیا می‌توانم بعد از خرید پلن را ارتقا دهم؟» یا «آیا هزینه‌های مخفی وجود دارد؟» پاسخ دهد.\"},{\"kind\":\"paragraph\",\"text\":\"اگر این نکات در صفحهٔ قیمت‌گذاری شما حضور ندارند، یک به‌روزرسانی ساده می‌تواند حس شفافیت را برای مشتریان تازه‌وارد بالا ببرد و تصمیم خرید را راحت‌تر کند.\"}],\"facts\":[],\"hashtags\":[\"#قیمت‌گذاری\",\"#کارآفرینی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    "3aa2789c4d4657944304770e5c60bd7a13600f64": {
+      "data": {
+        "title": "Free vs Paid: When to Upgrade Your AI Tool",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT",
+          "Claude",
+          "Canva"
+        ],
+        "angle": "en_compare_free_paid",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Choosing between a free tier and a paid subscription can feel tricky. Here’s a quick test: use the free plan for a week, see if it meets your core needs, then decide if the extra features are worth the cost."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Identify the main tasks you need (e.g., writing drafts, generating images, code completion).",
+              "Try the free version for at least seven days, tracking any limits you hit (usage caps, missing features).",
+              "If you consistently hit those limits or need premium tools (advanced AI models, higher speed, priority support), consider the paid tier."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Remember to visit the official product page before you commit—pricing and feature sets can change, and the site will have the latest details."
+          },
+          {
+            "kind": "quote",
+            "text": "Test it, see the gap, then upgrade if needed.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AItools",
+          "#productivity"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Free vs Paid: When to Upgrade Your AI Tool\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\",\"Claude\",\"Canva\"],\"angle\":\"en_compare_free_paid\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Choosing between a free tier and a paid subscription can feel tricky. Here’s a quick test: use the free plan for a week, see if it meets your core needs, then decide if the extra features are worth the cost.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Identify the main tasks you need (e.g., writing drafts, generating images, code completion).\",\"Try the free version for at least seven days, tracking any limits you hit (usage caps, missing features).\",\"If you consistently hit those limits or need premium tools (advanced AI models, higher speed, priority support), consider the paid tier.\"]},{\"kind\":\"paragraph\",\"text\":\"Remember to visit the official product page before you commit—pricing and feature sets can change, and the site will have the latest details.\"},{\"kind\":\"quote\",\"text\":\"Test it, see the gap, then upgrade if needed.\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#AItools\",\"#productivity\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    "89f853054e4d804069903ec8973c5671313b4e9e": {
+      "data": {
+        "title": "ده اصطلاح انگلیسی هوش مصنوعی که توی آگهی‌ها می‌بینی",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "english_ai_vocabulary",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در دنیای هوش مصنوعی، اصطلاحات انگلیسی زیادی توی تبلیغات و مستندات می‌بینیم. درک درست این واژگان به تو کمک می‌کنه سریع‌تر ابزارها رو استفاده کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Prompt – ورودی متنی که به مدل می‌دی. مثال: «یک مقاله ۲۰۰ کلمه‌ای دربارهٔ انرژی خورشیدی بنویس».",
+              "Token – واحد کوچک متن (معمولاً یک کلمه یا بخش از کلمه). مدل‌ها هزینه‌شون رو به تعداد توکن محاسبه می‌کنن؛ یک جمله ۲۰ توکن می‌تونه باشد.",
+              "Model – اسم مدل هوش مصنوعی (مثلاً GPT‑4 یا LLaMA). هر مدل ویژگی‌های خاص خودش داره.",
+              "Inference – فرایند تولید خروجی از مدل بر پایهٔ Prompt. وقتی Prompt می‌دی، مدل Inference می‌شه و متن تولید می‌کنه.",
+              "Fine‑tune – آموزش مجدد مدل با داده‌های خاص تو برای بهبود عملکرد در کارهای خاص مثل ترجمهٔ فنی."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#یادگیری_انگلیسی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"ده اصطلاح انگلیسی هوش مصنوعی که توی آگهی‌ها می‌بینی\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"english_ai_vocabulary\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در دنیای هوش مصنوعی، اصطلاحات انگلیسی زیادی توی تبلیغات و مستندات می‌بینیم. درک درست این واژگان به تو کمک می‌کنه سریع‌تر ابزارها رو استفاده کنی.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"Prompt – ورودی متنی که به مدل می‌دی. مثال: «یک مقاله ۲۰۰ کلمه‌ای دربارهٔ انرژی خورشیدی بنویس».\",\"Token – واحد کوچک متن (معمولاً یک کلمه یا بخش از کلمه). مدل‌ها هزینه‌شون رو به تعداد توکن محاسبه می‌کنن؛ یک جمله ۲۰ توکن می‌تونه باشد.\",\"Model – اسم مدل هوش مصنوعی (مثلاً GPT‑4 یا LLaMA). هر مدل ویژگی‌های خاص خودش داره.\",\"Inference – فرایند تولید خروجی از مدل بر پایهٔ Prompt. وقتی Prompt می‌دی، مدل Inference می‌شه و متن تولید می‌کنه.\",\"Fine‑tune – آموزش مجدد مدل با داده‌های خاص تو برای بهبود عملکرد در کارهای خاص مثل ترجمهٔ فنی.\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#یادگیری_انگلیسی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-25T21:05:34+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-21T20:45:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T20:45:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-21T20:45:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T05:23:38+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T05:23:38+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-22T05:23:38+00:00",
       "kind": "ok",
@@ -5222,44 +5425,74 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T21:05:34+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T21:05:34+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T21:05:34+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T21:05:34+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-25T21:05:34+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
     "openai": {
       "status": "ok",
-      "items": 3,
+      "items": 2,
       "error": "",
-      "checked_at": "2026-12-25T15:26:52+00:00"
+      "checked_at": "2026-12-25T21:05:35+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-25T15:26:52+00:00"
+      "checked_at": "2026-12-25T21:05:35+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-25T15:26:52+00:00"
+      "checked_at": "2026-12-25T21:05:35+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-25T15:26:52+00:00"
+      "checked_at": "2026-12-25T21:05:35+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 4,
+      "items": 3,
       "error": "",
-      "checked_at": "2026-12-25T15:26:52+00:00"
+      "checked_at": "2026-12-25T21:05:35+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-25T15:26:52+00:00"
+      "checked_at": "2026-12-25T21:05:35+00:00"
     }
   },
   "sources_daily": {
@@ -5560,84 +5793,53 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-26": {
+      "worked": 6,
+      "failed": 0,
+      "blocked": 0,
+      "items": 21,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 2,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 3,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-19": {
-      "generated_at": "2026-12-19T09:11:09+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261218_865cda",
-          "language": "fa",
-          "angle": "iran_remote_work_security",
-          "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
-          "platforms": {
-            "telegram": "2026-12-19T04:33:00+00:00"
-          },
-          "score": 9.45
-        },
-        {
-          "post_id": "p_20261218_1dfd83",
-          "language": "en",
-          "angle": "en_workflow_15_minutes",
-          "title": "Summarize a report in 15 minutes with AI",
-          "platforms": {
-            "telegram": "2026-12-19T05:20:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261218_640997",
-          "language": "fa",
-          "angle": "weekend_practice",
-          "title": "چالش آخر هفته: داستان کوتاه با چت‌جی‌پی‌تی",
-          "platforms": {
-            "telegram": "2026-12-19T06:08:00+00:00"
-          },
-          "score": 9.85
-        },
-        {
-          "post_id": "p_20261219_b10471",
-          "language": "fa",
-          "angle": "news_funding_meaning",
-          "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
-          "platforms": {
-            "telegram": "2026-12-19T05:22:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261219_e1ea84",
-          "language": "en",
-          "angle": "en_ai_myth",
-          "title": "Myth: AI always tells the truth – what’s really happening?",
-          "platforms": {
-            "telegram": "2026-12-19T06:18:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261219_037c73",
-          "language": "fa",
-          "angle": "compare_cloud_vs_local_ai",
-          "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
-          "platforms": {
-            "telegram": "2026-12-19T07:08:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261219_eb3e71",
-          "language": "fa",
-          "angle": "tool_for_transcription",
-          "title": "ابزارهای تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
-          "platforms": {
-            "telegram": "2026-12-19T09:30:00+00:00"
-          },
-          "score": 9.85
-        }
-      ]
-    },
     "2026-12-20": {
       "generated_at": "2026-12-20T09:53:49+00:00",
       "posts": [
@@ -6083,6 +6285,41 @@
           "title": "از یک ایده، سه نسخهٔ کپشن متفاوت بگیر",
           "platforms": {
             "telegram": "2026-12-25T15:47:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-26": {
+      "generated_at": "2026-12-25T21:05:34+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261225_e4a42c",
+          "language": "fa",
+          "angle": "business_pricing_page_check",
+          "title": "نقد صفحهٔ قیمت‌گذاری از نگاه مشتری تازه‌وارد",
+          "platforms": {
+            "telegram": "2026-12-26T04:34:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261225_247bd9",
+          "language": "en",
+          "angle": "en_compare_free_paid",
+          "title": "Free vs Paid: When to Upgrade Your AI Tool",
+          "platforms": {
+            "telegram": "2026-12-26T05:22:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261225_a4abf9",
+          "language": "fa",
+          "angle": "english_ai_vocabulary",
+          "title": "ده اصطلاح انگلیسی هوش مصنوعی که توی آگهی‌ها می‌بینی",
+          "platforms": {
+            "telegram": "2026-12-26T06:17:00+00:00"
           },
           "score": 10.0
         }
@@ -7233,6 +7470,104 @@
           }
         ]
       }
+    },
+    "2026-12-26": {
+      "at": "2026-12-25T21:05:34+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261225_e4a42c",
+          "language": "fa",
+          "angle": "business_pricing_page_check",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-26T04:34:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261225_247bd9",
+          "language": "en",
+          "angle": "en_compare_free_paid",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-26T05:22:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261225_a4abf9",
+          "language": "fa",
+          "angle": "english_ai_vocabulary",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-26T06:17:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 6,
+        "ok": 6,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 17,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 2,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 3,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -7245,8 +7580,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 507,
-    "generated": 51,
+    "collected": 524,
+    "generated": 54,
     "commands": 23
   },
   "daily": {
@@ -7312,6 +7647,11 @@
     "2026-12-25": {
       "planned": {
         "telegram": 7
+      }
+    },
+    "2026-12-26": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -7573,100 +7913,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_9f3eed045f",
-      "label": "Trending topic: smarter",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «smarter» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
-    {
-      "id": "gap_en_comparison",
-      "label": "Content gap: comparison (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "comparison",
-      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "comparison"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-24T04:44:57+00:00"
-    },
-    {
-      "id": "prop_c2dd79adbc",
-      "label": "Source angle: An update on OpenAI’s approach to safety cases",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "tags": [
-        "source",
-        "openai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://openai.com/index/openai-safety-cases-update",
-      "source_title": "An update on OpenAI’s approach to safety cases",
-      "source": "openai",
-      "created_at": "2026-12-24T15:23:04+00:00"
-    },
-    {
-      "id": "prop_07b2d36cc3",
-      "label": "Source angle: Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Feared China crackdown on rare earths could slow chip production globally.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source_title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-24T15:23:04+00:00"
-    },
-    {
-      "id": "prop_73bd856c7a",
-      "label": "Source angle: Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "source_title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-24T15:23:04+00:00"
-    },
     {
       "id": "prop_2cad632106",
       "label": "Source angle: US AI regulations, from principles to (a lack of) actions",
@@ -8149,6 +8395,104 @@
       "breaking": false,
       "score": 6.5,
       "created_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "prop_ef22fc2dd2",
+      "label": "زاویهٔ منبع: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ای…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جنگ آمریکا و اسرائیل با ایران چطور پایان می‌یابد و آیا اصلاً می‌شود پایانی برایش متصور بود؟ ماری کالدور، استاد ممتاز حکمرانی جهانی در مدرسه اقتصاد لندن، در گفت‌وگویی به بی‌بی‌سی فارسی گفت: «ممکن است توافق‌های موقتی شکل بگیرد، اما به‌خاطر منافع طرف‌های درگیر،…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cw1mmlxn10d5o?at_medium=RSS&at_campaign=rss",
+      "source_title": "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "prop_9b8877f702",
+      "label": "زاویهٔ منبع: ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با گذشت بیش از یک هفته از عقب‌نشینی محمد خاتمی از سخنانش درباره بازنگری در قانون اساسی از جمله در بخش مربوط به ولایت فقیه، واکنش‌ها علیه او ادامه دارد. محمدباقر قالیباف، رئیس مجلس از او خواسته «جبران» کند، تعدادی از اعضای مجلس خبرگان رهبری، نمایندگان مجلس، رو…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6rrgr52vr8wo?at_medium=RSS&at_campaign=rss",
+      "source_title": "ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "trend_4bfaf94926",
+      "label": "موضوع داغ: درباره",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «درباره» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد | ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "trend_d67b61cc5a",
+      "label": "موضوع داغ: آیا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آیا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "trend_038ac79900",
+      "label": "موضوع داغ: انفجار",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «انفجار» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-25T21:05:34+00:00"
     }
   ],
   "owner_inputs": [],
@@ -8379,8 +8723,8 @@
     }
   ],
   "trending": {
-    "day": "2026-12-25",
-    "updated_at": "2026-12-25T15:26:50+00:00",
+    "day": "2026-12-26",
+    "updated_at": "2026-12-25T21:05:34+00:00",
     "topics": [
       {
         "topic": "agents",
@@ -8416,6 +8760,22 @@
         ]
       },
       {
+        "topic": "درباره",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+          "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
+          "ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی"
+        ]
+      },
+      {
         "topic": "کرد",
         "count": 3,
         "sources": [
@@ -8429,38 +8789,6 @@
           "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
           "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
           "پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد"
-        ]
-      },
-      {
-        "topic": "chatgpt",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Popular to-do app Things now works with ChatGPT and Claude"
-        ]
-      },
-      {
-        "topic": "company",
-        "count": 2,
-        "sources": [
-          "openai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
-        "sample_titles": [
-          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Inside Anthropic, AI agents run the show and humans try to catch up"
         ]
       },
       {
@@ -8496,19 +8824,33 @@
         ]
       },
       {
-        "topic": "smarter",
+        "topic": "آیا",
         "count": 2,
         "sources": [
-          "openai",
-          "techcrunch-ai"
+          "bbc-persian-tech"
         ],
-        "source_count": 2,
-        "fresh": false,
+        "source_count": 1,
+        "fresh": true,
         "breaking": false,
-        "score": 6.5,
+        "score": 6.0,
         "sample_titles": [
-          "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
+        ]
+      },
+      {
+        "topic": "انفجار",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+          "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد"
         ]
       }
     ]

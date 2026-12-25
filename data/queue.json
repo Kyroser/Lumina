@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-25T16:52:03+00:00",
+  "updated_at": "2026-12-25T21:07:45+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -3730,6 +3730,352 @@
       },
       "created_at": "2026-12-25T15:26:50+00:00",
       "updated_at": "2026-12-25T15:26:50+00:00"
+    },
+    {
+      "id": "p_20261225_e4a42c",
+      "language": "fa",
+      "type": "guide",
+      "angle": "business_pricing_page_check",
+      "entities": [],
+      "title": "نقد صفحهٔ قیمت‌گذاری از نگاه مشتری تازه‌وارد",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "وقتی اولین بار به صفحهٔ قیمت‌گذاری یک سرویس می‌نشینی، معمولاً دنبال این هستی که به‌سرعت بفهمی چه چیزی می‌تونی بخرِ و چه هزینه‌ای می‌پردازی. اما بسیاری از صفحات این اطلاعات را به‌صورت مبهم یا پخش‑پذیر ارائه می‌دهند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "**قیمت‌های کلی**: آیا مبلغ ماهانه یا سالانه است؟ تخفیف‌های ویژه برای سالانه یا تیم‌ها کجا ذکر شده؟",
+            "**سطوح سرویس**: چه تفاوتی بین پلن‌های پایه و پیشرفته دارد؟ آیا ویژگی‌های کلیدی (مثلاً پشتیبانی یا محدودیت استفاده) واضح هستند؟",
+            "**سوالات بی‌جواب**: آیا محدودیت‌های مخفی مثل تعداد درخواست‌ها یا حجم داده وجود دارد؟ آیا امکان تست رایگان یا بازگشت پول وجود دارد؟"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "برای ساده‌سازی تصمیم‌گیری، صفحهٔ قیمت‌گذاری می‌تونه یک جدول مقایسه‌ای واضح داشته باشد که در هر ردیف یک ویژگی مهم را لیست کند و در هر ستون نشان دهد کدام پلن آن را شامل می‌شود. همچنین یک بخش «سوالات متداول» مخصوص مشتریان تازه‌وارد می‌تونه به‌سرعت به سؤالاتی مثل «آیا می‌توانم بعد از خرید پلن را ارتقا دهم؟» یا «آیا هزینه‌های مخفی وجود دارد؟» پاسخ دهد."
+        },
+        {
+          "kind": "paragraph",
+          "text": "اگر این نکات در صفحهٔ قیمت‌گذاری شما حضور ندارند، یک به‌روزرسانی ساده می‌تواند حس شفافیت را برای مشتریان تازه‌وارد بالا ببرد و تصمیم خرید را راحت‌تر کند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_e4a42c/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#قیمتگذاری",
+        "#کارآفرینی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 159,
+        "char_count": 1075,
+        "checked_at": "2026-12-25T21:05:34+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261225_e4a42c/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-26T04:34:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T21:05:34+00:00",
+      "updated_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "p_20261225_247bd9",
+      "language": "en",
+      "type": "comparison",
+      "angle": "en_compare_free_paid",
+      "entities": [
+        "ChatGPT",
+        "Claude",
+        "Canva"
+      ],
+      "title": "Free vs Paid: When to Upgrade Your AI Tool",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Choosing between a free tier and a paid subscription can feel tricky. Here’s a quick test: use the free plan for a week, see if it meets your core needs, then decide if the extra features are worth the cost."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Identify the main tasks you need (e.g., writing drafts, generating images, code completion).",
+            "Try the free version for at least seven days, tracking any limits you hit (usage caps, missing features).",
+            "If you consistently hit those limits or need premium tools (advanced AI models, higher speed, priority support), consider the paid tier."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Remember to visit the official product page before you commit—pricing and feature sets can change, and the site will have the latest details."
+        },
+        {
+          "kind": "quote",
+          "text": "Test it, see the gap, then upgrade if needed."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_247bd9/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AItools",
+        "#productivity"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 101,
+        "char_count": 731,
+        "checked_at": "2026-12-25T21:05:34+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261225_247bd9/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-26T05:22:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T21:05:34+00:00",
+      "updated_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "p_20261225_a4abf9",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "english_ai_vocabulary",
+      "entities": [],
+      "title": "ده اصطلاح انگلیسی هوش مصنوعی که توی آگهی‌ها می‌بینی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در دنیای هوش مصنوعی، اصطلاحات انگلیسی زیادی توی تبلیغات و مستندات می‌بینیم. درک درست این واژگان به تو کمک می‌کنه سریع‌تر ابزارها رو استفاده کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Prompt – ورودی متنی که به مدل می‌دی. مثال: «یک مقاله ۲۰۰ کلمه‌ای دربارهٔ انرژی خورشیدی بنویس».",
+            "Token – واحد کوچک متن (معمولاً یک کلمه یا بخش از کلمه). مدل‌ها هزینه‌شون رو به تعداد توکن محاسبه می‌کنن؛ یک جمله ۲۰ توکن می‌تونه باشد.",
+            "Model – اسم مدل هوش مصنوعی (مثلاً GPT‑4 یا LLaMA). هر مدل ویژگی‌های خاص خودش داره.",
+            "Inference – فرایند تولید خروجی از مدل بر پایهٔ Prompt. وقتی Prompt می‌دی، مدل Inference می‌شه و متن تولید می‌کنه.",
+            "Fine‑tune – آموزش مجدد مدل با داده‌های خاص تو برای بهبود عملکرد در کارهای خاص مثل ترجمهٔ فنی."
+          ],
+          "ordered": false
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261225_a4abf9/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#یادگیری_انگلیسی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0048,
+          "closest": {
+            "similarity": 0.004807692307692308,
+            "id": "p_20261222_ff7cab",
+            "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی روان",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 109,
+        "char_count": 665,
+        "checked_at": "2026-12-25T21:05:34+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261225_a4abf9/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-26T06:17:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-25T21:05:34+00:00",
+      "updated_at": "2026-12-25T21:05:34+00:00"
     },
     {
       "id": "p_20261218_77762d",
