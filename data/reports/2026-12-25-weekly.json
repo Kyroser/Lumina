@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "kind": "weekly",
+  "date": "2026-12-25",
+  "period_start": "2026-12-19",
+  "period_end": "2026-12-25",
+  "generated_at": "2026-12-25T23:50:19+00:00",
+  "timezone": "Asia/Tehran",
+  "summary": "📊 گزارش هفتگی لومینا — 2026-12-19 تا 2026-12-25\n✅ منتشرشده: 5 | ❌ ناموفق: 0 | ⏭ حذف‌شده: 20 | 🤝 دستی: 0 | 🗓 برنامه‌ریزی: 49\n✍️ تولید: 49 | رد: 23 | خطا: 13 | نیازمند راستی‌آزمایی: 27\n📰 منابع: سالم 35 | ناموفق 0 | مسدود 0 | موارد 157\n⚠️ نکته‌ها:\n• 23 پیش‌نویس در کنترل کیفیت رد شد.\n• 27 پست برچسب «نیازمند راستی‌آزمایی» دارد؛ ابزارها را با /verify تأیید کن.\n• 33 نسخه در انتظار تأیید است.",
+  "metrics": {
+    "published": 5,
+    "failed": 0,
+    "skipped": 20,
+    "assisted": 0,
+    "planned": 49,
+    "generated": 49,
+    "rejected": 23,
+    "editor_errors": 13,
+    "needs_verification": 27,
+    "sources_worked": 35,
+    "sources_failed": 0,
+    "sources_blocked": 0,
+    "source_items": 157
+  },
+  "platforms": {
+    "telegram": {
+      "published": 5,
+      "failed": 0,
+      "skipped": 20,
+      "assisted": 0,
+      "planned": 49,
+      "events": {
+        "expired": 3
+      },
+      "health": {
+        "status": "ok",
+        "ok": true,
+        "checked_at": "2026-12-25T16:52:01+00:00",
+        "message": "ok"
+      },
+      "growth": null
+    },
+    "bale": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "eitaa": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "rubika": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "x": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    },
+    "instagram": {
+      "published": 0,
+      "failed": 0,
+      "skipped": 0,
+      "assisted": 0,
+      "planned": 0,
+      "health": {
+        "status": "unknown",
+        "ok": null,
+        "checked_at": null,
+        "message": ""
+      },
+      "growth": null,
+      "events": {}
+    }
+  },
+  "editorial": {
+    "generated": 49,
+    "rejected": 23,
+    "errors": 13,
+    "needs_verification": 27,
+    "languages": {
+      "fa": 35,
+      "en": 14
+    },
+    "types": {
+      "guide": 1,
+      "news": 2,
+      "comparison": 1,
+      "tutorial": 1
+    },
+    "angles": {
+      "iran_remote_work_security": 1,
+      "news_funding_meaning": 1,
+      "compare_cloud_vs_local_ai": 1,
+      "news_study_explained": 1,
+      "mistake_to_fix": 1
+    },
+    "entities": {
+      "chatgpt": 1,
+      "notion ai": 1,
+      "openrouter": 1,
+      "qodo": 1
+    },
+    "issue_codes": {
+      "unverified_claim": 13,
+      "unsupported_entity": 3,
+      "unsupported_quote": 3,
+      "unsupported_date": 2,
+      "banned_phrase_medium": 1,
+      "hedged_unverified_claim": 3,
+      "entity_cooldown": 1,
+      "unverified_access_claim": 1,
+      "unsupported_number": 1
+    },
+    "days": {
+      "2026-12-19": {
+        "generated": 7,
+        "rejected": 9,
+        "errors": 12
+      },
+      "2026-12-20": {
+        "generated": 7,
+        "rejected": 1,
+        "errors": 0
+      },
+      "2026-12-21": {
+        "generated": 7,
+        "rejected": 3,
+        "errors": 0
+      },
+      "2026-12-22": {
+        "generated": 7,
+        "rejected": 2,
+        "errors": 0
+      },
+      "2026-12-23": {
+        "generated": 7,
+        "rejected": 4,
+        "errors": 0
+      },
+      "2026-12-24": {
+        "generated": 7,
+        "rejected": 3,
+        "errors": 1
+      },
+      "2026-12-25": {
+        "generated": 7,
+        "rejected": 1,
+        "errors": 0
+      }
+    },
+    "published_posts": 5,
+    "published_types": {
+      "guide": 1,
+      "news": 2,
+      "comparison": 1,
+      "tutorial": 1
+    },
+    "published_languages": {
+      "fa": 5
+    }
+  },
+  "variety": {
+    "score": 100.0,
+    "types": {
+      "guide": 1,
+      "news": 2,
+      "comparison": 1,
+      "tutorial": 1
+    },
+    "published_types": {
+      "guide": 1,
+      "news": 2,
+      "comparison": 1,
+      "tutorial": 1
+    },
+    "published_languages": {
+      "fa": 5
+    },
+    "top_type_share": 0.4,
+    "angles_generated": 5,
+    "entities": {
+      "chatgpt": 1,
+      "notion ai": 1,
+      "openrouter": 1,
+      "qodo": 1
+    },
+    "repeated_entities": {},
+    "source_mix": {
+      "بدون منبع": 3,
+      "openai.com": 2
+    },
+    "needs_more_variety": false
+  },
+  "sources": {
+    "worked": 35,
+    "failed": 0,
+    "blocked": 0,
+    "items": 157,
+    "sources": {
+      "openai": {
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 39
+      },
+      "deepmind": {
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 5
+      },
+      "huggingface": {
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 17
+      },
+      "techcrunch-ai": {
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 56
+      },
+      "arstechnica-ai": {
+        "ok": 5,
+        "failed": 0,
+        "blocked": 0,
+        "items": 24
+      },
+      "bbc-persian-tech": {
+        "ok": 2,
+        "failed": 0,
+        "blocked": 0,
+        "items": 16
+      }
+    }
+  },
+  "events": {
+    "telegram:expired": 3
+  },
+  "growth": {
+    "platforms": {},
+    "recorded_days": []
+  },
+  "alerts": [
+    {
+      "code": "rejected",
+      "level": "info",
+      "message": "23 پیش‌نویس در کنترل کیفیت رد شد."
+    },
+    {
+      "code": "needs_verification",
+      "level": "warn",
+      "message": "27 پست برچسب «نیازمند راستی‌آزمایی» دارد؛ ابزارها را با /verify تأیید کن."
+    },
+    {
+      "code": "awaiting_approval",
+      "level": "info",
+      "message": "33 نسخه در انتظار تأیید است."
+    }
+  ],
+  "links": [
+    {
+      "post_id": "p_20261218_865cda",
+      "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-19",
+      "url": "",
+      "external_id": "4",
+      "source_url": ""
+    },
+    {
+      "post_id": "p_20261219_037c73",
+      "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-19",
+      "url": "",
+      "external_id": "6",
+      "source_url": ""
+    },
+    {
+      "post_id": "p_20261219_b10471",
+      "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-19",
+      "url": "",
+      "external_id": "5",
+      "source_url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "post_id": "p_20261220_29498e",
+      "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-20",
+      "url": "",
+      "external_id": "8",
+      "source_url": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "post_id": "p_20261220_da72d6",
+      "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-21",
+      "url": "",
+      "external_id": "9",
+      "source_url": ""
+    }
+  ],
+  "published_links": [
+    {
+      "post_id": "p_20261218_865cda",
+      "title": "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-19",
+      "url": "",
+      "external_id": "4",
+      "source_url": ""
+    },
+    {
+      "post_id": "p_20261219_037c73",
+      "title": "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-19",
+      "url": "",
+      "external_id": "6",
+      "source_url": ""
+    },
+    {
+      "post_id": "p_20261219_b10471",
+      "title": "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-19",
+      "url": "",
+      "external_id": "5",
+      "source_url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "post_id": "p_20261220_29498e",
+      "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-20",
+      "url": "",
+      "external_id": "8",
+      "source_url": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "post_id": "p_20261220_da72d6",
+      "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
+      "language": "fa",
+      "platform": "telegram",
+      "day": "2026-12-21",
+      "url": "",
+      "external_id": "9",
+      "source_url": ""
+    }
+  ],
+  "failures": [],
+  "skipped_reasons": [
+    {
+      "platform": "telegram",
+      "kind": "expired",
+      "day": "2026-12-20",
+      "at": "2026-12-20T18:52:06+00:00",
+      "message": "p_20261219_eb3e71: expired: scheduled 2026-12-19T09:30:00+00:00 is more than 12h late"
+    },
+    {
+      "platform": "telegram",
+      "kind": "expired",
+      "day": "2026-12-20",
+      "at": "2026-12-20T18:52:06+00:00",
+      "message": "p_20261219_0c028a: expired: scheduled 2026-12-20T04:30:00+00:00 is more than 12h late"
+    },
+    {
+      "platform": "telegram",
+      "kind": "expired",
+      "day": "2026-12-21",
+      "at": "2026-12-21T17:14:52+00:00",
+      "message": "p_20261220_13a2ce: expired: scheduled 2026-12-21T04:30:00+00:00 is more than 12h late"
+    }
+  ],
+  "llm": {
+    "used": {
+      "gemini": 7,
+      "groq": 103
+    },
+    "limits": {
+      "groq": 500,
+      "gemini": 15
+    },
+    "per_day": {
+      "2026-12-19": {
+        "gemini": 7,
+        "groq": 28
+      },
+      "2026-12-20": {
+        "groq": 11
+      },
+      "2026-12-21": {
+        "groq": 14
+      },
+      "2026-12-22": {
+        "groq": 11
+      },
+      "2026-12-23": {
+        "groq": 16
+      },
+      "2026-12-24": {
+        "groq": 14
+      },
+      "2026-12-25": {
+        "groq": 9
+      }
+    },
+    "events": {
+      "ok": 45
+    },
+    "fallbacks": 0,
+    "failures": []
+  },
+  "engagement": {
+    "available": false,
+    "reactions": [],
+    "poll_results": [],
+    "note": "دادهٔ واکنش‌ها و نتایج نظرسنجی از API پلتفرم‌ها دریافت نمی‌شود؛ این بخش فقط جای آماده برای ورود دستی/آینده است."
+  },
+  "trending": [],
+  "tomorrow_plan": {
+    "day": "2026-12-27",
+    "posts": []
+  },
+  "pending_verification": {
+    "count": 17,
+    "items": [
+      {
+        "id": "chatgpt",
+        "name": "ChatGPT",
+        "name_fa": "چت‌جی‌پی‌تی",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "gemini",
+        "name": "Gemini",
+        "name_fa": "جمینای",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "claude",
+        "name": "Claude",
+        "name_fa": "کلود",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "deepseek",
+        "name": "DeepSeek",
+        "name_fa": "دیپ‌سیک",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "perplexity",
+        "name": "Perplexity",
+        "name_fa": "پرپلکسیتی",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "microsoft-copilot",
+        "name": "Microsoft Copilot",
+        "name_fa": "مایکروسافت کوپایلوت",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "notebooklm",
+        "name": "NotebookLM",
+        "name_fa": "نوت‌بوک‌ال‌ام",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "cursor",
+        "name": "Cursor",
+        "name_fa": "کرسر",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "github-copilot",
+        "name": "GitHub Copilot",
+        "name_fa": "گیت‌هاب کوپایلوت",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "huggingface",
+        "name": "Hugging Face",
+        "name_fa": "هاگینگ‌فیس",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "groq",
+        "name": "Groq",
+        "name_fa": "گروک",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "openrouter",
+        "name": "OpenRouter",
+        "name_fa": "اوپن‌روتر",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "canva",
+        "name": "Canva",
+        "name_fa": "کانوا",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "capcut",
+        "name": "CapCut",
+        "name_fa": "کپ‌کات",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "elevenlabs",
+        "name": "ElevenLabs",
+        "name_fa": "الون‌لبز",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "notion-ai",
+        "name": "Notion AI",
+        "name_fa": "نوشن ای‌آی",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      },
+      {
+        "id": "n8n",
+        "name": "n8n",
+        "name_fa": "ان‌هشت‌ان",
+        "verified": false,
+        "verified_at": null,
+        "access_iran": "unknown",
+        "access_verified": false
+      }
+    ]
+  },
+  "assisted_packs": [],
+  "suggestions": [
+    "ابزارهای تأییدنشده/کهنه را با /verify بررسی و تاریخ تأییدشان را به‌روز کن.",
+    "پست‌های «نیازمند راستی‌آزمایی» را پیش از تأیید بازبینی کن.",
+    "تعداد اعضای کانال‌ها را با /growth TELEGRAM 120 ثبت کن تا نمودار رشد کامل شود."
+  ],
+  "queue": {
+    "live": 33,
+    "statuses": {
+      "awaiting_approval": 33,
+      "skipped": 15,
+      "published": 6
+    }
+  },
+  "file": "2026-12-25-weekly.json"
+}
