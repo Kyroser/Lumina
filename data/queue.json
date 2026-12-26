@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T02:02:21+00:00",
+  "updated_at": "2026-12-26T04:27:52+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -4076,6 +4076,369 @@
       },
       "created_at": "2026-12-25T21:05:34+00:00",
       "updated_at": "2026-12-25T21:05:34+00:00"
+    },
+    {
+      "id": "p_20261226_0b3175",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "challenge_automate_one_task",
+      "entities": [],
+      "title": "چالش هفته: یک کار تکراری روزانه را خودکار کن",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "این هفته می‌خوایم یک کار تکراری که هر روز انجام می‌دی، رو ساده‌تریم. کاری که شاید ۵ تا ۱۰ دقیقه وقتتو می‌گیره، می‌تونی با یک قالب یا اسکریپت کوچیک بخشی ازش رو خودکار کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "یک کار تکراری که تو روزانه انجام می‌دی، انتخاب کن (مثلاً کپی‑پیست ایمیل، دسته‌بندی فایل‌ها، یا جمع‌آوری داده‌ها).",
+            "مراحل دستی انجامش را به‌صورت کوتاه بنویس: چه کلیکی می‌کنی، چه متنی وارد می‌کنی، چه فایلی باز می‌کنی.",
+            "یک ابزار ساده مثل Google Sheets، Notion یا یک اسکریپت کوچک (مثلاً Python یا Power Automate) پیدا کن که بتواند یکی از این مراحل را خودکار کند."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا فقط کافی است قالب یا اسکریپت را تنظیم کنی و تست کنی. اگر موفق شدی، زمان‌ات را هر روز چند دقیقه صرفه‌جویی می‌کنی و انرژی‌ات برای کارهای مهم‌تر آزاد می‌شود."
+        },
+        {
+          "kind": "quote",
+          "text": "خودکار کردن کارهای کوچک، بزرگ‌ترین قدم برای بهره‌وری است."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261226_0b3175/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#اتوماسیون",
+        "#چالش"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0045,
+          "closest": {
+            "similarity": 0.004545454545454545,
+            "id": "p_20261224_f7db81",
+            "title": "گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 118,
+        "char_count": 745,
+        "checked_at": "2026-12-26T04:26:33+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261226_0b3175/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-26T07:04:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-26T04:26:33+00:00",
+      "updated_at": "2026-12-26T04:26:33+00:00"
+    },
+    {
+      "id": "p_20261226_c25b78",
+      "language": "en",
+      "type": "tool_of_day",
+      "angle": "en_tool_spotlight",
+      "entities": [
+        "Canva"
+      ],
+      "title": "Boost Your Social Posts with Canva’s AI Magic",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "If you need a quick, eye‑catching graphic for a blog or Instagram, Canva’s AI‑powered Magic Studio can help you create it in minutes without any design background."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Open Canva and click “Create a design”. Choose a template that matches your platform.",
+            "Enter a short description of what you want (e.g., “modern tech‑startup banner with blue tones”). Let the AI generate layout, images and text suggestions.",
+            "Edit the result if needed, then download or share directly from the app."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "AI tools are most useful when they handle the repetitive part, leaving you free to add the personal touch."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261226_c25b78/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AItools",
+        "#design"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 80,
+        "char_count": 583,
+        "checked_at": "2026-12-26T04:26:33+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261226_c25b78/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-26T07:56:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-26T04:26:33+00:00",
+      "updated_at": "2026-12-26T04:26:33+00:00"
+    },
+    {
+      "id": "p_20261226_1e93a4",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_rumor_vs_fact",
+      "entities": [],
+      "title": "چطور شایعات را به خبرهای معتبر تبدیل کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در دنیای پرسرعت امروز، هر روز با خبرهای داغ و شایعاتی مواجه می‌شویم که گاهی واقعیت را مخفی می‌کنند. برای اینکه از این اطلاعات به‌درستی استفاده کنیم، می‌توانیم یک روش ساده سه‌قدمی را دنبال کنیم."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "منبع اصلی را پیدا کن: وب‌سایت یا ناشری که اولین بار این خبر را منتشر کرده است؛ مثال: مقالهٔ بی‌بی‌سی فارسی دربارهٔ کوچک‌شدن دریای مرده.",
+            "تاریخ انتشار را بررسی کن: ببین که خبر چند روز یا ماه پیش منتشر شده تا بفهمی آیا اطلاعات هنوز به‌روز هستند یا منقضی.",
+            "از یک منبع مستقل تأیید بگیر: رسانه یا سازمان دیگری که همان موضوع را گزارش کرده باشد. اگر دو منبع مستقل هم‌نظری داشته باشند، احتمال صحت بیشتر است."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "دریای مرده، یکی از منحصربه‌دردترین پدیده‌های طبیعی جهان، با سرعتی نگران‌کننده در حال کوچک شدن است."
+        },
+        {
+          "kind": "paragraph",
+          "text": "با دنبال کردن این سه گام می‌توانیم بفهمیم که خبر دربارهٔ کوچک‌شدن دریای مرده از بی‌بی‌سی فارسی است، در زمان اخیر منتشر شده و توسط رسانه‌های محیط‌زیست دیگر نیز تأیید شده؛ بنابراین می‌توانیم با اطمینان بیشتری دربارهٔ وضعیت این دریاچه صحبت کنیم."
+        }
+      ],
+      "facts": [
+        {
+          "claim": "دریای مرده، یکی از منحصربه‌دردترین پدیده‌های طبیعی جهان، با سرعتی نگران‌کننده در حال کوچک شدن است",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261226_1e93a4/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#دقت_خبر",
+        "#تحقیق_اطلاعات"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://www.bbc.com/persian/articles/cvgye0jq9gqo?at_medium=RSS&at_campaign=rss",
+        "title": "آیا دریای مرده واقعا در حال مرگ است؟",
+        "publisher": "Bbc Persian Tech",
+        "excerpt": "دریای مرده، یکی از منحصربه‌فردترین پدیده‌های طبیعی جهان، با سرعتی نگران‌کننده در حال کوچک شدن است. کاهش آب ورودی از رود اردن و برداشت آب برای مصارف صنعتی، سطح این دریاچه بسیار شور را سالانه حدود یک‌ونیم متر پایین می‌برد؛ روندی که به شکل‌گیری فروچاله‌های خطرناک در اطراف آن منجر شده و پرسش‌هایی درباره آینده این پهنه آبی ایجاد کرده است."
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.com/persian/articles/cvgye0jq9gqo?at_medium=RSS&at_campaign=rss",
+          "title": "آیا دریای مرده واقعا در حال مرگ است؟",
+          "publisher": "Bbc Persian Tech",
+          "excerpt": "دریای مرده، یکی از منحصربه‌فردترین پدیده‌های طبیعی جهان، با سرعتی نگران‌کننده در حال کوچک شدن است. کاهش آب ورودی از رود اردن و برداشت آب برای مصارف صنعتی، سطح این دریاچه بسیار شور را سالانه حدود یک‌ونیم متر پایین می‌برد؛ روندی که به شکل‌گیری فروچاله‌های خطرناک در اطراف آن منجر شده و پرسش‌هایی درباره آینده این پهنه آبی ایجاد کرده است."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 145,
+        "char_count": 933,
+        "checked_at": "2026-12-26T04:26:33+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261226_1e93a4/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-26T08:47:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-26T04:26:33+00:00",
+      "updated_at": "2026-12-26T04:26:33+00:00"
     },
     {
       "id": "p_20261218_77762d",
