@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-26T08:39:06+00:00",
+  "updated_at": "2026-12-26T14:39:48+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-26T08:39:05+00:00",
-  "last_collect_at": "2026-12-26T04:26:33+00:00",
+  "last_collect_at": "2026-12-26T14:39:44+00:00",
   "last_healthcheck_at": "2026-12-26T08:39:05+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -74,7 +74,7 @@
       "groq": 9
     },
     "2026-12-26": {
-      "groq": 9
+      "groq": 10
     }
   },
   "llm_cache": {
@@ -5328,15 +5328,43 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-26T04:26:33+00:00"
+    },
+    "6a2baf38a68125d1b45a954b7a507de8b041e7af": {
+      "data": {
+        "title": "کارهای آفلاین مفید وقتی اینترنت ضعیف است",
+        "type": "guide",
+        "entities": [],
+        "angle": "iran_offline_use_cases",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی اتصال اینترنت کم یا قطع می‌شود، هنوز می‌تونیم کارهای مفیدی انجام بدیم که به سرویس‌های آنلاین نیاز ندارند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "نوشتن پیش‌نویس مقاله یا گزارش در یک ویرایشگر محلی مثل VS Code یا Notepad؛ می‌توانید بعداً با مدل‌های محلی (مثلاً LLaMA یا دیگر مدل‌های متن‌باز) متن را بازنگری کنید.",
+              "تمرین زبان با فایل‌های متنی ذخیره‌شده؛ می‌توانید جملات را بخوانید، ترجمه کنید یا با دیکشنری‌های آفلاین کلمات جدید یاد بگیرید.",
+              "مرتب‌سازی و دسته‌بندی فایل‌های شخصی؛ با اسکریپت‌های ساده می‌توانید عکس‌ها، اسناد یا موسیقی‌ها را بر اساس نام یا تاریخ مرتب کنید."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#آفلاین",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"کارهای آفلاین مفید وقتی اینترنت ضعیف است\",\"type\":\"guide\",\"entities\":[],\"angle\":\"iran_offline_use_cases\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی اتصال اینترنت کم یا قطع می‌شود، هنوز می‌تونیم کارهای مفیدی انجام بدیم که به سرویس‌های آنلاین نیاز ندارند.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"نوشتن پیش‌نویس مقاله یا گزارش در یک ویرایشگر محلی مثل VS Code یا Notepad؛ می‌توانید بعداً با مدل‌های محلی (مثلاً LLaMA یا دیگر مدل‌های متن‌باز) متن را بازنگری کنید.\",\"تمرین زبان با فایل‌های متنی ذخیره‌شده؛ می‌توانید جملات را بخوانید، ترجمه کنید یا با دیکشنری‌های آفلاین کلمات جدید یاد بگیرید.\",\"مرتب‌سازی و دسته‌بندی فایل‌های شخصی؛ با اسکریپت‌های ساده می‌توانید عکس‌ها، اسناد یا موسیقی‌ها را بر اساس نام یا تاریخ مرتب کنید.\"]}],\"facts\":[],\"hashtags\":[\"#آفلاین\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-26T14:39:44+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-22T15:32:05+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-22T15:32:05+00:00",
       "kind": "ok",
@@ -5630,6 +5658,12 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-26T14:39:44+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -5637,43 +5671,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 3,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T04:26:36+00:00"
+      "checked_at": "2026-12-26T14:39:47+00:00"
     }
   },
   "sources_daily": {
@@ -6478,7 +6512,7 @@
       ]
     },
     "2026-12-26": {
-      "generated_at": "2026-12-26T04:26:33+00:00",
+      "generated_at": "2026-12-26T14:39:44+00:00",
       "posts": [
         {
           "post_id": "p_20261225_e4a42c",
@@ -6537,6 +6571,16 @@
           "title": "چطور شایعات را به خبرهای معتبر تبدیل کنیم؟",
           "platforms": {
             "telegram": "2026-12-26T08:47:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261226_063070",
+          "language": "fa",
+          "angle": "iran_offline_use_cases",
+          "title": "کارهای آفلاین مفید وقتی اینترنت ضعیف است",
+          "platforms": {
+            "telegram": "2026-12-26T14:55:00+00:00"
           },
           "score": 10.0
         }
@@ -7689,7 +7733,7 @@
       }
     },
     "2026-12-26": {
-      "at": "2026-12-26T04:26:33+00:00",
+      "at": "2026-12-26T14:39:44+00:00",
       "generated": [
         {
           "post_id": "p_20261225_e4a42c",
@@ -7750,6 +7794,16 @@
             "telegram": "2026-12-26T08:47:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261226_063070",
+          "language": "fa",
+          "angle": "iran_offline_use_cases",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-26T14:55:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -7769,7 +7823,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 19,
+        "new_items": 18,
         "results": [
           {
             "source": "openai",
@@ -7834,8 +7888,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 543,
-    "generated": 57,
+    "collected": 561,
+    "generated": 58,
     "commands": 23
   },
   "daily": {
@@ -7905,7 +7959,7 @@
     },
     "2026-12-26": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       }
     }
   },
@@ -8167,157 +8221,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_16cbfdaeac",
-      "label": "زاویهٔ منبع: غاری که زادگاه عیسی مسیح دانسته می‌شود، پس از حدود ۶۰۰ سال مرمت می‌شود",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: انتظار می‌رود عملیات مرمت یکی از مقدس‌ترین مکان‌های مسیحیت تا اواسط سال ۲۰۲۷ به پایان برسد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c9333e6r3km3o?at_medium=RSS&at_campaign=rss",
-      "source_title": "غاری که زادگاه عیسی مسیح دانسته می‌شود، پس از حدود ۶۰۰ سال مرمت می‌شود",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T04:28:28+00:00"
-    },
-    {
-      "id": "prop_a947a702bd",
-      "label": "زاویهٔ منبع: پاریس از تهران خواست دست از اقدامات «خصمانه» علیه فرانسه بردارد؛‌ ابراز آمادگی ایران برای مذاکره…",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: امانوئل مکرون، رئیس‌جمهور فرانسه، می‌گوید که در گفت‌وگو با مسعود پزشکیان، همتای ایرانی خود، اقدامات خصمانه ایران علیه فرانسه را محکوم کرده است.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmeww2jv2rqno?at_medium=RSS&at_campaign=rss",
-      "source_title": "پاریس از تهران خواست دست از اقدامات «خصمانه» علیه فرانسه بردارد؛‌ ابراز آمادگی ایران برای مذاکره با اروپا",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T04:28:28+00:00"
-    },
-    {
-      "id": "prop_302a092cc7",
-      "label": "Source angle: Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-25T04:28:28+00:00"
-    },
-    {
-      "id": "prop_04fdd21d85",
-      "label": "Source angle: In defense of OpenAI’s anti-capitalist poet AI agents",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-25T04:28:28+00:00"
-    },
-    {
-      "id": "trend_1f4a89aef3",
-      "label": "Trending topic: openai",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «openai» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: A Sonnet for Another Machine | An update on OpenAI’s approach to safety cases | In defense of OpenAI’s anti-capitalist poet AI agents",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": true,
-      "score": 9.0,
-      "created_at": "2026-12-25T04:28:28+00:00"
-    },
-    {
-      "id": "gap_en_tool_of_day",
-      "label": "Content gap: tool_of_day (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tool_of_day",
-      "text": "No tool_of_day post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tool_of_day"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-25T04:28:28+00:00"
-    },
-    {
-      "id": "prop_da3e731ad7",
-      "label": "زاویهٔ منبع: آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: استانداری تهران اعلام کرده است که کلاس‌های درس مدارس این استان روز شنبه ۵ دی به‌صورت حضوری برگزار می‌شود، اما فعالیت‌های ورزشی در فضای باز ممنوع خواهد بود.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c3vggrw85lz5o?at_medium=RSS&at_campaign=rss",
-      "source_title": "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "prop_0bb4534d54",
-      "label": "زاویهٔ منبع: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: تحقیقات درباره انفجار ۱۲ دسامبر در کارخانه مواد منفجره صربستان که دست‌کم ۱۶ کشته و نزدیک به ۱۸۰۰ زخمی بر جای گذاشت و بیش از ۲۰۰۰ ساختمان را تخریب کرد یا به آنها آسیب رساند، تازه آغاز شده است. اما از همین حالا بسیاری در غرب به روسیه مظنون هستند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/ckreezx2pwx2o?at_medium=RSS&at_campaign=rss",
-      "source_title": "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
     {
       "id": "prop_6cc2e3edde",
       "label": "زاویهٔ منبع: انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
@@ -8745,6 +8648,162 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-26T04:26:33+00:00"
+    },
+    {
+      "id": "prop_57948311aa",
+      "label": "زاویهٔ منبع: تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با انتشار بیانیه شدید‌الحن کتائب حزب‌الله عراق پس از بازداشت برخی از فرماندهانش، یک هیئت بلندپایه که به دستور علی زیدی، نخست‌وزیر عراق، به تهران رفته بود قصد دارد سفر را نیمه‌کاره تمام کند و به عراق بازگردد. کتائب حزب‌الله از شهروندان خواسته است تا شعاع ۲۵۰ م…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c51kkegpy9jjo?at_medium=RSS&at_campaign=rss",
+      "source_title": "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "prop_1b39e0a195",
+      "label": "زاویهٔ منبع: نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: نیکول پاشینیان، نخست‌وزیر ارمنستان، با انتشار ویدیوهایی در شبکه‌های اجتماعی در جریان نشست گروه ۲۰ در میامی آمریکا، توجه زیادی را به خود جلب کرد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cq8eewl7g1p7o?at_medium=RSS&at_campaign=rss",
+      "source_title": "نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "prop_4bd3784688",
+      "label": "زاویهٔ منبع: پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اتفاقی غیرمعمول در عمارت‌های متعدد کیم جونگ اون رخ داده است. بر اساس بررسی بی‌بی‌سی، دست‌کم هفت مجموعه از حدود ۲۴ اقامتگاه متعلق به رهبر کره شمالی، که زندگی‌اش تا حد زیادی از دید عموم پنهان است، بین ماه‌های مه و ژوئن بازسازی شده‌اند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/crwyy4l0l5llo?at_medium=RSS&at_campaign=rss",
+      "source_title": "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "prop_2cad632106",
+      "label": "Source angle: US AI regulations, from principles to (a lack of) actions",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "source_title": "US AI regulations, from principles to (a lack of) actions",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "trend_4d07b60e0d",
+      "label": "موضوع داغ: آمریکا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران | ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "trend_132fbbc3fd",
+      "label": "موضوع داغ: انتشار",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «انتشار» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران | نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "trend_0c49d068bc",
+      "label": "موضوع داغ: حدود",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «حدود» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا دریای مرده واقعا در حال مرگ است؟ | پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "trend_fc5afd5783",
+      "label": "موضوع داغ: زیادی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «زیادی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟ | پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T14:39:44+00:00"
     }
   ],
   "owner_inputs": [],
@@ -8976,7 +9035,7 @@
   ],
   "trending": {
     "day": "2026-12-26",
-    "updated_at": "2026-12-26T04:26:33+00:00",
+    "updated_at": "2026-12-26T14:39:44+00:00",
     "topics": [
       {
         "topic": "regulation",
@@ -8986,76 +9045,57 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.45,
         "sample_titles": [
           "US AI regulations, from principles to (a lack of) actions",
           "2026 was the year AI pace-quitting became a thing"
         ]
       },
       {
-        "topic": "آیا",
-        "count": 3,
+        "topic": "آمریکا",
+        "count": 2,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 7.0,
+        "score": 6.0,
         "sample_titles": [
-          "آیا دریای مرده واقعا در حال مرگ است؟",
-          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
+          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
           "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
         ]
       },
       {
-        "topic": "درباره",
-        "count": 3,
+        "topic": "آیا",
+        "count": 2,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 7.0,
+        "score": 6.0,
         "sample_titles": [
           "آیا دریای مرده واقعا در حال مرگ است؟",
-          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
-          "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد"
+          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
         ]
       },
       {
-        "topic": "کرده",
-        "count": 3,
+        "topic": "انتشار",
+        "count": 2,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 7.0,
+        "score": 6.0,
         "sample_titles": [
-          "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
-          "آیا دریای مرده واقعا در حال مرگ است؟",
-          "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟"
-        ]
-      },
-      {
-        "topic": "یکی",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "آیا دریای مرده واقعا در حال مرگ است؟",
-          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
-          "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟"
+          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
+          "نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟"
         ]
       },
       {
@@ -9069,12 +9109,12 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
+          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
           "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
         ]
       },
       {
-        "topic": "بود؟",
+        "topic": "حدود",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -9084,8 +9124,8 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟",
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
+          "آیا دریای مرده واقعا در حال مرگ است؟",
+          "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
         ]
       },
       {
@@ -9099,8 +9139,23 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری",
+          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
           "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟"
+        ]
+      },
+      {
+        "topic": "زیادی",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
+          "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
         ]
       }
     ]
