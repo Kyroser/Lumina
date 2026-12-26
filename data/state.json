@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-26T04:27:52+00:00",
+  "updated_at": "2026-12-26T08:39:06+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2026-12-26T02:02:19+00:00",
+  "last_publish_at": "2026-12-26T08:39:05+00:00",
   "last_collect_at": "2026-12-26T04:26:33+00:00",
-  "last_healthcheck_at": "2026-12-26T02:02:19+00:00",
+  "last_healthcheck_at": "2026-12-26T08:39:05+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -7913,11 +7913,11 @@
     "telegram": {
       "status": "ok",
       "ok": true,
-      "checked_at": "2026-12-26T02:02:19+00:00",
-      "last_ok_at": "2026-12-26T02:02:19+00:00",
+      "checked_at": "2026-12-26T08:39:05+00:00",
+      "last_ok_at": "2026-12-26T08:39:05+00:00",
       "error_kind": "",
       "message": "ok",
-      "latency_ms": 1797,
+      "latency_ms": 632,
       "details": {
         "bot": "luminafa_bot",
         "chat_title": "Lumina",
