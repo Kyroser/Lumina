@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-26T23:01:42+00:00",
+  "updated_at": "2026-12-26T23:24:31+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-26T23:01:39+00:00",
-  "last_collect_at": "2026-12-26T14:39:44+00:00",
+  "last_collect_at": "2026-12-26T23:22:44+00:00",
   "last_healthcheck_at": "2026-12-26T23:01:39+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -75,6 +75,9 @@
     },
     "2026-12-26": {
       "groq": 10
+    },
+    "2026-12-27": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -5362,39 +5365,221 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    "87137a1c7391d7e8e8f4efb304b14469e4c73387": {
+      "data": {
+        "title": "آیا نسخه رایگان چت‌جی‌پی‌تی کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو حالت رایگان و پرداختی داره. نسخه رایگان برای کارهای روزمره مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی کافی است."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر به ویژگی‌های پیشرفته‌تری مثل دسترسی به مدل‌های جدید، سرعت بالاتر یا استفاده تجاری نیاز داری، ممکنه پلن پرداختی مناسب‌تر باشه."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "برای دانشجو یا فریلنسر که فقط متن کوتاه می‌نویسه: نسخه رایگان کافی است",
+              "برای تیم‌های کوچک یا پروژه‌های تجاری که نیاز به پردازش حجم بالا یا API دارند: پلن پرداختی را در نظر بگیر"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخه رایگان برای تست و کارهای ساده مناسب است، اما برای استفاده مداوم و حرفه‌ای بهتر است به پلن پولی فکر کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخه رایگان چت‌جی‌پی‌تی کافی است؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی دو حالت رایگان و پرداختی داره. نسخه رایگان برای کارهای روزمره مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی کافی است.\"},{\"kind\":\"paragraph\",\"text\":\"اگر به ویژگی‌های پیشرفته‌تری مثل دسترسی به مدل‌های جدید، سرعت بالاتر یا استفاده تجاری نیاز داری، ممکنه پلن پرداختی مناسب‌تر باشه.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"برای دانشجو یا فریلنسر که فقط متن کوتاه می‌نویسه: نسخه رایگان کافی است\",\"برای تیم‌های کوچک یا پروژه‌های تجاری که نیاز به پردازش حجم بالا یا API دارند: پلن پرداختی را در نظر بگیر\"]},{\"kind\":\"quote\",\"text\":\"نسخه رایگان برای تست و کارهای ساده مناسب است، اما برای استفاده مداوم و حرفه‌ای بهتر است به پلن پولی فکر کنید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    "3cee2c1fb19ee0c224aa634da8bdeb9ce9a0720a": {
+      "data": {
+        "title": "چت‌جی‌پی‌تی: آیا نسخه رایگان کافیست؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی می‌تونه برای نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی به صورت رایگان استفاده بشه. برای این کارها معمولاً محدودیت‌های اصلی حس نمی‌شود."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر به ویژگی‌های پیشرفته‌تری مثل دسترسی به مدل‌های جدید، سرعت بالاتر یا استفاده تجاری نیاز داری، ممکن است بخوای پلن‌های پولی OpenAI رو بررسی کنی؛ وضعیت دقیق این پلن‌ها می‌تونه تغییر کنه، پس بهتره صفحهٔ رسمی را چک کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "دانشجو یا فریلنسر که فقط متن کوتاه می‌نویسد: نسخه رایگان کافی است",
+              "تیم‌های کوچک یا پروژه‌های تجاری که نیاز به پردازش حجم بالا یا API دارند: بررسی پلن‌های پولی توصیه می‌شود"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "نسخه رایگان برای تست و کارهای ساده مناسب است، اما برای استفاده مداوم و حرفه‌ای ممکن است به پلن پولی فکر کنید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دربارهٔ پلن‌های پولی باید توسط کاربر از صفحهٔ رسمی OpenAI تأیید شود."
+      },
+      "text": "{\"title\":\"چت‌جی‌پی‌تی: آیا نسخه رایگان کافیست؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی می‌تونه برای نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی به صورت رایگان استفاده بشه. برای این کارها معمولاً محدودیت‌های اصلی حس نمی‌شود.\"},{\"kind\":\"paragraph\",\"text\":\"اگر به ویژگی‌های پیشرفته‌تری مثل دسترسی به مدل‌های جدید، سرعت بالاتر یا استفاده تجاری نیاز داری، ممکن است بخوای پلن‌های پولی OpenAI رو بررسی کنی؛ وضعیت دقیق این پلن‌ها می‌تونه تغییر کنه، پس بهتره صفحهٔ رسمی را چک کنی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"دانشجو یا فریلنسر که فقط متن کوتاه می‌نویسد: نسخه رایگان کافی است\",\"تیم‌های کوچک یا پروژه‌های تجاری که نیاز به پردازش حجم بالا یا API دارند: بررسی پلن‌های پولی توصیه می‌شود\"]},{\"kind\":\"quote\",\"text\":\"نسخه رایگان برای تست و کارهای ساده مناسب است، اما برای استفاده مداوم و حرفه‌ای ممکن است به پلن پولی فکر کنید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دربارهٔ پلن‌های پولی باید توسط کاربر از صفحهٔ رسمی OpenAI تأیید شود.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    "685e8e769775c15182b44fe1feaa77203fd9b714": {
+      "data": {
+        "title": "خلاصه‌سازی سریع یک فایل CSV کوچک بدون فرمول",
+        "type": "tutorial",
+        "entities": [
+          "CSV"
+        ],
+        "angle": "tool_for_data_analysis",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تو می‌تونی یک فایل CSV غیرحساس را در چند دقیقه با دستورات سادهٔ دستی توصیف کنی، بدون اینکه به اکسل یا اسکریپت‌های پیچیده نیاز داشته باشی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "ستون‌ها را یک‌به‌یک نگاه کن و برای هر ستون یک جملهٔ توصیفی بنویس؛ مثال: «ستون age شامل سن افراد است، مقدارها بین ۲۲ تا ۴۵ هستند».",
+              "سه سؤال کلیدی بپرس: 1) بیشترین مقدار در هر ستون چیست؟ 2) کمترین مقدار چه‌قدر است؟ 3) میانگین (اگر عددی است) چه مقدار می‌شود.",
+              "پاسخ‌ها را با محاسبهٔ دستی یا استفاده از یک ابزار سادهٔ محاسبهٔ آنلاین چک کن؛ برای مثال، جمع مقادیر ستون را بگیری و تقسیم بر تعداد ردیف‌ها کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "نتیجهٔ این کار یک خلاصهٔ متنی است که می‌تونی در گزارش یا ایمیل بفرستی و دیگران بدون دیدن کل فایل، به سرعت اطلاعات کلیدی را درک می‌کنند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#داده",
+          "#آموزش"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"خلاصه‌سازی سریع یک فایل CSV کوچک بدون فرمول\",\n  \"type\": \"tutorial\",\n  \"entities\": [\"CSV\"],\n  \"angle\": \"tool_for_data_analysis\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"تو می‌تونی یک فایل CSV غیرحساس را در چند دقیقه با دستورات سادهٔ دستی توصیف کنی، بدون اینکه به اکسل یا اسکریپت‌های پیچیده نیاز داشته باشی.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": true,\n      \"items\": [\n        \"ستون‌ها را یک‌به‌یک نگاه کن و برای هر ستون یک جملهٔ توصیفی بنویس؛ مثال: «ستون age شامل سن افراد است، مقدارها بین ۲۲ تا ۴۵ هستند».\",\n        \"سه سؤال کلیدی بپرس: 1) بیشترین مقدار در هر ستون چیست؟ 2) کمترین مقدار چه‌قدر است؟ 3) میانگین (اگر عددی است) چه مقدار می‌شود.\",\n        \"پاسخ‌ها را با محاسبهٔ دستی یا استفاده از یک ابزار سادهٔ محاسبهٔ آنلاین چک کن؛ برای مثال، جمع مقادیر ستون را بگیری و تقسیم بر تعداد ردیف‌ها کنید.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"نتیجهٔ این کار یک خلاصهٔ متنی است که می‌تونی در گزارش یا ایمیل بفرستی و دیگران بدون دیدن کل فایل، به سرعت اطلاعات کلیدی را درک می‌کنند.\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#داده\", \"#آموزش\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    "d3aba41fbc7d3dd6082d62610387373fd61be37f": {
+      "data": {
+        "title": "Boost your tech vocab: “to scale up”",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "english_tech_phrase",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "One handy English phrase you’ll hear a lot in tech meetings is “to scale up.” It means to increase capacity, performance, or size of a system or process, often to meet higher demand."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Example: “We need to scale up our server infrastructure before the product launch.”"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Identify the bottleneck (e.g., CPU, storage, team size).",
+              "Plan the resources needed to handle the next growth step.",
+              "Implement the changes and monitor performance."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "Scaling up is essential for staying competitive in fast‑moving markets."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#EnglishTech",
+          "#CareerTips"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Boost your tech vocab: “to scale up”\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"english_tech_phrase\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"One handy English phrase you’ll hear a lot in tech meetings is “to scale up.” It means to increase capacity, performance, or size of a system or process, often to meet higher demand.\"},{\"kind\":\"paragraph\",\"text\":\"Example: “We need to scale up our server infrastructure before the product launch.”\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Identify the bottleneck (e.g., CPU, storage, team size).\",\"Plan the resources needed to handle the next growth step.\",\"Implement the changes and monitor performance.\"]},{\"kind\":\"quote\",\"text\":\"Scaling up is essential for staying competitive in fast‑moving markets.\"}],\"facts\":[],\"hashtags\":[\"#EnglishTech\",\"#CareerTips\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    "6ad5889116cdea1bb08ba90796d58b24188f0bc9": {
+      "data": {
+        "title": "چالش: پرامپت ساده‌تو دو برابر بهتر کن!",
+        "type": "challenge",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "challenge_prompt_improve",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "یک پرامپت پایه‌ای برای تولید متن بده و از تو بخوای با افزودن مخاطب، هدف، قالب و محدودیت، اون رو ارتقا بدی. هدف اینه که تو ببینی چطور جزئیات می‌تونن خروجی رو دقیق‌تر کنند."
+          },
+          {
+            "kind": "code",
+            "text": "Generate a short article about AI."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "مخاطب: مثلاً یک دانشجوی مهندسی نرم‌افزار یا یک کارآفرین نوپا",
+              "هدف: مثلاً توضیح مزایای هوش مصنوعی در بهبود تصمیم‌گیری",
+              "قالب: مقالهٔ ۵۰۰ کلمه‌ای با بخش‌های مقدمه، مزایا، مثال و جمع‌بندی",
+              "محدودیت: استفاده از منابع فارسی و مثال‌های بومی"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا پرامپت ارتقا یافته را در همین پیام بنویس و ببین که چقدر واضح و کاربردی شد. نتایج قبل و بعد را مقایسه کن!"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#پرامپت",
+          "#چالش"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چالش: پرامپت ساده‌تو دو برابر بهتر کن!\",\"type\":\"challenge\",\"entities\":[\"ChatGPT\"],\"angle\":\"challenge_prompt_improve\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"یک پرامپت پایه‌ای برای تولید متن بده و از تو بخوای با افزودن مخاطب، هدف، قالب و محدودیت، اون رو ارتقا بدی. هدف اینه که تو ببینی چطور جزئیات می‌تونن خروجی رو دقیق‌تر کنند.\"},{\"kind\":\"code\",\"text\":\"Generate a short article about AI.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"مخاطب: مثلاً یک دانشجوی مهندسی نرم‌افزار یا یک کارآفرین نوپا\",\"هدف: مثلاً توضیح مزایای هوش مصنوعی در بهبود تصمیم‌گیری\",\"قالب: مقالهٔ ۵۰۰ کلمه‌ای با بخش‌های مقدمه، مزایا، مثال و جمع‌بندی\",\"محدودیت: استفاده از منابع فارسی و مثال‌های بومی\"]},{\"kind\":\"paragraph\",\"text\":\"حالا پرامپت ارتقا یافته را در همین پیام بنویس و ببین که چقدر واضح و کاربردی شد. نتایج قبل و بعد را مقایسه کن!\"}],\"facts\":[],\"hashtags\":[\"#پرامپت\",\"#چالش\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-26T23:22:44+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-22T15:32:05+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-22T21:14:13+00:00",
       "kind": "ok",
@@ -5664,6 +5849,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-26T23:22:44+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-26T23:22:44+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-26T23:22:44+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-26T23:22:44+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-26T23:22:44+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -5671,43 +5886,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
-      "items": 8,
+      "items": 6,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 3,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T14:39:47+00:00"
+      "checked_at": "2026-12-26T23:22:46+00:00"
     }
   },
   "sources_daily": {
@@ -6058,84 +6273,59 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-27": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 22,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 6,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-20": {
-      "generated_at": "2026-12-20T09:53:49+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261219_0c028a",
-          "language": "fa",
-          "angle": "automation_idea",
-          "title": "چگونه یک گزارش هفتگی خودکار با n8n بسازیم",
-          "platforms": {
-            "telegram": "2026-12-20T04:30:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261219_ca296f",
-          "language": "en",
-          "angle": "en_compare_free_paid",
-          "title": "Free plan or paid plan? A simple one‑week test",
-          "platforms": {
-            "telegram": "2026-12-20T05:18:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261219_315806",
-          "language": "fa",
-          "angle": "weekend_practice",
-          "title": "تمرین سرگرم‌کننده آخر هفته: ساخت یک تصویر AI ساده",
-          "platforms": {
-            "telegram": "2026-12-20T06:10:00+00:00"
-          },
-          "score": 9.5
-        },
-        {
-          "post_id": "p_20261220_0456d0",
-          "language": "fa",
-          "angle": "iran_persian_prompt_tips",
-          "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی واضح",
-          "platforms": {
-            "telegram": "2026-12-20T06:56:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261220_b6f43e",
-          "language": "en",
-          "angle": "en_ai_myth",
-          "title": "Myth check: AI doesn’t always tell the truth",
-          "platforms": {
-            "telegram": "2026-12-20T07:46:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261220_e89401",
-          "language": "fa",
-          "angle": "workflow_inbox_triage",
-          "title": "صندوق ایمیلت را با سه دستهٔ ساده منظم کن",
-          "platforms": {
-            "telegram": "2026-12-20T08:31:00+00:00"
-          },
-          "score": 9.56
-        },
-        {
-          "post_id": "p_20261220_29498e",
-          "language": "fa",
-          "angle": "news_study_explained",
-          "title": "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
-          "platforms": {
-            "telegram": "2026-12-20T10:10:00+00:00"
-          },
-          "score": 10.0
-        }
-      ]
-    },
     "2026-12-21": {
       "generated_at": "2026-12-21T11:29:27+00:00",
       "posts": [
@@ -6583,6 +6773,41 @@
             "telegram": "2026-12-26T14:55:00+00:00"
           },
           "score": 10.0
+        }
+      ]
+    },
+    "2026-12-27": {
+      "generated_at": "2026-12-26T23:22:44+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261226_213a4a",
+          "language": "fa",
+          "angle": "tool_for_data_analysis",
+          "title": "خلاصه‌سازی سریع یک فایل CSV کوچک بدون فرمول",
+          "platforms": {
+            "telegram": "2026-12-27T04:30:00+00:00"
+          },
+          "score": 9.5
+        },
+        {
+          "post_id": "p_20261226_8a2229",
+          "language": "en",
+          "angle": "english_tech_phrase",
+          "title": "Boost your tech vocab: “to scale up”",
+          "platforms": {
+            "telegram": "2026-12-27T05:22:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261226_613414",
+          "language": "fa",
+          "angle": "challenge_prompt_improve",
+          "title": "چالش: پرامپت ساده‌تو دو برابر بهتر کن!",
+          "platforms": {
+            "telegram": "2026-12-27T06:19:00+00:00"
+          },
+          "score": 9.75
         }
       ]
     }
@@ -7876,6 +8101,111 @@
           }
         ]
       }
+    },
+    "2026-12-27": {
+      "at": "2026-12-26T23:22:44+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261226_213a4a",
+          "language": "fa",
+          "angle": "tool_for_data_analysis",
+          "score": 9.5,
+          "platforms": {
+            "telegram": "2026-12-27T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261226_8a2229",
+          "language": "en",
+          "angle": "english_tech_phrase",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-27T05:22:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261226_613414",
+          "language": "fa",
+          "angle": "challenge_prompt_improve",
+          "score": 9.75,
+          "platforms": {
+            "telegram": "2026-12-27T06:19:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 18,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 6,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -7888,8 +8218,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 561,
-    "generated": 58,
+    "collected": 579,
+    "generated": 61,
     "commands": 23
   },
   "daily": {
@@ -7960,6 +8290,11 @@
     "2026-12-26": {
       "planned": {
         "telegram": 7
+      }
+    },
+    "2026-12-27": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -8221,180 +8556,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_6cc2e3edde",
-      "label": "زاویهٔ منبع: انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در پی گزارش‌ها درباره آتش گرفتن دو خودرو در منطقه جرف‌النصرعراق، سایت خبری نور نیوز در ایران گزارش‌هایی که مدعی «کشته شدن» سرتیپ ایرج مسجدی، معاون هماهنگ‌کننده نیروی قدس سپاه پاسداران و سفیر پیشین ایران در عراق،‌ را در این حادثه تکذیب کرد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cm0qq0e1leqwo?at_medium=RSS&at_campaign=rss",
-      "source_title": "انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "prop_b6326d6c82",
-      "label": "زاویهٔ منبع: هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: «کریسمس فقط به بابانوئل خلاصه نمی‌شود! در این گزارش نگاهی می‌اندازیم به اینکه مردم در سراسر جهان چگونه این ایام جشن را برگزار می‌کنند.»",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/ckddd0zqml8jo?at_medium=RSS&at_campaign=rss",
-      "source_title": "هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "prop_277660d1b1",
-      "label": "زاویهٔ منبع: پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: پاپ لئون چهاردهم در مراسم عشای ربانی شب کریسمس در واتیکان، برای برقراری صلح در سراسر جهان دعا کرد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c69338plp4z9o?at_medium=RSS&at_campaign=rss",
-      "source_title": "پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "prop_701c7cb210",
-      "label": "Source angle: \"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Without good prompts, AI writes too many words too quickly.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source_title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "trend_ff2d18a33c",
-      "label": "موضوع داغ: جهان",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «جهان» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان | پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "trend_30b59e24d2",
-      "label": "موضوع داغ: کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کرد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد | پاپ در پیام کریسمس برای برقراری صلح در سراسر جهان دعا کرد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "trend_221b2bf80d",
-      "label": "Trending topic: company",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «company» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | Inside Anthropic, AI agents run the show and humans try to catch up",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:openai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.5,
-      "created_at": "2026-12-25T15:26:50+00:00"
-    },
-    {
-      "id": "prop_ef22fc2dd2",
-      "label": "زاویهٔ منبع: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ای…",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جنگ آمریکا و اسرائیل با ایران چطور پایان می‌یابد و آیا اصلاً می‌شود پایانی برایش متصور بود؟ ماری کالدور، استاد ممتاز حکمرانی جهانی در مدرسه اقتصاد لندن، در گفت‌وگویی به بی‌بی‌سی فارسی گفت: «ممکن است توافق‌های موقتی شکل بگیرد، اما به‌خاطر منافع طرف‌های درگیر،…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cw1mmlxn10d5o?at_medium=RSS&at_campaign=rss",
-      "source_title": "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T21:05:34+00:00"
-    },
-    {
-      "id": "prop_9b8877f702",
-      "label": "زاویهٔ منبع: ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با گذشت بیش از یک هفته از عقب‌نشینی محمد خاتمی از سخنانش درباره بازنگری در قانون اساسی از جمله در بخش مربوط به ولایت فقیه، واکنش‌ها علیه او ادامه دارد. محمدباقر قالیباف، رئیس مجلس از او خواسته «جبران» کند، تعدادی از اعضای مجلس خبرگان رهبری، نمایندگان مجلس، رو…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6rrgr52vr8wo?at_medium=RSS&at_campaign=rss",
-      "source_title": "ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-25T21:05:34+00:00"
-    },
     {
       "id": "trend_4bfaf94926",
       "label": "موضوع داغ: درباره",
@@ -8804,6 +8965,183 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "prop_6d22cbc8bb",
+      "label": "Source angle: 2026 was the year AI pace-quitting became a thing",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source_title": "2026 was the year AI pace-quitting became a thing",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "prop_bd09c9e326",
+      "label": "Source angle: North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "prop_106ab7f968",
+      "label": "Source angle: Popular to-do app Things now works with ChatGPT and Claude",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "trend_d8986b101e",
+      "label": "Trending topic: comments",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: C/C++: Faster Than Light Compiler | Embrace the suck | Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews",
+      "breaking": false,
+      "score": 9.9,
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "trend_90fcf5172e",
+      "label": "موضوع داغ: وگویی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «وگویی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "trend_82ac05cdeb",
+      "label": "موضوع داغ: گزارش",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «گزارش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت | هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "trend_1808e76b50",
+      "label": "موضوع داغ: گفت",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «گفت» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "trend_268c7b3d36",
+      "label": "Trending topic: push",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «push» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: 2026 was the year AI pace-quitting became a thing | Study finds AI chatbots abandon safe medical advice when users push back",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:techcrunch-ai",
+      "breaking": false,
+      "score": 5.95,
+      "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "trend_371635fb4d",
+      "label": "Trending topic: users",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «users» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Popular to-do app Things now works with ChatGPT and Claude | Study finds AI chatbots abandon safe medical advice when users push back",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:techcrunch-ai",
+      "breaking": false,
+      "score": 5.95,
+      "created_at": "2026-12-26T23:22:44+00:00"
     }
   ],
   "owner_inputs": [],
@@ -9034,68 +9372,23 @@
     }
   ],
   "trending": {
-    "day": "2026-12-26",
-    "updated_at": "2026-12-26T14:39:44+00:00",
+    "day": "2026-12-27",
+    "updated_at": "2026-12-26T23:22:44+00:00",
     "topics": [
       {
-        "topic": "regulation",
-        "count": 2,
+        "topic": "comments",
+        "count": 6,
         "sources": [
-          "arstechnica-ai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.45,
-        "sample_titles": [
-          "US AI regulations, from principles to (a lack of) actions",
-          "2026 was the year AI pace-quitting became a thing"
-        ]
-      },
-      {
-        "topic": "آمریکا",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
+          "hackernews"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 6.0,
+        "score": 9.9,
         "sample_titles": [
-          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
-        ]
-      },
-      {
-        "topic": "آیا",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "آیا دریای مرده واقعا در حال مرگ است؟",
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
-        ]
-      },
-      {
-        "topic": "انتشار",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-          "نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟"
+          "C/C++: Faster Than Light Compiler",
+          "Embrace the suck",
+          "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
         ]
       },
       {
@@ -9109,23 +9402,8 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است"
-        ]
-      },
-      {
-        "topic": "حدود",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "آیا دریای مرده واقعا در حال مرگ است؟",
-          "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
+          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
         ]
       },
       {
@@ -9139,12 +9417,12 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-          "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟"
+          "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
         ]
       },
       {
-        "topic": "زیادی",
+        "topic": "وگویی",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -9154,8 +9432,68 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
-          "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
+          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+        ]
+      },
+      {
+        "topic": "گزارش",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
+          "هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان"
+        ]
+      },
+      {
+        "topic": "گفت",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+        ]
+      },
+      {
+        "topic": "push",
+        "count": 2,
+        "sources": [
+          "techcrunch-ai"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 5.95,
+        "sample_titles": [
+          "2026 was the year AI pace-quitting became a thing",
+          "Study finds AI chatbots abandon safe medical advice when users push back"
+        ]
+      },
+      {
+        "topic": "users",
+        "count": 2,
+        "sources": [
+          "techcrunch-ai"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 5.95,
+        "sample_titles": [
+          "Popular to-do app Things now works with ChatGPT and Claude",
+          "Study finds AI chatbots abandon safe medical advice when users push back"
         ]
       }
     ]

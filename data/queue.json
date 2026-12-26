@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-26T23:01:42+00:00",
+  "updated_at": "2026-12-26T23:24:31+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -4547,6 +4547,367 @@
       },
       "created_at": "2026-12-26T14:39:44+00:00",
       "updated_at": "2026-12-26T14:39:44+00:00"
+    },
+    {
+      "id": "p_20261226_213a4a",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "tool_for_data_analysis",
+      "entities": [
+        "CSV"
+      ],
+      "title": "خلاصه‌سازی سریع یک فایل CSV کوچک بدون فرمول",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "تو می‌تونی یک فایل CSV غیرحساس را در چند دقیقه با دستورات سادهٔ دستی توصیف کنی، بدون اینکه به اکسل یا اسکریپت‌های پیچیده نیاز داشته باشی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "ستون‌ها را یک‌به‌یک نگاه کن و برای هر ستون یک جملهٔ توصیفی بنویس؛ مثال: «ستون age شامل سن افراد است، مقدارها بین ۲۲ تا ۴۵ هستند».",
+            "سه سؤال کلیدی بپرس: 1) بیشترین مقدار در هر ستون چیست؟ 2) کمترین مقدار چه‌قدر است؟ 3) میانگین (اگر عددی است) چه مقدار می‌شود.",
+            "پاسخ‌ها را با محاسبهٔ دستی یا استفاده از یک ابزار سادهٔ محاسبهٔ آنلاین چک کن؛ برای مثال، جمع مقادیر ستون را بگیری و تقسیم بر تعداد ردیف‌ها کنید."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "نتیجهٔ این کار یک خلاصهٔ متنی است که می‌تونی در گزارش یا ایمیل بفرستی و دیگران بدون دیدن کل فایل، به سرعت اطلاعات کلیدی را درک می‌کنند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261226_213a4a/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#داده",
+        "#آموزش"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.5,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.5,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "all_caps_title",
+            "severity": "medium",
+            "message": "title is all caps"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 99,
+        "char_count": 673,
+        "checked_at": "2026-12-26T23:22:44+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261226_213a4a/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-27T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-26T23:22:44+00:00",
+      "updated_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "p_20261226_8a2229",
+      "language": "en",
+      "type": "short_tip",
+      "angle": "english_tech_phrase",
+      "entities": [],
+      "title": "Boost your tech vocab: “to scale up”",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "One handy English phrase you’ll hear a lot in tech meetings is “to scale up.” It means to increase capacity, performance, or size of a system or process, often to meet higher demand."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Example: “We need to scale up our server infrastructure before the product launch.”"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Identify the bottleneck (e.g., CPU, storage, team size).",
+            "Plan the resources needed to handle the next growth step.",
+            "Implement the changes and monitor performance."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "Scaling up is essential for staying competitive in fast‑moving markets."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261226_8a2229/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#EnglishTech",
+        "#CareerTips"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 64,
+        "char_count": 500,
+        "checked_at": "2026-12-26T23:22:44+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261226_8a2229/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-27T05:22:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-26T23:22:44+00:00",
+      "updated_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "p_20261226_613414",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "challenge_prompt_improve",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "چالش: پرامپت ساده‌تو دو برابر بهتر کن!",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "یک پرامپت پایه‌ای برای تولید متن بده و از تو بخوای با افزودن مخاطب، هدف، قالب و محدودیت، اون رو ارتقا بدی. هدف اینه که تو ببینی چطور جزئیات می‌تونن خروجی رو دقیق‌تر کنند."
+        },
+        {
+          "kind": "code",
+          "text": "Generate a short article about AI."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "مخاطب: مثلاً یک دانشجوی مهندسی نرم‌افزار یا یک کارآفرین نوپا",
+            "هدف: مثلاً توضیح مزایای هوش مصنوعی در بهبود تصمیم‌گیری",
+            "قالب: مقالهٔ ۵۰۰ کلمه‌ای با بخش‌های مقدمه، مزایا، مثال و جمع‌بندی",
+            "محدودیت: استفاده از منابع فارسی و مثال‌های بومی"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا پرامپت ارتقا یافته را در همین پیام بنویس و ببین که چقدر واضح و کاربردی شد. نتایج قبل و بعد را مقایسه کن!"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261226_613414/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#چالش"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.75,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.75,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "too_many_exclamations",
+            "severity": "low",
+            "message": "more than one exclamation mark"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 92,
+        "char_count": 545,
+        "checked_at": "2026-12-26T23:22:44+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261226_613414/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-27T06:19:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-26T23:22:44+00:00",
+      "updated_at": "2026-12-26T23:22:44+00:00"
     },
     {
       "id": "p_20261218_77762d",
