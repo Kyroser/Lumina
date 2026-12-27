@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-27T09:27:53+00:00",
+  "updated_at": "2026-12-27T15:01:13+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-27T09:27:51+00:00",
-  "last_collect_at": "2026-12-27T04:05:03+00:00",
+  "last_collect_at": "2026-12-27T15:01:06+00:00",
   "last_healthcheck_at": "2026-12-27T09:27:51+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -73,7 +73,7 @@
       "groq": 10
     },
     "2026-12-27": {
-      "groq": 8
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -5702,15 +5702,66 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    "2bd14ad39c3521f227eb3a0fae61a05f3a83ce52": {
+      "data": {
+        "title": "کجا از صدای مصنوعی برای ویدیوهای کوتاه استفاده کنیم؟",
+        "type": "tool_of_day",
+        "entities": [
+          "ElevenLabs"
+        ],
+        "angle": "tool_for_voiceover",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "صدای مصنوعی می‌تونه در تولید ویدیوهای کوتاه مثل استوری اینستاگرام، ریلز یا تیزرهای تبلیغاتی زمان‌بر رو کاهش بده. ابزارهایی مثل ElevenLabs می‌تونن متن رو به صدای طبیعی تبدیل کنند و تو چند ثانیه یک نریشن آماده داشته باشید."
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع از صدای مصنوعی استفاده کنیم؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "آموزش‌های کوتاه (مثلاً ۲‑۳ دقیقه) که محتوا واضح و فنی است",
+              "نریشن آزمایشی برای تست اسکریپت قبل از ضبط نهایی",
+              "ویدیوهای داخلی شرکت یا تیم که نیازی به لحن شخصی ندارند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع بهتر است صدای انسانی انتخاب شود؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "محتوای احساسی یا داستان‌محور که نیاز به ارتباط عاطفی دارد",
+              "ویدیوهای برند که باید حس اعتماد و اصالت را منتقل کنند",
+              "مواردی که قوانین محلی (مثلاً حق نشر صدا) یا برچسب‌گذاری محتوا نیاز به شفاف‌سازی دارند"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "اگر از صدای مصنوعی استفاده می‌کنید، حتماً منبع صدا و ابزار را در توضیح ویدیو ذکر کنید تا از نظر قانونی مشکلی پیش نیاید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#صدا",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"کجا از صدای مصنوعی برای ویدیوهای کوتاه استفاده کنیم؟\",\"type\":\"tool_of_day\",\"entities\":[\"ElevenLabs\"],\"angle\":\"tool_for_voiceover\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"صدای مصنوعی می‌تونه در تولید ویدیوهای کوتاه مثل استوری اینستاگرام، ریلز یا تیزرهای تبلیغاتی زمان‌بر رو کاهش بده. ابزارهایی مثل ElevenLabs می‌تونن متن رو به صدای طبیعی تبدیل کنند و تو چند ثانیه یک نریشن آماده داشته باشید.\"},{\"kind\":\"heading\",\"text\":\"چه موقع از صدای مصنوعی استفاده کنیم؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"آموزش‌های کوتاه (مثلاً ۲‑۳ دقیقه) که محتوا واضح و فنی است\",\"نریشن آزمایشی برای تست اسکریپت قبل از ضبط نهایی\",\"ویدیوهای داخلی شرکت یا تیم که نیازی به لحن شخصی ندارند\"]},{\"kind\":\"heading\",\"text\":\"چه موقع بهتر است صدای انسانی انتخاب شود؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"محتوای احساسی یا داستان‌محور که نیاز به ارتباط عاطفی دارد\",\"ویدیوهای برند که باید حس اعتماد و اصالت را منتقل کنند\",\"مواردی که قوانین محلی (مثلاً حق نشر صدا) یا برچسب‌گذاری محتوا نیاز به شفاف‌سازی دارند\"]},{\"kind\":\"quote\",\"text\":\"اگر از صدای مصنوعی استفاده می‌کنید، حتماً منبع صدا و ابزار را در توضیح ویدیو ذکر کنید تا از نظر قانونی مشکلی پیش نیاید.\"}],\"facts\":[],\"hashtags\":[\"#صدا\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-27T15:01:06+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-23T04:39:04+00:00",
       "kind": "ok",
@@ -6004,6 +6055,12 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-27T15:01:06+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6011,43 +6068,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     },
     "deepmind": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
-      "items": 6,
+      "items": 5,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-27T04:05:05+00:00"
+      "checked_at": "2026-12-27T15:01:09+00:00"
     }
   },
   "sources_daily": {
@@ -6414,7 +6471,7 @@
         {
           "source": "deepmind",
           "status": "ok",
-          "items": 0,
+          "items": 1,
           "error": ""
         },
         {
@@ -6426,7 +6483,7 @@
         {
           "source": "techcrunch-ai",
           "status": "ok",
-          "items": 6,
+          "items": 5,
           "error": ""
         },
         {
@@ -6902,7 +6959,7 @@
       ]
     },
     "2026-12-27": {
-      "generated_at": "2026-12-27T04:05:03+00:00",
+      "generated_at": "2026-12-27T15:01:06+00:00",
       "posts": [
         {
           "post_id": "p_20261226_213a4a",
@@ -6961,6 +7018,16 @@
           "title": "پرامپت‌نویسی را مثل سفارش قهوه ساده کنید",
           "platforms": {
             "telegram": "2026-12-27T08:46:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261227_45c5c1",
+          "language": "fa",
+          "angle": "tool_for_voiceover",
+          "title": "کجا از صدای مصنوعی برای ویدیوهای کوتاه استفاده کنیم؟",
+          "platforms": {
+            "telegram": "2026-12-27T15:18:00+00:00"
           },
           "score": 10.0
         }
@@ -8258,7 +8325,7 @@
       }
     },
     "2026-12-27": {
-      "at": "2026-12-27T04:05:03+00:00",
+      "at": "2026-12-27T15:01:06+00:00",
       "generated": [
         {
           "post_id": "p_20261226_213a4a",
@@ -8319,6 +8386,16 @@
             "telegram": "2026-12-27T08:46:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261227_45c5c1",
+          "language": "fa",
+          "angle": "tool_for_voiceover",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-27T15:18:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -8338,7 +8415,7 @@
         "failed": 0,
         "blocked": 0,
         "items": 20,
-        "new_items": 18,
+        "new_items": 19,
         "results": [
           {
             "source": "openai",
@@ -8350,7 +8427,7 @@
           {
             "source": "deepmind",
             "status": "ok",
-            "items": 0,
+            "items": 1,
             "error": "",
             "url": "https://deepmind.google/blog/rss.xml"
           },
@@ -8364,7 +8441,7 @@
           {
             "source": "techcrunch-ai",
             "status": "ok",
-            "items": 6,
+            "items": 5,
             "error": "",
             "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
           },
@@ -8403,8 +8480,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 597,
-    "generated": 64,
+    "collected": 616,
+    "generated": 65,
     "commands": 23
   },
   "daily": {
@@ -8479,7 +8556,7 @@
     },
     "2026-12-27": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       }
     }
   },
@@ -8741,179 +8818,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_1612c0710d",
-      "label": "موضوع داغ: ایران",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «ایران» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد | ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "trend_09b7928b30",
-      "label": "موضوع داغ: بود؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «بود؟» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "trend_e694252bf9",
-      "label": "موضوع داغ: خواهد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «خواهد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری | سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "gap_en_tutorial",
-      "label": "Content gap: tutorial (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "tutorial",
-      "text": "No tutorial post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "tutorial"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "prop_57948311aa",
-      "label": "زاویهٔ منبع: تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با انتشار بیانیه شدید‌الحن کتائب حزب‌الله عراق پس از بازداشت برخی از فرماندهانش، یک هیئت بلندپایه که به دستور علی زیدی، نخست‌وزیر عراق، به تهران رفته بود قصد دارد سفر را نیمه‌کاره تمام کند و به عراق بازگردد. کتائب حزب‌الله از شهروندان خواسته است تا شعاع ۲۵۰ م…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c51kkegpy9jjo?at_medium=RSS&at_campaign=rss",
-      "source_title": "تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "prop_1b39e0a195",
-      "label": "زاویهٔ منبع: نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: نیکول پاشینیان، نخست‌وزیر ارمنستان، با انتشار ویدیوهایی در شبکه‌های اجتماعی در جریان نشست گروه ۲۰ در میامی آمریکا، توجه زیادی را به خود جلب کرد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cq8eewl7g1p7o?at_medium=RSS&at_campaign=rss",
-      "source_title": "نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "prop_4bd3784688",
-      "label": "زاویهٔ منبع: پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اتفاقی غیرمعمول در عمارت‌های متعدد کیم جونگ اون رخ داده است. بر اساس بررسی بی‌بی‌سی، دست‌کم هفت مجموعه از حدود ۲۴ اقامتگاه متعلق به رهبر کره شمالی، که زندگی‌اش تا حد زیادی از دید عموم پنهان است، بین ماه‌های مه و ژوئن بازسازی شده‌اند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/crwyy4l0l5llo?at_medium=RSS&at_campaign=rss",
-      "source_title": "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "prop_2cad632106",
-      "label": "Source angle: US AI regulations, from principles to (a lack of) actions",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "source_title": "US AI regulations, from principles to (a lack of) actions",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "trend_4d07b60e0d",
-      "label": "موضوع داغ: آمریکا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران | ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
     {
       "id": "trend_132fbbc3fd",
       "label": "موضوع داغ: انتشار",
@@ -9326,6 +9230,181 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "prop_8abb74fce8",
+      "label": "زاویهٔ منبع: از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در پایان سال ۲۰۲۶، دولت دونالد ترامپ و مارکو روبیو، وزیر خارجه او که ریشه خانوادگی کوبایی دارد، فشار اقتصادی خفه‌کننده‌ای بر رهبری کوبا به ریاست میگل دیاس کانل وارد می‌کنند تا آن را وادار به تغییر مسیر سیاسی کنند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/crx22dnyw5vdo?at_medium=RSS&at_campaign=rss",
+      "source_title": "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "prop_ab0dcc4488",
+      "label": "زاویهٔ منبع: لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مسعود پزشکیان، رئیس‌جمهور ایران، لایحه بودجه سال ۱۴۰۶ را به مجلس ارائه کرد و گفت که وضعیت «نه جنگ و نه صلح» برنامه‌ریزی برای اداره کشور را با ابهام و مشکل روبه‌رو کرده است. در حالی که دولت در نظر دارد وابستگی بودجه عمومی به درآمد حاصل از صادرات نفت خام را قطع…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cm933l8yevwdo?at_medium=RSS&at_campaign=rss",
+      "source_title": "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "prop_6827a9023c",
+      "label": "زاویهٔ منبع: موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: هم‌زمان با خاکسپاری پیکر فوزیه مجد، آهنگساز و از پیشگامان پژوهش موسیقی نواحی ایران، خبر درگذشت دو هنرمند دیگر، محمود فرهمند، نوازنده و سازنده برجسته تار، و مسعود فردمنش، شاعر و ترانه‌سرای نام‌آشنای موسیقی پاپ، با واکنش گسترده اهالی موسیقی ایران روبه‌رو شد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6x22jgxgk45o?at_medium=RSS&at_campaign=rss",
+      "source_title": "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "prop_2eec73c9b7",
+      "label": "زاویهٔ منبع: چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: چگونه اتحاد جماهیر شوروی، کشوری به این وسعت و قدرت که از ۱۵ جمهوری به رهبری روسیه تشکیل شده بود، ۳۵ سال پیش چنین سریع و غیرمنتظره فروپاشید؟",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c3700ekyj7e2o?at_medium=RSS&at_campaign=rss",
+      "source_title": "چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "prop_b518ea9ac9",
+      "label": "Source angle: Dedicated cryptanalysis safeguards for Gemini",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Dedicated cryptanalysis safeguards for Gemini",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "deepmind",
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "trend_64699c05a6",
+      "label": "موضوع داغ: ایران،",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «ایران،» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است | موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "trend_451c51a792",
+      "label": "موضوع داغ: جنگ",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «جنگ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟ | جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟ | لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "trend_b3ac2e59a3",
+      "label": "موضوع داغ: امنیتی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «امنیتی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "trend_600576bcd6",
+      "label": "موضوع داغ: خارجه",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «خارجه» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟ | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-27T15:01:06+00:00"
     }
   ],
   "owner_inputs": [],
@@ -9557,7 +9636,7 @@
   ],
   "trending": {
     "day": "2026-12-27",
-    "updated_at": "2026-12-27T04:05:03+00:00",
+    "updated_at": "2026-12-27T15:01:06+00:00",
     "topics": [
       {
         "topic": "comments",
@@ -9570,57 +9649,9 @@
         "breaking": false,
         "score": 9.9,
         "sample_titles": [
-          "Ask HN: How Would AI Smell?",
-          "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-          "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)"
-        ]
-      },
-      {
-        "topic": "art",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "The Art of the Holzhausen"
-        ]
-      },
-      {
-        "topic": "ask",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "Popular to-do app Things now works with ChatGPT and Claude",
-          "Ask HN: How Would AI Smell?"
-        ]
-      },
-      {
-        "topic": "offline",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "Why tech made us feel insane this year",
-          "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)"
+          "Asahi Linux Progress Linux 7.4",
+          "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+          "Full Birch and Swinnerton-Dyer Conjecture"
         ]
       },
       {
@@ -9635,12 +9666,12 @@
         "score": 7.0,
         "sample_titles": [
           "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+          "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
           "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
         ]
       },
       {
-        "topic": "شدن",
+        "topic": "ایران،",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -9650,9 +9681,25 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "آیا دریای مرده واقعا در حال مرگ است؟",
+          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
+          "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+        ]
+      },
+      {
+        "topic": "جنگ",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
           "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
-          "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
+          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است"
         ]
       },
       {
@@ -9666,13 +9713,13 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
           "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
           "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
         ]
       },
       {
-        "topic": "اسرائیل",
+        "topic": "امنیتی",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -9682,8 +9729,38 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-          "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد"
+          "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+        ]
+      },
+      {
+        "topic": "خارجه",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+        ]
+      },
+      {
+        "topic": "دارد",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
+          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است"
         ]
       }
     ]
