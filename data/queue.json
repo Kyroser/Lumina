@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-27T02:34:37+00:00",
+  "updated_at": "2026-12-27T04:05:56+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -4908,6 +4908,356 @@
       },
       "created_at": "2026-12-26T23:22:44+00:00",
       "updated_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "p_20261227_60272f",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_mobile_vs_web",
+      "entities": [],
+      "title": "موبایل یا وب: کدوم برای کارهای هوش مصنوعی راحت‌تره؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هوش مصنوعی امروز توی دو محیط اصلی در دسترسه: اپلیکیشن‌های موبایل و سرویس‌های وب. هر کدوم مزایا و محدودیت‌های خاص خودشون رو دارن که توی کارهای روزمره مثل آپلود فایل، نوشتن متن بلند یا دسترسی سریع می‌تونه فرق ایجاد کنه."
+        },
+        {
+          "kind": "heading",
+          "text": "مقایسه تجربه‌ها"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "📱 موبایل: مناسب برای بارگذاری سریع عکس یا فایل از دوربین، استفاده در لحظه‌ای که دسترسی به کامپیوتر ندارید؛ اما صفحه‌کلید کوچک‌تره و ویرایش متن طولانی ممکنه خسته‌کننده باشه.",
+            "💻 وب: فضای کاری بزرگ‌تر، امکان کشیدن و رها کردن فایل‌های حجیم، ویرایش پیشرفته متن و کد؛ اما نیاز به اتصال اینترنت پایدار و دستگاه دسکتاپ یا لپ‌تاپ دارد."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "به‌دست آوردن بهترین ترکیب معمولاً به نوع کاری که انجام می‌دی بستگی داره. اگر فقط می‌خوای یک تصویر یا صدای کوتاه را سریع پردازش کنی، موبایل کافیست. برای پروژه‌های طولانی مثل نوشتن مقاله یا کدنویسی، وب راحت‌تره."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261227_60272f/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#موبایل_vs_وب"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 120,
+        "char_count": 769,
+        "checked_at": "2026-12-27T04:05:03+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261227_60272f/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-27T07:06:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-27T04:05:03+00:00",
+      "updated_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "p_20261227_1c846e",
+      "language": "en",
+      "type": "guide",
+      "angle": "en_iran_context_guide",
+      "entities": [
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "DeepSeek"
+      ],
+      "title": "How to Choose a Backup AI Tool When Access Is Uncertain",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "If you rely on an AI assistant that suddenly becomes unreachable—because of network blocks, policy changes, or regional restrictions—having a backup plan saves time and protects your work."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Identify a second AI service that offers similar capabilities (e.g., text generation, code help).",
+            "Check the official website or trusted community channels for the latest access status before you start a project.",
+            "Keep a simple local copy of your prompt or code so you can switch tools without losing context."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Avoid risky workarounds like unofficial proxies or cracked versions; they can expose your data to third parties. Instead, use a reputable VPN only if you must, and always verify the connection on the official page of the tool."
+        },
+        {
+          "kind": "quote",
+          "text": "When in doubt, pause and verify the tool’s availability before you invest effort."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261227_1c846e/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AI",
+        "#AccessTips"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 102,
+        "char_count": 805,
+        "checked_at": "2026-12-27T04:05:03+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261227_1c846e/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-27T07:55:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-27T04:05:03+00:00",
+      "updated_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "p_20261227_be2773",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_simply",
+      "entities": [
+        "Prompt Engineering"
+      ],
+      "title": "پرامپت‌نویسی را مثل سفارش قهوه ساده کنید",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "پرامپت‌نویسی یعنی چطور دقیقاً به هوش مصنوعی بگوییم چه کاری می‌خواهیم؛ مثل این که می‌خواهید قهوه‌ای با شیر و شکر بگیرید و به بارستای کافی‌شاپ می‌گویید «یک قهوه لاته با شیر کم‌چرب و یک قاشق شکر لطفاً»."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "دستور واضح: هدف‌تان را به‌صورت کوتاه و مشخص بگویید",
+            "جزئیات مهم: جزئیات کلیدی مثل سبک، طول یا قالب را اضافه کنید",
+            "بازخورد و اصلاح: اگر نتیجه مناسب نیست، پرامپت را کمی تغییر بدهید"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "چرا این مهارت مهمه؟ چون با پرامپت‌نویسی بهتر می‌تونید زمان صرف شده برای جستجو و اصلاح نتایج را کاهش بدید و در پروژه‌های کاری مثل نوشتن گزارش یا کدنویسی، خروجی دقیق‌تری بگیرید."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261227_be2773/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#پرامپت"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 83,
+        "char_count": 551,
+        "checked_at": "2026-12-27T04:05:03+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261227_be2773/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-27T08:46:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-27T04:05:03+00:00",
+      "updated_at": "2026-12-27T04:05:03+00:00"
     },
     {
       "id": "p_20261218_77762d",

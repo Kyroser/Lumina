@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-27T02:34:37+00:00",
+  "updated_at": "2026-12-27T04:05:56+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-27T02:34:36+00:00",
-  "last_collect_at": "2026-12-26T23:22:44+00:00",
+  "last_collect_at": "2026-12-27T04:05:03+00:00",
   "last_healthcheck_at": "2026-12-26T23:01:39+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -73,7 +73,7 @@
       "groq": 10
     },
     "2026-12-27": {
-      "groq": 5
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -5573,27 +5573,138 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    "24bbf7c6c473d1afc509cea6be955094dd7ec77c": {
+      "data": {
+        "title": "موبایل یا وب: کدوم برای کارهای هوش مصنوعی راحت‌تره؟",
+        "type": "comparison",
+        "entities": [],
+        "angle": "compare_mobile_vs_web",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "هوش مصنوعی امروز توی دو محیط اصلی در دسترسه: اپلیکیشن‌های موبایل و سرویس‌های وب. هر کدوم مزایا و محدودیت‌های خاص خودشون رو دارن که توی کارهای روزمره مثل آپلود فایل، نوشتن متن بلند یا دسترسی سریع می‌تونه فرق ایجاد کنه."
+          },
+          {
+            "kind": "heading",
+            "text": "مقایسه تجربه‌ها"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "📱 موبایل: مناسب برای بارگذاری سریع عکس یا فایل از دوربین، استفاده در لحظه‌ای که دسترسی به کامپیوتر ندارید؛ اما صفحه‌کلید کوچک‌تره و ویرایش متن طولانی ممکنه خسته‌کننده باشه.",
+              "💻 وب: فضای کاری بزرگ‌تر، امکان کشیدن و رها کردن فایل‌های حجیم، ویرایش پیشرفته متن و کد؛ اما نیاز به اتصال اینترنت پایدار و دستگاه دسکتاپ یا لپ‌تاپ دارد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌دست آوردن بهترین ترکیب معمولاً به نوع کاری که انجام می‌دی بستگی داره. اگر فقط می‌خوای یک تصویر یا صدای کوتاه را سریع پردازش کنی، موبایل کافیست. برای پروژه‌های طولانی مثل نوشتن مقاله یا کدنویسی، وب راحت‌تره."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#موبایل_vs_وب"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"موبایل یا وب: کدوم برای کارهای هوش مصنوعی راحت‌تره؟\",\"type\":\"comparison\",\"entities\":[],\"angle\":\"compare_mobile_vs_web\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"هوش مصنوعی امروز توی دو محیط اصلی در دسترسه: اپلیکیشن‌های موبایل و سرویس‌های وب. هر کدوم مزایا و محدودیت‌های خاص خودشون رو دارن که توی کارهای روزمره مثل آپلود فایل، نوشتن متن بلند یا دسترسی سریع می‌تونه فرق ایجاد کنه.\"},{\"kind\":\"heading\",\"text\":\"مقایسه تجربه‌ها\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"📱 موبایل: مناسب برای بارگذاری سریع عکس یا فایل از دوربین، استفاده در لحظه‌ای که دسترسی به کامپیوتر ندارید؛ اما صفحه‌کلید کوچک‌تره و ویرایش متن طولانی ممکنه خسته‌کننده باشه.\" ,\"💻 وب: فضای کاری بزرگ‌تر، امکان کشیدن و رها کردن فایل‌های حجیم، ویرایش پیشرفته متن و کد؛ اما نیاز به اتصال اینترنت پایدار و دستگاه دسکتاپ یا لپ‌تاپ دارد.\"]},{\"kind\":\"paragraph\",\"text\":\"به‌دست آوردن بهترین ترکیب معمولاً به نوع کاری که انجام می‌دی بستگی داره. اگر فقط می‌خوای یک تصویر یا صدای کوتاه را سریع پردازش کنی، موبایل کافیست. برای پروژه‌های طولانی مثل نوشتن مقاله یا کدنویسی، وب راحت‌تره.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#موبایل_vs_وب\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    "53f72f1efd0d2da3056fda7ef7991889496c5934": {
+      "data": {
+        "title": "How to Choose a Backup AI Tool When Access Is Uncertain",
+        "type": "guide",
+        "entities": [
+          "ChatGPT",
+          "Gemini",
+          "Claude",
+          "DeepSeek"
+        ],
+        "angle": "en_iran_context_guide",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "If you rely on an AI assistant that suddenly becomes unreachable—because of network blocks, policy changes, or regional restrictions—having a backup plan saves time and protects your work."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Identify a second AI service that offers similar capabilities (e.g., text generation, code help).",
+              "Check the official website or trusted community channels for the latest access status before you start a project.",
+              "Keep a simple local copy of your prompt or code so you can switch tools without losing context."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Avoid risky workarounds like unofficial proxies or cracked versions; they can expose your data to third parties. Instead, use a reputable VPN only if you must, and always verify the connection on the official page of the tool."
+          },
+          {
+            "kind": "quote",
+            "text": "When in doubt, pause and verify the tool’s availability before you invest effort."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AI",
+          "#AccessTips"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"How to Choose a Backup AI Tool When Access Is Uncertain\",\"type\":\"guide\",\"entities\":[\"ChatGPT\",\"Gemini\",\"Claude\",\"DeepSeek\"],\"angle\":\"en_iran_context_guide\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"If you rely on an AI assistant that suddenly becomes unreachable—because of network blocks, policy changes, or regional restrictions—having a backup plan saves time and protects your work.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Identify a second AI service that offers similar capabilities (e.g., text generation, code help).\",\"Check the official website or trusted community channels for the latest access status before you start a project.\",\"Keep a simple local copy of your prompt or code so you can switch tools without losing context.\"]},{\"kind\":\"paragraph\",\"text\":\"Avoid risky workarounds like unofficial proxies or cracked versions; they can expose your data to third parties. Instead, use a reputable VPN only if you must, and always verify the connection on the official page of the tool.\"},{\"kind\":\"quote\",\"text\":\"When in doubt, pause and verify the tool’s availability before you invest effort.\"}],\"facts\":[],\"hashtags\":[\"#AI\",\"#AccessTips\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    "de833272613e0551c181efcfa966ad32605092fc": {
+      "data": {
+        "title": "پرامپت‌نویسی را مثل سفارش قهوه ساده کنید",
+        "type": "explainer",
+        "entities": [
+          "Prompt Engineering"
+        ],
+        "angle": "explain_simply",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "پرامپت‌نویسی یعنی چطور دقیقاً به هوش مصنوعی بگوییم چه کاری می‌خواهیم؛ مثل این که می‌خواهید قهوه‌ای با شیر و شکر بگیرید و به بارستای کافی‌شاپ می‌گویید «یک قهوه لاته با شیر کم‌چرب و یک قاشق شکر لطفاً»."
+          },
+          "",
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دستور واضح: هدف‌تان را به‌صورت کوتاه و مشخص بگویید",
+              "جزئیات مهم: جزئیات کلیدی مثل سبک، طول یا قالب را اضافه کنید",
+              "بازخورد و اصلاح: اگر نتیجه مناسب نیست، پرامپت را کمی تغییر بدهید"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "چرا این مهارت مهمه؟ چون با پرامپت‌نویسی بهتر می‌تونید زمان صرف شده برای جستجو و اصلاح نتایج را کاهش بدید و در پروژه‌های کاری مثل نوشتن گزارش یا کدنویسی، خروجی دقیق‌تری بگیرید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#پرامپت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"پرامپت‌نویسی را مثل سفارش قهوه ساده کنید\",\"type\":\"explainer\",\"entities\":[\"Prompt Engineering\"],\"angle\":\"explain_simply\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"پرامپت‌نویسی یعنی چطور دقیقاً به هوش مصنوعی بگوییم چه کاری می‌خواهیم؛ مثل این که می‌خواهید قهوه‌ای با شیر و شکر بگیرید و به بارستای کافی‌شاپ می‌گویید «یک قهوه لاته با شیر کم‌چرب و یک قاشق شکر لطفاً».\"},\"\",{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دستور واضح: هدف‌تان را به‌صورت کوتاه و مشخص بگویید\",\"جزئیات مهم: جزئیات کلیدی مثل سبک، طول یا قالب را اضافه کنید\",\"بازخورد و اصلاح: اگر نتیجه مناسب نیست، پرامپت را کمی تغییر بدهید\"]},{\"kind\":\"paragraph\",\"text\":\"چرا این مهارت مهمه؟ چون با پرامپت‌نویسی بهتر می‌تونید زمان صرف شده برای جستجو و اصلاح نتایج را کاهش بدید و در پروژه‌های کاری مثل نوشتن گزارش یا کدنویسی، خروجی دقیق‌تری بگیرید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#پرامپت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-27T04:05:03+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-22T21:14:13+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-23T04:39:04+00:00",
       "kind": "ok",
@@ -5875,6 +5986,24 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-27T04:05:03+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-27T04:05:03+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-27T04:05:03+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -5882,43 +6011,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 6,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-26T23:22:46+00:00"
+      "checked_at": "2026-12-27T04:05:05+00:00"
     }
   },
   "sources_daily": {
@@ -6773,7 +6902,7 @@
       ]
     },
     "2026-12-27": {
-      "generated_at": "2026-12-26T23:22:44+00:00",
+      "generated_at": "2026-12-27T04:05:03+00:00",
       "posts": [
         {
           "post_id": "p_20261226_213a4a",
@@ -6804,6 +6933,36 @@
             "telegram": "2026-12-27T06:19:00+00:00"
           },
           "score": 9.75
+        },
+        {
+          "post_id": "p_20261227_60272f",
+          "language": "fa",
+          "angle": "compare_mobile_vs_web",
+          "title": "موبایل یا وب: کدوم برای کارهای هوش مصنوعی راحت‌تره؟",
+          "platforms": {
+            "telegram": "2026-12-27T07:06:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261227_1c846e",
+          "language": "en",
+          "angle": "en_iran_context_guide",
+          "title": "How to Choose a Backup AI Tool When Access Is Uncertain",
+          "platforms": {
+            "telegram": "2026-12-27T07:55:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261227_be2773",
+          "language": "fa",
+          "angle": "explain_simply",
+          "title": "پرامپت‌نویسی را مثل سفارش قهوه ساده کنید",
+          "platforms": {
+            "telegram": "2026-12-27T08:46:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -8099,7 +8258,7 @@
       }
     },
     "2026-12-27": {
-      "at": "2026-12-26T23:22:44+00:00",
+      "at": "2026-12-27T04:05:03+00:00",
       "generated": [
         {
           "post_id": "p_20261226_213a4a",
@@ -8130,6 +8289,36 @@
             "telegram": "2026-12-27T06:19:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261227_60272f",
+          "language": "fa",
+          "angle": "compare_mobile_vs_web",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-27T07:06:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261227_1c846e",
+          "language": "en",
+          "angle": "en_iran_context_guide",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-27T07:55:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261227_be2773",
+          "language": "fa",
+          "angle": "explain_simply",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-27T08:46:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -8214,8 +8403,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 579,
-    "generated": 61,
+    "collected": 597,
+    "generated": 64,
     "commands": 23
   },
   "daily": {
@@ -8290,7 +8479,7 @@
     },
     "2026-12-27": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -8552,183 +8741,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_4bfaf94926",
-      "label": "موضوع داغ: درباره",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «درباره» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد | ولایت فقیه و «صخره ستبر بن‌بست» در نظام حکمرانی",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-25T21:05:34+00:00"
-    },
-    {
-      "id": "trend_d67b61cc5a",
-      "label": "موضوع داغ: آیا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آیا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-25T21:05:34+00:00"
-    },
-    {
-      "id": "trend_038ac79900",
-      "label": "موضوع داغ: انفجار",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «انفجار» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | انفجار دو خودرو کتائب‌ حزب‌الله در عراق، نور نیوز «کشته شدن» ایرج مسجدی را تکذیب کرد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-25T21:05:34+00:00"
-    },
-    {
-      "id": "prop_75019a312e",
-      "label": "زاویهٔ منبع: آیا دریای مرده واقعا در حال مرگ است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دریای مرده، یکی از منحصربه‌فردترین پدیده‌های طبیعی جهان، با سرعتی نگران‌کننده در حال کوچک شدن است. کاهش آب ورودی از رود اردن و برداشت آب برای مصارف صنعتی، سطح این دریاچه بسیار شور را سالانه حدود یک‌ونیم متر پایین می‌برد؛ روندی که به شکل‌گیری فروچاله‌های خطرنا…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cvgye0jq9gqo?at_medium=RSS&at_campaign=rss",
-      "source_title": "آیا دریای مرده واقعا در حال مرگ است؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "prop_089dc19573",
-      "label": "زاویهٔ منبع: سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یکی از کارکنان دولت بریتانیا که پیگیری‌هایش به شناسایی قاتلی منجر شد که جسد دوستش را سه سال در فریزر پنهان کرده بود، می‌گوید این پرونده «تا ابد در ذهنش باقی خواهد ماند».",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqdjjw07w8r9o?at_medium=RSS&at_campaign=rss",
-      "source_title": "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "prop_07b2d36cc3",
-      "label": "Source angle: Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Feared China crackdown on rare earths could slow chip production globally.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source_title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "trend_106e8419a8",
-      "label": "Trending topic: regulation",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «regulation» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: US AI regulations, from principles to (a lack of) actions | 2026 was the year AI pace-quitting became a thing",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "trend_62a0239369",
-      "label": "موضوع داغ: کرده",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آلودگی هوا؛ مدارس تهران حضوری بدون فعالیت ورزشی، مدارس آذربایجان شرقی غیرحضوری | آیا دریای مرده واقعا در حال مرگ است؟ | سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
-    {
-      "id": "trend_4e269d89ef",
-      "label": "موضوع داغ: یکی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «یکی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا دریای مرده واقعا در حال مرگ است؟ | آیا روسیه پشت انفجار یکی از بزرگ‌ترین کارخانه‌های مواد منفجره جهان بود؟ | سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-26T04:26:33+00:00"
-    },
     {
       "id": "trend_1612c0710d",
       "label": "موضوع داغ: ایران",
@@ -9138,6 +9150,182 @@
       "breaking": false,
       "score": 5.95,
       "created_at": "2026-12-26T23:22:44+00:00"
+    },
+    {
+      "id": "prop_973ec5ea89",
+      "label": "زاویهٔ منبع: افسردگی خندان چیست و چگونه شناسایی می‌شود؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: «اگر در ظاهر شاد و خوشحال به نظر می‌رسید، اما در درون رنج می‌کشید، ممکن است به نوعی از افسردگی غیرمعمول مبتلا باشید. بااین‌حال، پنهان کردن احساسات واقعی می‌تواند به سلامت روان آسیب برساند.»",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmx2qgyln19no?at_medium=RSS&at_campaign=rss",
+      "source_title": "افسردگی خندان چیست و چگونه شناسایی می‌شود؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "prop_c9f9d4e9a1",
+      "label": "زاویهٔ منبع: جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اقتصاد کشورهای خلیج فارس قرن‌هاست با دریا پیوند دارد از ماهیگیری و تجارت مروارید گرفته تا صادرات نفت و گاز و تبدیل شدن منطقه به یکی از مراکز اصلی انرژی و تجارت جهانی.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cxnvv36dyq55o?at_medium=RSS&at_campaign=rss",
+      "source_title": "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "prop_ef22fc2dd2",
+      "label": "زاویهٔ منبع: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ای…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جنگ آمریکا و اسرائیل با ایران چطور پایان می‌یابد و آیا اصلاً می‌شود پایانی برایش متصور بود؟ ماری کالدور، استاد ممتاز حکمرانی جهانی در مدرسه اقتصاد لندن، در گفت‌وگویی به بی‌بی‌سی فارسی گفت: «ممکن است توافق‌های موقتی شکل بگیرد، اما به‌خاطر منافع طرف‌های درگیر،…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cw1mmlxn10d5o?at_medium=RSS&at_campaign=rss",
+      "source_title": "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "prop_096d57ee90",
+      "label": "زاویهٔ منبع: مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منت…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یک مقام فلسطینی مطلع به بی‌بی‌سی گفت که ترکیه در هفته‌های پایانی دوره نخست‌وزیری بنیامین نتانیاهو در اسرائیل، به دلیل نگرانی از احتمال ترور، رهبر حماس را تحت تدابیر شدید امنیتی قرار داد و ارتباطات او را محدود کرد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ck1eelw197gdo?at_medium=RSS&at_campaign=rss",
+      "source_title": "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "trend_3129da35a7",
+      "label": "Trending topic: art",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «art» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: In defense of OpenAI’s anti-capitalist poet AI agents | The Art of the Holzhausen",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "trend_36cb8b5f58",
+      "label": "Trending topic: ask",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «ask» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Popular to-do app Things now works with ChatGPT and Claude | Ask HN: How Would AI Smell?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "trend_c758897b05",
+      "label": "Trending topic: offline",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «offline» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Why tech made us feel insane this year | Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "trend_409ffc0453",
+      "label": "موضوع داغ: شدن",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «شدن» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا دریای مرده واقعا در حال مرگ است؟ | جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟ | پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-27T04:05:03+00:00"
+    },
+    {
+      "id": "trend_16bf084cdc",
+      "label": "موضوع داغ: اسرائیل",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اسرائیل» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است | مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-27T04:05:03+00:00"
     }
   ],
   "owner_inputs": [],
@@ -9369,7 +9557,7 @@
   ],
   "trending": {
     "day": "2026-12-27",
-    "updated_at": "2026-12-26T23:22:44+00:00",
+    "updated_at": "2026-12-27T04:05:03+00:00",
     "topics": [
       {
         "topic": "comments",
@@ -9382,73 +9570,109 @@
         "breaking": false,
         "score": 9.9,
         "sample_titles": [
-          "C/C++: Faster Than Light Compiler",
-          "Embrace the suck",
-          "Just 56 neurons drive buffer overflow detection in Qwen3-32B"
+          "Ask HN: How Would AI Smell?",
+          "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+          "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)"
+        ]
+      },
+      {
+        "topic": "art",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "The Art of the Holzhausen"
+        ]
+      },
+      {
+        "topic": "ask",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "Popular to-do app Things now works with ChatGPT and Claude",
+          "Ask HN: How Would AI Smell?"
+        ]
+      },
+      {
+        "topic": "offline",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "Why tech made us feel insane this year",
+          "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)"
         ]
       },
       {
         "topic": "ایران",
-        "count": 2,
+        "count": 3,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 6.0,
+        "score": 7.0,
         "sample_titles": [
+          "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
           "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
           "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
         ]
       },
       {
-        "topic": "خواهد",
-        "count": 2,
+        "topic": "شدن",
+        "count": 3,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 6.0,
+        "score": 7.0,
         "sample_titles": [
-          "سه سال پنهان‌کاری و دروغ؛ راز قتل یک زن در بریتانیا چگونه فاش شد؟",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "وگویی",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "گزارش",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
-          "هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان"
+          "آیا دریای مرده واقعا در حال مرگ است؟",
+          "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
+          "پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟"
         ]
       },
       {
         "topic": "گفت",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
+          "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
+          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+        ]
+      },
+      {
+        "topic": "اسرائیل",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -9459,37 +9683,7 @@
         "score": 6.0,
         "sample_titles": [
           "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "push",
-        "count": 2,
-        "sources": [
-          "techcrunch-ai"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 5.95,
-        "sample_titles": [
-          "2026 was the year AI pace-quitting became a thing",
-          "Study finds AI chatbots abandon safe medical advice when users push back"
-        ]
-      },
-      {
-        "topic": "users",
-        "count": 2,
-        "sources": [
-          "techcrunch-ai"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 5.95,
-        "sample_titles": [
-          "Popular to-do app Things now works with ChatGPT and Claude",
-          "Study finds AI chatbots abandon safe medical advice when users push back"
+          "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد"
         ]
       }
     ]
