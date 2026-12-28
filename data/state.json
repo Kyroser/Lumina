@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-28T00:45:46+00:00",
+  "updated_at": "2026-12-28T04:36:54+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-28T00:45:43+00:00",
-  "last_collect_at": "2026-12-27T15:01:06+00:00",
+  "last_collect_at": "2026-12-28T04:34:45+00:00",
   "last_healthcheck_at": "2026-12-28T00:45:43+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -71,6 +71,9 @@
     },
     "2026-12-27": {
       "groq": 9
+    },
+    "2026-12-28": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -5756,39 +5759,250 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    "4870762831666a363e246ea7e2845c546cefa0b2": {
+      "data": {
+        "title": "نسخه‌ی رایگان Canva برای چه کاربری کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک ابزار طراحی آنلاین است که هم نسخهٔ رایگان و هم پلن‌های پرداختی ارائه می‌دهد. نسخهٔ رایگان امکانات پایه‌ای مثل قالب‌های ساده و ویرایش‌های محدود را در اختیار می‌گذارد."
+          },
+          {
+            "kind": "heading",
+            "text": "کی نسخهٔ رایگان کافی است؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا افراد تازه‌کار که فقط نیاز به یک طراحی ساده برای پست‌های اینستاگرام یا اسلاید دارند",
+              "کارآفرین‌های کوچک که برای تولید محتواهای اولیه به ابزارهای پیش‌فرض کافی است"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "کی ممکن است به پلن پرداختی نیاز داشته باشید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "طراحان حرفه‌ای که به کتابخانهٔ بزرگ قالب‌ها، حذف پس‌زمینه و ابزارهای پیشرفتهٔ برندینگ نیاز دارند",
+              "شرکت‌هایی که می‌خواهند تیمی مشترک کار کنند و دسترسی به فضای ذخیره‌سازی بیشتر و پشتیبانی اختصاصی داشته باشند"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی_گرافیک",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"نسخه‌ی رایگان Canva برای چه کاربری کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک ابزار طراحی آنلاین است که هم نسخهٔ رایگان و هم پلن‌های پرداختی ارائه می‌دهد. نسخهٔ رایگان امکانات پایه‌ای مثل قالب‌های ساده و ویرایش‌های محدود را در اختیار می‌گذارد.\"},{\"kind\":\"heading\",\"text\":\"کی نسخهٔ رایگان کافی است؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا افراد تازه‌کار که فقط نیاز به یک طراحی ساده برای پست‌های اینستاگرام یا اسلاید دارند\",\"کارآفرین‌های کوچک که برای تولید محتواهای اولیه به ابزارهای پیش‌فرض کافی است\"]},{\"kind\":\"heading\",\"text\":\"کی ممکن است به پلن پرداختی نیاز داشته باشید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"طراحان حرفه‌ای که به کتابخانهٔ بزرگ قالب‌ها، حذف پس‌زمینه و ابزارهای پیشرفتهٔ برندینگ نیاز دارند\",\"شرکت‌هایی که می‌خواهند تیمی مشترک کار کنند و دسترسی به فضای ذخیره‌سازی بیشتر و پشتیبانی اختصاصی داشته باشند\"]}],\"facts\":[],\"hashtags\":[\"#طراحی_گرافیک\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    "d438e0b41e8b6d3d4e651000a463dcdb1b922d08": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان Canva برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک سرویس طراحی آنلاین است که هم نسخهٔ رایگان و هم گزینه‌های پولی ارائه می‌دهد. نسخهٔ رایگان ابزارهای پایه مثل قالب‌های ساده و ویرایش‌های محدود رو در اختیار می‌ذاره."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسی می‌تونه با نسخهٔ رایگان کارش رو راه بندازه؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا افراد تازه‌کار که فقط برای پست اینستاگرام یا اسلایدهای ساده نیاز به طراحی دارند",
+              "کارآفرین‌های کوچک که برای محتواهای اولیه به ابزارهای پیش‌فرض کافی است"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع ممکنه به پلن پولی نیاز پیدا کنی؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "طراحان حرفه‌ای که به کتابخانهٔ بزرگ قالب‌ها، حذف پس‌زمینه یا ابزارهای پیشرفتهٔ برندینگ نیاز دارند",
+              "شرکت‌هایی که می‌خواهند تیمی مشترک کار کنند و به فضای ذخیره‌سازی بیشتر یا پشتیبانی اختصاصی دسترسی داشته باشند"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی_گرافیک",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دربارهٔ پلن‌های پولی به‌صورت کلی بیان شده؛ برای جزئیات دقیق بهتره صفحهٔ رسمی Canva رو چک کنند."
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان Canva برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک سرویس طراحی آنلاین است که هم نسخهٔ رایگان و هم گزینه‌های پولی ارائه می‌دهد. نسخهٔ رایگان ابزارهای پایه مثل قالب‌های ساده و ویرایش‌های محدود رو در اختیار می‌ذاره.\"},{\"kind\":\"heading\",\"text\":\"چه کسی می‌تونه با نسخهٔ رایگان کارش رو راه بندازه؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا افراد تازه‌کار که فقط برای پست اینستاگرام یا اسلایدهای ساده نیاز به طراحی دارند\",\"کارآفرین‌های کوچک که برای محتواهای اولیه به ابزارهای پیش‌فرض کافی است\"]},{\"kind\":\"heading\",\"text\":\"چه موقع ممکنه به پلن پولی نیاز پیدا کنی؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"طراحان حرفه‌ای که به کتابخانهٔ بزرگ قالب‌ها، حذف پس‌زمینه یا ابزارهای پیشرفتهٔ برندینگ نیاز دارند\",\"شرکت‌هایی که می‌خواهند تیمی مشترک کار کنند و به فضای ذخیره‌سازی بیشتر یا پشتیبانی اختصاصی دسترسی داشته باشند\"]}] ,\"facts\":[],\"hashtags\":[\"#طراحی_گرافیک\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دربارهٔ پلن‌های پولی به‌صورت کلی بیان شده؛ برای جزئیات دقیق بهتره صفحهٔ رسمی Canva رو چک کنند.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    "ecea37c7d85f5b2ce6ee6727787fa07ed6b1c07e": {
+      "data": {
+        "title": "چگونه تبدیل گفتار به متن و برعکس انجام می‌شود؟",
+        "type": "explainer",
+        "entities": [
+          "Speech Models"
+        ],
+        "angle": "explain_speech_models",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی یک فایل صوتی را به متن تبدیل می‌کنیم (Speech‑to‑Text)، مدل ابتدا صوت را به سیگنال‌های عددی تبدیل می‌کند، سپس با استفاده از شبکه‌های عصبی عمیق الگوهای آوازی را شناسایی می‌کند و در نهایت کلمات را بر پایهٔ دیکشنری و زبان‌شناسی می‌نویسد."
+          },
+          {
+            "kind": "paragraph",
+            "text": "در مسیر برعکس (Text‑to‑Speech) مدل متن را می‌گیرد، ساختار دستوری و معنی را تحلیل می‌کند و سپس با یک سینت‌سایزر صداهای انسانی مصنوعی تولید می‌کند. این صدا می‌تواند جنسیت، لحن و سرعت دلخواه داشته باشد."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "مثال: ضبط یک یادداشت صوتی → متن زیرنویس؛ یا نوشتن متن → صدای پادکست با صدای طبیعی"
+            ],
+            "heading": "مثال‌های کاربردی"
+          },
+          {
+            "kind": "paragraph",
+            "text": "دقت این تبدیل‌ها در نام‌های خاص (مانند نام‌های خارجی یا برندها) و لهجه‌های مختلف کمتر می‌شود؛ چون مدل‌ها بیشتر با داده‌های عمومی آموزش دیده‌اند. برای بهبود نتیجه، می‌توانید نام‌ها را به صورت آوایی بنویسید یا لهجهٔ خود را واضح‌تر تلفظ کنید."
+          },
+          {
+            "kind": "quote",
+            "text": "خطاهای نام‌های خاص و لهجه‌ها معمولاً به دلیل کمبود داده‌های آموزشی مشابه هستند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#گفتار"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه تبدیل گفتار به متن و برعکس انجام می‌شود؟\",\"type\":\"explainer\",\"entities\":[\"Speech Models\"],\"angle\":\"explain_speech_models\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی یک فایل صوتی را به متن تبدیل می‌کنیم (Speech‑to‑Text)، مدل ابتدا صوت را به سیگنال‌های عددی تبدیل می‌کند، سپس با استفاده از شبکه‌های عصبی عمیق الگوهای آوازی را شناسایی می‌کند و در نهایت کلمات را بر پایهٔ دیکشنری و زبان‌شناسی می‌نویسد.\"},{\"kind\":\"paragraph\",\"text\":\"در مسیر برعکس (Text‑to‑Speech) مدل متن را می‌گیرد، ساختار دستوری و معنی را تحلیل می‌کند و سپس با یک سینت‌سایزر صداهای انسانی مصنوعی تولید می‌کند. این صدا می‌تواند جنسیت، لحن و سرعت دلخواه داشته باشد.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"مثال: ضبط یک یادداشت صوتی → متن زیرنویس؛ یا نوشتن متن → صدای پادکست با صدای طبیعی\"],\"heading\":\"مثال‌های کاربردی\"},{\"kind\":\"paragraph\",\"text\":\"دقت این تبدیل‌ها در نام‌های خاص (مانند نام‌های خارجی یا برندها) و لهجه‌های مختلف کمتر می‌شود؛ چون مدل‌ها بیشتر با داده‌های عمومی آموزش دیده‌اند. برای بهبود نتیجه، می‌توانید نام‌ها را به صورت آوایی بنویسید یا لهجهٔ خود را واضح‌تر تلفظ کنید.\"},{\"kind\":\"quote\",\"text\":\"خطاهای نام‌های خاص و لهجه‌ها معمولاً به دلیل کمبود داده‌های آموزشی مشابه هستند.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#گفتار\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    "4c122ab35932122c74b7b37866c65698f0504920": {
+      "data": {
+        "title": "Turn Your Meeting Jotting into Clear Decisions, Actions, and Questions",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "en_meeting_notes",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "After a meeting, the raw notes are often a jumble of thoughts. A quick re‑structuring step can turn that mess into a usable roadmap for the whole team."
+          },
+          {
+            "kind": "heading",
+            "text": "Three‑section format"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Decisions – what was agreed upon, written as a concise statement.",
+              "Action items – specific tasks, each paired with an owner and a due date if possible.",
+              "Open questions – points that need clarification or further discussion before moving forward."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "When you copy your notes into this template, skim them and move each bullet to the appropriate section. Delete any sensitive information like client names or confidential numbers – keep the record safe and shareable."
+          },
+          {
+            "kind": "quote",
+            "text": "A meeting is only as good as the follow‑up actions it produces."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#workflow",
+          "#meetings"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Turn Your Meeting Jotting into Clear Decisions, Actions, and Questions\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"en_meeting_notes\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"After a meeting, the raw notes are often a jumble of thoughts. A quick re‑structuring step can turn that mess into a usable roadmap for the whole team.\"},{\"kind\":\"heading\",\"text\":\"Three‑section format\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Decisions – what was agreed upon, written as a concise statement.\",\"Action items – specific tasks, each paired with an owner and a due date if possible.\",\"Open questions – points that need clarification or further discussion before moving forward.\"]},{\"kind\":\"paragraph\",\"text\":\"When you copy your notes into this template, skim them and move each bullet to the appropriate section. Delete any sensitive information like client names or confidential numbers – keep the record safe and shareable.\"},{\"kind\":\"quote\",\"text\":\"A meeting is only as good as the follow‑up actions it produces.\"}],\"facts\":[],\"hashtags\":[\"#workflow\",\"#meetings\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    "7a677983fe909442e38dbc032dfb12e92f2c0dc8": {
+      "data": {
+        "title": "دو پرامپت، دو خروجی؛ کدوم بهتره؟",
+        "type": "short_tip",
+        "entities": [
+          "ChatGPT",
+          "Claude"
+        ],
+        "angle": "prompt_compare_answers",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "یک درخواست ساده مثل «یک خلاصهٔ دو خطی از مقالهٔ هوش مصنوعی بنویس» را با دو پرامپت متفاوت بده و خروجی‌ها را در جدول زیر بگذار. سپس با معیارهای زیر مقایسه کن:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "دقت: آیا اطلاعات مهم حفظ شده؟",
+              "طول: آیا خلاصه خیلی طولانی یا خیلی کوتاه است؟",
+              "لحن: آیا لحن موردنظر (مثلاً رسمی یا دوستانه) رعایت شده؟",
+              "قابلیت اجرا: آیا می‌توان مستقیماً متن را استفاده کرد یا نیاز به ویرایش دارد؟"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "نمونه جدول مقایسه"
+          },
+          {
+            "kind": "code",
+            "text": "| ابزار | خروجی | نکات |\n|------|--------|------|\n| ChatGPT | خلاصهٔ دقیق، ۲ جمله، لحن رسمی | مناسب برای گزارشات کوتاه |\n| Claude  | خلاصهٔ طولانی‌تر، ۳ جمله، لحن دوستانه | نیاز به کوتاه کردن دارد |"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#پرامپت",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"دو پرامپت، دو خروجی؛ کدوم بهتره؟\",\"type\":\"short_tip\",\"entities\":[\"ChatGPT\",\"Claude\"],\"angle\":\"prompt_compare_answers\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"یک درخواست ساده مثل «یک خلاصهٔ دو خطی از مقالهٔ هوش مصنوعی بنویس» را با دو پرامپت متفاوت بده و خروجی‌ها را در جدول زیر بگذار. سپس با معیارهای زیر مقایسه کن:\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"دقت: آیا اطلاعات مهم حفظ شده؟\",\"طول: آیا خلاصه خیلی طولانی یا خیلی کوتاه است؟\",\"لحن: آیا لحن موردنظر (مثلاً رسمی یا دوستانه) رعایت شده؟\",\"قابلیت اجرا: آیا می‌توان مستقیماً متن را استفاده کرد یا نیاز به ویرایش دارد؟\"]},{\"kind\":\"heading\",\"text\":\"نمونه جدول مقایسه\"},{\"kind\":\"code\",\"text\":\"| ابزار | خروجی | نکات |\\n|------|--------|------|\\n| ChatGPT | خلاصهٔ دقیق، ۲ جمله، لحن رسمی | مناسب برای گزارشات کوتاه |\\n| Claude  | خلاصهٔ طولانی‌تر، ۳ جمله، لحن دوستانه | نیاز به کوتاه کردن دارد |\"}],\"facts\":[],\"hashtags\":[\"#پرامپت\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T04:34:45+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-23T04:39:04+00:00",
       "kind": "ok",
@@ -6058,6 +6272,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T04:34:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T04:34:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T04:34:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T04:34:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T04:34:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6065,43 +6309,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
-      "items": 5,
+      "items": 6,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-27T15:01:09+00:00"
+      "checked_at": "2026-12-28T04:34:47+00:00"
     }
   },
   "sources_daily": {
@@ -6502,84 +6746,59 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-28": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 23,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 6,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-21": {
-      "generated_at": "2026-12-21T11:29:27+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261220_13a2ce",
-          "language": "fa",
-          "angle": "tool_for_transcription",
-          "title": "چند گزینهٔ رایگان برای تبدیل صدا به متن در جلسات و یادداشت‌های صوتی",
-          "platforms": {
-            "telegram": "2026-12-21T04:30:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261220_625048",
-          "language": "en",
-          "angle": "en_common_mistake",
-          "title": "Avoid vague prompts: make your chatbot understand you",
-          "platforms": {
-            "telegram": "2026-12-21T05:21:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261220_da72d6",
-          "language": "fa",
-          "angle": "mistake_to_fix",
-          "title": "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
-          "platforms": {
-            "telegram": "2026-12-21T06:17:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261221_8b67c0",
-          "language": "fa",
-          "angle": "weekend_practice",
-          "title": "تمرین آخر هفته: ویدیو کوتاه با زیرنویس هوشمند بساز",
-          "platforms": {
-            "telegram": "2026-12-21T07:06:00+00:00"
-          },
-          "score": 9.3
-        },
-        {
-          "post_id": "p_20261221_e8f889",
-          "language": "en",
-          "angle": "en_ai_myth",
-          "title": "Myth check: Bigger model isn’t always better",
-          "platforms": {
-            "telegram": "2026-12-21T07:56:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261221_4e816b",
-          "language": "fa",
-          "angle": "career_first_ai_job_skills",
-          "title": "چه مهارت‌هایی برای اولین شغل هوش مصنوعی لازم داری؟",
-          "platforms": {
-            "telegram": "2026-12-21T11:45:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261221_51ed92",
-          "language": "fa",
-          "angle": "compare_chatbot_vs_search",
-          "title": "چت‌بات یا موتور جست‌وجو؟ برای هر سؤال کدام بهتر است",
-          "platforms": {
-            "telegram": "2026-12-21T12:40:00+00:00"
-          },
-          "score": 10.0
-        }
-      ]
-    },
     "2026-12-22": {
       "generated_at": "2026-12-22T15:32:05+00:00",
       "posts": [
@@ -7025,6 +7244,41 @@
           "title": "کجا از صدای مصنوعی برای ویدیوهای کوتاه استفاده کنیم؟",
           "platforms": {
             "telegram": "2026-12-27T15:18:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-28": {
+      "generated_at": "2026-12-28T04:34:45+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261228_c9ad27",
+          "language": "fa",
+          "angle": "explain_speech_models",
+          "title": "چگونه تبدیل گفتار به متن و برعکس انجام می‌شود؟",
+          "platforms": {
+            "telegram": "2026-12-28T04:52:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261228_47044b",
+          "language": "en",
+          "angle": "en_meeting_notes",
+          "title": "Turn Your Meeting Jotting into Clear Decisions, Actions, and Questions",
+          "platforms": {
+            "telegram": "2026-12-28T05:44:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261228_8df592",
+          "language": "fa",
+          "angle": "prompt_compare_answers",
+          "title": "دو پرامپت، دو خروجی؛ کدوم بهتره؟",
+          "platforms": {
+            "telegram": "2026-12-28T06:34:00+00:00"
           },
           "score": 10.0
         }
@@ -8465,6 +8719,111 @@
           }
         ]
       }
+    },
+    "2026-12-28": {
+      "at": "2026-12-28T04:34:45+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261228_c9ad27",
+          "language": "fa",
+          "angle": "explain_speech_models",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-28T04:52:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261228_47044b",
+          "language": "en",
+          "angle": "en_meeting_notes",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-28T05:44:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261228_8df592",
+          "language": "fa",
+          "angle": "prompt_compare_answers",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-28T06:34:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 6,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -8477,8 +8836,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 616,
-    "generated": 65,
+    "collected": 636,
+    "generated": 68,
     "commands": 23
   },
   "daily": {
@@ -8554,6 +8913,11 @@
     "2026-12-27": {
       "planned": {
         "telegram": 7
+      }
+    },
+    "2026-12-28": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -8815,203 +9179,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_132fbbc3fd",
-      "label": "موضوع داغ: انتشار",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «انتشار» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: تنش ایران و عراق؛ گزارش‌ها از سفر نیمه‌کاره هیئت بلندپایه عراقی به تهران | نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "trend_0c49d068bc",
-      "label": "موضوع داغ: حدود",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «حدود» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا دریای مرده واقعا در حال مرگ است؟ | پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "trend_fc5afd5783",
-      "label": "موضوع داغ: زیادی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «زیادی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: نیکول پاشینیان، نخست‌وزیر ارمنستان، چگونه به چهره‌ای پرطرفدار در شبکه‌های اجتماعی تبدیل شد؟ | پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T14:39:44+00:00"
-    },
-    {
-      "id": "prop_6d22cbc8bb",
-      "label": "Source angle: 2026 was the year AI pace-quitting became a thing",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source_title": "2026 was the year AI pace-quitting became a thing",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "prop_bd09c9e326",
-      "label": "Source angle: North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "prop_106ab7f968",
-      "label": "Source angle: Popular to-do app Things now works with ChatGPT and Claude",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "short_tip",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source_title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "trend_d8986b101e",
-      "label": "Trending topic: comments",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: C/C++: Faster Than Light Compiler | Embrace the suck | Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews",
-      "breaking": false,
-      "score": 9.9,
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "trend_90fcf5172e",
-      "label": "موضوع داغ: وگویی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «وگویی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "trend_82ac05cdeb",
-      "label": "موضوع داغ: گزارش",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «گزارش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت | هیولاها، تابوت‌ها و لباس زیر قرمز؛ عجیب‌ترین سنت‌های کریسمس و سال نو در جهان",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "trend_1808e76b50",
-      "label": "موضوع داغ: گفت",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «گفت» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
     {
       "id": "trend_268c7b3d36",
       "label": "Trending topic: push",
@@ -9402,6 +9569,201 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "prop_da888f74b7",
+      "label": "زاویهٔ منبع: آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: افسانه سنگ فلاسفه از مدت‌ها پیش از هری پاتر وجود داشته است. در این گزارش، شش واقعیت تاریخی درباره جست‌وجو برای یافتن این ماده اسرارآمیز را می‌خوانید.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6jrr2d00vy3o?at_medium=RSS&at_campaign=rss",
+      "source_title": "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "prop_7a92fe7a11",
+      "label": "زاویهٔ منبع: بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: شاهدان می‌گویند مردم در ورودی محل شروع به هل دادن کردند که منجر به افتادن و زیر پا له شدن برخی شد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cw80053zmdj9o?at_medium=RSS&at_campaign=rss",
+      "source_title": "بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "prop_71625ead30",
+      "label": "زاویهٔ منبع: درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: گادی آیزنکوت، نخست‌وزیر اسرائیل، در پی وقوع یک اعتراض خشونت‌آمیز دیگر علیه دولتش، از رهبران تمام طیف‌های سیاسی خواست تا مسئولانه رفتار کنند. او اظهار داشت که مردم حق دارند از دیدگاه‌های خود دفاع کنند، اما خواستار برخورد قاطع با کسانی شد که به خشونت دامن می‌زن…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cm2kk5gv35d4o?at_medium=RSS&at_campaign=rss",
+      "source_title": "درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "prop_dde485d31d",
+      "label": "زاویهٔ منبع: دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جنگ ایران نه‌تنها پروازها، هتل‌ها و کسب‌وکارهای دوبی را تحت‌تاثیر قرار داد، بلکه تصویری را که این شهر طی سال‌ها از خود به‌عنوان مقصدی امن، باثبات و دور از تنش‌های سیاسی ساخته بود، با چالشی جدی روبه‌رو کرد. حالا با بازگشت تدریجی پروازها و گردشگران، این پرسش مط…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmq55en04zggo?at_medium=RSS&at_campaign=rss",
+      "source_title": "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "prop_c1039d36bb",
+      "label": "زاویهٔ منبع: هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: زمانی ریکاردو کوارشما را داشتیم که به او «هری پاتر» می‌گفتند و توتی را که «هشتمین پادشاه رم» بود، اما حالا انگار هنر ساختن یک لقب خوب فوتبالی در حال انقراض است .",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c53991jl9vdko?at_medium=RSS&at_campaign=rss",
+      "source_title": "هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "trend_e3a7778ea4",
+      "label": "موضوع داغ: پیش",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «پیش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟ | بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند | دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 9.0,
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "trend_b21bf40f02",
+      "label": "Trending topic: gemini",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «gemini» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Dedicated cryptanalysis safeguards for Gemini | Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:deepmind,techcrunch-ai",
+      "breaking": true,
+      "score": 8.0,
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "trend_29e0cb7b73",
+      "label": "Trending topic: tech",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «tech» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Google says it’s adding guardrails to prevent Gemini from weakening cryptography | Ask HN: Why don't tech workers have a strong union?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "trend_ac03d1f64e",
+      "label": "Trending topic: workers",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «workers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: North Korean crypto hacks are reportedly powered by AI and social engineering | Ask HN: Why don't tech workers have a strong union?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "trend_767f153a6d",
+      "label": "موضوع داغ: بود،",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «بود،» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟ | هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟ | چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-28T04:34:45+00:00"
     }
   ],
   "owner_inputs": [],
@@ -9632,27 +9994,91 @@
     }
   ],
   "trending": {
-    "day": "2026-12-27",
-    "updated_at": "2026-12-27T15:01:06+00:00",
+    "day": "2026-12-28",
+    "updated_at": "2026-12-28T04:34:45+00:00",
     "topics": [
       {
+        "topic": "پیش",
+        "count": 5,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 9.0,
+        "sample_titles": [
+          "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
+          "بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
+          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟"
+        ]
+      },
+      {
         "topic": "comments",
-        "count": 6,
+        "count": 5,
         "sources": [
           "hackernews"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 9.9,
+        "score": 8.9,
         "sample_titles": [
-          "Asahi Linux Progress Linux 7.4",
-          "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-          "Full Birch and Swinnerton-Dyer Conjecture"
+          "Ask HN: Why don't tech workers have a strong union?",
+          "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+          "My Little Software Factory"
         ]
       },
       {
-        "topic": "ایران",
+        "topic": "gemini",
+        "count": 2,
+        "sources": [
+          "deepmind",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 8.0,
+        "sample_titles": [
+          "Dedicated cryptanalysis safeguards for Gemini",
+          "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+        ]
+      },
+      {
+        "topic": "tech",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "Ask HN: Why don't tech workers have a strong union?"
+        ]
+      },
+      {
+        "topic": "workers",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "Ask HN: Why don't tech workers have a strong union?"
+        ]
+      },
+      {
+        "topic": "بود،",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -9662,13 +10088,13 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
-          "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
+          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
+          "هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
+          "چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟"
         ]
       },
       {
-        "topic": "ایران،",
+        "topic": "بیش",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -9678,29 +10104,13 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
-          "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "جنگ",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
-          "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
+          "بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
+          "درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
           "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است"
         ]
       },
       {
-        "topic": "گفت",
+        "topic": "روبه",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -9710,54 +10120,9 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
+          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
           "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
-          "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "امنیتی",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "خارجه",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
-          "هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت"
-        ]
-      },
-      {
-        "topic": "دارد",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
-          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است"
+          "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش"
         ]
       }
     ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T00:45:46+00:00",
+  "updated_at": "2026-12-28T04:36:54+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -5389,6 +5389,359 @@
       },
       "created_at": "2026-12-27T15:01:06+00:00",
       "updated_at": "2026-12-27T15:01:06+00:00"
+    },
+    {
+      "id": "p_20261228_c9ad27",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_speech_models",
+      "entities": [
+        "Speech Models"
+      ],
+      "title": "چگونه تبدیل گفتار به متن و برعکس انجام می‌شود؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "وقتی یک فایل صوتی را به متن تبدیل می‌کنیم (Speech‑to‑Text)، مدل ابتدا صوت را به سیگنال‌های عددی تبدیل می‌کند، سپس با استفاده از شبکه‌های عصبی عمیق الگوهای آوازی را شناسایی می‌کند و در نهایت کلمات را بر پایهٔ دیکشنری و زبان‌شناسی می‌نویسد."
+        },
+        {
+          "kind": "paragraph",
+          "text": "در مسیر برعکس (Text‑to‑Speech) مدل متن را می‌گیرد، ساختار دستوری و معنی را تحلیل می‌کند و سپس با یک سینت‌سایزر صداهای انسانی مصنوعی تولید می‌کند. این صدا می‌تواند جنسیت، لحن و سرعت دلخواه داشته باشد."
+        },
+        {
+          "kind": "paragraph",
+          "text": "دقت این تبدیل‌ها در نام‌های خاص (مانند نام‌های خارجی یا برندها) و لهجه‌های مختلف کمتر می‌شود؛ چون مدل‌ها بیشتر با داده‌های عمومی آموزش دیده‌اند. برای بهبود نتیجه، می‌توانید نام‌ها را به صورت آوایی بنویسید یا لهجهٔ خود را واضح‌تر تلفظ کنید."
+        },
+        {
+          "kind": "quote",
+          "text": "خطاهای نام‌های خاص و لهجه‌ها معمولاً به دلیل کمبود داده‌های آموزشی مشابه هستند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261228_c9ad27/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#گفتار"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 109,
+        "char_count": 758,
+        "checked_at": "2026-12-28T04:34:45+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261228_c9ad27/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-28T04:52:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-28T04:34:45+00:00",
+      "updated_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "p_20261228_47044b",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_meeting_notes",
+      "entities": [],
+      "title": "Turn Your Meeting Jotting into Clear Decisions, Actions, and Questions",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "After a meeting, the raw notes are often a jumble of thoughts. A quick re‑structuring step can turn that mess into a usable roadmap for the whole team."
+        },
+        {
+          "kind": "heading",
+          "text": "Three‑section format"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Decisions – what was agreed upon, written as a concise statement.",
+            "Action items – specific tasks, each paired with an owner and a due date if possible.",
+            "Open questions – points that need clarification or further discussion before moving forward."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "When you copy your notes into this template, skim them and move each bullet to the appropriate section. Delete any sensitive information like client names or confidential numbers – keep the record safe and shareable."
+        },
+        {
+          "kind": "quote",
+          "text": "A meeting is only as good as the follow‑up actions it produces."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261228_47044b/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#workflow",
+        "#meetings"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 90,
+        "char_count": 697,
+        "checked_at": "2026-12-28T04:34:45+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261228_47044b/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-28T05:44:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-28T04:34:45+00:00",
+      "updated_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "p_20261228_8df592",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "prompt_compare_answers",
+      "entities": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "title": "دو پرامپت، دو خروجی؛ کدوم بهتره؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "یک درخواست ساده مثل «یک خلاصهٔ دو خطی از مقالهٔ هوش مصنوعی بنویس» را با دو پرامپت متفاوت بده و خروجی‌ها را در جدول زیر بگذار. سپس با معیارهای زیر مقایسه کن:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "دقت: آیا اطلاعات مهم حفظ شده؟",
+            "طول: آیا خلاصه خیلی طولانی یا خیلی کوتاه است؟",
+            "لحن: آیا لحن موردنظر (مثلاً رسمی یا دوستانه) رعایت شده؟",
+            "قابلیت اجرا: آیا می‌توان مستقیماً متن را استفاده کرد یا نیاز به ویرایش دارد؟"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "heading",
+          "text": "نمونه جدول مقایسه"
+        },
+        {
+          "kind": "code",
+          "text": "| ابزار | خروجی | نکات | |------|--------|------| | ChatGPT | خلاصهٔ دقیق، ۲ جمله، لحن رسمی | مناسب برای گزارشات کوتاه | | Claude | خلاصهٔ طولانی‌تر، ۳ جمله، لحن دوستانه | نیاز به کوتاه کردن دارد |"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261228_8df592/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#پرامپت",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 90,
+        "char_count": 581,
+        "checked_at": "2026-12-28T04:34:45+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261228_8df592/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-28T06:34:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-28T04:34:45+00:00",
+      "updated_at": "2026-12-28T04:34:45+00:00"
     },
     {
       "id": "p_20261218_77762d",
