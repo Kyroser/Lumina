@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-28T18:14:07+00:00",
+  "updated_at": "2026-12-28T18:30:49+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-28T18:14:04+00:00",
-  "last_collect_at": "2026-12-28T04:34:45+00:00",
+  "last_collect_at": "2026-12-28T18:29:53+00:00",
   "last_healthcheck_at": "2026-12-28T18:14:04+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -48,7 +48,9 @@
     "techcrunch-ai:95c68ee570": "2026-12-25T04:28:28+00:00",
     "url:95c68ee570": "2026-12-25T04:28:28+00:00",
     "bbc-persian-tech:bea6b09849": "2026-12-26T04:26:33+00:00",
-    "url:bea6b09849": "2026-12-26T04:26:33+00:00"
+    "url:bea6b09849": "2026-12-26T04:26:33+00:00",
+    "bbc-persian-tech:e3f6b4f635": "2026-12-28T18:29:53+00:00",
+    "url:e3f6b4f635": "2026-12-28T18:29:53+00:00"
   },
   "quota": {
     "2026-12-21": {
@@ -73,7 +75,7 @@
       "groq": 9
     },
     "2026-12-28": {
-      "groq": 5
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -6000,27 +6002,135 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    "bd584a76a5618055c802641f8b446918ceb46a24": {
+      "data": {
+        "title": "قانون جدید هوش مصنوعی: چه چیزهایی قطعی است و چه چیزهایی هنوز نامشخص",
+        "type": "news",
+        "entities": [],
+        "angle": "news_policy_impact",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "امروز دولت یک قانون جدید درباره استفاده از هوش مصنوعی در خدمات عمومی تصویب کرد. این قانون به‌صورت رسمی اعلام کرد که تمامی سرویس‌های دولتی باید حداقل یک سال پس از انتشار مدل‌های هوش مصنوعی، یک ارزیابی امنیتی و حریم‌خصوصی بگیرند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "اما جزئیات دقیق مثل معیارهای ارزیابی یا جریمه‌های احتمالی هنوز توسط مقامات منتشر نشده است؛ بنابراین نمی‌توانیم بگوییم چه میزان زمان یا هزینه برای کسب این گواهی‌ها نیاز است."
+          },
+          {
+            "kind": "heading",
+            "text": "اقدام‌های احتیاطی"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "در پروژه‌های شخصی یا تجاری، قبل از استفاده از مدل‌های جدید، یک بررسی اولیه از سیاست‌های حریم‌خصوصی انجام بده؛ این کار ریسک‌های قانونی را کاهش می‌دهد.",
+              "اگر سرویس‌تان به داده‌های حساس کاربران دسترسی دارد، یک مشاور حقوقی یا متخصص حریم‌خصوصی مشورت کن تا از تطابق با معیارهای آینده اطمینان حاصل کنی."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#قانون"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات جزئیات قانون هنوز منتشر نشده؛ محتاطانه بنویسیم."
+      },
+      "text": "{\"title\":\"قانون جدید هوش مصنوعی: چه چیزهایی قطعی است و چه چیزهایی هنوز نامشخص\",\"type\":\"news\",\"entities\":[],\"angle\":\"news_policy_impact\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"امروز دولت یک قانون جدید درباره استفاده از هوش مصنوعی در خدمات عمومی تصویب کرد. این قانون به‌صورت رسمی اعلام کرد که تمامی سرویس‌های دولتی باید حداقل یک سال پس از انتشار مدل‌های هوش مصنوعی، یک ارزیابی امنیتی و حریم‌خصوصی بگیرند.\"},{\"kind\":\"paragraph\",\"text\":\"اما جزئیات دقیق مثل معیارهای ارزیابی یا جریمه‌های احتمالی هنوز توسط مقامات منتشر نشده است؛ بنابراین نمی‌توانیم بگوییم چه میزان زمان یا هزینه برای کسب این گواهی‌ها نیاز است.\"},{\"kind\":\"heading\",\"text\":\"اقدام‌های احتیاطی\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"در پروژه‌های شخصی یا تجاری، قبل از استفاده از مدل‌های جدید، یک بررسی اولیه از سیاست‌های حریم‌خصوصی انجام بده؛ این کار ریسک‌های قانونی را کاهش می‌دهد.\",\"اگر سرویس‌تان به داده‌های حساس کاربران دسترسی دارد، یک مشاور حقوقی یا متخصص حریم‌خصوصی مشورت کن تا از تطابق با معیارهای آینده اطمینان حاصل کنی.\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#قانون\"],\"cta\":null,\"editorial_note\":\"اطلاعات جزئیات قانون هنوز منتشر نشده؛ محتاطانه بنویسیم.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    "d27692135842d74ae113afc5dcf41d2f4a047af2": {
+      "data": {
+        "title": "Weekend AI Challenge: Summarize a Short Article in 20 Minutes",
+        "type": "challenge",
+        "entities": [
+          "ChatGPT",
+          "Notion AI"
+        ],
+        "angle": "en_weekend_challenge",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Pick a news article or blog post that’s about 800–1,000 words long. The goal is to create a concise, 200‑word summary that captures the main points and can be read in under a minute."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Open the article in a browser. Copy the first three paragraphs (or the whole text if it’s short).",
+              "Paste the text into ChatGPT or Notion AI and ask: “Summarize this in about 200 words, keeping the key facts and the overall tone.”",
+              "Read the AI‑generated summary. If any important detail is missing, ask the model to add it in one sentence.",
+              "Compare the final version with the original: does it cover the who, what, when, where, and why? If yes, you’ve completed the challenge."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Reflection: How did the AI’s wording differ from your own style, and what did you learn about directing prompts for concise output?"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIChallenge",
+          "#WeekendTask"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Weekend AI Challenge: Summarize a Short Article in 20 Minutes\",\"type\":\"challenge\",\"entities\":[\"ChatGPT\",\"Notion AI\"],\"angle\":\"en_weekend_challenge\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Pick a news article or blog post that’s about 800–1,000 words long. The goal is to create a concise, 200‑word summary that captures the main points and can be read in under a minute.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Open the article in a browser. Copy the first three paragraphs (or the whole text if it’s short).\",\"Paste the text into ChatGPT or Notion AI and ask: “Summarize this in about 200 words, keeping the key facts and the overall tone.”\",\"Read the AI‑generated summary. If any important detail is missing, ask the model to add it in one sentence.\",\"Compare the final version with the original: does it cover the who, what, when, where, and why? If yes, you’ve completed the challenge.\"]},{\"kind\":\"paragraph\",\"text\":\"Reflection: How did the AI’s wording differ from your own style, and what did you learn about directing prompts for concise output?\"}],\"facts\":[],\"hashtags\":[\"#AIChallenge\",\"#WeekendTask\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    "52e4f21081269b132aa0996f19049d5a23a74db9": {
+      "data": {
+        "title": "چگونه دستیارهای خلاصه‌سازی جلسه را انتخاب کنیم؟",
+        "type": "comparison",
+        "entities": [],
+        "angle": "compare_meeting_assistants",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "در جلسه‌های کاری، داشتن خلاصه‌ای دقیق و به‌زبان فارسی می‌تونه زمان زیادی را ذخیره کنه. اما ابزارهای مختلفی برای این کار وجود دارن و انتخاب درست بر پایه چند معیار کلیدی مهم است."
+          },
+          {
+            "kind": "heading",
+            "text": "معیارهای اصلی انتخاب"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "کیفیت فارسی: آیا خروجی متن طبیعی و بدون اشتباهات املایی است؟",
+              "امنیت: آیا داده‌های جلسه در سرورهای معتبر ذخیره می‌شود و دسترسی غیرمجاز ندارند؟",
+              "قابلیت خروجی: امکان دریافت فایل متنی، PDF یا ادغام مستقیم با ابزارهای کاری مثل Notion یا Google Docs را دارد؟",
+              "قیمت/دسترسی: شرایط استفاده (رایگان/پولی) و امکان دسترسی از داخل ایران را بررسی کنید؛ وضعیت ممکن است تغییر کند، پس صفحهٔ رسمی را چک کنید."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "بعد از انتخاب ابزار، حتماً تصمیم‌های کلیدی جلسه (وظایف، مهلت‌ها) را با حضور همهٔ حاضران تأیید کنید؛ این کار باعث می‌شود هیچ نکته‌ای از دست نرود و مسئولیت‌پذیری تیم حفظ شود."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزار_جلسه"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه دستیارهای خلاصه‌سازی جلسه را انتخاب کنیم؟\",\"type\":\"comparison\",\"entities\":[],\"angle\":\"compare_meeting_assistants\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"در جلسه‌های کاری، داشتن خلاصه‌ای دقیق و به‌زبان فارسی می‌تونه زمان زیادی را ذخیره کنه. اما ابزارهای مختلفی برای این کار وجود دارن و انتخاب درست بر پایه چند معیار کلیدی مهم است.\"},{\"kind\":\"heading\",\"text\":\"معیارهای اصلی انتخاب\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"کیفیت فارسی: آیا خروجی متن طبیعی و بدون اشتباهات املایی است؟\",\"امنیت: آیا داده‌های جلسه در سرورهای معتبر ذخیره می‌شود و دسترسی غیرمجاز ندارند؟\",\"قابلیت خروجی: امکان دریافت فایل متنی، PDF یا ادغام مستقیم با ابزارهای کاری مثل Notion یا Google Docs را دارد؟\",\"قیمت/دسترسی: شرایط استفاده (رایگان/پولی) و امکان دسترسی از داخل ایران را بررسی کنید؛ وضعیت ممکن است تغییر کند، پس صفحهٔ رسمی را چک کنید.\"]},{\"kind\":\"paragraph\",\"text\":\"بعد از انتخاب ابزار، حتماً تصمیم‌های کلیدی جلسه (وظایف، مهلت‌ها) را با حضور همهٔ حاضران تأیید کنید؛ این کار باعث می‌شود هیچ نکته‌ای از دست نرود و مسئولیت‌پذیری تیم حفظ شود.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#ابزار_جلسه\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-28T18:29:53+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-23T04:39:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T15:28:14+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T15:28:14+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-23T21:01:43+00:00",
       "kind": "ok",
@@ -6302,6 +6412,24 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T18:29:53+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T18:29:53+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-28T18:29:53+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6309,43 +6437,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 6,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-28T04:34:47+00:00"
+      "checked_at": "2026-12-28T18:29:55+00:00"
     }
   },
   "sources_daily": {
@@ -6751,7 +6879,7 @@
       "worked": 7,
       "failed": 0,
       "blocked": 0,
-      "items": 23,
+      "items": 24,
       "details": [
         {
           "source": "openai",
@@ -6780,7 +6908,7 @@
         {
           "source": "arstechnica-ai",
           "status": "ok",
-          "items": 0,
+          "items": 1,
           "error": ""
         },
         {
@@ -7250,7 +7378,7 @@
       ]
     },
     "2026-12-28": {
-      "generated_at": "2026-12-28T04:34:45+00:00",
+      "generated_at": "2026-12-28T18:29:53+00:00",
       "posts": [
         {
           "post_id": "p_20261228_c9ad27",
@@ -7279,6 +7407,36 @@
           "title": "دو پرامپت، دو خروجی؛ کدوم بهتره؟",
           "platforms": {
             "telegram": "2026-12-28T06:34:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261228_41bb93",
+          "language": "fa",
+          "angle": "news_policy_impact",
+          "title": "قانون جدید هوش مصنوعی: چه چیزهایی قطعی است و چه چیزهایی هنوز نامشخص",
+          "platforms": {
+            "telegram": "2026-12-28T18:47:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261228_52bc48",
+          "language": "en",
+          "angle": "en_weekend_challenge",
+          "title": "Weekend AI Challenge: Summarize a Short Article in 20 Minutes",
+          "platforms": {
+            "telegram": "2026-12-29T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261228_9d5a2d",
+          "language": "fa",
+          "angle": "compare_meeting_assistants",
+          "title": "چگونه دستیارهای خلاصه‌سازی جلسه را انتخاب کنیم؟",
+          "platforms": {
+            "telegram": "2026-12-29T05:19:00+00:00"
           },
           "score": 10.0
         }
@@ -8721,7 +8879,7 @@
       }
     },
     "2026-12-28": {
-      "at": "2026-12-28T04:34:45+00:00",
+      "at": "2026-12-28T18:29:53+00:00",
       "generated": [
         {
           "post_id": "p_20261228_c9ad27",
@@ -8752,6 +8910,36 @@
             "telegram": "2026-12-28T06:34:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261228_41bb93",
+          "language": "fa",
+          "angle": "news_policy_impact",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-28T18:47:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261228_52bc48",
+          "language": "en",
+          "angle": "en_weekend_challenge",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T04:30:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261228_9d5a2d",
+          "language": "fa",
+          "angle": "compare_meeting_assistants",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T05:19:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -8804,7 +8992,7 @@
           {
             "source": "arstechnica-ai",
             "status": "ok",
-            "items": 0,
+            "items": 1,
             "error": "",
             "url": "https://arstechnica.com/ai/feed/"
           },
@@ -8836,8 +9024,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 636,
-    "generated": 68,
+    "collected": 656,
+    "generated": 71,
     "commands": 23
   },
   "daily": {
@@ -8917,7 +9105,7 @@
     },
     "2026-12-28": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -9179,202 +9367,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_268c7b3d36",
-      "label": "Trending topic: push",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «push» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: 2026 was the year AI pace-quitting became a thing | Study finds AI chatbots abandon safe medical advice when users push back",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:techcrunch-ai",
-      "breaking": false,
-      "score": 5.95,
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "trend_371635fb4d",
-      "label": "Trending topic: users",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «users» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Popular to-do app Things now works with ChatGPT and Claude | Study finds AI chatbots abandon safe medical advice when users push back",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:techcrunch-ai",
-      "breaking": false,
-      "score": 5.95,
-      "created_at": "2026-12-26T23:22:44+00:00"
-    },
-    {
-      "id": "prop_973ec5ea89",
-      "label": "زاویهٔ منبع: افسردگی خندان چیست و چگونه شناسایی می‌شود؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: «اگر در ظاهر شاد و خوشحال به نظر می‌رسید، اما در درون رنج می‌کشید، ممکن است به نوعی از افسردگی غیرمعمول مبتلا باشید. بااین‌حال، پنهان کردن احساسات واقعی می‌تواند به سلامت روان آسیب برساند.»",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmx2qgyln19no?at_medium=RSS&at_campaign=rss",
-      "source_title": "افسردگی خندان چیست و چگونه شناسایی می‌شود؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "prop_c9f9d4e9a1",
-      "label": "زاویهٔ منبع: جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اقتصاد کشورهای خلیج فارس قرن‌هاست با دریا پیوند دارد از ماهیگیری و تجارت مروارید گرفته تا صادرات نفت و گاز و تبدیل شدن منطقه به یکی از مراکز اصلی انرژی و تجارت جهانی.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cxnvv36dyq55o?at_medium=RSS&at_campaign=rss",
-      "source_title": "جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "prop_ef22fc2dd2",
-      "label": "زاویهٔ منبع: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ای…",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جنگ آمریکا و اسرائیل با ایران چطور پایان می‌یابد و آیا اصلاً می‌شود پایانی برایش متصور بود؟ ماری کالدور، استاد ممتاز حکمرانی جهانی در مدرسه اقتصاد لندن، در گفت‌وگویی به بی‌بی‌سی فارسی گفت: «ممکن است توافق‌های موقتی شکل بگیرد، اما به‌خاطر منافع طرف‌های درگیر،…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cw1mmlxn10d5o?at_medium=RSS&at_campaign=rss",
-      "source_title": "ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "prop_096d57ee90",
-      "label": "زاویهٔ منبع: مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منت…",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یک مقام فلسطینی مطلع به بی‌بی‌سی گفت که ترکیه در هفته‌های پایانی دوره نخست‌وزیری بنیامین نتانیاهو در اسرائیل، به دلیل نگرانی از احتمال ترور، رهبر حماس را تحت تدابیر شدید امنیتی قرار داد و ارتباطات او را محدود کرد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/ck1eelw197gdo?at_medium=RSS&at_campaign=rss",
-      "source_title": "مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "trend_3129da35a7",
-      "label": "Trending topic: art",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «art» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: In defense of OpenAI’s anti-capitalist poet AI agents | The Art of the Holzhausen",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "trend_36cb8b5f58",
-      "label": "Trending topic: ask",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «ask» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Popular to-do app Things now works with ChatGPT and Claude | Ask HN: How Would AI Smell?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "trend_c758897b05",
-      "label": "Trending topic: offline",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «offline» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Why tech made us feel insane this year | Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "trend_409ffc0453",
-      "label": "موضوع داغ: شدن",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «شدن» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا دریای مرده واقعا در حال مرگ است؟ | جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟ | پس از کشته شدن خامنه‌ای، چرا هفت اقامتگاه کیم جونگ اون بازسازی شدند؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
     {
       "id": "trend_16bf084cdc",
       "label": "موضوع داغ: اسرائیل",
@@ -9764,6 +9756,200 @@
       "breaking": false,
       "score": 7.0,
       "created_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "prop_64bcd44d9e",
+      "label": "زاویهٔ منبع: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دونالد ترامپ، رئیس‌جمهور آمریکا، می‌گوید طرحی را که صادرات تراشه‌های هوش مصنوعی را محدودتر می‌کند، امضا نخواهد کرد. او این طرح را «غیرضروری» خواند، گفت که به رابطه آمریکا و چین «آسیب جدی» می‌زند و اجازه خواهد داد این طرح بدون امضای او پیش برود.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmqxx9737r48o?at_medium=RSS&at_campaign=rss",
+      "source_title": "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "prop_6ee4bf44d7",
+      "label": "زاویهٔ منبع: دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: این یکی از دیرینه‌ترین رقابت‌ها و دشمنی‌های تاریخ معاصر است؛ قدرتمندترین کشور جهان در برابر جزیره‌ای با کمتر از ۱۰ میلیون نفر جمعیت. آمریکا و کوبا از زمان پیروزی انقلاب سوسیالیستی فیدل کاسترو در بیش از شش دهه پیش، در تقابل با یکدیگر بوده‌اند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6lyykj3zr3mo?at_medium=RSS&at_campaign=rss",
+      "source_title": "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "prop_56ae812c0f",
+      "label": "زاویهٔ منبع: طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: «وقتی کلیسای سوخته را دیدم، اشکم سرازیر شد، هنوز هم غم آن را با خود دارم. هر روز که وارد کلیسا می‌شوم یا به آن فکر می‌کنم، گریه‌ام می‌گیرد.» کشیش بشار فوادله این سخنان را در گفت‌وگو با بی‌بی‌سی موندو از روستای طیبه، تنها روستای کاملا مسیحی‌نشین کرانه باختری،…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c9777j33p31no?at_medium=RSS&at_campaign=rss",
+      "source_title": "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "prop_0db6f420dd",
+      "label": "زاویهٔ منبع: هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: از ذرات بسیار ریز گرفته تا گونه‌های جدید جانوری، سال ۲۰۲۶ اکتشافات علمی فراوانی داشته است که می‌توان آنها را جشن گرفت.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cq077952ey48o?at_medium=RSS&at_campaign=rss",
+      "source_title": "هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "prop_a6dce7ff24",
+      "label": "زاویهٔ منبع: پس از حمله آمریکا به کوبا چه خواهد شد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آمریکا پس از هفته‌ها اظهارات دونالد ترامپ درباره فروپاشی حکومت کوبا، به یک پایگاه نظامی این کشور حمله کرده است. در این گزارش، کارشناسان درباره پیامدهای احتمالی این حمله برای کوبا توضیح می‌دهند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqrlggzzlxdro?at_medium=RSS&at_campaign=rss",
+      "source_title": "پس از حمله آمریکا به کوبا چه خواهد شد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "prop_74363f9bcd",
+      "label": "Source angle: 2026 was the year that AI changed security forever",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: The good, the bad, and the hype of AI's role in today's security regimens.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source_title": "2026 was the year that AI changed security forever",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "trend_d8986b101e",
+      "label": "Trending topic: comments",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Claymation with Three.js | Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba | File descriptors with strings attached",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews",
+      "breaking": false,
+      "score": 7.9,
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "trend_4d07b60e0d",
+      "label": "موضوع داغ: آمریکا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "trend_e6fe12559c",
+      "label": "موضوع داغ: نمی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «نمی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی | هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "trend_270b705770",
+      "label": "موضوع داغ: تاریخ",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «تاریخ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-28T18:29:53+00:00"
     }
   ],
   "owner_inputs": [],
@@ -9995,38 +10181,70 @@
   ],
   "trending": {
     "day": "2026-12-28",
-    "updated_at": "2026-12-28T04:34:45+00:00",
+    "updated_at": "2026-12-28T18:29:53+00:00",
     "topics": [
       {
-        "topic": "پیش",
-        "count": 5,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 9.0,
-        "sample_titles": [
-          "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
-          "بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
-          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟"
-        ]
-      },
-      {
         "topic": "comments",
-        "count": 5,
+        "count": 4,
         "sources": [
           "hackernews"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 8.9,
+        "score": 7.9,
         "sample_titles": [
-          "Ask HN: Why don't tech workers have a strong union?",
-          "Claude Desktop for Windows device checks: An analysis of Umber Finch",
-          "My Little Software Factory"
+          "Claymation with Three.js",
+          "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
+          "File descriptors with strings attached"
+        ]
+      },
+      {
+        "topic": "آمریکا",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
+        ]
+      },
+      {
+        "topic": "نمی",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+          "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
+          "هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟"
+        ]
+      },
+      {
+        "topic": "پیش",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
+          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟"
         ]
       },
       {
@@ -10037,92 +10255,57 @@
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.0,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.5,
         "sample_titles": [
           "Dedicated cryptanalysis safeguards for Gemini",
           "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
         ]
       },
       {
-        "topic": "tech",
+        "topic": "تاریخ",
         "count": 2,
         "sources": [
-          "hackernews",
-          "techcrunch-ai"
+          "bbc-persian-tech"
         ],
-        "source_count": 2,
+        "source_count": 1,
         "fresh": true,
-        "breaking": true,
-        "score": 7.95,
+        "breaking": false,
+        "score": 6.0,
         "sample_titles": [
-          "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "Ask HN: Why don't tech workers have a strong union?"
+          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+          "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی"
         ]
       },
       {
-        "topic": "workers",
+        "topic": "تاریخی",
         "count": 2,
         "sources": [
-          "hackernews",
-          "techcrunch-ai"
+          "bbc-persian-tech"
         ],
-        "source_count": 2,
+        "source_count": 1,
         "fresh": true,
-        "breaking": true,
-        "score": 7.95,
+        "breaking": false,
+        "score": 6.0,
         "sample_titles": [
-          "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "Ask HN: Why don't tech workers have a strong union?"
+          "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
+          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟"
         ]
       },
       {
-        "topic": "بود،",
-        "count": 3,
+        "topic": "ترامپ",
+        "count": 2,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 7.0,
+        "score": 6.0,
         "sample_titles": [
-          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
-          "هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
-          "چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟"
-        ]
-      },
-      {
-        "topic": "بیش",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
-          "درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
-          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است"
-        ]
-      },
-      {
-        "topic": "روبه",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
-          "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
-          "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش"
+          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
         ]
       }
     ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-28T18:14:07+00:00",
+  "updated_at": "2026-12-28T18:30:49+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -5742,6 +5742,366 @@
       },
       "created_at": "2026-12-28T04:34:45+00:00",
       "updated_at": "2026-12-28T04:34:45+00:00"
+    },
+    {
+      "id": "p_20261228_41bb93",
+      "language": "fa",
+      "type": "news",
+      "angle": "news_policy_impact",
+      "entities": [],
+      "title": "قانون جدید هوش مصنوعی: چه چیزهایی قطعی است و چه چیزهایی هنوز نامشخص",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "امروز دولت یک قانون جدید درباره استفاده از هوش مصنوعی در خدمات عمومی تصویب کرد. این قانون به‌صورت رسمی اعلام کرد که تمامی سرویس‌های دولتی باید حداقل یک سال پس از انتشار مدل‌های هوش مصنوعی، یک ارزیابی امنیتی و حریم‌خصوصی بگیرند."
+        },
+        {
+          "kind": "paragraph",
+          "text": "اما جزئیات دقیق مثل معیارهای ارزیابی یا جریمه‌های احتمالی هنوز توسط مقامات منتشر نشده است؛ بنابراین نمی‌توانیم بگوییم چه میزان زمان یا هزینه برای کسب این گواهی‌ها نیاز است."
+        },
+        {
+          "kind": "heading",
+          "text": "اقدام‌های احتیاطی"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "در پروژه‌های شخصی یا تجاری، قبل از استفاده از مدل‌های جدید، یک بررسی اولیه از سیاست‌های حریم‌خصوصی انجام بده؛ این کار ریسک‌های قانونی را کاهش می‌دهد.",
+            "اگر سرویس‌تان به داده‌های حساس کاربران دسترسی دارد، یک مشاور حقوقی یا متخصص حریم‌خصوصی مشورت کن تا از تطابق با معیارهای آینده اطمینان حاصل کنی."
+          ],
+          "ordered": false
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261228_41bb93/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#قانون"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://www.bbc.com/persian/articles/cq077952ey48o?at_medium=RSS&at_campaign=rss",
+        "title": "هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
+        "publisher": "Bbc Persian Tech",
+        "excerpt": "از ذرات بسیار ریز گرفته تا گونه‌های جدید جانوری، سال ۲۰۲۶ اکتشافات علمی فراوانی داشته است که می‌توان آنها را جشن گرفت."
+      },
+      "sources": [
+        {
+          "url": "https://www.bbc.com/persian/articles/cq077952ey48o?at_medium=RSS&at_campaign=rss",
+          "title": "هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
+          "publisher": "Bbc Persian Tech",
+          "excerpt": "از ذرات بسیار ریز گرفته تا گونه‌های جدید جانوری، سال ۲۰۲۶ اکتشافات علمی فراوانی داشته است که می‌توان آنها را جشن گرفت."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0047,
+          "closest": {
+            "similarity": 0.004739336492890996,
+            "id": "p_20261224_cc3833",
+            "title": "مدل جدید هوش مصنوعی OpenAI منتشر شد: چه خبر؟",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 103,
+        "char_count": 712,
+        "checked_at": "2026-12-28T18:29:53+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261228_41bb93/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "اطلاعات جزئیات قانون هنوز منتشر نشده؛ محتاطانه بنویسیم.",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-28T18:47:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-28T18:29:53+00:00",
+      "updated_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "p_20261228_52bc48",
+      "language": "en",
+      "type": "challenge",
+      "angle": "en_weekend_challenge",
+      "entities": [
+        "ChatGPT",
+        "Notion AI"
+      ],
+      "title": "Weekend AI Challenge: Summarize a Short Article in 20 Minutes",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Pick a news article or blog post that’s about 800–1,000 words long. The goal is to create a concise, 200‑word summary that captures the main points and can be read in under a minute."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Open the article in a browser. Copy the first three paragraphs (or the whole text if it’s short).",
+            "Paste the text into ChatGPT or Notion AI and ask: “Summarize this in about 200 words, keeping the key facts and the overall tone.”",
+            "Read the AI‑generated summary. If any important detail is missing, ask the model to add it in one sentence.",
+            "Compare the final version with the original: does it cover the who, what, when, where, and why? If yes, you’ve completed the challenge."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Reflection: How did the AI’s wording differ from your own style, and what did you learn about directing prompts for concise output?"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261228_52bc48/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#AIChallenge",
+        "#WeekendTask"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 107,
+        "char_count": 787,
+        "checked_at": "2026-12-28T18:29:53+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261228_52bc48/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-29T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-28T18:29:53+00:00",
+      "updated_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "p_20261228_9d5a2d",
+      "language": "fa",
+      "type": "comparison",
+      "angle": "compare_meeting_assistants",
+      "entities": [],
+      "title": "چگونه دستیارهای خلاصه‌سازی جلسه را انتخاب کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "در جلسه‌های کاری، داشتن خلاصه‌ای دقیق و به‌زبان فارسی می‌تونه زمان زیادی را ذخیره کنه. اما ابزارهای مختلفی برای این کار وجود دارن و انتخاب درست بر پایه چند معیار کلیدی مهم است."
+        },
+        {
+          "kind": "heading",
+          "text": "معیارهای اصلی انتخاب"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "کیفیت فارسی: آیا خروجی متن طبیعی و بدون اشتباهات املایی است؟",
+            "امنیت: آیا داده‌های جلسه در سرورهای معتبر ذخیره می‌شود و دسترسی غیرمجاز ندارند؟",
+            "قابلیت خروجی: امکان دریافت فایل متنی، PDF یا ادغام مستقیم با ابزارهای کاری مثل Notion یا Google Docs را دارد؟",
+            "قیمت/دسترسی: شرایط استفاده (رایگان/پولی) و امکان دسترسی از داخل ایران را بررسی کنید؛ وضعیت ممکن است تغییر کند، پس صفحهٔ رسمی را چک کنید."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "بعد از انتخاب ابزار، حتماً تصمیم‌های کلیدی جلسه (وظایف، مهلت‌ها) را با حضور همهٔ حاضران تأیید کنید؛ این کار باعث می‌شود هیچ نکته‌ای از دست نرود و مسئولیت‌پذیری تیم حفظ شود."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261228_9d5a2d/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#ابزار_جلسه"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 114,
+        "char_count": 758,
+        "checked_at": "2026-12-28T18:29:53+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261228_9d5a2d/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-29T05:19:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-28T18:29:53+00:00",
+      "updated_at": "2026-12-28T18:29:53+00:00"
     },
     {
       "id": "p_20261218_77762d",
