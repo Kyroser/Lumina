@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-29T09:23:38+00:00",
+  "updated_at": "2026-12-29T12:00:04+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-29T09:23:35+00:00",
-  "last_collect_at": "2026-12-29T02:45:09+00:00",
+  "last_collect_at": "2026-12-29T11:59:49+00:00",
   "last_healthcheck_at": "2026-12-29T09:23:35+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -75,7 +75,7 @@
       "groq": 8
     },
     "2026-12-29": {
-      "groq": 5
+      "groq": 7
     }
   },
   "llm_cache": {
@@ -6359,21 +6359,97 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    "b2ad36b7e110cc403ce2c20a53a7f159a8fe551c": {
+      "data": {
+        "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "prompt_output_format",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی از مدل هوش مصنوعی می‌خواهی خروجی مشخصی مثل جدول یا سه نکته بگیری، قالب مورد نیاز را در پرامپت بگو. این کار باعث می‌شود مدل دقیق‌تر ساختار را دنبال کند و زمان اصلاحات را کاهش دهد."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "قالب جدول: «به صورت جدول با ستون‌های … و سطرهای …»",
+              "بولت لیست: «سه نکته مهم را به صورت بولت لیست ارائه بده»",
+              "حداکثر ۱۲۰ کلمه: «پاسخ را در ۱۲۰ کلمه یا کمتر بنویس»"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "نتیجه؟ خروجی کمتر ویرایش می‌خواد، زمان تو صرف کار می‌شه نه اصلاح متن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#پرامپت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"prompt_output_format\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی از مدل هوش مصنوعی می‌خواهی خروجی مشخصی مثل جدول یا سه نکته بگیری، قالب مورد نیاز را در پرامپت بگو. این کار باعث می‌شود مدل دقیق‌تر ساختار را دنبال کند و زمان اصلاحات را کاهش دهد.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"قالب جدول: «به صورت جدول با ستون‌های … و سطرهای …»\",\"بولت لیست: «سه نکته مهم را به صورت بولت لیست ارائه بده»\",\"حداکثر ۱۲۰ کلمه: «پاسخ را در ۱۲۰ کلمه یا کمتر بنویس»\"]},{\"kind\":\"paragraph\",\"text\":\"نتیجه؟ خروجی کمتر ویرایش می‌خواد، زمان تو صرف کار می‌شه نه اصلاح متن.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#پرامپت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    "5b605556771fc39dd561fe97ce6d40053f3c36fe": {
+      "data": {
+        "title": "هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره",
+        "type": "comparison",
+        "entities": [],
+        "angle": "compare_ai_vs_template",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "برای کارهای تکراری مثل نوشتن گزارش یا ایمیل، دو گزینه اصلی داریم: استفاده از قالب‌های ثابت یا بهره‌گیری از هوش مصنوعی. هر کدوم مزایا و محدودیت‌های خودشونو دارن."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "قالب آماده: سرعت بالا، ساختار ثابت، خطای کمتر؛ فقط کافی است متن متغیر رو وارد کنی.",
+              "هوش مصنوعی: انعطاف‌پذیری بیشتر، می‌تونه متن را بر پایه داده‌های خاص تو شخصی‌سازی کنه؛ اما ممکنه قالب‌بندی دقیق نداشته باشد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "یک راه ترکیبی می‌تونه بهترین نتیجه رو بده: قالب ثابت رو آماده کن، سپس بخش‌های متغیر مثل مقدمه یا نتایج را با یک مدل هوش مصنوعی مثل چت‌جی‌پی‌تی یا کلود تکمیل کن. اینطوری ساختار ثابت می‌مونه و خلاقیت هم اضافه می‌شه."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "قالب را با فیلدهای «متغیر» مثل {{مقدمه}}، {{نتیجه}} تعریف کن؛",
+              "در هر فیلد، یک پرامپت کوتاه به هوش مصنوعی بده؛",
+              "متن تولید شده را در قالب جایگذاری کن و نهایی‌سازی کن."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "ترکیب قالب و هوش مصنوعی، بهترین راه برای حفظ سازگاری و افزایش بهره‌وری است."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#قالب_آماده"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره\",\"type\":\"comparison\",\"entities\":[],\"angle\":\"compare_ai_vs_template\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"برای کارهای تکراری مثل نوشتن گزارش یا ایمیل، دو گزینه اصلی داریم: استفاده از قالب‌های ثابت یا بهره‌گیری از هوش مصنوعی. هر کدوم مزایا و محدودیت‌های خودشونو دارن.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"قالب آماده: سرعت بالا، ساختار ثابت، خطای کمتر؛ فقط کافی است متن متغیر رو وارد کنی.\",\"هوش مصنوعی: انعطاف‌پذیری بیشتر، می‌تونه متن را بر پایه داده‌های خاص تو شخصی‌سازی کنه؛ اما ممکنه قالب‌بندی دقیق نداشته باشد.\"]},{\"kind\":\"paragraph\",\"text\":\"یک راه ترکیبی می‌تونه بهترین نتیجه رو بده: قالب ثابت رو آماده کن، سپس بخش‌های متغیر مثل مقدمه یا نتایج را با یک مدل هوش مصنوعی مثل چت‌جی‌پی‌تی یا کلود تکمیل کن. اینطوری ساختار ثابت می‌مونه و خلاقیت هم اضافه می‌شه.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"قالب را با فیلدهای «متغیر» مثل {{مقدمه}}، {{نتیجه}} تعریف کن؛\",\"در هر فیلد، یک پرامپت کوتاه به هوش مصنوعی بده؛\",\"متن تولید شده را در قالب جایگذاری کن و نهایی‌سازی کن.\"]},{\"kind\":\"quote\",\"text\":\"ترکیب قالب و هوش مصنوعی، بهترین راه برای حفظ سازگاری و افزایش بهره‌وری است.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#قالب_آماده\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T11:59:49+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-23T21:01:43+00:00",
       "kind": "ok",
@@ -6661,6 +6737,18 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T11:59:49+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T11:59:49+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6668,43 +6756,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-29T02:45:11+00:00"
+      "checked_at": "2026-12-29T11:59:51+00:00"
     }
   },
   "sources_daily": {
@@ -7649,7 +7737,7 @@
       ]
     },
     "2026-12-29": {
-      "generated_at": "2026-12-29T02:45:09+00:00",
+      "generated_at": "2026-12-29T11:59:49+00:00",
       "posts": [
         {
           "post_id": "p_20261229_e4d3a6",
@@ -7678,6 +7766,26 @@
           "title": "برداری‌سازی متن (Embedding)؛ چرا و چه‌کاربردی دارد؟",
           "platforms": {
             "telegram": "2026-12-29T07:44:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261229_e660d7",
+          "language": "fa",
+          "angle": "prompt_output_format",
+          "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
+          "platforms": {
+            "telegram": "2026-12-29T12:19:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261229_5f55fc",
+          "language": "fa",
+          "angle": "compare_ai_vs_template",
+          "title": "هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره",
+          "platforms": {
+            "telegram": "2026-12-29T13:15:00+00:00"
           },
           "score": 10.0
         }
@@ -9255,7 +9363,7 @@
       }
     },
     "2026-12-29": {
-      "at": "2026-12-29T02:45:09+00:00",
+      "at": "2026-12-29T11:59:49+00:00",
       "generated": [
         {
           "post_id": "p_20261229_e4d3a6",
@@ -9284,6 +9392,26 @@
           "score": 10.0,
           "platforms": {
             "telegram": "2026-12-29T07:44:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261229_e660d7",
+          "language": "fa",
+          "angle": "prompt_output_format",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T12:19:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261229_5f55fc",
+          "language": "fa",
+          "angle": "compare_ai_vs_template",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T13:15:00+00:00"
           },
           "needs_verification": true
         }
@@ -9370,8 +9498,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 675,
-    "generated": 74,
+    "collected": 694,
+    "generated": 76,
     "commands": 23
   },
   "daily": {
@@ -9456,7 +9584,7 @@
     },
     "2026-12-29": {
       "planned": {
-        "telegram": 3
+        "telegram": 5
       }
     }
   },
@@ -9718,201 +9846,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_da888f74b7",
-      "label": "زاویهٔ منبع: آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: افسانه سنگ فلاسفه از مدت‌ها پیش از هری پاتر وجود داشته است. در این گزارش، شش واقعیت تاریخی درباره جست‌وجو برای یافتن این ماده اسرارآمیز را می‌خوانید.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6jrr2d00vy3o?at_medium=RSS&at_campaign=rss",
-      "source_title": "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "prop_7a92fe7a11",
-      "label": "زاویهٔ منبع: بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: شاهدان می‌گویند مردم در ورودی محل شروع به هل دادن کردند که منجر به افتادن و زیر پا له شدن برخی شد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cw80053zmdj9o?at_medium=RSS&at_campaign=rss",
-      "source_title": "بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "prop_71625ead30",
-      "label": "زاویهٔ منبع: درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: گادی آیزنکوت، نخست‌وزیر اسرائیل، در پی وقوع یک اعتراض خشونت‌آمیز دیگر علیه دولتش، از رهبران تمام طیف‌های سیاسی خواست تا مسئولانه رفتار کنند. او اظهار داشت که مردم حق دارند از دیدگاه‌های خود دفاع کنند، اما خواستار برخورد قاطع با کسانی شد که به خشونت دامن می‌زن…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cm2kk5gv35d4o?at_medium=RSS&at_campaign=rss",
-      "source_title": "درگیری معترضان حامی نتانیاهو با پلیس اسرائیل؛ ده‌ها نفر مجروح و بیش از صد نفر بازداشت شدند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "prop_dde485d31d",
-      "label": "زاویهٔ منبع: دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جنگ ایران نه‌تنها پروازها، هتل‌ها و کسب‌وکارهای دوبی را تحت‌تاثیر قرار داد، بلکه تصویری را که این شهر طی سال‌ها از خود به‌عنوان مقصدی امن، باثبات و دور از تنش‌های سیاسی ساخته بود، با چالشی جدی روبه‌رو کرد. حالا با بازگشت تدریجی پروازها و گردشگران، این پرسش مط…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmq55en04zggo?at_medium=RSS&at_campaign=rss",
-      "source_title": "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "prop_c1039d36bb",
-      "label": "زاویهٔ منبع: هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: زمانی ریکاردو کوارشما را داشتیم که به او «هری پاتر» می‌گفتند و توتی را که «هشتمین پادشاه رم» بود، اما حالا انگار هنر ساختن یک لقب خوب فوتبالی در حال انقراض است .",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c53991jl9vdko?at_medium=RSS&at_campaign=rss",
-      "source_title": "هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "trend_e3a7778ea4",
-      "label": "موضوع داغ: پیش",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «پیش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟ | بیش از ۲۰ نفر در حادثه ازدحام جمعیت در کامرون پیش از کنسرت تیاکولا، رپر فرانسوی، کشته شدند | دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 9.0,
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "trend_b21bf40f02",
-      "label": "Trending topic: gemini",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «gemini» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Dedicated cryptanalysis safeguards for Gemini | Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:deepmind,techcrunch-ai",
-      "breaking": true,
-      "score": 8.0,
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "trend_29e0cb7b73",
-      "label": "Trending topic: tech",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «tech» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Google says it’s adding guardrails to prevent Gemini from weakening cryptography | Ask HN: Why don't tech workers have a strong union?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "trend_ac03d1f64e",
-      "label": "Trending topic: workers",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «workers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: North Korean crypto hacks are reportedly powered by AI and social engineering | Ask HN: Why don't tech workers have a strong union?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
-    {
-      "id": "trend_767f153a6d",
-      "label": "موضوع داغ: بود،",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «بود،» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟ | هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟ | چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-28T04:34:45+00:00"
-    },
     {
       "id": "prop_64bcd44d9e",
       "label": "زاویهٔ منبع: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
@@ -10302,6 +10235,201 @@
       "breaking": false,
       "score": 7.0,
       "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "prop_48fc171abf",
+      "label": "زاویهٔ منبع: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: از دو سیاستمداری که در اسفند ۱۴۰۴ حمله به ایران را آغاز کردند، یکی در آستانه سال نو میلادی دیگر نخست‌وزیر اسرائیل نیست و دیگری باید از نخستین روزهای سال ۲۰۲۷ با کنگره‌ای در واشنگتن سر و کار داشته باشد که کنترل هر دو مجلس آن را رقبای سیاسی‌اش به دست گرفته‌اند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c8r44r63220zo?at_medium=RSS&at_campaign=rss",
+      "source_title": "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "prop_7df4a91498",
+      "label": "زاویهٔ منبع: سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دونالد ترامپ در کمتر از یک سال و نیم دستور حمله نظامی به سه کشور ایران، ونزوئلا و کوبا را صادر کرده است. تازه‌ترین حمله به کوبا، کشوری در نزدیکی خاک آمریکاست که شمالی‌ترین نقطه آن تنها حدود ۱۷۰ کیلومتر با جنوبی‌ترین نقطه آمریکا فاصله هوایی دارد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cv9881l89e5go?at_medium=RSS&at_campaign=rss",
+      "source_title": "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "prop_ee7f0ead6a",
+      "label": "زاویهٔ منبع: شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: تحقیقات بت‌اینت، شرکت تحلیل داده نشان می‌دهد شماری از کاربران وبسایت شرط‌بندی پیش‌بینی آنلاین پلی‌مارکت، پیش از حملات نظامی آمریکا به کوبا در بامداد دوشنبه به وقت محلی، شرط‌بندی‌هایی انجام داده‌اند که هم سودآور بوده و هم از نظر زمانی بسیار دقیق به نظر می‌رسد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqp99y2n74pmo?at_medium=RSS&at_campaign=rss",
+      "source_title": "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "prop_b74cae336d",
+      "label": "زاویهٔ منبع: چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اگر قرار باشد از ۶۰ سالی که برای بی‌بی‌سی رویدادهای بین‌المللی را پوشش داده‌ام، یک درس اصلی گرفته باشم، این است که نباید تصور کنیم فردا لزوما شبیه دیروز خواهد بود. جهان می‌تواند بدون هیچ هشداری، به‌کلی دگرگون شود.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c9y77gkzrzjgo?at_medium=RSS&at_campaign=rss",
+      "source_title": "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "prop_b518ea9ac9",
+      "label": "Source angle: Dedicated cryptanalysis safeguards for Gemini",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Dedicated cryptanalysis safeguards for Gemini",
+      "tags": [
+        "source",
+        "deepmind"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "deepmind",
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "trend_cea7bda91c",
+      "label": "Trending topic: anthropic",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «anthropic» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | Anthropic removes Claude feature that silently scanned your devices",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "trend_371635fb4d",
+      "label": "Trending topic: users",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «users» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Study finds AI chatbots abandon safe medical advice when users push back | Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "trend_b21d6c0ffb",
+      "label": "موضوع داغ: اند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اند» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟ | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "trend_ff2d18a33c",
+      "label": "موضوع داغ: جهان",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «جهان» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "trend_ef9de31f38",
+      "label": "موضوع داغ: گرفته",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «گرفته» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟ | هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه | چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T11:59:49+00:00"
     }
   ],
   "owner_inputs": [],
@@ -10533,10 +10661,26 @@
   ],
   "trending": {
     "day": "2026-12-29",
-    "updated_at": "2026-12-29T02:45:09+00:00",
+    "updated_at": "2026-12-29T11:59:49+00:00",
     "topics": [
       {
         "topic": "آمریکا",
+        "count": 6,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 10.0,
+        "sample_titles": [
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟"
+        ]
+      },
+      {
+        "topic": "حمله",
         "count": 5,
         "sources": [
           "bbc-persian-tech"
@@ -10546,21 +10690,21 @@
         "breaking": false,
         "score": 9.0,
         "sample_titles": [
-          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
           "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا"
+          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟"
         ]
       },
       {
         "topic": "کوبا",
-        "count": 4,
+        "count": 5,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 8.0,
+        "score": 9.0,
         "sample_titles": [
           "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
           "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
@@ -10568,10 +10712,10 @@
         ]
       },
       {
-        "topic": "security",
+        "topic": "anthropic",
         "count": 2,
         "sources": [
-          "arstechnica-ai",
+          "hackernews",
           "techcrunch-ai"
         ],
         "source_count": 2,
@@ -10579,88 +10723,72 @@
         "breaking": true,
         "score": 7.95,
         "sample_titles": [
-          "2026 was the year that AI changed security forever",
-          "AI’s gift to workers in 2027 could be more security holes to patch"
+          "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "Anthropic removes Claude feature that silently scanned your devices"
         ]
       },
       {
-        "topic": "ترامپ",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
-        ]
-      },
-      {
-        "topic": "حمله",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
-        ]
-      },
-      {
-        "topic": "خواهد",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
-        ]
-      },
-      {
-        "topic": "کرده",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "پس از حمله آمریکا به کوبا چه خواهد شد؟",
-          "چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند"
-        ]
-      },
-      {
-        "topic": "gemini",
+        "topic": "users",
         "count": 2,
         "sources": [
-          "deepmind",
+          "hackernews",
           "techcrunch-ai"
         ],
         "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.5,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
         "sample_titles": [
-          "Dedicated cryptanalysis safeguards for Gemini",
-          "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
+          "Study finds AI chatbots abandon safe medical advice when users push back",
+          "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+        ]
+      },
+      {
+        "topic": "اند",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
+          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+          "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد"
+        ]
+      },
+      {
+        "topic": "جهان",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+          "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟"
+        ]
+      },
+      {
+        "topic": "گرفته",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
+          "هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
+          "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟"
         ]
       }
     ]
