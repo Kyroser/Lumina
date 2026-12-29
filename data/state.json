@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-29T01:58:55+00:00",
+  "updated_at": "2026-12-29T02:46:56+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-29T01:58:53+00:00",
-  "last_collect_at": "2026-12-28T18:29:53+00:00",
+  "last_collect_at": "2026-12-29T02:45:09+00:00",
   "last_healthcheck_at": "2026-12-29T01:58:53+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -73,6 +73,9 @@
     },
     "2026-12-28": {
       "groq": 8
+    },
+    "2026-12-29": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -6125,39 +6128,240 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    "be3cbd38ee73fb9688f03a980435b57ee989a10f": {
+      "data": {
+        "title": "آیا نسخه رایگان چت‌جی‌پی‌تی برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو حالت رایگان و پرداختی داره. نسخه رایگان برای کارهای روزمره مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی کافی است. اما وقتی نیاز به پردازش طولانی، اولویت پاسخ یا دسترسی به مدل‌های پیشرفته‌تر داری، ممکنه به پلن پرداختی نگاه کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسی می‌تونه با نسخه رایگان کارش رو راه بیندازد؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجو یا کارمند که فقط چند پاراگراف یا ایمیل می‌نویسه",
+              "فریلنسرهایی که به سرعت ایده‌گیری می‌خوان",
+              "کسی که برای یادگیری و آزمایش هوش مصنوعی تازه شروع کرده"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع نیاز به نسخه پرداختی پیدا می‌کنید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پروژه‌های بزرگ با حجم متن زیاد یا کدهای پیچیده",
+              "نیاز به سرعت بالاتر و اولویت در صف پردازش",
+              "دسترسی به قابلیت‌های خاص مثل تنظیمات پیشرفته یا ادغام با ابزارهای تجاری"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#چت_جی_پی_تی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخه رایگان چت‌جی‌پی‌تی برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی دو حالت رایگان و پرداختی داره. نسخه رایگان برای کارهای روزمره مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی کافی است. اما وقتی نیاز به پردازش طولانی، اولویت پاسخ یا دسترسی به مدل‌های پیشرفته‌تر داری، ممکنه به پلن پرداختی نگاه کنی.\"},{\"kind\":\"heading\",\"text\":\"چه کسی می‌تونه با نسخه رایگان کارش رو راه بیندازد؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجو یا کارمند که فقط چند پاراگراف یا ایمیل می‌نویسه\",\"فریلنسرهایی که به سرعت ایده‌گیری می‌خوان\",\"کسی که برای یادگیری و آزمایش هوش مصنوعی تازه شروع کرده\"]},{\"kind\":\"heading\",\"text\":\"چه موقع نیاز به نسخه پرداختی پیدا می‌کنید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"پروژه‌های بزرگ با حجم متن زیاد یا کدهای پیچیده\",\"نیاز به سرعت بالاتر و اولویت در صف پردازش\",\"دسترسی به قابلیت‌های خاص مثل تنظیمات پیشرفته یا ادغام با ابزارهای تجاری\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#چت_جی_پی_تی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    "7edf69be06ee966d1f0482e576a9812cf230477a": {
+      "data": {
+        "title": "نسخه رایگان چت‌جی‌پی‌تی کی کافیست؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "به‌نظر می‌رسد چت‌جی‌پی‌تی یک گزینه رایگان و پلن‌های پولی داشته باشد. نسخه رایگان برای کارهای روزانه مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی معمولاً کافی است؛ اما در مواردی که نیاز به پردازش طولانی، اولویت پاسخ یا دسترسی به مدل‌های پیشرفته‌تر دارید، ممکن است به پلن پرداختی فکر کنید."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسانی می‌توانند با نسخه رایگان کار کنند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجو یا کارمند که فقط چند پاراگراف یا ایمیل می‌نویسد",
+              "فریلنسرهایی که به سرعت ایده‌گیری می‌خواهند",
+              "کسی که تازه می‌خواهد هوش مصنوعی را آزمایش کند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی ممکن است به نسخه پولی نیاز داشته باشید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "پروژه‌های بزرگ با حجم متن زیاد یا کدهای پیچیده",
+              "نیاز به سرعت بالاتر و اولویت در صف پردازش",
+              "دسترسی به قابلیت‌های خاص مثل تنظیمات پیشرفته یا ادغام با ابزارهای تجاری"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"نسخه رایگان چت‌جی‌پی‌تی کی کافیست؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"به‌نظر می‌رسد چت‌جی‌پی‌تی یک گزینه رایگان و پلن‌های پولی داشته باشد. نسخه رایگان برای کارهای روزانه مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی معمولاً کافی است؛ اما در مواردی که نیاز به پردازش طولانی، اولویت پاسخ یا دسترسی به مدل‌های پیشرفته‌تر دارید، ممکن است به پلن پرداختی فکر کنید.\"},{\"kind\":\"heading\",\"text\":\"چه کسانی می‌توانند با نسخه رایگان کار کنند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجو یا کارمند که فقط چند پاراگراف یا ایمیل می‌نویسد\",\"فریلنسرهایی که به سرعت ایده‌گیری می‌خواهند\",\"کسی که تازه می‌خواهد هوش مصنوعی را آزمایش کند\"]},{\"kind\":\"heading\",\"text\":\"چه زمانی ممکن است به نسخه پولی نیاز داشته باشید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"پروژه‌های بزرگ با حجم متن زیاد یا کدهای پیچیده\",\"نیاز به سرعت بالاتر و اولویت در صف پردازش\",\"دسترسی به قابلیت‌های خاص مثل تنظیمات پیشرفته یا ادغام با ابزارهای تجاری\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    "75423f61b688841d996310211915cf36eea516bf": {
+      "data": {
+        "title": "یادداشت جلسه را به صورت‌جلسهٔ منظم تبدیل کن",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "prompt_meeting_notes",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "بعد از یک جلسهٔ کاری، اغلب یادداشت‌ها پراکنده و نامرتب می‌مانند. برای اینکه همه بفهمند چه تصمیمی گرفته شد، چه کارهایی باید انجام شود و مسئول هر کدام کیست، می‌تونی یادداشت‌های خام را به سه بخش واضح «تصمیم‌ها»، «کارهای بعدی» و «مسئول‌ها» تقسیم کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چگونه یادداشت‌ها را ساختاردهی کنیم"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "تمام نکات را مرور کن و هر جمله‌ای که به تصمیم نهایی اشاره دارد را زیر عنوان «تصمیم‌ها» بنویس.",
+              "هر اقدام بعدی که باید انجام شود را به صورت یک جملهٔ کوتاه در بخش «کارهای بعدی» لیست کن.",
+              "برای هر کار، نام شخص یا تیمی که مسئول آن است را در ستون «مسئول‌ها» بنویس."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "بعد از تکمیل این سه بخش، یک جدول ساده در برنامهٔ نوت‌برد یا اسناد گوگل بساز و محتوا را در ستون‌های مربوطه قرار بده. سپس با تیم به‌اشتراک بگذار تا همه از پیشرفت مطلع شوند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#محصولیت",
+          "#کارآفرینی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"یادداشت جلسه را به صورت‌جلسهٔ منظم تبدیل کن\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"prompt_meeting_notes\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"بعد از یک جلسهٔ کاری، اغلب یادداشت‌ها پراکنده و نامرتب می‌مانند. برای اینکه همه بفهمند چه تصمیمی گرفته شد، چه کارهایی باید انجام شود و مسئول هر کدام کیست، می‌تونی یادداشت‌های خام را به سه بخش واضح «تصمیم‌ها»، «کارهای بعدی» و «مسئول‌ها» تقسیم کنی.\"},{\"kind\":\"heading\",\"text\":\"چگونه یادداشت‌ها را ساختاردهی کنیم\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"تمام نکات را مرور کن و هر جمله‌ای که به تصمیم نهایی اشاره دارد را زیر عنوان «تصمیم‌ها» بنویس.\",\"هر اقدام بعدی که باید انجام شود را به صورت یک جملهٔ کوتاه در بخش «کارهای بعدی» لیست کن.\",\"برای هر کار، نام شخص یا تیمی که مسئول آن است را در ستون «مسئول‌ها» بنویس.\"]},{\"kind\":\"paragraph\",\"text\":\"بعد از تکمیل این سه بخش، یک جدول ساده در برنامهٔ نوت‌برد یا اسناد گوگل بساز و محتوا را در ستون‌های مربوطه قرار بده. سپس با تیم به‌اشتراک بگذار تا همه از پیشرفت مطلع شوند.\"}],\"facts\":[],\"hashtags\":[\"#محصولیت\",\"#کارآفرینی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    "52fbb0919bad0c4418bfd7da653d0d34115b5bba": {
+      "data": {
+        "title": "5 privacy habits before you paste text into an AI tool",
+        "type": "guide",
+        "entities": [],
+        "angle": "en_privacy_checklist",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "When you copy‑paste content into an AI service, it’s easy to expose personal or confidential information without realizing it. A quick checklist can keep your data safe and your workflow smooth."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Remove names, emails, phone numbers, and any other identifiers from the text before you submit it.",
+              "Use only accounts or services that your organization has approved for data handling and security.",
+              "Review the AI tool’s data‑usage settings – disable logging or data retention if the option exists.",
+              "Never paste full contracts, legal documents, or proprietary code; summarize or redact sensitive sections instead.",
+              "Check the permissions the tool requests (e.g., access to your files or cloud storage) and grant only what’s necessary."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#privacy",
+          "#security"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"5 privacy habits before you paste text into an AI tool\",\"type\":\"guide\",\"entities\":[],\"angle\":\"en_privacy_checklist\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"When you copy‑paste content into an AI service, it’s easy to expose personal or confidential information without realizing it. A quick checklist can keep your data safe and your workflow smooth.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Remove names, emails, phone numbers, and any other identifiers from the text before you submit it.\",\"Use only accounts or services that your organization has approved for data handling and security.\",\"Review the AI tool’s data‑usage settings – disable logging or data retention if the option exists.\",\"Never paste full contracts, legal documents, or proprietary code; summarize or redact sensitive sections instead.\",\"Check the permissions the tool requests (e.g., access to your files or cloud storage) and grant only what’s necessary.\"]}],\"facts\":[],\"hashtags\":[\"#privacy\",\"#security\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    "0854d5809e79b03cb583a7dd642cd372437a0767": {
+      "data": {
+        "title": "برداری‌سازی متن (Embedding)؛ چرا و چه‌کاربردی دارد؟",
+        "type": "explainer",
+        "entities": [
+          "Embedding"
+        ],
+        "angle": "explain_embedding",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "برداری‌سازی متن یا Embedding به معنی تبدیل یک قطعه متن به یک بردار عددی ثابت طول است. هر عدد در این بردار نشان‌دهندهٔ یک ویژگی معنایی است که مدل از متن استخراج می‌کند."
+          },
+          {
+            "kind": "paragraph",
+            "text": "مثال ساده: کلمات «خوشحال» و «شاد» در فضای برداری خیلی به هم نزدیک هستند، در حالی که «خشمگین» دورتر قرار می‌گیرد. این نزدیکی به معنای شباهت معنایی است."
+          },
+          {
+            "kind": "heading",
+            "text": "کاربردهای رایج"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "جست‌وجوی معنایی: با مقایسهٔ بردارهای پرسش و اسناد، می‌توانید نتایجی که بیشترین شباهت معنایی را دارند، پیدا کنید.",
+              "سیستم‌های توصیه‌گر: محصول یا مقاله‌ای که بردارش به درخواست کاربر نزدیک است، به‌عنوان پیشنهاد نمایش داده می‌شود.",
+              "کلاستربندی متن: گروه‌بندی اسناد بر اساس شباهت برداری برای تحلیل محتوا یا ساخت دیتاست."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر می‌خواهید این تکنیک را در پروژهٔ خود امتحان کنید، می‌توانید از کتابخانه‌های متن‌باز مانند Sentence‑Transformers یا مدل‌های آمادهٔ Hugging Face استفاده کنید. فقط کافی است متن را به مدل بدهید و بردار خروجی را بگیرید."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#پردازش_زبان"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"برداری‌سازی متن (Embedding)؛ چرا و چه‌کاربردی دارد؟\",\"type\":\"explainer\",\"entities\":[\"Embedding\"],\"angle\":\"explain_embedding\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"برداری‌سازی متن یا Embedding به معنی تبدیل یک قطعه متن به یک بردار عددی ثابت طول است. هر عدد در این بردار نشان‌دهندهٔ یک ویژگی معنایی است که مدل از متن استخراج می‌کند.\"},{\"kind\":\"paragraph\",\"text\":\"مثال ساده: کلمات «خوشحال» و «شاد» در فضای برداری خیلی به هم نزدیک هستند، در حالی که «خشمگین» دورتر قرار می‌گیرد. این نزدیکی به معنای شباهت معنایی است.\"},{\"kind\":\"heading\",\"text\":\"کاربردهای رایج\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"جست‌وجوی معنایی: با مقایسهٔ بردارهای پرسش و اسناد، می‌توانید نتایجی که بیشترین شباهت معنایی را دارند، پیدا کنید.\",\"سیستم‌های توصیه‌گر: محصول یا مقاله‌ای که بردارش به درخواست کاربر نزدیک است، به‌عنوان پیشنهاد نمایش داده می‌شود.\",\"کلاستربندی متن: گروه‌بندی اسناد بر اساس شباهت برداری برای تحلیل محتوا یا ساخت دیتاست.\"]},{\"kind\":\"paragraph\",\"text\":\"اگر می‌خواهید این تکنیک را در پروژهٔ خود امتحان کنید، می‌توانید از کتابخانه‌های متن‌باز مانند Sentence‑Transformers یا مدل‌های آمادهٔ Hugging Face استفاده کنید. فقط کافی است متن را به مدل بدهید و بردار خروجی را بگیرید.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#پردازش_زبان\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-29T02:45:09+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-23T21:01:43+00:00",
       "kind": "ok",
@@ -6427,6 +6631,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T02:45:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T02:45:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T02:45:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T02:45:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-29T02:45:09+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6434,43 +6668,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
-      "items": 6,
+      "items": 8,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-28T18:29:55+00:00"
+      "checked_at": "2026-12-29T02:45:11+00:00"
     }
   },
   "sources_daily": {
@@ -6921,84 +7155,59 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-29": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 26,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-22": {
-      "generated_at": "2026-12-22T15:32:05+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261221_c54b46",
-          "language": "fa",
-          "angle": "news_tool_update",
-          "title": "ابزار محبوبت به‌روزرسانی شد: چه تغییراتی اعمال شد؟",
-          "platforms": {
-            "telegram": "2026-12-22T04:30:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261221_a6da7a",
-          "language": "en",
-          "angle": "en_workflow_15_minutes",
-          "title": "Summarize a Report in 15 Minutes with AI",
-          "platforms": {
-            "telegram": "2026-12-22T05:25:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261221_a5bf1c",
-          "language": "fa",
-          "angle": "tool_for_transcription",
-          "title": "ابزارهای رایگان تبدیل صدا به متن برای جلسات و یادداشت‌های صوتی",
-          "platforms": {
-            "telegram": "2026-12-22T06:20:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261222_ff7cab",
-          "language": "fa",
-          "angle": "iran_persian_prompt_tips",
-          "title": "پرامپت فارسی بهتر: سه اصل ساده برای خروجی روان",
-          "platforms": {
-            "telegram": "2026-12-22T07:16:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261222_29dccc",
-          "language": "en",
-          "angle": "en_explain_concept",
-          "title": "Understanding AI Hallucinations with a Simple Analogy",
-          "platforms": {
-            "telegram": "2026-12-22T08:07:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261222_08e476",
-          "language": "fa",
-          "angle": "weekend_practice",
-          "title": "یک تمرین سرگرم‌کننده آخر هفته: صدای متن خودتو بساز!",
-          "platforms": {
-            "telegram": "2026-12-22T15:50:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261222_f4cba1",
-          "language": "fa",
-          "angle": "tool_for_research_papers",
-          "title": "چگونه با هوش مصنوعی مقاله علمی‌ات را به‌صورت ایمن خلاصه کنی",
-          "platforms": {
-            "telegram": "2026-12-22T16:42:00+00:00"
-          },
-          "score": 9.45
-        }
-      ]
-    },
     "2026-12-23": {
       "generated_at": "2026-12-23T15:28:14+00:00",
       "posts": [
@@ -7434,6 +7643,41 @@
           "title": "چگونه دستیارهای خلاصه‌سازی جلسه را انتخاب کنیم؟",
           "platforms": {
             "telegram": "2026-12-29T05:19:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-29": {
+      "generated_at": "2026-12-29T02:45:09+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261229_e4d3a6",
+          "language": "fa",
+          "angle": "prompt_meeting_notes",
+          "title": "یادداشت جلسه را به صورت‌جلسهٔ منظم تبدیل کن",
+          "platforms": {
+            "telegram": "2026-12-29T06:05:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261229_d6cb7a",
+          "language": "en",
+          "angle": "en_privacy_checklist",
+          "title": "5 privacy habits before you paste text into an AI tool",
+          "platforms": {
+            "telegram": "2026-12-29T06:51:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261229_3c0eb4",
+          "language": "fa",
+          "angle": "explain_embedding",
+          "title": "برداری‌سازی متن (Embedding)؛ چرا و چه‌کاربردی دارد؟",
+          "platforms": {
+            "telegram": "2026-12-29T07:44:00+00:00"
           },
           "score": 10.0
         }
@@ -9009,6 +9253,111 @@
           }
         ]
       }
+    },
+    "2026-12-29": {
+      "at": "2026-12-29T02:45:09+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261229_e4d3a6",
+          "language": "fa",
+          "angle": "prompt_meeting_notes",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T06:05:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261229_d6cb7a",
+          "language": "en",
+          "angle": "en_privacy_checklist",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T06:51:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261229_3c0eb4",
+          "language": "fa",
+          "angle": "explain_embedding",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-29T07:44:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 19,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -9021,8 +9370,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 656,
-    "generated": 71,
+    "collected": 675,
+    "generated": 74,
     "commands": 23
   },
   "daily": {
@@ -9103,6 +9452,11 @@
     "2026-12-28": {
       "planned": {
         "telegram": 6
+      }
+    },
+    "2026-12-29": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -9364,201 +9718,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_16bf084cdc",
-      "label": "موضوع داغ: اسرائیل",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «اسرائیل» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ماری کالدور، استاد مدرسه اقتصاد لندن: به دلیل منافع طرف‌های درگیر، پایان دادن به جنگ آمریکا و ایران دشوار است | مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-27T04:05:03+00:00"
-    },
-    {
-      "id": "prop_8abb74fce8",
-      "label": "زاویهٔ منبع: از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در پایان سال ۲۰۲۶، دولت دونالد ترامپ و مارکو روبیو، وزیر خارجه او که ریشه خانوادگی کوبایی دارد، فشار اقتصادی خفه‌کننده‌ای بر رهبری کوبا به ریاست میگل دیاس کانل وارد می‌کنند تا آن را وادار به تغییر مسیر سیاسی کنند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/crx22dnyw5vdo?at_medium=RSS&at_campaign=rss",
-      "source_title": "از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "prop_ab0dcc4488",
-      "label": "زاویهٔ منبع: لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مسعود پزشکیان، رئیس‌جمهور ایران، لایحه بودجه سال ۱۴۰۶ را به مجلس ارائه کرد و گفت که وضعیت «نه جنگ و نه صلح» برنامه‌ریزی برای اداره کشور را با ابهام و مشکل روبه‌رو کرده است. در حالی که دولت در نظر دارد وابستگی بودجه عمومی به درآمد حاصل از صادرات نفت خام را قطع…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cm933l8yevwdo?at_medium=RSS&at_campaign=rss",
-      "source_title": "لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "prop_6827a9023c",
-      "label": "زاویهٔ منبع: موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: هم‌زمان با خاکسپاری پیکر فوزیه مجد، آهنگساز و از پیشگامان پژوهش موسیقی نواحی ایران، خبر درگذشت دو هنرمند دیگر، محمود فرهمند، نوازنده و سازنده برجسته تار، و مسعود فردمنش، شاعر و ترانه‌سرای نام‌آشنای موسیقی پاپ، با واکنش گسترده اهالی موسیقی ایران روبه‌رو شد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6x22jgxgk45o?at_medium=RSS&at_campaign=rss",
-      "source_title": "موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "prop_2eec73c9b7",
-      "label": "زاویهٔ منبع: چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: چگونه اتحاد جماهیر شوروی، کشوری به این وسعت و قدرت که از ۱۵ جمهوری به رهبری روسیه تشکیل شده بود، ۳۵ سال پیش چنین سریع و غیرمنتظره فروپاشید؟",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c3700ekyj7e2o?at_medium=RSS&at_campaign=rss",
-      "source_title": "چرا اتحاد جماهیر شوروی ناگهان فروپاشید؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "prop_b518ea9ac9",
-      "label": "Source angle: Dedicated cryptanalysis safeguards for Gemini",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Dedicated cryptanalysis safeguards for Gemini",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source_title": "Dedicated cryptanalysis safeguards for Gemini",
-      "source": "deepmind",
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "trend_64699c05a6",
-      "label": "موضوع داغ: ایران،",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «ایران،» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است | موسیقی ایران در سوگ فوزیه مجد، محمود فرهمند و مسعود فردمنش | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "trend_451c51a792",
-      "label": "موضوع داغ: جنگ",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «جنگ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟ | جنگ با ایران چه نقاط ضعفی از کشورهای خلیج فارس را آشکار کرد؟ | لایحه بودجه ۱۴۰۶؛ پزشکیان: وضعیت نه جنگ و نه صلح برنامه‌ریزی را دشوار کرده است",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "trend_b3ac2e59a3",
-      "label": "موضوع داغ: امنیتی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «امنیتی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: مقام فلسطینی: ترکیه، به دلیل نگرانی از ترور خلیل الحیه توسط اسرائیل او را به مکانی حفاظت‌شده منتقل کرد | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
-    {
-      "id": "trend_600576bcd6",
-      "label": "موضوع داغ: خارجه",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «خارجه» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از آموزش نظامی کودکان تا جنگ چریکی؛ کوبا چگونه برای مقابله با آمریکا آماده می‌شود؟ | هیئت بلندپایه عراق پس از سفر به تهران به بغداد بازگشت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-27T15:01:06+00:00"
-    },
     {
       "id": "prop_da888f74b7",
       "label": "زاویهٔ منبع: آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
@@ -9947,6 +10106,202 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "prop_f0a97a01ed",
+      "label": "زاویهٔ منبع: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دلایلی که رئیس‌جمهور آمریکا برای این حمله ارائه کرده است، در هفته‌های آینده محک خواهد خورد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6jrr8ryn0lqo?at_medium=RSS&at_campaign=rss",
+      "source_title": "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "prop_29590e3d8a",
+      "label": "زاویهٔ منبع: تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در پی حمله ارتش آمریکا به هاوانا، پایتخت کوبا، تظاهرات اعتراضی متعددی در شهرهای مختلف جهان برگزار شده است. شماری از معترضان با تجمع در مقابل سفارتخانه‌های آمریکا، مخالفت خود را با این حمله اعلام کردند. تصاویر منتشرشده از این تجمع‌ها، صحنه‌هایی از اعتراضات در…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6vggplmepx2o?at_medium=RSS&at_campaign=rss",
+      "source_title": "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "prop_33fd2edefc",
+      "label": "زاویهٔ منبع: چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: چهار تبعه خارجی زندانی در ایران، با انتشار نامه‌ای مشترک از وضعیت وخیمشان در زندان نوشتند و از جامعه جهانی خواستند تا زمینه آزادی فوری آنها را فراهم کنند. کریگ و لیندزی فورمن، زوج بریتانیایی زندانی در ایران این درخواست را در نامه‌ای مطرح کرده‌اند که روز دوشنب…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c60mm1mjn214o?at_medium=RSS&at_campaign=rss",
+      "source_title": "چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "prop_22590e503e",
+      "label": "Source angle: AI’s gift to workers in 2027 could be more security holes to patch",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "trend_6054495707",
+      "label": "موضوع داغ: کوبا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کوبا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 8.0,
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "trend_69acf40502",
+      "label": "Trending topic: security",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «security» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: 2026 was the year that AI changed security forever | AI’s gift to workers in 2027 could be more security holes to patch",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "trend_a4c3c70811",
+      "label": "موضوع داغ: ترامپ",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «ترامپ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "trend_a095b9c203",
+      "label": "موضوع داغ: حمله",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «حمله» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا | پس از حمله آمریکا به کوبا چه خواهد شد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "trend_e694252bf9",
+      "label": "موضوع داغ: خواهد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «خواهد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "trend_62a0239369",
+      "label": "موضوع داغ: کرده",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟ | چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-29T02:45:09+00:00"
     }
   ],
   "owner_inputs": [],
@@ -10177,27 +10532,59 @@
     }
   ],
   "trending": {
-    "day": "2026-12-28",
-    "updated_at": "2026-12-28T18:29:53+00:00",
+    "day": "2026-12-29",
+    "updated_at": "2026-12-29T02:45:09+00:00",
     "topics": [
       {
-        "topic": "comments",
-        "count": 4,
+        "topic": "آمریکا",
+        "count": 5,
         "sources": [
-          "hackernews"
+          "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 7.9,
+        "score": 9.0,
         "sample_titles": [
-          "Claymation with Three.js",
-          "Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba",
-          "File descriptors with strings attached"
+          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا"
         ]
       },
       {
-        "topic": "آمریکا",
+        "topic": "کوبا",
+        "count": 4,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 8.0,
+        "sample_titles": [
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟"
+        ]
+      },
+      {
+        "topic": "security",
+        "count": 2,
+        "sources": [
+          "arstechnica-ai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "2026 was the year that AI changed security forever",
+          "AI’s gift to workers in 2027 could be more security holes to patch"
+        ]
+      },
+      {
+        "topic": "ترامپ",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -10208,12 +10595,12 @@
         "score": 7.0,
         "sample_titles": [
           "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
           "پس از حمله آمریکا به کوبا چه خواهد شد؟"
         ]
       },
       {
-        "topic": "نمی",
+        "topic": "حمله",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -10223,13 +10610,13 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-          "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
-          "هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟"
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
         ]
       },
       {
-        "topic": "پیش",
+        "topic": "خواهد",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -10239,9 +10626,25 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
           "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-          "دوبی پس از جنگ؛ بازگشت گردشگران با ترمیم چهره مخدوش شهر؟"
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
+        ]
+      },
+      {
+        "topic": "کرده",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
+          "پس از حمله آمریکا به کوبا چه خواهد شد؟",
+          "چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند"
         ]
       },
       {
@@ -10258,51 +10661,6 @@
         "sample_titles": [
           "Dedicated cryptanalysis safeguards for Gemini",
           "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
-        ]
-      },
-      {
-        "topic": "تاریخ",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
-          "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی"
-        ]
-      },
-      {
-        "topic": "تاریخی",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "آیا سنگ جادوی هری پاتر واقعا وجود داشته است؟",
-          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟"
-        ]
-      },
-      {
-        "topic": "ترامپ",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-          "پس از حمله آمریکا به کوبا چه خواهد شد؟"
         ]
       }
     ]

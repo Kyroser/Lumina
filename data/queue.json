@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T01:58:55+00:00",
+  "updated_at": "2026-12-29T02:46:56+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -6102,6 +6102,354 @@
       },
       "created_at": "2026-12-28T18:29:53+00:00",
       "updated_at": "2026-12-28T18:29:53+00:00"
+    },
+    {
+      "id": "p_20261229_e4d3a6",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "prompt_meeting_notes",
+      "entities": [],
+      "title": "یادداشت جلسه را به صورت‌جلسهٔ منظم تبدیل کن",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "بعد از یک جلسهٔ کاری، اغلب یادداشت‌ها پراکنده و نامرتب می‌مانند. برای اینکه همه بفهمند چه تصمیمی گرفته شد، چه کارهایی باید انجام شود و مسئول هر کدام کیست، می‌تونی یادداشت‌های خام را به سه بخش واضح «تصمیم‌ها»، «کارهای بعدی» و «مسئول‌ها» تقسیم کنی."
+        },
+        {
+          "kind": "heading",
+          "text": "چگونه یادداشت‌ها را ساختاردهی کنیم"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "تمام نکات را مرور کن و هر جمله‌ای که به تصمیم نهایی اشاره دارد را زیر عنوان «تصمیم‌ها» بنویس.",
+            "هر اقدام بعدی که باید انجام شود را به صورت یک جملهٔ کوتاه در بخش «کارهای بعدی» لیست کن.",
+            "برای هر کار، نام شخص یا تیمی که مسئول آن است را در ستون «مسئول‌ها» بنویس."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "بعد از تکمیل این سه بخش، یک جدول ساده در برنامهٔ نوت‌برد یا اسناد گوگل بساز و محتوا را در ستون‌های مربوطه قرار بده. سپس با تیم به‌اشتراک بگذار تا همه از پیشرفت مطلع شوند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261229_e4d3a6/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#محصولیت",
+        "#کارآفرینی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 101,
+        "char_count": 708,
+        "checked_at": "2026-12-29T02:45:09+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261229_e4d3a6/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-29T06:05:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-29T02:45:09+00:00",
+      "updated_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "p_20261229_d6cb7a",
+      "language": "en",
+      "type": "guide",
+      "angle": "en_privacy_checklist",
+      "entities": [],
+      "title": "5 privacy habits before you paste text into an AI tool",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you copy‑paste content into an AI service, it’s easy to expose personal or confidential information without realizing it. A quick checklist can keep your data safe and your workflow smooth."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Remove names, emails, phone numbers, and any other identifiers from the text before you submit it.",
+            "Use only accounts or services that your organization has approved for data handling and security.",
+            "Review the AI tool’s data‑usage settings – disable logging or data retention if the option exists.",
+            "Never paste full contracts, legal documents, or proprietary code; summarize or redact sensitive sections instead.",
+            "Check the permissions the tool requests (e.g., access to your files or cloud storage) and grant only what’s necessary."
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261229_d6cb7a/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#privacy",
+        "#security"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0052,
+          "closest": {
+            "similarity": 0.005235602094240838,
+            "id": "p_20261227_1c846e",
+            "title": "How to Choose a Backup AI Tool When Access Is Uncertain",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 94,
+        "char_count": 723,
+        "checked_at": "2026-12-29T02:45:09+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261229_d6cb7a/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-29T06:51:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-29T02:45:09+00:00",
+      "updated_at": "2026-12-29T02:45:09+00:00"
+    },
+    {
+      "id": "p_20261229_3c0eb4",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_embedding",
+      "entities": [
+        "Embedding"
+      ],
+      "title": "برداری‌سازی متن (Embedding)؛ چرا و چه‌کاربردی دارد؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "برداری‌سازی متن یا Embedding به معنی تبدیل یک قطعه متن به یک بردار عددی ثابت طول است. هر عدد در این بردار نشان‌دهندهٔ یک ویژگی معنایی است که مدل از متن استخراج می‌کند."
+        },
+        {
+          "kind": "paragraph",
+          "text": "مثال ساده: کلمات «خوشحال» و «شاد» در فضای برداری خیلی به هم نزدیک هستند، در حالی که «خشمگین» دورتر قرار می‌گیرد. این نزدیکی به معنای شباهت معنایی است."
+        },
+        {
+          "kind": "heading",
+          "text": "کاربردهای رایج"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "جست‌وجوی معنایی: با مقایسهٔ بردارهای پرسش و اسناد، می‌توانید نتایجی که بیشترین شباهت معنایی را دارند، پیدا کنید.",
+            "سیستم‌های توصیه‌گر: محصول یا مقاله‌ای که بردارش به درخواست کاربر نزدیک است، به‌عنوان پیشنهاد نمایش داده می‌شود.",
+            "کلاستربندی متن: گروه‌بندی اسناد بر اساس شباهت برداری برای تحلیل محتوا یا ساخت دیتاست."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "اگر می‌خواهید این تکنیک را در پروژهٔ خود امتحان کنید، می‌توانید از کتابخانه‌های متن‌باز مانند Sentence‑Transformers یا مدل‌های آمادهٔ Hugging Face استفاده کنید. فقط کافی است متن را به مدل بدهید و بردار خروجی را بگیرید."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261229_3c0eb4/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#پردازش_زبان"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 119,
+        "char_count": 863,
+        "checked_at": "2026-12-29T02:45:09+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261229_3c0eb4/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-29T07:44:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-29T02:45:09+00:00",
+      "updated_at": "2026-12-29T02:45:09+00:00"
     },
     {
       "id": "p_20261218_77762d",
