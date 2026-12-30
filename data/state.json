@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-29T22:49:04+00:00",
+  "updated_at": "2026-12-30T01:12:23+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-29T22:49:03+00:00",
-  "last_collect_at": "2026-12-29T11:59:49+00:00",
+  "last_collect_at": "2026-12-30T01:10:14+00:00",
   "last_healthcheck_at": "2026-12-29T17:28:28+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -53,9 +53,6 @@
     "url:e3f6b4f635": "2026-12-28T18:29:53+00:00"
   },
   "quota": {
-    "2026-12-22": {
-      "groq": 11
-    },
     "2026-12-23": {
       "groq": 16
     },
@@ -76,6 +73,9 @@
     },
     "2026-12-29": {
       "groq": 7
+    },
+    "2026-12-30": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -6447,39 +6447,241 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    "8163ccd142859a3648062b019e955921bcee9de4": {
+      "data": {
+        "title": "چالش پنج دقیقه‌ای: متن کاری‌تو کوتاه‌تر و بهتر کن",
+        "type": "challenge",
+        "entities": [],
+        "angle": "challenge_copy_edit",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "یک پیام کاری معمولی مثل «لطفاً گزارش ماهانه را تا جمعه برای من بفرستید» می‌تونه خیلی طولانی باشه. در این چالش، با سه پرامپت مختلف سعی می‌کنیم همین پیام رو در زیر یک دقیقه کوتاه کنیم."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "پرش 1: «گزارش ماهانه را تا جمعه بفرست.»",
+              "پرش 2: «گزارش ماهانه، جمعه تحویل.»",
+              "پرش 3: «جمعه، گزارش ماهانه را ارسال کن.»"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "نسخهٔ سوم واضح‌ترین و کوتاه‌ترین است؛ هم زمان‌بندی واضح است و هم درخواست را به‌صورت مستقیم می‌دهیم. برای همین این نسخه رو بهترین انتخاب می‌کنیم."
+          },
+          {
+            "kind": "quote",
+            "text": "«کوتاه‌ترین پیام، بیشترین اثر را دارد.»",
+            "attribution": "Lumina"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#نوشتن_کوتاه",
+          "#چالش_پنج_دقیقه"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چالش پنج دقیقه‌ای: متن کاری‌تو کوتاه‌تر و بهتر کن\",\"type\":\"challenge\",\"entities\":[],\"angle\":\"challenge_copy_edit\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"یک پیام کاری معمولی مثل «لطفاً گزارش ماهانه را تا جمعه برای من بفرستید» می‌تونه خیلی طولانی باشه. در این چالش، با سه پرامپت مختلف سعی می‌کنیم همین پیام رو در زیر یک دقیقه کوتاه کنیم.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"پرش 1: «گزارش ماهانه را تا جمعه بفرست.»\",\"پرش 2: «گزارش ماهانه، جمعه تحویل.»\",\"پرش 3: «جمعه، گزارش ماهانه را ارسال کن.»\"]},{\"kind\":\"paragraph\",\"text\":\"نسخهٔ سوم واضح‌ترین و کوتاه‌ترین است؛ هم زمان‌بندی واضح است و هم درخواست را به‌صورت مستقیم می‌دهیم. برای همین این نسخه رو بهترین انتخاب می‌کنیم.\"},{\"kind\":\"quote\",\"text\":\"«کوتاه‌ترین پیام، بیشترین اثر را دارد.»\",\"attribution\":\"Lumina\"}],\"facts\":[],\"hashtags\":[\"#نوشتن_کوتاه\",\"#چالش_پنج_دقیقه\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    "7f2dacb4668bc837e8b21c240fd8714521af371e": {
+      "data": {
+        "title": "Automate Your Weekly Meeting Notes in 3 Simple Steps",
+        "type": "tutorial",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "en_automation_idea",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Keeping track of meeting discussions can feel repetitive, but a tiny AI‑assisted workflow can turn raw notes into a clean summary without exposing any private data."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Record the meeting or copy the raw transcript into a text file.",
+              "Prompt a language model (e.g., ChatGPT) with a clear instruction: “Summarize the key decisions, action items, and deadlines from the text below.” Include only the part you want to process, keeping sensitive information out.",
+              "Review the AI‑generated summary, add any missing context, and paste it into your preferred note‑taking tool or shared document."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "A short, well‑structured summary saves everyone time and makes follow‑up easier."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#automation",
+          "#AI"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Automate Your Weekly Meeting Notes in 3 Simple Steps\",\"type\":\"tutorial\",\"entities\":[\"ChatGPT\"],\"angle\":\"en_automation_idea\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Keeping track of meeting discussions can feel repetitive, but a tiny AI‑assisted workflow can turn raw notes into a clean summary without exposing any private data.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Record the meeting or copy the raw transcript into a text file.\",\"Prompt a language model (e.g., ChatGPT) with a clear instruction: “Summarize the key decisions, action items, and deadlines from the text below.” Include only the part you want to process, keeping sensitive information out.\",\"Review the AI‑generated summary, add any missing context, and paste it into your preferred note‑taking tool or shared document.\"]},{\"kind\":\"quote\",\"text\":\"A short, well‑structured summary saves everyone time and makes follow‑up easier.\"}],\"facts\":[],\"hashtags\":[\"#automation\",\"#AI\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    "951fb1c8c0d5e3f229454b721ef80e33a814e9ed": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان Canva برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک ابزار طراحی آنلاین است که هم نسخهٔ رایگان و هم پلن‌های پرداختی ارائه می‌دهد. نسخهٔ رایگان برای کارهای ساده مثل ساخت پست اینستاگرام یا اسلاید ساده مناسب است، اما امکانات پیشرفته‌تر مثل حذف پس‌زمینهٔ هوش‌مصنوعی یا کتابخانهٔ بزرگ‌تر قالب‌ها در پلن پولی موجود است."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا فریلنسرهایی که روزانه یک‌دو پروژهٔ کوچک دارند",
+              "کارکنان بازاریابی که نیاز به تولید سریع گرافیک‌های پایه‌ای دارند",
+              "کسی که می‌خواهد ابزار را قبل از خرید آزمایش کند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع نیاز به پلن پرداختی پیدا می‌کنید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر حجم کار بالا است و نیاز به دسترسی به هزاران قالب و تصویر premium دارید",
+              "زمانی که حذف پس‌زمینه یا ابزارهای هوش‌مصنوعی پیشرفته برای صرفه‌جویی در زمان مهم می‌شود",
+              "برای تیم‌ها که به اشتراک‌گذاری پروژه و مدیریت دسترسی‌ها نیاز دارند"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#ابزارهای_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان Canva برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک ابزار طراحی آنلاین است که هم نسخهٔ رایگان و هم پلن‌های پرداختی ارائه می‌دهد. نسخهٔ رایگان برای کارهای ساده مثل ساخت پست اینستاگرام یا اسلاید ساده مناسب است، اما امکانات پیشرفته‌تر مثل حذف پس‌زمینهٔ هوش‌مصنوعی یا کتابخانهٔ بزرگ‌تر قالب‌ها در پلن پولی موجود است.\"},{\"kind\":\"heading\",\"text\":\"چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا فریلنسرهایی که روزانه یک‌دو پروژهٔ کوچک دارند\",\"کارکنان بازاریابی که نیاز به تولید سریع گرافیک‌های پایه‌ای دارند\",\"کسی که می‌خواهد ابزار را قبل از خرید آزمایش کند\"]},{\"kind\":\"heading\",\"text\":\"چه موقع نیاز به پلن پرداختی پیدا می‌کنید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر حجم کار بالا است و نیاز به دسترسی به هزاران قالب و تصویر premium دارید\",\"زمانی که حذف پس‌زمینه یا ابزارهای هوش‌مصنوعی پیشرفته برای صرفه‌جویی در زمان مهم می‌شود\",\"برای تیم‌ها که به اشتراک‌گذاری پروژه و مدیریت دسترسی‌ها نیاز دارند\"]}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#ابزارهای_هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    "90972027a745ed5f60162028ebf29455f6ad139e": {
+      "data": {
+        "title": "چگونه بفهمیم نسخهٔ رایگان Canva کافی است یا باید ارتقا بدهید",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک سرویس طراحی آنلاین است که به‌نظر می‌رسد نسخهٔ رایگان و گزینه‌های پولی داشته باشد. نسخهٔ رایگان برای کارهای ساده مثل ساخت پست اینستاگرام یا اسلایدهای پایه مناسب است؛ برای امکانات پیشرفته‌تر می‌توانید پلن‌های پولی را بررسی کنید."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا فریلنسرهایی که پروژه‌های کوچک دارند",
+              "کارکنان بازاریابی که به گرافیک‌های پایه‌ای نیاز دارند",
+              "کسانی که می‌خواهند قبل از خرید ابزار را آزمایش کنند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع ممکن است به پلن پرداختی نیاز پیدا کنید؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "حجم کار بالا و نیاز به قالب‌ها و تصاویر بیشتر",
+              "ابزارهای هوش مصنوعی پیشرفته مثل حذف پس‌زمینه که ممکن است در پلن‌های پولی موجود باشد",
+              "کار تیمی و مدیریت دسترسی‌ها که در نسخهٔ رایگان محدود باشد"
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دربارهٔ پلن‌های رایگان/پولی Canva نیاز به تأیید دارد؛ لطفاً قبل از انتشار جزئیات دقیق را بررسی کنید."
+      },
+      "text": "{\"title\":\"چگونه بفهمیم نسخهٔ رایگان Canva کافی است یا باید ارتقا بدهید\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک سرویس طراحی آنلاین است که به‌نظر می‌رسد نسخهٔ رایگان و گزینه‌های پولی داشته باشد. نسخهٔ رایگان برای کارهای ساده مثل ساخت پست اینستاگرام یا اسلایدهای پایه مناسب است؛ برای امکانات پیشرفته‌تر می‌توانید پلن‌های پولی را بررسی کنید.\"},{\"kind\":\"heading\",\"text\":\"چه کسانی می‌توانند با نسخهٔ رایگان کار کنند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا فریلنسرهایی که پروژه‌های کوچک دارند\",\"کارکنان بازاریابی که به گرافیک‌های پایه‌ای نیاز دارند\",\"کسانی که می‌خواهند قبل از خرید ابزار را آزمایش کنند\"]},{\"kind\":\"heading\",\"text\":\"چه موقع ممکن است به پلن پرداختی نیاز پیدا کنید؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"حجم کار بالا و نیاز به قالب‌ها و تصاویر بیشتر\",\"ابزارهای هوش مصنوعی پیشرفته مثل حذف پس‌زمینه که ممکن است در پلن‌های پولی موجود باشد\",\"کار تیمی و مدیریت دسترسی‌ها که در نسخهٔ رایگان محدود باشد\"]}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"اطلاعات دربارهٔ پلن‌های رایگان/پولی Canva نیاز به تأیید دارد؛ لطفاً قبل از انتشار جزئیات دقیق را بررسی کنید.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    "59c9471be906b4cd598b831dbf2c432c2e6b979a": {
+      "data": {
+        "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "career_resume_keywords",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اولاً آگهی شغلی را با دقت بخوان. بخش «مسئولیت‌ها» و «مهارت‌های مورد نیاز» را جدا کن و کلمات یا عبارات تکراری را یادداشت کن؛ این‌ها کلیدواژه‌های اصلی هستند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "کلمات کلیدی را در یک لیست ساده بنویس",
+              "هر کلمه را با تجربهٔ خود مقایسه کن؛ فقط مواردی که واقعا توی کارهای قبلی‌ات داشته‌ای را نگه دار",
+              "برای هر کلمه یک مثال کوتاه از پروژه یا دستاورد خود اضافه کن تا در رزومه ملموس باشد"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا می‌تونی از هوش مصنوعی مثل چت‌جی‌پی‌تی (یا هر مدل متنی دیگری) بخوای متن رزومه‌ات را با این لیست مقایسه کنه و موارد تکراری یا اضافه را نشون بده؛ ولی حتماً فقط مهارت‌های واقعی‌ات رو نگه دار."
+          },
+          {
+            "kind": "quote",
+            "text": "کلیدواژه‌های آگهی، مسیر مستقیم به مصاحبه هستند",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#رزومه",
+          "#جستجوی_شغل"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"career_resume_keywords\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"اولاً آگهی شغلی را با دقت بخوان. بخش «مسئولیت‌ها» و «مهارت‌های مورد نیاز» را جدا کن و کلمات یا عبارات تکراری را یادداشت کن؛ این‌ها کلیدواژه‌های اصلی هستند.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"کلمات کلیدی را در یک لیست ساده بنویس\",\"هر کلمه را با تجربهٔ خود مقایسه کن؛ فقط مواردی که واقعا توی کارهای قبلی‌ات داشته‌ای را نگه دار\",\"برای هر کلمه یک مثال کوتاه از پروژه یا دستاورد خود اضافه کن تا در رزومه ملموس باشد\"]},{\"kind\":\"paragraph\",\"text\":\"حالا می‌تونی از هوش مصنوعی مثل چت‌جی‌پی‌تی (یا هر مدل متنی دیگری) بخوای متن رزومه‌ات را با این لیست مقایسه کنه و موارد تکراری یا اضافه را نشون بده؛ ولی حتماً فقط مهارت‌های واقعی‌ات رو نگه دار.\"},{\"kind\":\"quote\",\"text\":\"کلیدواژه‌های آگهی، مسیر مستقیم به مصاحبه هستند\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#رزومه\",\"#جستجوی_شغل\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T01:10:14+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-23T21:01:43+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-24T04:44:57+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-24T04:44:57+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-24T04:44:57+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-24T15:23:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-24T15:23:04+00:00",
       "kind": "ok",
@@ -6749,6 +6951,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T01:10:14+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T01:10:14+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T01:10:14+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T01:10:14+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T01:10:14+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6756,43 +6988,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-29T11:59:51+00:00"
+      "checked_at": "2026-12-30T01:10:16+00:00"
     }
   },
   "sources_daily": {
@@ -7293,84 +7525,59 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-30": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 26,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-23": {
-      "generated_at": "2026-12-23T15:28:14+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261222_a337ec",
-          "language": "en",
-          "angle": "global_ai_update",
-          "title": "OpenAI creates two games in two weeks using its own model",
-          "platforms": {
-            "telegram": "2026-12-23T04:30:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261222_46f95c",
-          "language": "fa",
-          "angle": "compare_two_tools_same_job",
-          "title": "چطور بین دو ابزار هوش مصنوعی مشابه انتخاب کنیم؟",
-          "platforms": {
-            "telegram": "2026-12-23T05:20:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261223_b78c31",
-          "language": "fa",
-          "angle": "automation_idea",
-          "title": "چطور یک کار تکراری مثل ذخیره ایمیل‌ها را با n8n خودکار کنیم؟",
-          "platforms": {
-            "telegram": "2026-12-23T06:12:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261223_1e8e39",
-          "language": "en",
-          "angle": "en_common_mistake",
-          "title": "Don’t trust vague prompts – be specific",
-          "platforms": {
-            "telegram": "2026-12-23T06:58:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261223_1d2ee0",
-          "language": "fa",
-          "angle": "iran_shared_accounts_risks",
-          "title": "چرا اشتراک‌گذاری حساب هوش مصنوعی می‌تونه خطرناک باشه؟",
-          "platforms": {
-            "telegram": "2026-12-23T07:45:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261223_436258",
-          "language": "fa",
-          "angle": "explain_context_window",
-          "title": "چرا در گفت‌وگوهای طولانی مدل‌ها جزئیات اولی را می‌فهمند؟",
-          "platforms": {
-            "telegram": "2026-12-23T15:45:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261223_088bb4",
-          "language": "fa",
-          "angle": "tool_for_slides",
-          "title": "چطور با هوش مصنوعی اسلایدهای اولیه‌تو بسازی؟",
-          "platforms": {
-            "telegram": "2026-12-23T16:35:00+00:00"
-          },
-          "score": 10.0
-        }
-      ]
-    },
     "2026-12-24": {
       "generated_at": "2026-12-24T15:23:04+00:00",
       "posts": [
@@ -7786,6 +7993,41 @@
           "title": "هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره",
           "platforms": {
             "telegram": "2026-12-29T13:15:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
+    },
+    "2026-12-30": {
+      "generated_at": "2026-12-30T01:10:14+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261230_625592",
+          "language": "fa",
+          "angle": "challenge_copy_edit",
+          "title": "چالش پنج دقیقه‌ای: متن کاری‌تو کوتاه‌تر و بهتر کن",
+          "platforms": {
+            "telegram": "2026-12-30T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261230_0c984f",
+          "language": "en",
+          "angle": "en_automation_idea",
+          "title": "Automate Your Weekly Meeting Notes in 3 Simple Steps",
+          "platforms": {
+            "telegram": "2026-12-30T05:15:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261230_d4e4ec",
+          "language": "fa",
+          "angle": "career_resume_keywords",
+          "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
+          "platforms": {
+            "telegram": "2026-12-30T06:03:00+00:00"
           },
           "score": 10.0
         }
@@ -9486,6 +9728,111 @@
           }
         ]
       }
+    },
+    "2026-12-30": {
+      "at": "2026-12-30T01:10:14+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261230_625592",
+          "language": "fa",
+          "angle": "challenge_copy_edit",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-30T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261230_0c984f",
+          "language": "en",
+          "angle": "en_automation_idea",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-30T05:15:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261230_d4e4ec",
+          "language": "fa",
+          "angle": "career_resume_keywords",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-30T06:03:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -9498,8 +9845,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 694,
-    "generated": 76,
+    "collected": 714,
+    "generated": 79,
     "commands": 23
   },
   "daily": {
@@ -9585,6 +9932,11 @@
     "2026-12-29": {
       "planned": {
         "telegram": 5
+      }
+    },
+    "2026-12-30": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -9846,160 +10198,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "prop_64bcd44d9e",
-      "label": "زاویهٔ منبع: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دونالد ترامپ، رئیس‌جمهور آمریکا، می‌گوید طرحی را که صادرات تراشه‌های هوش مصنوعی را محدودتر می‌کند، امضا نخواهد کرد. او این طرح را «غیرضروری» خواند، گفت که به رابطه آمریکا و چین «آسیب جدی» می‌زند و اجازه خواهد داد این طرح بدون امضای او پیش برود.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmqxx9737r48o?at_medium=RSS&at_campaign=rss",
-      "source_title": "ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "prop_6ee4bf44d7",
-      "label": "زاویهٔ منبع: دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: این یکی از دیرینه‌ترین رقابت‌ها و دشمنی‌های تاریخ معاصر است؛ قدرتمندترین کشور جهان در برابر جزیره‌ای با کمتر از ۱۰ میلیون نفر جمعیت. آمریکا و کوبا از زمان پیروزی انقلاب سوسیالیستی فیدل کاسترو در بیش از شش دهه پیش، در تقابل با یکدیگر بوده‌اند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6lyykj3zr3mo?at_medium=RSS&at_campaign=rss",
-      "source_title": "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "prop_56ae812c0f",
-      "label": "زاویهٔ منبع: طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: «وقتی کلیسای سوخته را دیدم، اشکم سرازیر شد، هنوز هم غم آن را با خود دارم. هر روز که وارد کلیسا می‌شوم یا به آن فکر می‌کنم، گریه‌ام می‌گیرد.» کشیش بشار فوادله این سخنان را در گفت‌وگو با بی‌بی‌سی موندو از روستای طیبه، تنها روستای کاملا مسیحی‌نشین کرانه باختری،…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c9777j33p31no?at_medium=RSS&at_campaign=rss",
-      "source_title": "طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "prop_0db6f420dd",
-      "label": "زاویهٔ منبع: هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: از ذرات بسیار ریز گرفته تا گونه‌های جدید جانوری، سال ۲۰۲۶ اکتشافات علمی فراوانی داشته است که می‌توان آنها را جشن گرفت.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cq077952ey48o?at_medium=RSS&at_campaign=rss",
-      "source_title": "هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "prop_a6dce7ff24",
-      "label": "زاویهٔ منبع: پس از حمله آمریکا به کوبا چه خواهد شد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آمریکا پس از هفته‌ها اظهارات دونالد ترامپ درباره فروپاشی حکومت کوبا، به یک پایگاه نظامی این کشور حمله کرده است. در این گزارش، کارشناسان درباره پیامدهای احتمالی این حمله برای کوبا توضیح می‌دهند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqrlggzzlxdro?at_medium=RSS&at_campaign=rss",
-      "source_title": "پس از حمله آمریکا به کوبا چه خواهد شد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "prop_74363f9bcd",
-      "label": "Source angle: 2026 was the year that AI changed security forever",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: The good, the bad, and the hype of AI's role in today's security regimens.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source_title": "2026 was the year that AI changed security forever",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "trend_d8986b101e",
-      "label": "Trending topic: comments",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Claymation with Three.js | Dozens of New Polymarket Accounts Won well-timed Bets on US Attacking Cuba | File descriptors with strings attached",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews",
-      "breaking": false,
-      "score": 7.9,
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "trend_4d07b60e0d",
-      "label": "موضوع داغ: آمریکا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
     {
       "id": "trend_e6fe12559c",
       "label": "موضوع داغ: نمی",
@@ -10430,6 +10628,159 @@
       "breaking": false,
       "score": 7.0,
       "created_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "prop_0860a038e8",
+      "label": "زاویهٔ منبع: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آمریکا پس از مواجهه با انتقادات شدید قدرت‌های جهانی در سازمان ملل متحد که از این کشور خواستند از حملات بیشتر علیه کوبا خودداری کند، اصرار کرد که کوبا یک «تهدید نظامی تهاجمی رو به رشد» محسوب می‌شود. مایک والتز، نماینده آمریکا در سازمان ملل متحد، گفت که این حمل…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cq399vw8p2wlo?at_medium=RSS&at_campaign=rss",
+      "source_title": "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "prop_2daefc71fc",
+      "label": "زاویهٔ منبع: آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: برخی کارشناسان درباره اینکه ارتش کوبا از نظر فنی توانایی تهدید سرزمین اصلی آمریکا را دارد یا نه، ابراز تردید کرده‌اند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cvzeedl3l3r8o?at_medium=RSS&at_campaign=rss",
+      "source_title": "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "prop_538203d5eb",
+      "label": "زاویهٔ منبع: روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یک سال قبل، اعتراضاتی که یکشنبه هفتم دی۱۴۰۴ با به خیابان آمدن کسبه و بازاریان تهران و بسته‌ شدن مغازه‌های آنان آغاز شد، خیلی زود به سراسر ایران سرایت کرد. این اعتراضات با شعارهای معیشتی و اقتصادی آغاز شد، اما خیلی زود شعارها سیاسی شد و رهبر وقت جمهوری اسلامی…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/crx2289pe272o?at_medium=RSS&at_campaign=rss",
+      "source_title": "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "prop_32bde508f8",
+      "label": "زاویهٔ منبع: یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یک سال پیش، در سوم ژانویه ۲۰۲۶، نیروهای آمریکایی نیکلاس مادورو، رئیس‌جمهور ونزوئلا، و همسرش، سیلیا فلورس، را در کاراکاس بازداشت کردند و به آمریکا بردند. یک سال بعد، مادورو در نیویورک در انتظار محاکمه به اتهام‌هایی از جمله قاچاق مواد مخدر است، اما بسیاری از هم…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqe99ne38vxko?at_medium=RSS&at_campaign=rss",
+      "source_title": "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "trend_1612c0710d",
+      "label": "موضوع داغ: ایران",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «ایران» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟ | روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران | سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 8.0,
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "trend_57a0ebd038",
+      "label": "موضوع داغ: داده",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «داده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد | چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "trend_4c27210176",
+      "label": "موضوع داغ: نظامی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «نظامی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند | شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "gap_en_explainer",
+      "label": "Content gap: explainer (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "explainer",
+      "text": "No explainer post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "explainer"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-30T01:10:14+00:00"
     }
   ],
   "owner_inputs": [],
@@ -10660,8 +11011,8 @@
     }
   ],
   "trending": {
-    "day": "2026-12-29",
-    "updated_at": "2026-12-29T11:59:49+00:00",
+    "day": "2026-12-30",
+    "updated_at": "2026-12-30T01:10:14+00:00",
     "topics": [
       {
         "topic": "آمریکا",
@@ -10674,77 +11025,61 @@
         "breaking": false,
         "score": 10.0,
         "sample_titles": [
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
           "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟"
+        ]
+      },
+      {
+        "topic": "ایران",
+        "count": 4,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 8.0,
+        "sample_titles": [
+          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
+          "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
+          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند"
         ]
       },
       {
         "topic": "حمله",
-        "count": 5,
+        "count": 4,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 9.0,
+        "score": 8.0,
         "sample_titles": [
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟"
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
+          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند"
         ]
       },
       {
         "topic": "کوبا",
-        "count": 5,
+        "count": 4,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 9.0,
+        "score": 8.0,
         "sample_titles": [
-          "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟"
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند"
         ]
       },
       {
-        "topic": "anthropic",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "Anthropic removes Claude feature that silently scanned your devices"
-        ]
-      },
-      {
-        "topic": "users",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "Study finds AI chatbots abandon safe medical advice when users push back",
-          "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
-        ]
-      },
-      {
-        "topic": "اند",
+        "topic": "داده",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -10754,13 +11089,29 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
-          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
+          "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟"
+        ]
+      },
+      {
+        "topic": "نظامی",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
           "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد"
         ]
       },
       {
-        "topic": "جهان",
+        "topic": "کرده",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -10770,25 +11121,25 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-          "دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
-          "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟"
+          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
+          "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟"
         ]
       },
       {
-        "topic": "گرفته",
-        "count": 3,
+        "topic": "security",
+        "count": 2,
         "sources": [
-          "bbc-persian-tech"
+          "arstechnica-ai",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
-        "fresh": true,
+        "source_count": 2,
+        "fresh": false,
         "breaking": false,
-        "score": 7.0,
+        "score": 6.45,
         "sample_titles": [
-          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
-          "هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه",
-          "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟"
+          "2026 was the year that AI changed security forever",
+          "AI’s gift to workers in 2027 could be more security holes to patch"
         ]
       }
     ]

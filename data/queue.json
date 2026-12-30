@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-29T22:49:04+00:00",
+  "updated_at": "2026-12-30T01:12:23+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -6686,6 +6686,353 @@
       },
       "created_at": "2026-12-29T11:59:49+00:00",
       "updated_at": "2026-12-29T11:59:49+00:00"
+    },
+    {
+      "id": "p_20261230_625592",
+      "language": "fa",
+      "type": "challenge",
+      "angle": "challenge_copy_edit",
+      "entities": [],
+      "title": "چالش پنج دقیقه‌ای: متن کاری‌تو کوتاه‌تر و بهتر کن",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "یک پیام کاری معمولی مثل «لطفاً گزارش ماهانه را تا جمعه برای من بفرستید» می‌تونه خیلی طولانی باشه. در این چالش، با سه پرامپت مختلف سعی می‌کنیم همین پیام رو در زیر یک دقیقه کوتاه کنیم."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "پرش 1: «گزارش ماهانه را تا جمعه بفرست.»",
+            "پرش 2: «گزارش ماهانه، جمعه تحویل.»",
+            "پرش 3: «جمعه، گزارش ماهانه را ارسال کن.»"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "نسخهٔ سوم واضح‌ترین و کوتاه‌ترین است؛ هم زمان‌بندی واضح است و هم درخواست را به‌صورت مستقیم می‌دهیم. برای همین این نسخه رو بهترین انتخاب می‌کنیم."
+        },
+        {
+          "kind": "quote",
+          "text": "«کوتاه‌ترین پیام، بیشترین اثر را دارد.»",
+          "attribution": "Lumina"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_625592/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#نوشتن_کوتاه",
+        "#چالش_پنج_دقیقه"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 82,
+        "char_count": 483,
+        "checked_at": "2026-12-30T01:10:14+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261230_625592/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-30T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T01:10:14+00:00",
+      "updated_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "p_20261230_0c984f",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_automation_idea",
+      "entities": [
+        "ChatGPT"
+      ],
+      "title": "Automate Your Weekly Meeting Notes in 3 Simple Steps",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Keeping track of meeting discussions can feel repetitive, but a tiny AI‑assisted workflow can turn raw notes into a clean summary without exposing any private data."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Record the meeting or copy the raw transcript into a text file.",
+            "Prompt a language model (e.g., ChatGPT) with a clear instruction: “Summarize the key decisions, action items, and deadlines from the text below.” Include only the part you want to process, keeping sensitive information out.",
+            "Review the AI‑generated summary, add any missing context, and paste it into your preferred note‑taking tool or shared document."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "A short, well‑structured summary saves everyone time and makes follow‑up easier."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_0c984f/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#automation",
+        "#AI"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0052,
+          "closest": {
+            "similarity": 0.005235602094240838,
+            "id": "p_20261228_52bc48",
+            "title": "Weekend AI Challenge: Summarize a Short Article in 20 Minutes",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 89,
+        "char_count": 661,
+        "checked_at": "2026-12-30T01:10:14+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261230_0c984f/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-30T05:15:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T01:10:14+00:00",
+      "updated_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "p_20261230_d4e4ec",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "career_resume_keywords",
+      "entities": [],
+      "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "اولاً آگهی شغلی را با دقت بخوان. بخش «مسئولیت‌ها» و «مهارت‌های مورد نیاز» را جدا کن و کلمات یا عبارات تکراری را یادداشت کن؛ این‌ها کلیدواژه‌های اصلی هستند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "کلمات کلیدی را در یک لیست ساده بنویس",
+            "هر کلمه را با تجربهٔ خود مقایسه کن؛ فقط مواردی که واقعا توی کارهای قبلی‌ات داشته‌ای را نگه دار",
+            "برای هر کلمه یک مثال کوتاه از پروژه یا دستاورد خود اضافه کن تا در رزومه ملموس باشد"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا می‌تونی از هوش مصنوعی مثل چت‌جی‌پی‌تی (یا هر مدل متنی دیگری) بخوای متن رزومه‌ات را با این لیست مقایسه کنه و موارد تکراری یا اضافه را نشون بده؛ ولی حتماً فقط مهارت‌های واقعی‌ات رو نگه دار."
+        },
+        {
+          "kind": "quote",
+          "text": "کلیدواژه‌های آگهی، مسیر مستقیم به مصاحبه هستند"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_d4e4ec/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#رزومه",
+        "#جستجوی_شغل"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.018,
+          "closest": {
+            "similarity": 0.018018018018018018,
+            "id": "p_20261229_5f55fc",
+            "title": "هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 99,
+        "char_count": 610,
+        "checked_at": "2026-12-30T01:10:14+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261230_d4e4ec/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-30T06:03:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T01:10:14+00:00",
+      "updated_at": "2026-12-30T01:10:14+00:00"
     },
     {
       "id": "p_20261218_77762d",
