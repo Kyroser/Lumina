@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-30T18:27:23+00:00",
+  "updated_at": "2026-12-30T18:59:32+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-30T18:27:21+00:00",
-  "last_collect_at": "2026-12-30T11:31:06+00:00",
+  "last_collect_at": "2026-12-30T18:59:27+00:00",
   "last_healthcheck_at": "2026-12-30T18:27:21+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -75,7 +75,7 @@
       "groq": 7
     },
     "2026-12-30": {
-      "groq": 8
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -6801,15 +6801,58 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    "cdc358e3232fd70eddb840614a7aa58d8fd23c8a": {
+      "data": {
+        "title": "برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "workflow_study_plan",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "می‌خوای یک درس دشوار مثل فیزیک یا ریاضیات رو به‌صورت مؤثر پیش ببری؟ با این روش می‌تونی سطح فعلی، زمان آزاد و هدف‌هات رو وارد کنی و برنامهٔ روزانهٔ دقیق بگیری."
+          },
+          {
+            "kind": "heading",
+            "text": "چطور برنامه‌ریزی کنیم؟"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "سطح فعلی‌ات رو بنویس: چه مفاهیمی می‌دونی و کجا گیر می‌کنی؛",
+              "زمان آزاد روزانه‌ات را بر حسب ساعت تخمین بزن؛",
+              "هدف نهایی (مثلاً نمرهٔ دلخواه یا پایان فصل) را مشخص کن؛",
+              "از یک جدول ساده یا ابزار یادداشت‌برداری استفاده کن و برای هر روز یک یا دو موضوع کوچک انتخاب کن؛",
+              "هر هفته یک بار پیشرفتت را بررسی کن: چه چیزی را کامل کردی و چه چیزی نیاز به زمان بیشتری دارد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "بعد از هر بازبینی، برنامه را کمی کوتاه‌تر یا دقیق‌تر تنظیم کن؛ مثلاً اگر یک موضوع بیش از زمان تخمین‌زده شد، آن را به دو بخش تقسیم کن یا زمان دیگر را جابجا کن."
+          },
+          {
+            "kind": "quote",
+            "text": "تکرار و بازبینی هستهٔ یادگیری مؤثر است",
+            "attribution": "یک نکتهٔ عمومی"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#مطالعه",
+          "#برنامه_ریزی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"workflow_study_plan\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"می‌خوای یک درس دشوار مثل فیزیک یا ریاضیات رو به‌صورت مؤثر پیش ببری؟ با این روش می‌تونی سطح فعلی، زمان آزاد و هدف‌هات رو وارد کنی و برنامهٔ روزانهٔ دقیق بگیری.\"},{\"kind\":\"heading\",\"text\":\"چطور برنامه‌ریزی کنیم؟\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"سطح فعلی‌ات رو بنویس: چه مفاهیمی می‌دونی و کجا گیر می‌کنی؛\",\"زمان آزاد روزانه‌ات را بر حسب ساعت تخمین بزن؛\",\"هدف نهایی (مثلاً نمرهٔ دلخواه یا پایان فصل) را مشخص کن؛\",\"از یک جدول ساده یا ابزار یادداشت‌برداری استفاده کن و برای هر روز یک یا دو موضوع کوچک انتخاب کن؛\",\"هر هفته یک بار پیشرفتت را بررسی کن: چه چیزی را کامل کردی و چه چیزی نیاز به زمان بیشتری دارد.\"]},{\"kind\":\"paragraph\",\"text\":\"بعد از هر بازبینی، برنامه را کمی کوتاه‌تر یا دقیق‌تر تنظیم کن؛ مثلاً اگر یک موضوع بیش از زمان تخمین‌زده شد، آن را به دو بخش تقسیم کن یا زمان دیگر را جابجا کن.\"},{\"kind\":\"quote\",\"text\":\"تکرار و بازبینی هستهٔ یادگیری مؤثر است\",\"attribution\":\"یک نکتهٔ عمومی\"}],\"facts\":[],\"hashtags\":[\"#مطالعه\",\"#برنامه_ریزی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T18:59:27+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-24T21:00:01+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-24T21:00:01+00:00",
       "kind": "ok",
@@ -7103,6 +7146,12 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T18:59:27+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -7110,43 +7159,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     },
     "deepmind": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T11:31:08+00:00"
+      "checked_at": "2026-12-30T18:59:29+00:00"
     }
   },
   "sources_daily": {
@@ -7652,7 +7701,7 @@
       "worked": 7,
       "failed": 0,
       "blocked": 0,
-      "items": 26,
+      "items": 25,
       "details": [
         {
           "source": "openai",
@@ -7663,7 +7712,7 @@
         {
           "source": "deepmind",
           "status": "ok",
-          "items": 1,
+          "items": 0,
           "error": ""
         },
         {
@@ -8121,7 +8170,7 @@
       ]
     },
     "2026-12-30": {
-      "generated_at": "2026-12-30T11:31:06+00:00",
+      "generated_at": "2026-12-30T18:59:27+00:00",
       "posts": [
         {
           "post_id": "p_20261230_625592",
@@ -8182,6 +8231,16 @@
             "telegram": "2026-12-30T13:29:00+00:00"
           },
           "score": 9.5
+        },
+        {
+          "post_id": "p_20261230_63427d",
+          "language": "fa",
+          "angle": "workflow_study_plan",
+          "title": "برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت",
+          "platforms": {
+            "telegram": "2026-12-30T19:18:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -9882,7 +9941,7 @@
       }
     },
     "2026-12-30": {
-      "at": "2026-12-30T11:31:06+00:00",
+      "at": "2026-12-30T18:59:27+00:00",
       "generated": [
         {
           "post_id": "p_20261230_625592",
@@ -9943,6 +10002,16 @@
             "telegram": "2026-12-30T13:29:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261230_63427d",
+          "language": "fa",
+          "angle": "workflow_study_plan",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-30T19:18:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -9974,7 +10043,7 @@
           {
             "source": "deepmind",
             "status": "ok",
-            "items": 1,
+            "items": 0,
             "error": "",
             "url": "https://deepmind.google/blog/rss.xml"
           },
@@ -10027,8 +10096,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 734,
-    "generated": 82,
+    "collected": 754,
+    "generated": 83,
     "commands": 23
   },
   "daily": {
@@ -10118,7 +10187,7 @@
     },
     "2026-12-30": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       }
     }
   },
@@ -10380,201 +10449,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_e694252bf9",
-      "label": "موضوع داغ: خواهد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «خواهد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "trend_62a0239369",
-      "label": "موضوع داغ: کرده",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟ | چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "prop_48fc171abf",
-      "label": "زاویهٔ منبع: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: از دو سیاستمداری که در اسفند ۱۴۰۴ حمله به ایران را آغاز کردند، یکی در آستانه سال نو میلادی دیگر نخست‌وزیر اسرائیل نیست و دیگری باید از نخستین روزهای سال ۲۰۲۷ با کنگره‌ای در واشنگتن سر و کار داشته باشد که کنترل هر دو مجلس آن را رقبای سیاسی‌اش به دست گرفته‌اند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c8r44r63220zo?at_medium=RSS&at_campaign=rss",
-      "source_title": "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "prop_7df4a91498",
-      "label": "زاویهٔ منبع: سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دونالد ترامپ در کمتر از یک سال و نیم دستور حمله نظامی به سه کشور ایران، ونزوئلا و کوبا را صادر کرده است. تازه‌ترین حمله به کوبا، کشوری در نزدیکی خاک آمریکاست که شمالی‌ترین نقطه آن تنها حدود ۱۷۰ کیلومتر با جنوبی‌ترین نقطه آمریکا فاصله هوایی دارد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cv9881l89e5go?at_medium=RSS&at_campaign=rss",
-      "source_title": "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "prop_ee7f0ead6a",
-      "label": "زاویهٔ منبع: شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: تحقیقات بت‌اینت، شرکت تحلیل داده نشان می‌دهد شماری از کاربران وبسایت شرط‌بندی پیش‌بینی آنلاین پلی‌مارکت، پیش از حملات نظامی آمریکا به کوبا در بامداد دوشنبه به وقت محلی، شرط‌بندی‌هایی انجام داده‌اند که هم سودآور بوده و هم از نظر زمانی بسیار دقیق به نظر می‌رسد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqp99y2n74pmo?at_medium=RSS&at_campaign=rss",
-      "source_title": "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "prop_b74cae336d",
-      "label": "زاویهٔ منبع: چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اگر قرار باشد از ۶۰ سالی که برای بی‌بی‌سی رویدادهای بین‌المللی را پوشش داده‌ام، یک درس اصلی گرفته باشم، این است که نباید تصور کنیم فردا لزوما شبیه دیروز خواهد بود. جهان می‌تواند بدون هیچ هشداری، به‌کلی دگرگون شود.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c9y77gkzrzjgo?at_medium=RSS&at_campaign=rss",
-      "source_title": "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "prop_b518ea9ac9",
-      "label": "Source angle: Dedicated cryptanalysis safeguards for Gemini",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Dedicated cryptanalysis safeguards for Gemini",
-      "tags": [
-        "source",
-        "deepmind"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source_title": "Dedicated cryptanalysis safeguards for Gemini",
-      "source": "deepmind",
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "trend_cea7bda91c",
-      "label": "Trending topic: anthropic",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «anthropic» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: When OpenAI ships your roadmap: 5 lessons for AI founders in 2027 | Anthropic removes Claude feature that silently scanned your devices",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "trend_371635fb4d",
-      "label": "Trending topic: users",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «users» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Study finds AI chatbots abandon safe medical advice when users push back | Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "trend_b21d6c0ffb",
-      "label": "موضوع داغ: اند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «اند» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟ | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
     {
       "id": "trend_ff2d18a33c",
       "label": "موضوع داغ: جهان",
@@ -10959,6 +10833,199 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "prop_9e516ec0fe",
+      "label": "زاویهٔ منبع: برای اولین بار در ۷۰ سال، کره جنوبی سال را بدون فرستادن کودکی به فرزندخواندگی در خارج به پایان م…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یکی از مقامات وزارت بهداشت کره جنوبی به بی‌بی‌سی گفت که این کشور سال جاری را بدون اعزام حتی یک کودک به خارج برای فرزندخواندگی به پایان می‌رساند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ck622z20rqpeo?at_medium=RSS&at_campaign=rss",
+      "source_title": "برای اولین بار در ۷۰ سال، کره جنوبی سال را بدون فرستادن کودکی به فرزندخواندگی در خارج به پایان می‌رساند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_1fe2393b02",
+      "label": "زاویهٔ منبع: خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: وزارت دفاع ترکیه از خروج سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه از خاکش خبر داد و گفت که وزیر دفاع ترکیه در نامه‌ای همتای آمریکایی خود، پیت هگست، را در جریان قرار داده است. این وزارتخانه اشاره نکرد که این سامانه‌ها که آنکارا در سال ۲۰۱۹ خرید به کجا منتقل ش…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmy00yry0wzgo?at_medium=RSS&at_campaign=rss",
+      "source_title": "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_b96df788db",
+      "label": "زاویهٔ منبع: عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: رئیس شرکت مالک گوچی از اینکه مشتریان ولخرج را «دیوانه» توصیف کرده و گفته است می‌توان آنها را «مثل گاو دوشید»، عذرخواهی کرد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cv4gg8lyrze6o?at_medium=RSS&at_campaign=rss",
+      "source_title": "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_dcc9cb405b",
+      "label": "زاویهٔ منبع: عضو هیئت رئیسه مجلس: دستگاه‌های امنیتی صحت دیدار مرعشی با ویتکاف را بررسی کنند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: علیرضا سلیمی، عضو هیئت‌رئیسه مجلس ایران، در واکنش به انتشار اخباری در مورد دیدار حسین مرعشی، دبیرکل حزب کارگزاران سازندگی، با استیو ویتکاف، فرستاده ویژه دونالد ترامپ در ترکیه، خواستار بررسی دقیق ابعاد این موضوع از سوی دستگاه‌های امنیتی شد. این گفته‌های عضو هی…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c64gg2d0y7w4o?at_medium=RSS&at_campaign=rss",
+      "source_title": "عضو هیئت رئیسه مجلس: دستگاه‌های امنیتی صحت دیدار مرعشی با ویتکاف را بررسی کنند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_2d8615c3bd",
+      "label": "زاویهٔ منبع: محاسبه‌گر تورم مواد غذایی؛ حساب کنید قیمت گوجه‌فرنگی، پیاز و بقیه اقلام سبد خرید شما تا آذر چقدر…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با انتخاب محتویات سبد خرید ماهانه‌تان ببینید هزینه سبد شما چقدر نسبت به یک سال، دو سال، سه سال، چهار سال و پنج سال پیش بالا رفته و نرخ تورمی که برای خرید مواد غذایی تجربه می‌کنید، چقدر است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c1m2dp4dgjro?at_medium=RSS&at_campaign=rss",
+      "source_title": "محاسبه‌گر تورم مواد غذایی؛ حساب کنید قیمت گوجه‌فرنگی، پیاز و بقیه اقلام سبد خرید شما تا آذر چقدر بالا رفته است",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_32a5e758de",
+      "label": "زاویهٔ منبع: هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: رسانه‌های ایران هویت و عکس دومین فردی را منتشر کردند که ۱۰ روز پیش در انفجار صفادشت ملارد در غرب تهران کشته شد. همزمان ویدئویی از ورود تابوت او به فرودگاه تبریز منتشر شده است. مقام‌های ایران پس از این انفجار اعلام کردند که این حادثه امنیتی بود اما به عوامل اج…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cjn55xr460q4o?at_medium=RSS&at_campaign=rss",
+      "source_title": "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_8a9a60a97e",
+      "label": "Source angle: AI will get cheaper to use, and pricier to build, in 2027",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "trend_ac03d1f64e",
+      "label": "Trending topic: workers",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «workers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI’s gift to workers in 2027 could be more security holes to patch | IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "trend_d4b237a239",
+      "label": "موضوع داغ: اعلام",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اعلام» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد | هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد | گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "trend_d8986b101e",
+      "label": "Trending topic: comments",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: All Oru woodburning stove monitors recalled | IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave | SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews",
+      "breaking": false,
+      "score": 6.9,
+      "created_at": "2026-12-30T18:59:27+00:00"
     }
   ],
   "owner_inputs": [],
@@ -11190,44 +11257,10 @@
   ],
   "trending": {
     "day": "2026-12-30",
-    "updated_at": "2026-12-30T11:31:06+00:00",
+    "updated_at": "2026-12-30T18:59:27+00:00",
     "topics": [
       {
-        "topic": "security",
-        "count": 3,
-        "sources": [
-          "arstechnica-ai",
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 3,
-        "fresh": true,
-        "breaking": true,
-        "score": 10.95,
-        "sample_titles": [
-          "2026 was the year that AI changed security forever",
-          "AI’s gift to workers in 2027 could be more security holes to patch",
-          "Show HN: Websites that closed for the holidays for security reasons"
-        ]
-      },
-      {
-        "topic": "آمریکا",
-        "count": 5,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 9.0,
-        "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-          "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟"
-        ]
-      },
-      {
-        "topic": "کرده",
+        "topic": "کرد",
         "count": 4,
         "sources": [
           "bbc-persian-tech"
@@ -11237,13 +11270,45 @@
         "breaking": false,
         "score": 8.0,
         "sample_titles": [
-          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-          "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
+          "عضو هیئت رئیسه مجلس: دستگاه‌های امنیتی صحت دیدار مرعشی با ویتکاف را بررسی کنند"
+        ]
+      },
+      {
+        "topic": "workers",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "AI’s gift to workers in 2027 could be more security holes to patch",
+          "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave"
+        ]
+      },
+      {
+        "topic": "اعلام",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
           "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت"
         ]
       },
       {
-        "topic": "ایران",
+        "topic": "کرده",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -11253,45 +11318,60 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
-          "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
-          "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟"
-        ]
-      },
-      {
-        "topic": "کرد",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
+          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
           "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت"
         ]
       },
       {
-        "topic": "کوبا",
+        "topic": "comments",
         "count": 3,
+        "sources": [
+          "hackernews"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.9,
+        "sample_titles": [
+          "All Oru woodburning stove monitors recalled",
+          "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
+          "SpaceX covertly used Anthropic AI to train Grok, New York Times reports"
+        ]
+      },
+      {
+        "topic": "security",
+        "count": 2,
+        "sources": [
+          "arstechnica-ai",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": false,
+        "breaking": false,
+        "score": 6.45,
+        "sample_titles": [
+          "2026 was the year that AI changed security forever",
+          "AI’s gift to workers in 2027 could be more security holes to patch"
+        ]
+      },
+      {
+        "topic": "آمریکا",
+        "count": 2,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 7.0,
+        "score": 6.0,
         "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
           "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟"
         ]
       },
       {
-        "topic": "است؟",
+        "topic": "اشاره",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -11301,23 +11381,8 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
-          "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟"
-        ]
-      },
-      {
-        "topic": "افزایش",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
-          "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟"
+          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
         ]
       }
     ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T18:27:23+00:00",
+  "updated_at": "2026-12-30T18:59:32+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7398,6 +7398,129 @@
       },
       "created_at": "2026-12-30T11:31:06+00:00",
       "updated_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "p_20261230_63427d",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "workflow_study_plan",
+      "entities": [],
+      "title": "برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "می‌خوای یک درس دشوار مثل فیزیک یا ریاضیات رو به‌صورت مؤثر پیش ببری؟ با این روش می‌تونی سطح فعلی، زمان آزاد و هدف‌هات رو وارد کنی و برنامهٔ روزانهٔ دقیق بگیری."
+        },
+        {
+          "kind": "heading",
+          "text": "چطور برنامه‌ریزی کنیم؟"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "سطح فعلی‌ات رو بنویس: چه مفاهیمی می‌دونی و کجا گیر می‌کنی؛",
+            "زمان آزاد روزانه‌ات را بر حسب ساعت تخمین بزن؛",
+            "هدف نهایی (مثلاً نمرهٔ دلخواه یا پایان فصل) را مشخص کن؛",
+            "از یک جدول ساده یا ابزار یادداشت‌برداری استفاده کن و برای هر روز یک یا دو موضوع کوچک انتخاب کن؛",
+            "هر هفته یک بار پیشرفتت را بررسی کن: چه چیزی را کامل کردی و چه چیزی نیاز به زمان بیشتری دارد."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "بعد از هر بازبینی، برنامه را کمی کوتاه‌تر یا دقیق‌تر تنظیم کن؛ مثلاً اگر یک موضوع بیش از زمان تخمین‌زده شد، آن را به دو بخش تقسیم کن یا زمان دیگر را جابجا کن."
+        },
+        {
+          "kind": "quote",
+          "text": "تکرار و بازبینی هستهٔ یادگیری مؤثر است",
+          "attribution": "یک نکتهٔ عمومی"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_63427d/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#مطالعه",
+        "#برنامه_ریزی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0041,
+          "closest": {
+            "similarity": 0.004098360655737705,
+            "id": "p_20261229_5f55fc",
+            "title": "هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 118,
+        "char_count": 729,
+        "checked_at": "2026-12-30T18:59:27+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261230_63427d/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2026-12-30T19:18:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T18:59:27+00:00",
+      "updated_at": "2026-12-30T18:59:27+00:00"
     },
     {
       "id": "p_20261218_77762d",
