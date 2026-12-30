@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-30T11:05:40+00:00",
+  "updated_at": "2026-12-30T11:31:59+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-30T11:05:34+00:00",
-  "last_collect_at": "2026-12-30T01:10:14+00:00",
+  "last_collect_at": "2026-12-30T11:31:06+00:00",
   "last_healthcheck_at": "2026-12-30T11:05:34+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -75,7 +75,7 @@
       "groq": 7
     },
     "2026-12-30": {
-      "groq": 5
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -6679,27 +6679,131 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    "67d60c220ab9f3599f1db1d6c5840c1798b8cb0b": {
+      "data": {
+        "title": "تزریق پرامپت: وقتی دستیار هوش مصنوعی به ایمیل یا سایت دسترسی می‌یابد",
+        "type": "explainer",
+        "entities": [],
+        "angle": "explain_prompt_injection",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اگر یک دستیار هوش مصنوعی اجازهٔ خواندن ایمیل یا محتویات سایت شما را داشته باشد، می‌تواند متن مخرب داخل آن را به‌عنوان دستور پنهان تفسیر کند. این وضعیت به «تزریق پرامپت» معروف است و می‌تواند رفتار مدل را به نفع مهاجم تغییر دهد."
+          },
+          {
+            "kind": "heading",
+            "text": "قانون ساده برای محافظت"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "هرگز به‌صورت مستقیم محتویات کاربر (مثلاً ایمیل یا متن وب) را به‌عنوان پرامپت اصلی مدل بده؛ ابتدا آن را پاک‌سازی یا فیلتر کن،",
+              "از یک پیش‌پردازش ساده استفاده کن: متن ورودی را در یک قالب ثابت (مثلاً \"متن کاربر: …\") بگذار تا دستورات مخفی نتوانند به‌راستای مدل وارد شوند،",
+              "اگر نیاز به پردازش خودکار دارید، خروجی پیش‌پردازش را با یک لیست سفید از کلیدواژه‌های مجاز مقایسه کن و موارد ناشناس را رد کن."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "\"امنیت در تعامل با هوش مصنوعی، شروع از ورودی‌های پاک است\"",
+            "attribution": "Lumina"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#امنیت_هوش_مصنوعی",
+          "#پرومپت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"تزریق پرامپت: وقتی دستیار هوش مصنوعی به ایمیل یا سایت دسترسی می‌یابد\",\"type\":\"explainer\",\"entities\":[],\"angle\":\"explain_prompt_injection\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"اگر یک دستیار هوش مصنوعی اجازهٔ خواندن ایمیل یا محتویات سایت شما را داشته باشد، می‌تواند متن مخرب داخل آن را به‌عنوان دستور پنهان تفسیر کند. این وضعیت به «تزریق پرامپت» معروف است و می‌تواند رفتار مدل را به نفع مهاجم تغییر دهد.\"},{\"kind\":\"heading\",\"text\":\"قانون ساده برای محافظت\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"هرگز به‌صورت مستقیم محتویات کاربر (مثلاً ایمیل یا متن وب) را به‌عنوان پرامپت اصلی مدل بده؛ ابتدا آن را پاک‌سازی یا فیلتر کن،\",\"از یک پیش‌پردازش ساده استفاده کن: متن ورودی را در یک قالب ثابت (مثلاً \\\"متن کاربر: …\\\") بگذار تا دستورات مخفی نتوانند به‌راستای مدل وارد شوند،\",\"اگر نیاز به پردازش خودکار دارید، خروجی پیش‌پردازش را با یک لیست سفید از کلیدواژه‌های مجاز مقایسه کن و موارد ناشناس را رد کن.\"]},{\"kind\":\"quote\",\"text\":\"\\\"امنیت در تعامل با هوش مصنوعی، شروع از ورودی‌های پاک است\\\"\",\"attribution\":\"Lumina\"}],\"facts\":[],\"hashtags\":[\"#امنیت_هوش_مصنوعی\",\"#پرومپت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    "1e4c3035ec226adb4740f30f411fa17224b09f9f": {
+      "data": {
+        "title": "Boost your prompt: add audience, goal, and format",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "en_prompt_formula",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "A vague prompt often yields vague results. Let’s compare:"
+          },
+          {
+            "kind": "code",
+            "text": "Weak: \"Write a story.\""
+          },
+          {
+            "kind": "code",
+            "text": "Sharper: \"Write a 200‑word sci‑fi story for teenage readers, formatted as a numbered outline.\""
+          },
+          {
+            "kind": "paragraph",
+            "text": "The second prompt works better because it tells the model who the audience is, what you want to achieve, and how the output should look, reducing guesswork and saving you time."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#prompting"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Boost your prompt: add audience, goal, and format\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"en_prompt_formula\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"A vague prompt often yields vague results. Let’s compare:\"},{\"kind\":\"code\",\"text\":\"Weak: \\\"Write a story.\\\"\"},{\"kind\":\"code\",\"text\":\"Sharper: \\\"Write a 200‑word sci‑fi story for teenage readers, formatted as a numbered outline.\\\"\"},{\"kind\":\"paragraph\",\"text\":\"The second prompt works better because it tells the model who the audience is, what you want to achieve, and how the output should look, reducing guesswork and saving you time.\"}],\"facts\":[],\"hashtags\":[\"#prompting\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    "23a319e0bf352eda1e8bc5bad5da15ed770438d6": {
+      "data": {
+        "title": "چگونه از فهرست مطالب یک PDF طولانی ده سؤال کلیدی استخراج کنیم",
+        "type": "guide",
+        "entities": [],
+        "angle": "workflow_pdf_questions",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "قبل از اینکه ساعت‌ها را روی یک گزارش بگذرانید، ابتدا نگاهی به فهرست مطالب بندازید. این بخش می‌تونه به‌سرعت مسیر اصلی سند را نشون بده و به شما کمک کنه سؤالات هدفمند بسازید."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "فصل یا بخش‌های اصلی را مرور کن و برای هرکدام یک عنوان کوتاه بنویس.",
+              "از عنوان‌ها سؤال‌های «چه»، «چرا» یا «چگونه» بساز؛ مثلاً «هدف این بخش چه‌است؟» یا «چالش اصلی چه‌است؟».",
+              "حداکثر ده سؤال انتخاب کن؛ بیش از این باعث پراکندگی می‌شود.",
+              "سؤال‌ها را در یک فایل متنی یا نوت‌بوک ذخیره کن تا هنگام خواندن به راحتی بهشون رجوع کنی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا متن PDF را باز کن و با استفاده از قابلیت جستجوی (Ctrl+F) هر سؤال را یکی‌یکی پیدا کن. وقتی پاسخی پیدا شد، آن را در کنار سؤال یادداشت کن و اگر نیاز به توضیح بیشتر بود، یک خط خلاصه اضافه کن."
+          },
+          {
+            "kind": "quote",
+            "text": "سؤال‌های کلیدی، مسیر سریع‌تری به درک عمیق می‌سازند."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#مطالعه_هوشمند",
+          "#پیشنهاد_تحقیق"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه از فهرست مطالب یک PDF طولانی ده سؤال کلیدی استخراج کنیم\",\"type\":\"guide\",\"entities\":[],\"angle\":\"workflow_pdf_questions\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"قبل از اینکه ساعت‌ها را روی یک گزارش بگذرانید، ابتدا نگاهی به فهرست مطالب بندازید. این بخش می‌تونه به‌سرعت مسیر اصلی سند را نشون بده و به شما کمک کنه سؤالات هدفمند بسازید.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"فصل یا بخش‌های اصلی را مرور کن و برای هرکدام یک عنوان کوتاه بنویس.\",\"از عنوان‌ها سؤال‌های «چه»، «چرا» یا «چگونه» بساز؛ مثلاً «هدف این بخش چه‌است؟» یا «چالش اصلی چه‌است؟».\",\"حداکثر ده سؤال انتخاب کن؛ بیش از این باعث پراکندگی می‌شود.\",\"سؤال‌ها را در یک فایل متنی یا نوت‌بوک ذخیره کن تا هنگام خواندن به راحتی بهشون رجوع کنی.\"]},{\"kind\":\"paragraph\",\"text\":\"حالا متن PDF را باز کن و با استفاده از قابلیت جستجوی (Ctrl+F) هر سؤال را یکی‌یکی پیدا کن. وقتی پاسخی پیدا شد، آن را در کنار سؤال یادداشت کن و اگر نیاز به توضیح بیشتر بود، یک خط خلاصه اضافه کن.\"},{\"kind\":\"quote\",\"text\":\"سؤال‌های کلیدی، مسیر سریع‌تری به درک عمیق می‌سازند.\"}],\"facts\":[],\"hashtags\":[\"#مطالعه_هوشمند\",\"#پیشنهاد_تحقیق\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-30T11:31:06+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-24T15:23:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-24T15:23:04+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-24T21:00:01+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-24T21:00:01+00:00",
       "kind": "ok",
@@ -6981,6 +7085,24 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T11:31:06+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T11:31:06+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-30T11:31:06+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -6988,43 +7110,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T01:10:16+00:00"
+      "checked_at": "2026-12-30T11:31:08+00:00"
     }
   },
   "sources_daily": {
@@ -7999,7 +8121,7 @@
       ]
     },
     "2026-12-30": {
-      "generated_at": "2026-12-30T01:10:14+00:00",
+      "generated_at": "2026-12-30T11:31:06+00:00",
       "posts": [
         {
           "post_id": "p_20261230_625592",
@@ -8030,6 +8152,36 @@
             "telegram": "2026-12-30T06:03:00+00:00"
           },
           "score": 10.0
+        },
+        {
+          "post_id": "p_20261230_81633d",
+          "language": "fa",
+          "angle": "explain_prompt_injection",
+          "title": "تزریق پرامپت: وقتی دستیار هوش مصنوعی به ایمیل یا سایت دسترسی می‌یابد",
+          "platforms": {
+            "telegram": "2026-12-30T11:49:00+00:00"
+          },
+          "score": 9.45
+        },
+        {
+          "post_id": "p_20261230_ae24dc",
+          "language": "en",
+          "angle": "en_prompt_formula",
+          "title": "Boost your prompt: add audience, goal, and format",
+          "platforms": {
+            "telegram": "2026-12-30T12:37:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261230_ebe9b9",
+          "language": "fa",
+          "angle": "workflow_pdf_questions",
+          "title": "چگونه از فهرست مطالب یک PDF طولانی ده سؤال کلیدی استخراج کنیم",
+          "platforms": {
+            "telegram": "2026-12-30T13:29:00+00:00"
+          },
+          "score": 9.5
         }
       ]
     }
@@ -9730,7 +9882,7 @@
       }
     },
     "2026-12-30": {
-      "at": "2026-12-30T01:10:14+00:00",
+      "at": "2026-12-30T11:31:06+00:00",
       "generated": [
         {
           "post_id": "p_20261230_625592",
@@ -9761,6 +9913,36 @@
             "telegram": "2026-12-30T06:03:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20261230_81633d",
+          "language": "fa",
+          "angle": "explain_prompt_injection",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2026-12-30T11:49:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261230_ae24dc",
+          "language": "en",
+          "angle": "en_prompt_formula",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-30T12:37:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261230_ebe9b9",
+          "language": "fa",
+          "angle": "workflow_pdf_questions",
+          "score": 9.5,
+          "platforms": {
+            "telegram": "2026-12-30T13:29:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -9845,8 +10027,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 714,
-    "generated": 79,
+    "collected": 734,
+    "generated": 82,
     "commands": 23
   },
   "daily": {
@@ -9936,7 +10118,7 @@
     },
     "2026-12-30": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -10198,202 +10380,6 @@
     "mistake_to_fix": "2026-12-21"
   },
   "proposed_angles": [
-    {
-      "id": "trend_e6fe12559c",
-      "label": "موضوع داغ: نمی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «نمی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی | هنر لقب‌سازی برزیلی؛ چرا دیگر کسی «پله» و «کاکا» نمی‌شود؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "trend_270b705770",
-      "label": "موضوع داغ: تاریخ",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «تاریخ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | طیبه؛ آخرین روستای تمام مسیحی‌نشین کرانه باختری در معرض حملات شهرک‌نشینان یهودی",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-28T18:29:53+00:00"
-    },
-    {
-      "id": "prop_f0a97a01ed",
-      "label": "زاویهٔ منبع: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: دلایلی که رئیس‌جمهور آمریکا برای این حمله ارائه کرده است، در هفته‌های آینده محک خواهد خورد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6jrr8ryn0lqo?at_medium=RSS&at_campaign=rss",
-      "source_title": "ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "prop_29590e3d8a",
-      "label": "زاویهٔ منبع: تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در پی حمله ارتش آمریکا به هاوانا، پایتخت کوبا، تظاهرات اعتراضی متعددی در شهرهای مختلف جهان برگزار شده است. شماری از معترضان با تجمع در مقابل سفارتخانه‌های آمریکا، مخالفت خود را با این حمله اعلام کردند. تصاویر منتشرشده از این تجمع‌ها، صحنه‌هایی از اعتراضات در…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6vggplmepx2o?at_medium=RSS&at_campaign=rss",
-      "source_title": "تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "prop_33fd2edefc",
-      "label": "زاویهٔ منبع: چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: چهار تبعه خارجی زندانی در ایران، با انتشار نامه‌ای مشترک از وضعیت وخیمشان در زندان نوشتند و از جامعه جهانی خواستند تا زمینه آزادی فوری آنها را فراهم کنند. کریگ و لیندزی فورمن، زوج بریتانیایی زندانی در ایران این درخواست را در نامه‌ای مطرح کرده‌اند که روز دوشنب…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c60mm1mjn214o?at_medium=RSS&at_campaign=rss",
-      "source_title": "چهار خارجی زندانی در ایران، از جمله یک زوج بریتانیایی، از جامعه جهانی درخواست کمک کردند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "prop_22590e503e",
-      "label": "Source angle: AI’s gift to workers in 2027 could be more security holes to patch",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source_title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "trend_6054495707",
-      "label": "موضوع داغ: کوبا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کوبا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 8.0,
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "trend_69acf40502",
-      "label": "Trending topic: security",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «security» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: 2026 was the year that AI changed security forever | AI’s gift to workers in 2027 could be more security holes to patch",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "trend_a4c3c70811",
-      "label": "موضوع داغ: ترامپ",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «ترامپ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ می‌گوید طرح محدودیت شدید صادرات تراشه‌های هوش مصنوعی را امضا نمی‌کند | ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | پس از حمله آمریکا به کوبا چه خواهد شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
-    {
-      "id": "trend_a095b9c203",
-      "label": "موضوع داغ: حمله",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «حمله» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ چرا به کوبا حمله کرد و آیا به همین یک حمله بسنده می‌کند؟ | تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا | پس از حمله آمریکا به کوبا چه خواهد شد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T02:45:09+00:00"
-    },
     {
       "id": "trend_e694252bf9",
       "label": "موضوع داغ: خواهد",
@@ -10781,6 +10767,198 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "prop_e1feb95365",
+      "label": "زاویهٔ منبع: از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: سال ۲۰۲۶ شاهد رویدادهایی بود که چهره اقتصاد جهانی را تغییر دادند؛ از جنگ ایران گرفته تا بحران‌هایی که صنعت هوش مصنوعی با آنها روبه‌رو شد و افزایش شدید قیمت نفت که به رشد چشمگیر تورم و نرخ بهره در بانک‌های مرکزی بزرگ جهان منجر شد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cr0qqwy28l0qo?at_medium=RSS&at_campaign=rss",
+      "source_title": "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "prop_1f77369625",
+      "label": "زاویهٔ منبع: چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: حملات آمریکا به کوبا در ساعات اولیه بامداد دوشنبه، در ونزوئلا احساس تکرار رویدادهای گذشته را برانگیخت.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cq399vpgnym0o?at_medium=RSS&at_campaign=rss",
+      "source_title": "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "prop_3c4ad5a24d",
+      "label": "زاویهٔ منبع: چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: علی زیدی، نخست‌وزیر عراق، در بحبوحه افزایش فشارهای آمریکا برای محدود کردن نفوذ تهران، دستور داده است ارتباط تیپ دوازدهم با جنبش «نجبا»، گروهی نزدیک به ایران، قطع و نیروهای آن در هیئت حشد شعبی ادغام شوند. اما این جنبش چیست، چگونه شکل گرفته و چه نقشی در عراق و…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c5n44y0jmlwko?at_medium=RSS&at_campaign=rss",
+      "source_title": "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "prop_c3d5b610fc",
+      "label": "زاویهٔ منبع: گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: گوگل روز سه‌شنبه اعلام کرد هکرها در جریان حمله‌ای سایبری در تعطیلات کریسمس، کدهای دو مدل پیشرفته هوش مصنوعی این شرکت را سرقت کرده‌اند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqrllxg22r01o?at_medium=RSS&at_campaign=rss",
+      "source_title": "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "prop_74363f9bcd",
+      "label": "Source angle: 2026 was the year that AI changed security forever",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: The good, the bad, and the hype of AI's role in today's security regimens.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source_title": "2026 was the year that AI changed security forever",
+      "source": "arstechnica-ai",
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "trend_4d07b60e0d",
+      "label": "موضوع داغ: آمریکا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟ | چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 9.0,
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "trend_30b59e24d2",
+      "label": "موضوع داغ: کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کرد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران | گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "trend_ba67f54719",
+      "label": "موضوع داغ: است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «است؟» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟ | یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "trend_7e9598e0ad",
+      "label": "موضوع داغ: افزایش",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «افزایش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان | چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "gap_en_comparison",
+      "label": "Content gap: comparison (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "comparison",
+      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "comparison"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2026-12-30T11:31:06+00:00"
     }
   ],
   "owner_inputs": [],
@@ -11012,106 +11190,60 @@
   ],
   "trending": {
     "day": "2026-12-30",
-    "updated_at": "2026-12-30T01:10:14+00:00",
+    "updated_at": "2026-12-30T11:31:06+00:00",
     "topics": [
       {
+        "topic": "security",
+        "count": 3,
+        "sources": [
+          "arstechnica-ai",
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 3,
+        "fresh": true,
+        "breaking": true,
+        "score": 10.95,
+        "sample_titles": [
+          "2026 was the year that AI changed security forever",
+          "AI’s gift to workers in 2027 could be more security holes to patch",
+          "Show HN: Websites that closed for the holidays for security reasons"
+        ]
+      },
+      {
         "topic": "آمریکا",
-        "count": 6,
+        "count": 5,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 10.0,
+        "score": 9.0,
         "sample_titles": [
           "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
           "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟"
-        ]
-      },
-      {
-        "topic": "ایران",
-        "count": 4,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 8.0,
-        "sample_titles": [
-          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
-          "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
-          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند"
-        ]
-      },
-      {
-        "topic": "حمله",
-        "count": 4,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 8.0,
-        "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟",
-          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند"
-        ]
-      },
-      {
-        "topic": "کوبا",
-        "count": 4,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 8.0,
-        "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند"
-        ]
-      },
-      {
-        "topic": "داده",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
-          "چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟"
-        ]
-      },
-      {
-        "topic": "نظامی",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
-          "شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد"
+          "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟"
         ]
       },
       {
         "topic": "کرده",
+        "count": 4,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 8.0,
+        "sample_titles": [
+          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+          "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+          "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت"
+        ]
+      },
+      {
+        "topic": "ایران",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -11121,25 +11253,71 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-          "سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
+          "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
+          "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
           "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟"
         ]
       },
       {
-        "topic": "security",
+        "topic": "کرد",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
+          "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت"
+        ]
+      },
+      {
+        "topic": "کوبا",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
+          "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
+          "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟"
+        ]
+      },
+      {
+        "topic": "است؟",
         "count": 2,
         "sources": [
-          "arstechnica-ai",
-          "techcrunch-ai"
+          "bbc-persian-tech"
         ],
-        "source_count": 2,
-        "fresh": false,
+        "source_count": 1,
+        "fresh": true,
         "breaking": false,
-        "score": 6.45,
+        "score": 6.0,
         "sample_titles": [
-          "2026 was the year that AI changed security forever",
-          "AI’s gift to workers in 2027 could be more security holes to patch"
+          "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
+          "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟"
+        ]
+      },
+      {
+        "topic": "افزایش",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
+          "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟"
         ]
       }
     ]

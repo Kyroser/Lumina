@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T11:05:40+00:00",
+  "updated_at": "2026-12-30T11:31:59+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7033,6 +7033,371 @@
       },
       "created_at": "2026-12-30T01:10:14+00:00",
       "updated_at": "2026-12-30T01:10:14+00:00"
+    },
+    {
+      "id": "p_20261230_81633d",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_prompt_injection",
+      "entities": [],
+      "title": "تزریق پرامپت: وقتی دستیار هوش مصنوعی به ایمیل یا سایت دسترسی می‌یابد",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "اگر یک دستیار هوش مصنوعی اجازهٔ خواندن ایمیل یا محتویات سایت شما را داشته باشد، می‌تواند متن مخرب داخل آن را به‌عنوان دستور پنهان تفسیر کند. این وضعیت به «تزریق پرامپت» معروف است و می‌تواند رفتار مدل را به نفع مهاجم تغییر دهد."
+        },
+        {
+          "kind": "heading",
+          "text": "قانون ساده برای محافظت"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هرگز به‌صورت مستقیم محتویات کاربر (مثلاً ایمیل یا متن وب) را به‌عنوان پرامپت اصلی مدل بده؛ ابتدا آن را پاک‌سازی یا فیلتر کن،",
+            "از یک پیش‌پردازش ساده استفاده کن: متن ورودی را در یک قالب ثابت (مثلاً \"متن کاربر: …\") بگذار تا دستورات مخفی نتوانند به‌راستای مدل وارد شوند،",
+            "اگر نیاز به پردازش خودکار دارید، خروجی پیش‌پردازش را با یک لیست سفید از کلیدواژه‌های مجاز مقایسه کن و موارد ناشناس را رد کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "\"امنیت در تعامل با هوش مصنوعی، شروع از ورودی‌های پاک است\"",
+          "attribution": "Lumina"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_81633d/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#امنیت_هوش_مصنوعی",
+        "#پرومپت"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «هرگز» x1 (absolute)"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [
+          {
+            "rule": "هرگز",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 107,
+        "char_count": 698,
+        "checked_at": "2026-12-30T11:31:06+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261230_81633d/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-30T11:49:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T11:31:06+00:00",
+      "updated_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "p_20261230_ae24dc",
+      "language": "en",
+      "type": "short_tip",
+      "angle": "en_prompt_formula",
+      "entities": [],
+      "title": "Boost your prompt: add audience, goal, and format",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "A vague prompt often yields vague results. Let’s compare:"
+        },
+        {
+          "kind": "code",
+          "text": "Weak: \"Write a story.\""
+        },
+        {
+          "kind": "code",
+          "text": "Sharper: \"Write a 200‑word sci‑fi story for teenage readers, formatted as a numbered outline.\""
+        },
+        {
+          "kind": "paragraph",
+          "text": "The second prompt works better because it tells the model who the audience is, what you want to achieve, and how the output should look, reducing guesswork and saving you time."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_ae24dc/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#prompting"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 50,
+        "char_count": 352,
+        "checked_at": "2026-12-30T11:31:06+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261230_ae24dc/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-30T12:37:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T11:31:06+00:00",
+      "updated_at": "2026-12-30T11:31:06+00:00"
+    },
+    {
+      "id": "p_20261230_ebe9b9",
+      "language": "fa",
+      "type": "guide",
+      "angle": "workflow_pdf_questions",
+      "entities": [],
+      "title": "چگونه از فهرست مطالب یک PDF طولانی ده سؤال کلیدی استخراج کنیم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "قبل از اینکه ساعت‌ها را روی یک گزارش بگذرانید، ابتدا نگاهی به فهرست مطالب بندازید. این بخش می‌تونه به‌سرعت مسیر اصلی سند را نشون بده و به شما کمک کنه سؤالات هدفمند بسازید."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "فصل یا بخش‌های اصلی را مرور کن و برای هرکدام یک عنوان کوتاه بنویس.",
+            "از عنوان‌ها سؤال‌های «چه»، «چرا» یا «چگونه» بساز؛ مثلاً «هدف این بخش چه‌است؟» یا «چالش اصلی چه‌است؟».",
+            "حداکثر ده سؤال انتخاب کن؛ بیش از این باعث پراکندگی می‌شود.",
+            "سؤال‌ها را در یک فایل متنی یا نوت‌بوک ذخیره کن تا هنگام خواندن به راحتی بهشون رجوع کنی."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا متن PDF را باز کن و با استفاده از قابلیت جستجوی (Ctrl+F) هر سؤال را یکی‌یکی پیدا کن. وقتی پاسخی پیدا شد، آن را در کنار سؤال یادداشت کن و اگر نیاز به توضیح بیشتر بود، یک خط خلاصه اضافه کن."
+        },
+        {
+          "kind": "quote",
+          "text": "سؤال‌های کلیدی، مسیر سریع‌تری به درک عمیق می‌سازند."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261230_ebe9b9/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#مطالعه_هوشمند",
+        "#پیشنهاد_تحقیق"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.5,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.5,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "all_caps_title",
+            "severity": "medium",
+            "message": "title is all caps"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 117,
+        "char_count": 732,
+        "checked_at": "2026-12-30T11:31:06+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261230_ebe9b9/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "awaiting_approval",
+          "scheduled_at": "2026-12-30T13:29:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-30T11:31:06+00:00",
+      "updated_at": "2026-12-30T11:31:06+00:00"
     },
     {
       "id": "p_20261218_77762d",
