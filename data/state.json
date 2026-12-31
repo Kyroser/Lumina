@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-30T23:55:14+00:00",
+  "updated_at": "2026-12-31T00:53:36+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-30T23:55:12+00:00",
-  "last_collect_at": "2026-12-30T18:59:27+00:00",
+  "last_collect_at": "2026-12-31T00:52:36+00:00",
   "last_healthcheck_at": "2026-12-30T18:27:21+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -53,9 +53,6 @@
     "url:e3f6b4f635": "2026-12-28T18:29:53+00:00"
   },
   "quota": {
-    "2026-12-23": {
-      "groq": 16
-    },
     "2026-12-24": {
       "groq": 14
     },
@@ -76,6 +73,9 @@
     },
     "2026-12-30": {
       "groq": 9
+    },
+    "2026-12-31": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -6850,39 +6850,247 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    "7158c40fe210eea67f64d0e3d5aeeecfc301febf": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان کانوا برای کارهای روزمره کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یکی از محبوب‌ترین ابزارهای طراحی آنلاین است که هم نسخهٔ رایگان و هم پلن‌های پرداختی ارائه می‌دهد. برای اکثر کاربران تازه‌کار یا افرادی که به‌صورت گاه‌به‌گاه نیاز به یک تصویر ساده دارند، نسخهٔ رایگان می‌تواند گزینهٔ مناسب باشد."
+          },
+          {
+            "kind": "heading",
+            "text": "کدوم کاربران به نسخهٔ رایگان نیاز دارند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا افراد مستقل که فقط به قالب‌های پایه و ابزارهای متن‑به‑تصویر ساده نیاز دارند",
+              "کارهایی مثل پست‌های اینستاگرام، استوری یا اسلاید ساده که نیازی به امکانات پیشرفته ندارند",
+              "افرادی که می‌خواهند قبل از ارتقا هزینهٔ واقعی را بسنجند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی ارتقا به پلن پرداختی ارزش دارد؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر به‌صورت منظم محتوا تولید می‌کنید و نیاز به دسترسی به کتابخانهٔ بزرگتر تصاویر، فونت‌ها و قالب‌های حرفه‌ای دارید",
+              "زمانی که می‌خواهید از ابزارهای هوش مصنوعی مثل حذف پس‌زمینه یا تولید محتوای متنی پیشرفته استفاده کنید",
+              "برای تیم‌ها یا شرکت‌ها که نیاز به مدیریت کاربران، فضای ذخیره‌سازی بیشتر و قابلیت‌های همکاری دارند"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در نهایت، اگر فقط به‌دنبال یک ابزار سریع برای طراحی‌های ساده هستید، نسخهٔ رایگان کافی است. اما وقتی پروژه‌ها بزرگ‌تر می‌شوند یا نیاز به ویژگی‌های پیشرفته دارید، ارتقا به پلن پرداختی می‌تواند زمان و کیفیت کار شما را بهبود بدهد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#ابزارهای_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخهٔ رایگان کانوا برای کارهای روزمره کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یکی از محبوب‌ترین ابزارهای طراحی آنلاین است که هم نسخهٔ رایگان و هم پلن‌های پرداختی ارائه می‌دهد. برای اکثر کاربران تازه‌کار یا افرادی که به‌صورت گاه‌به‌گاه نیاز به یک تصویر ساده دارند، نسخهٔ رایگان می‌تواند گزینهٔ مناسب باشد.\"},{\"kind\":\"heading\",\"text\":\"کدوم کاربران به نسخهٔ رایگان نیاز دارند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا افراد مستقل که فقط به قالب‌های پایه و ابزارهای متن‑به‑تصویر ساده نیاز دارند\",\"کارهایی مثل پست‌های اینستاگرام، استوری یا اسلاید ساده که نیازی به امکانات پیشرفته ندارند\",\"افرادی که می‌خواهند قبل از ارتقا هزینهٔ واقعی را بسنجند\"]},{\"kind\":\"heading\",\"text\":\"چه زمانی ارتقا به پلن پرداختی ارزش دارد؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر به‌صورت منظم محتوا تولید می‌کنید و نیاز به دسترسی به کتابخانهٔ بزرگتر تصاویر، فونت‌ها و قالب‌های حرفه‌ای دارید\",\"زمانی که می‌خواهید از ابزارهای هوش مصنوعی مثل حذف پس‌زمینه یا تولید محتوای متنی پیشرفته استفاده کنید\",\"برای تیم‌ها یا شرکت‌ها که نیاز به مدیریت کاربران، فضای ذخیره‌سازی بیشتر و قابلیت‌های همکاری دارند\"]},{\"kind\":\"paragraph\",\"text\":\"در نهایت، اگر فقط به‌دنبال یک ابزار سریع برای طراحی‌های ساده هستید، نسخهٔ رایگان کافی است. اما وقتی پروژه‌ها بزرگ‌تر می‌شوند یا نیاز به ویژگی‌های پیشرفته دارید، ارتقا به پلن پرداختی می‌تواند زمان و کیفیت کار شما را بهبود بدهد.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#ابزارهای_دیجیتال\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    "68153e766bd05d2e1402a56c3d7e0ce8da9b2862": {
+      "data": {
+        "title": "نسخهٔ رایگان کانوا کی کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "کانوا یک پلتفرم طراحی آنلاین است که به‌صورت عمومی نسخهٔ رایگان و نسخهٔ پرداختی ارائه می‌دهد. بسته به نیاز و حجم کار، هرکدام می‌تونه مناسب باشد."
+          },
+          {
+            "kind": "heading",
+            "text": "چه کاربرانی می‌توانند از نسخهٔ رایگان بهره‌برند؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "دانشجویان یا فریلنسرهایی که گاهی به یک قالب ساده برای پست اینستاگرام یا اسلاید نیاز دارند",
+              "کاربرانی که می‌خواهند قبل از سرمایه‌گذاری، قابلیت‌های پایه را آزمایش کنند",
+              "افرادی که فقط به ابزارهای متن‑به‑تصویر ساده و کتابخانهٔ پایه‌ای نیاز دارند"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی ارتقا به پلن پرداختی می‌تواند ارزش داشته باشد؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر به‌صورت منظم محتوا تولید می‌کنید و به کتابخانهٔ بزرگتر تصاویر، فونت‌ها و قالب‌های حرفه‌ای نیاز دارید",
+              "زمانی که می‌خواهید از ویژگی‌های پیشرفته هوش مصنوعی مانند حذف پس‌زمینه یا تولید محتوا استفاده کنید",
+              "برای تیم‌ها یا شرکت‌ها که به مدیریت کاربران، فضای ذخیره‌سازی بیشتر و قابلیت‌های همکاری نیاز دارند"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در مجموع، اگر هدف‌تان طراحی‌های ساده و سریع است، نسخهٔ رایگان می‌تواند کافی باشد. اما برای پروژه‌های بزرگ‌تر یا نیازهای پیشرفته، ارتقا به پلن پرداختی می‌تواند کارایی و کیفیت را افزایش دهد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#طراحی",
+          "#ابزارهای_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": "اطلاعات دربارهٔ پلن‌های کانوا به‌صورت کلی بیان شده؛ جزئیات قیمت و دسترسی باید توسط کاربر در سایت رسمی بررسی شود."
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان کانوا کی کافی است؟\",\"type\":\"comparison\",\"entities\":[\"Canva\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"کانوا یک پلتفرم طراحی آنلاین است که به‌صورت عمومی نسخهٔ رایگان و نسخهٔ پرداختی ارائه می‌دهد. بسته به نیاز و حجم کار، هرکدام می‌تونه مناسب باشد.\"},{\"kind\":\"heading\",\"text\":\"چه کاربرانی می‌توانند از نسخهٔ رایگان بهره‌برند؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"دانشجویان یا فریلنسرهایی که گاهی به یک قالب ساده برای پست اینستاگرام یا اسلاید نیاز دارند\",\"کاربرانی که می‌خواهند قبل از سرمایه‌گذاری، قابلیت‌های پایه را آزمایش کنند\",\"افرادی که فقط به ابزارهای متن‑به‑تصویر ساده و کتابخانهٔ پایه‌ای نیاز دارند\"]},{\"kind\":\"heading\",\"text\":\"چه زمانی ارتقا به پلن پرداختی می‌تواند ارزش داشته باشد؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر به‌صورت منظم محتوا تولید می‌کنید و به کتابخانهٔ بزرگتر تصاویر، فونت‌ها و قالب‌های حرفه‌ای نیاز دارید\",\"زمانی که می‌خواهید از ویژگی‌های پیشرفته هوش مصنوعی مانند حذف پس‌زمینه یا تولید محتوا استفاده کنید\",\"برای تیم‌ها یا شرکت‌ها که به مدیریت کاربران، فضای ذخیره‌سازی بیشتر و قابلیت‌های همکاری نیاز دارند\"]},{\"kind\":\"paragraph\",\"text\":\"در مجموع، اگر هدف‌تان طراحی‌های ساده و سریع است، نسخهٔ رایگان می‌تواند کافی باشد. اما برای پروژه‌های بزرگ‌تر یا نیازهای پیشرفته، ارتقا به پلن پرداختی می‌تواند کارایی و کیفیت را افزایش دهد.\"}],\"facts\":[],\"hashtags\":[\"#طراحی\",\"#ابزارهای_دیجیتال\"],\"cta\":null,\"editorial_note\":\"اطلاعات دربارهٔ پلن‌های کانوا به‌صورت کلی بیان شده؛ جزئیات قیمت و دسترسی باید توسط کاربر در سایت رسمی بررسی شود.\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    "fd60039c80505ff0556fb1a9a2e9d0bef0f946b5": {
+      "data": {
+        "title": "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
+        "type": "explainer",
+        "entities": [],
+        "angle": "explain_ai_agents",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌بات‌ها معمولاً برای پاسخ‌گویی به یک سؤال یا انجام یک کار کوتاه طراحی می‌شوند؛ شما می‌گویید «یک ایمیل بنویس» و ربات متن را تولید می‌کند. عامل هوش مصنوعی (AI agent) می‌تواند فراتر برود: نه تنها متن ایمیل را می‌نویسد، بلکه زمان ارسال، دریافت تایید، و حتی پیگیری پاسخ را برنامه‌ریزی می‌کند."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "چت‌بات: فقط متن می‌نویسد؛ کاربر باید زمان‌بندی و ارسال را خود انجام دهد.",
+              "عامل هوش مصنوعی: متن را می‌نویسد، زمان ارسال را تنظیم می‌کند، سپس پس از دریافت پاسخ، می‌تواند اقدام بعدی (مثلاً یادآوری یا ذخیره‌سازی) را انجام دهد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "این قابلیت خودکار باعث می‌شود ریسک‌های کنترل و دسترسی مهم شوند؛ اگر عامل به تقویم یا ایمیل شما دسترسی داشته باشد، باید اطمینان حاصل کنید که فقط وظایف موردنظر را اجرا می‌کند و داده‌های حساس به‌صورت امن نگهداری می‌شود."
+          },
+          {
+            "kind": "quote",
+            "text": "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#عامل_هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟\",\n  \"type\": \"explainer\",\n  \"entities\": [],\n  \"angle\": \"explain_ai_agents\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"چت‌بات‌ها معمولاً برای پاسخ‌گویی به یک سؤال یا انجام یک کار کوتاه طراحی می‌شوند؛ شما می‌گویید «یک ایمیل بنویس» و ربات متن را تولید می‌کند. عامل هوش مصنوعی (AI agent) می‌تواند فراتر برود: نه تنها متن ایمیل را می‌نویسد، بلکه زمان ارسال، دریافت تایید، و حتی پیگیری پاسخ را برنامه‌ریزی می‌کند.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"چت‌بات: فقط متن می‌نویسد؛ کاربر باید زمان‌بندی و ارسال را خود انجام دهد.\",\n        \"عامل هوش مصنوعی: متن را می‌نویسد، زمان ارسال را تنظیم می‌کند، سپس پس از دریافت پاسخ، می‌تواند اقدام بعدی (مثلاً یادآوری یا ذخیره‌سازی) را انجام دهد.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"این قابلیت خودکار باعث می‌شود ریسک‌های کنترل و دسترسی مهم شوند؛ اگر عامل به تقویم یا ایمیل شما دسترسی داشته باشد، باید اطمینان حاصل کنید که فقط وظایف موردنظر را اجرا می‌کند و داده‌های حساس به‌صورت امن نگهداری می‌شود.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#عامل_هوش_مصنوعی\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    "392335fd830039373f74b378b8a073dd3e7f51b8": {
+      "data": {
+        "title": "Tailor Your CV to One Job Posting in Three Simple Steps",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "en_cv_tailor",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "When you find a job you want, the key to a strong application is matching the language of the posting without overstating your experience."
+          },
+          {
+            "kind": "heading",
+            "text": "Step‑by‑step process"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Copy the job description into a plain‑text file and highlight nouns and phrases that appear repeatedly (e.g., \"data analysis\", \"cross‑functional teamwork\").",
+              "List your own recent projects or responsibilities. For each highlighted keyword, check if you have a concrete example that uses it. If you do, keep the keyword; if not, skip it or rephrase to a related skill you truly have.",
+              "Write three bullet points for your CV. Start each with the keyword, then add a brief, honest statement of what you actually did (e.g., \"Data analysis: cleaned 10 GB of sales data using Python, reducing reporting time by 20%.\")"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#career",
+          "#jobsearch"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Tailor Your CV to One Job Posting in Three Simple Steps\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"en_cv_tailor\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"When you find a job you want, the key to a strong application is matching the language of the posting without overstating your experience.\"},{\"kind\":\"heading\",\"text\":\"Step‑by‑step process\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Copy the job description into a plain‑text file and highlight nouns and phrases that appear repeatedly (e.g., \\\"data analysis\\\", \\\"cross‑functional teamwork\\\").\",\"List your own recent projects or responsibilities. For each highlighted keyword, check if you have a concrete example that uses it. If you do, keep the keyword; if not, skip it or rephrase to a related skill you truly have.\",\"Write three bullet points for your CV. Start each with the keyword, then add a brief, honest statement of what you actually did (e.g., \\\"Data analysis: cleaned 10 GB of sales data using Python, reducing reporting time by 20%.\\\")\"]},{\"kind\":\"paragraph\",\"text\":\"After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration.\"}],\"facts\":[],\"hashtags\":[\"#career\",\"#jobsearch\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    "38a9b9887e109144b2156e8ca1362f02cd1e34f2": {
+      "data": {
+        "title": "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
+        "type": "guide",
+        "entities": [],
+        "angle": "security_ai_usage_guardrails",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "هوش مصنوعی می‌تونه کار تیمی رو سریع‌تر و خلاق‌تر کنه، ولی بدون رعایت چند نکتهٔ اساسی ممکنه خطرهای امنیتی و حریم خصوصی به وجود بیاد. در ادامه پنج قاعدهٔ واضح برای استفادهٔ امن AI در محیط کار آورده شده."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "اطلاعات محرمانه (مثل رمز عبور، اسناد مالی یا داده‌های شخصی) را هرگز در ورودی مدل‌های هوش مصنوعی وارد نکن؛ اگر نیاز به پردازش این داده‌ها داشتید، ابتدا آن‌ها را مستقیماً درون ابزارهای داخلی یا محلی خود بگیرید.",
+              "قبل از انتشار خروجی‌های AI، متن را با دقت مرور کن؛ خطاهای factual یا نادرست می‌تونه به اعتبار تیم آسیب بزنند.",
+              "فقط ابزارهای موردتأیید سازمان (مثلاً ابزارهایی که تیم IT بررسی و تأیید کرده) را استفاده کن؛ ابزارهای ناشناخته ممکنه داده‌ها را به سرورهای خارجی بفرستند.",
+              "هر منبع داده‌ای که در فرآیند AI استفاده می‌کنی، به‌صورت واضح ثبت کن؛ این کار پیگیری و بازبینی را آسان می‌کند.",
+              "پس از اتمام کار، داده‌های شخصی یا حساس را از تاریخچهٔ گفتگو یا فایل‌های موقت حذف کن تا ردپای دیجیتالی باقی نماند."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#امنیت_هوش_مصنوعی",
+          "#کار_تیمی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم\",\"type\":\"guide\",\"entities\":[],\"angle\":\"security_ai_usage_guardrails\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"هوش مصنوعی می‌تونه کار تیمی رو سریع‌تر و خلاق‌تر کنه، ولی بدون رعایت چند نکتهٔ اساسی ممکنه خطرهای امنیتی و حریم خصوصی به وجود بیاد. در ادامه پنج قاعدهٔ واضح برای استفادهٔ امن AI در محیط کار آورده شده.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"اطلاعات محرمانه (مثل رمز عبور، اسناد مالی یا داده‌های شخصی) را هرگز در ورودی مدل‌های هوش مصنوعی وارد نکن؛ اگر نیاز به پردازش این داده‌ها داشتید، ابتدا آن‌ها را مستقیماً درون ابزارهای داخلی یا محلی خود بگیرید.\",\"قبل از انتشار خروجی‌های AI، متن را با دقت مرور کن؛ خطاهای factual یا نادرست می‌تونه به اعتبار تیم آسیب بزنند.\",\"فقط ابزارهای موردتأیید سازمان (مثلاً ابزارهایی که تیم IT بررسی و تأیید کرده) را استفاده کن؛ ابزارهای ناشناخته ممکنه داده‌ها را به سرورهای خارجی بفرستند.\",\"هر منبع داده‌ای که در فرآیند AI استفاده می‌کنی، به‌صورت واضح ثبت کن؛ این کار پیگیری و بازبینی را آسان می‌کند.\",\"پس از اتمام کار، داده‌های شخصی یا حساس را از تاریخچهٔ گفتگو یا فایل‌های موقت حذف کن تا ردپای دیجیتالی باقی نماند.\"]},{\"kind\":\"paragraph\",\"text\":\"با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی.\"}],\"facts\":[],\"hashtags\":[\"#امنیت_هوش_مصنوعی\",\"#کار_تیمی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T00:52:36+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-24T21:00:01+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T04:28:28+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T04:28:28+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T04:28:28+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T04:28:28+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-25T04:28:28+00:00",
       "kind": "ok",
@@ -7152,6 +7360,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T00:52:36+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T00:52:36+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T00:52:36+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T00:52:36+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T00:52:36+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -7159,43 +7397,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-30T18:59:29+00:00"
+      "checked_at": "2026-12-31T00:52:38+00:00"
     }
   },
   "sources_daily": {
@@ -7746,84 +7984,59 @@
           "error": ""
         }
       ]
+    },
+    "2026-12-31": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 25,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-24": {
-      "generated_at": "2026-12-24T15:23:04+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261223_be61f1",
-          "language": "fa",
-          "angle": "compare_assistant_vs_editor",
-          "title": "دستیار هوش مصنوعی یا ویراستار انسانی؟ کدوم برای متن‌هات بهتره",
-          "platforms": {
-            "telegram": "2026-12-24T04:30:00+00:00"
-          },
-          "score": 9.45
-        },
-        {
-          "post_id": "p_20261223_f7da5e",
-          "language": "en",
-          "angle": "en_learning_habit",
-          "title": "Create a 7‑day AI habit: 20 minutes a day to learn a new skill",
-          "platforms": {
-            "telegram": "2026-12-24T05:21:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261224_e48896",
-          "language": "fa",
-          "angle": "news_what_changed",
-          "title": "OpenAI رفتار خلاقانهٔ تیم‌های هوش مصنوعی را بررسی می‌کند",
-          "platforms": {
-            "telegram": "2026-12-24T06:18:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261224_34cefc",
-          "language": "en",
-          "angle": "en_ai_myth",
-          "title": "Myth check: AI isn’t always truthful – how to verify its answers",
-          "platforms": {
-            "telegram": "2026-12-24T07:07:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261224_f7db81",
-          "language": "fa",
-          "angle": "workflow_in_15_minutes",
-          "title": "گردش‌کار هوش مصنوعی برای خلاصه‌سازی ایمیل در ۱۵ دقیقه",
-          "platforms": {
-            "telegram": "2026-12-24T07:59:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261224_6aff03",
-          "language": "fa",
-          "angle": "iran_access_reality",
-          "title": "دسترسی به مدل‌های هوش مصنوعی از داخل ایران: چه کارهایی می‌تونی انجام بدی؟",
-          "platforms": {
-            "telegram": "2026-12-24T15:45:00+00:00"
-          },
-          "score": 9.4
-        },
-        {
-          "post_id": "p_20261224_6ed1e9",
-          "language": "fa",
-          "angle": "compare_learning_with_ai_vs_without",
-          "title": "یادگیری با هوش مصنوعی vs روش سنتی: کدوم بهتره؟",
-          "platforms": {
-            "telegram": "2026-12-24T16:30:00+00:00"
-          },
-          "score": 9.78
-        }
-      ]
-    },
     "2026-12-25": {
       "generated_at": "2026-12-25T15:26:50+00:00",
       "posts": [
@@ -8241,6 +8454,41 @@
             "telegram": "2026-12-30T19:18:00+00:00"
           },
           "score": 10.0
+        }
+      ]
+    },
+    "2026-12-31": {
+      "generated_at": "2026-12-31T00:52:36+00:00",
+      "posts": [
+        {
+          "post_id": "p_20261231_01eb9c",
+          "language": "fa",
+          "angle": "explain_ai_agents",
+          "title": "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
+          "platforms": {
+            "telegram": "2026-12-31T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261231_5dd7d5",
+          "language": "en",
+          "angle": "en_cv_tailor",
+          "title": "Tailor Your CV to One Job Posting in Three Simple Steps",
+          "platforms": {
+            "telegram": "2026-12-31T05:20:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261231_4242c9",
+          "language": "fa",
+          "angle": "security_ai_usage_guardrails",
+          "title": "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
+          "platforms": {
+            "telegram": "2026-12-31T06:10:00+00:00"
+          },
+          "score": 9.45
         }
       ]
     }
@@ -10084,6 +10332,111 @@
           }
         ]
       }
+    },
+    "2026-12-31": {
+      "at": "2026-12-31T00:52:36+00:00",
+      "generated": [
+        {
+          "post_id": "p_20261231_01eb9c",
+          "language": "fa",
+          "angle": "explain_ai_agents",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-31T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261231_5dd7d5",
+          "language": "en",
+          "angle": "en_cv_tailor",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-31T05:20:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261231_4242c9",
+          "language": "fa",
+          "angle": "security_ai_usage_guardrails",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2026-12-31T06:10:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -10096,8 +10449,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 754,
-    "generated": 83,
+    "collected": 774,
+    "generated": 86,
     "commands": 23
   },
   "daily": {
@@ -10193,6 +10546,9 @@
     "2026-12-31": {
       "published": {
         "telegram": 1
+      },
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -10489,103 +10845,6 @@
     "workflow_study_plan": "2026-12-31"
   },
   "proposed_angles": [
-    {
-      "id": "trend_ff2d18a33c",
-      "label": "موضوع داغ: جهان",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «جهان» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: تظاهرات در شهرهای مختلف جهان در اعتراض به حمله آمریکا به کوبا | دشمنی تاریخی آمریکا و کوبا چگونه آغاز شد؟ | چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "trend_ef9de31f38",
-      "label": "موضوع داغ: گرفته",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «گرفته» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟ | هفت کشف علمی بزرگ سال و رونمایی اختصاصی از یک کشف تازه | چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-29T11:59:49+00:00"
-    },
-    {
-      "id": "prop_0860a038e8",
-      "label": "زاویهٔ منبع: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آمریکا پس از مواجهه با انتقادات شدید قدرت‌های جهانی در سازمان ملل متحد که از این کشور خواستند از حملات بیشتر علیه کوبا خودداری کند، اصرار کرد که کوبا یک «تهدید نظامی تهاجمی رو به رشد» محسوب می‌شود. مایک والتز، نماینده آمریکا در سازمان ملل متحد، گفت که این حمل…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cq399vw8p2wlo?at_medium=RSS&at_campaign=rss",
-      "source_title": "آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "prop_2daefc71fc",
-      "label": "زاویهٔ منبع: آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: برخی کارشناسان درباره اینکه ارتش کوبا از نظر فنی توانایی تهدید سرزمین اصلی آمریکا را دارد یا نه، ابراز تردید کرده‌اند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cvzeedl3l3r8o?at_medium=RSS&at_campaign=rss",
-      "source_title": "آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "prop_538203d5eb",
-      "label": "زاویهٔ منبع: روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یک سال قبل، اعتراضاتی که یکشنبه هفتم دی۱۴۰۴ با به خیابان آمدن کسبه و بازاریان تهران و بسته‌ شدن مغازه‌های آنان آغاز شد، خیلی زود به سراسر ایران سرایت کرد. این اعتراضات با شعارهای معیشتی و اقتصادی آغاز شد، اما خیلی زود شعارها سیاسی شد و رهبر وقت جمهوری اسلامی…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/crx2289pe272o?at_medium=RSS&at_campaign=rss",
-      "source_title": "روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
     {
       "id": "prop_32bde508f8",
       "label": "زاویهٔ منبع: یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
@@ -11066,6 +11325,105 @@
       "breaking": false,
       "score": 6.9,
       "created_at": "2026-12-30T18:59:27+00:00"
+    },
+    {
+      "id": "prop_7aeaa1ca91",
+      "label": "زاویهٔ منبع: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اسرائیل ایران را به تلاش برای ساخت تسلیحات شیمیایی متهم کرده و تهران این اتهام را رد می‌کند. درباره سابقه این اتهامات، ارزیابی‌های اطلاعاتی آمریکا و شواهد موجود چه می‌دانیم؟",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c87557qwvkx6o?at_medium=RSS&at_campaign=rss",
+      "source_title": "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    {
+      "id": "trend_62a0239369",
+      "label": "موضوع داغ: کرده",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟ | خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد | عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 8.0,
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    {
+      "id": "trend_69acf40502",
+      "label": "Trending topic: security",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «security» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: 2026 was the year that AI changed security forever | AI’s gift to workers in 2027 could be more security holes to patch",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": false,
+      "score": 6.45,
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    {
+      "id": "trend_b3ebb209e8",
+      "label": "موضوع داغ: اشاره",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اشاره» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد | هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    {
+      "id": "trend_b3ac2e59a3",
+      "label": "موضوع داغ: امنیتی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «امنیتی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عضو هیئت رئیسه مجلس: شعام باید صحت دیدار حسین مرعشی با ویتکاف را بررسی کند | هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-31T00:52:36+00:00"
     }
   ],
   "owner_inputs": [],
@@ -11299,8 +11657,8 @@
     }
   ],
   "trending": {
-    "day": "2026-12-30",
-    "updated_at": "2026-12-30T18:59:27+00:00",
+    "day": "2026-12-31",
+    "updated_at": "2026-12-31T00:52:36+00:00",
     "topics": [
       {
         "topic": "کرد",
@@ -11313,25 +11671,25 @@
         "breaking": false,
         "score": 8.0,
         "sample_titles": [
-          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
           "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
-          "عضو هیئت رئیسه مجلس: دستگاه‌های امنیتی صحت دیدار مرعشی با ویتکاف را بررسی کنند"
+          "عضو هیئت رئیسه مجلس: شعام باید صحت دیدار حسین مرعشی با ویتکاف را بررسی کند"
         ]
       },
       {
-        "topic": "workers",
-        "count": 2,
+        "topic": "کرده",
+        "count": 4,
         "sources": [
-          "hackernews",
-          "techcrunch-ai"
+          "bbc-persian-tech"
         ],
-        "source_count": 2,
+        "source_count": 1,
         "fresh": true,
-        "breaking": true,
-        "score": 7.95,
+        "breaking": false,
+        "score": 8.0,
         "sample_titles": [
-          "AI’s gift to workers in 2027 could be more security holes to patch",
-          "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave"
+          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»"
         ]
       },
       {
@@ -11345,25 +11703,9 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
           "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
-          "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت"
-        ]
-      },
-      {
-        "topic": "کرده",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-          "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
-          "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت"
+          "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش را در کریسمس دزدیدند"
         ]
       },
       {
@@ -11377,9 +11719,9 @@
         "breaking": false,
         "score": 6.9,
         "sample_titles": [
-          "All Oru woodburning stove monitors recalled",
-          "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-          "SpaceX covertly used Anthropic AI to train Grok, New York Times reports"
+          "How to install Anubis on SteamOS",
+          "NIST – Cryptographic Algorithm Transitions",
+          "The Most Important Question of the Post-AI Era"
         ]
       },
       {
@@ -11409,8 +11751,8 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-          "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟"
+          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد"
         ]
       },
       {
@@ -11424,7 +11766,22 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
+          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
+        ]
+      },
+      {
+        "topic": "امنیتی",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "عضو هیئت رئیسه مجلس: شعام باید صحت دیدار حسین مرعشی با ویتکاف را بررسی کند",
           "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
         ]
       }
