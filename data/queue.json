@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T13:06:47+00:00",
+  "updated_at": "2026-12-31T19:28:31+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7748,6 +7748,122 @@
       },
       "created_at": "2026-12-31T11:54:40+00:00",
       "updated_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "p_20261231_724512",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "english_work_email_phrases",
+      "entities": [],
+      "title": "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "تو توی ایمیل کاری معمولاً باید پیگیری، درخواست مهلت یا تشکر رو به‌صورت واضح بیان کنی. چند نمونهٔ کوتاه که می‌تونی فوراً استفاده کنی:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "I’m following up on my previous email regarding…",
+            "Could you please let me know the deadline for…?",
+            "Thank you for your assistance on this matter."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "برای بهبود این جملات می‌تونی متن رو در چت‌جی‌پی‌تی یا هر دستیار هوش مصنوعی دیگه‌ای وارد کنی و بپرس: «لطفاً این جمله را برای ایمیل رسمی بازنویسی کن» یا «به من مثال‌های مشابه بده». اینطوری هم سبک نوشتارت قوی می‌شه و هم تمرین می‌کنی."
+        },
+        {
+          "kind": "quote",
+          "text": "Practice makes perfect – especially when you rewrite with AI."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_724512/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#انگلیسی",
+        "#ایمیل_کاری"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0109,
+          "closest": {
+            "similarity": 0.01092896174863388,
+            "id": "p_20261230_d4e4ec",
+            "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 90,
+        "char_count": 568,
+        "checked_at": "2026-12-31T19:28:27+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261231_724512/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-01T04:35:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-31T19:28:27+00:00",
+      "updated_at": "2026-12-31T19:28:27+00:00"
     },
     {
       "id": "p_20261218_77762d",

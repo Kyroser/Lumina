@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-31T13:06:47+00:00",
+  "updated_at": "2026-12-31T19:28:31+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-31T13:06:40+00:00",
-  "last_collect_at": "2026-12-31T11:54:40+00:00",
+  "last_collect_at": "2026-12-31T19:28:27+00:00",
   "last_healthcheck_at": "2026-12-31T13:06:40+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -75,7 +75,7 @@
       "groq": 9
     },
     "2026-12-31": {
-      "groq": 8
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -7216,15 +7216,51 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    "aeab2e8d2bb6c3d4ae5117d799314b85817e7697": {
+      "data": {
+        "title": "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "english_work_email_phrases",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "تو توی ایمیل کاری معمولاً باید پیگیری، درخواست مهلت یا تشکر رو به‌صورت واضح بیان کنی. چند نمونهٔ کوتاه که می‌تونی فوراً استفاده کنی:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "I’m following up on my previous email regarding…",
+              "Could you please let me know the deadline for…?",
+              "Thank you for your assistance on this matter."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "برای بهبود این جملات می‌تونی متن رو در چت‌جی‌پی‌تی یا هر دستیار هوش مصنوعی دیگه‌ای وارد کنی و بپرس: «لطفاً این جمله را برای ایمیل رسمی بازنویسی کن» یا «به من مثال‌های مشابه بده». اینطوری هم سبک نوشتارت قوی می‌شه و هم تمرین می‌کنی."
+          },
+          {
+            "kind": "quote",
+            "text": "Practice makes perfect – especially when you rewrite with AI."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#انگلیسی",
+          "#ایمیل_کاری"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"english_work_email_phrases\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"تو توی ایمیل کاری معمولاً باید پیگیری، درخواست مهلت یا تشکر رو به‌صورت واضح بیان کنی. چند نمونهٔ کوتاه که می‌تونی فوراً استفاده کنی:\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"I’m following up on my previous email regarding…\",\"Could you please let me know the deadline for…?\",\"Thank you for your assistance on this matter.\"]},{\"kind\":\"paragraph\",\"text\":\"برای بهبود این جملات می‌تونی متن رو در چت‌جی‌پی‌تی یا هر دستیار هوش مصنوعی دیگه‌ای وارد کنی و بپرس: «لطفاً این جمله را برای ایمیل رسمی بازنویسی کن» یا «به من مثال‌های مشابه بده». اینطوری هم سبک نوشتارت قوی می‌شه و هم تمرین می‌کنی.\"},{\"kind\":\"quote\",\"text\":\"Practice makes perfect – especially when you rewrite with AI.\"}],\"facts\":[],\"hashtags\":[\"#انگلیسی\",\"#ایمیل_کاری\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T19:28:27+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-25T21:05:34+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-25T21:05:34+00:00",
       "kind": "ok",
@@ -7518,6 +7554,12 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T19:28:27+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -7525,43 +7567,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     },
     "huggingface": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 1,
+      "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T11:54:41+00:00"
+      "checked_at": "2026-12-31T19:28:29+00:00"
     }
   },
   "sources_daily": {
@@ -8134,7 +8176,7 @@
         {
           "source": "huggingface",
           "status": "ok",
-          "items": 0,
+          "items": 1,
           "error": ""
         },
         {
@@ -8146,7 +8188,7 @@
         {
           "source": "arstechnica-ai",
           "status": "ok",
-          "items": 1,
+          "items": 0,
           "error": ""
         },
         {
@@ -8586,7 +8628,7 @@
       ]
     },
     "2026-12-31": {
-      "generated_at": "2026-12-31T11:54:40+00:00",
+      "generated_at": "2026-12-31T19:28:27+00:00",
       "posts": [
         {
           "post_id": "p_20261231_01eb9c",
@@ -8645,6 +8687,16 @@
           "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
           "platforms": {
             "telegram": "2026-12-31T13:47:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261231_724512",
+          "language": "fa",
+          "angle": "english_work_email_phrases",
+          "title": "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید",
+          "platforms": {
+            "telegram": "2027-01-01T04:35:00+00:00"
           },
           "score": 10.0
         }
@@ -10492,7 +10544,7 @@
       }
     },
     "2026-12-31": {
-      "at": "2026-12-31T11:54:40+00:00",
+      "at": "2026-12-31T19:28:27+00:00",
       "generated": [
         {
           "post_id": "p_20261231_01eb9c",
@@ -10553,6 +10605,16 @@
             "telegram": "2026-12-31T13:47:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20261231_724512",
+          "language": "fa",
+          "angle": "english_work_email_phrases",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-01T04:35:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -10591,7 +10653,7 @@
           {
             "source": "huggingface",
             "status": "ok",
-            "items": 0,
+            "items": 1,
             "error": "",
             "url": "https://huggingface.co/blog/feed.xml"
           },
@@ -10605,7 +10667,7 @@
           {
             "source": "arstechnica-ai",
             "status": "ok",
-            "items": 1,
+            "items": 0,
             "error": "",
             "url": "https://arstechnica.com/ai/feed/"
           },
@@ -10637,8 +10699,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 794,
-    "generated": 89,
+    "collected": 814,
+    "generated": 90,
     "commands": 23
   },
   "daily": {
@@ -10736,7 +10798,7 @@
         "telegram": 4
       },
       "planned": {
-        "telegram": 6
+        "telegram": 7
       }
     }
   },
@@ -11108,198 +11170,6 @@
     "security_ai_usage_guardrails": "2026-12-31"
   },
   "proposed_angles": [
-    {
-      "id": "prop_74363f9bcd",
-      "label": "Source angle: 2026 was the year that AI changed security forever",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: The good, the bad, and the hype of AI's role in today's security regimens.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source_title": "2026 was the year that AI changed security forever",
-      "source": "arstechnica-ai",
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "trend_4d07b60e0d",
-      "label": "موضوع داغ: آمریکا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | آیا پهپادهای کوبا واقعا تهدیدی برای آمریکا بودند؟ | چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 9.0,
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "trend_30b59e24d2",
-      "label": "موضوع داغ: کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کرد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران | گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "trend_ba67f54719",
-      "label": "موضوع داغ: است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «است؟» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟ | یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "trend_7e9598e0ad",
-      "label": "موضوع داغ: افزایش",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «افزایش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان | چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "gap_en_comparison",
-      "label": "Content gap: comparison (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "comparison",
-      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "comparison"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "prop_9e516ec0fe",
-      "label": "زاویهٔ منبع: برای اولین بار در ۷۰ سال، کره جنوبی سال را بدون فرستادن کودکی به فرزندخواندگی در خارج به پایان م…",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یکی از مقامات وزارت بهداشت کره جنوبی به بی‌بی‌سی گفت که این کشور سال جاری را بدون اعزام حتی یک کودک به خارج برای فرزندخواندگی به پایان می‌رساند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/ck622z20rqpeo?at_medium=RSS&at_campaign=rss",
-      "source_title": "برای اولین بار در ۷۰ سال، کره جنوبی سال را بدون فرستادن کودکی به فرزندخواندگی در خارج به پایان می‌رساند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "prop_1fe2393b02",
-      "label": "زاویهٔ منبع: خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: وزارت دفاع ترکیه از خروج سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه از خاکش خبر داد و گفت که وزیر دفاع ترکیه در نامه‌ای همتای آمریکایی خود، پیت هگست، را در جریان قرار داده است. این وزارتخانه اشاره نکرد که این سامانه‌ها که آنکارا در سال ۲۰۱۹ خرید به کجا منتقل ش…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmy00yry0wzgo?at_medium=RSS&at_campaign=rss",
-      "source_title": "خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "prop_b96df788db",
-      "label": "زاویهٔ منبع: عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: رئیس شرکت مالک گوچی از اینکه مشتریان ولخرج را «دیوانه» توصیف کرده و گفته است می‌توان آنها را «مثل گاو دوشید»، عذرخواهی کرد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cv4gg8lyrze6o?at_medium=RSS&at_campaign=rss",
-      "source_title": "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "prop_dcc9cb405b",
-      "label": "زاویهٔ منبع: عضو هیئت رئیسه مجلس: دستگاه‌های امنیتی صحت دیدار مرعشی با ویتکاف را بررسی کنند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: علیرضا سلیمی، عضو هیئت‌رئیسه مجلس ایران، در واکنش به انتشار اخباری در مورد دیدار حسین مرعشی، دبیرکل حزب کارگزاران سازندگی، با استیو ویتکاف، فرستاده ویژه دونالد ترامپ در ترکیه، خواستار بررسی دقیق ابعاد این موضوع از سوی دستگاه‌های امنیتی شد. این گفته‌های عضو هی…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c64gg2d0y7w4o?at_medium=RSS&at_campaign=rss",
-      "source_title": "عضو هیئت رئیسه مجلس: دستگاه‌های امنیتی صحت دیدار مرعشی با ویتکاف را بررسی کنند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
     {
       "id": "prop_2d8615c3bd",
       "label": "زاویهٔ منبع: محاسبه‌گر تورم مواد غذایی؛ حساب کنید قیمت گوجه‌فرنگی، پیاز و بقیه اقلام سبد خرید شما تا آذر چقدر…",
@@ -11689,6 +11559,199 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "prop_f4184efb13",
+      "label": "زاویهٔ منبع: سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: براثر واژگون شدن یک اتوبوس مسافربری در شرق ترکیه دست‌کم ۲۳ نفر کشته و ۲۵ نفر دیگر زخمی شدند. مقام‌های محلی می‌گویند این اتوبوس گردشگری در جاده‌ای کوهستانی و یخ‌زده از مسیر منحرف شد و پس از سقوط از شیبی به ارتفاع حدود ۵۰ متر، به دره افتاد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cre33vz59322o?at_medium=RSS&at_campaign=rss",
+      "source_title": "سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_378b84b2d3",
+      "label": "زاویهٔ منبع: عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: عباس عراقچی، وزیر خارجه ایران روز پنجشنبه ۱۰ دی، در مراسم یادبود کشته‌شدگان حمله آمریکا به مدرسه شجره طیبه صحبت کرد. وزیر خارجه ایران همچنین از آمادگی نیروهای مسلح برای مقابله با حملات احتمالی آمریکا خبر داد و گفت که هرگونه حمله مجدد آمریکا به ایران می‌تواند…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c9drrgn42nyzo?at_medium=RSS&at_campaign=rss",
+      "source_title": "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_76d2e97c23",
+      "label": "زاویهٔ منبع: فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: محسن هاشمی، فرزند اکبر هاشمی رفسنجانی، رئیس جمهور پیشین ایران، اصالت خاطراتی را که اخیرا یک کانال تلگرامی از پدرش منتشر کرده، تایید کرد. بخش‌هایی از این خاطرات که در کانال تلگرامی جدیدی به نام «رسانه ثلث» منتشرشده، حاوی جزییاتی تازه پایان جنگ با عراق، انتخابا…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cxyvvq142jq0o?at_medium=RSS&at_campaign=rss",
+      "source_title": "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_5b95687666",
+      "label": "زاویهٔ منبع: فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: الجزیره می‌گوید یکی از فیلمبرداران این شبکه خبری در حمله پهپادی در سودان، در نزدیکی مرز اتیوپی، کشته شده است. طیب حسن در حمله به هتل «الربوه» در شهر قضارف کشته شد. همزمان گزارش‌هایی از وقوع چندین انفجار در نقاط مختلف این شهر منتشر شده است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmgqqve9y8kjo?at_medium=RSS&at_campaign=rss",
+      "source_title": "فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_039691c146",
+      "label": "زاویهٔ منبع: کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: پس از حملات هوایی آمریکا به کوبا، مردم این کشور نگران اتفاقاتی هستند که ممکن است در انتظارشان باشد. عده‌ای از کوبایی‌ها در هاوانا به بی‌بی‌سی گفتند خواهان بهبود شرایط زندگی خود هستند، اما تردید دارند که حملات آمریکا کمکی به تحقق این خواسته کند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqwyy0vjvrzlo?at_medium=RSS&at_campaign=rss",
+      "source_title": "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_5137f49297",
+      "label": "Source angle: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "huggingface",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_42e441f14a",
+      "label": "Source angle: AI is coming up with math that even experts find strange",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "tags": [
+        "source",
+        "techcrunch-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source_title": "AI is coming up with math that even experts find strange",
+      "source": "techcrunch-ai",
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "trend_6fcc73bfac",
+      "label": "Trending topic: labs",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «labs» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI will get cheaper to use, and pricier to build, in 2027 | Nvidia’s biggest startup bets since 2023, from AI labs to robots | Most frontier labs are tracking you, and you cannot stop them",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 8.95,
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "trend_64ca0a4f3f",
+      "label": "موضوع داغ: کشته",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کشته» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران | سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی | عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 8.0,
+      "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "trend_83e434a3d1",
+      "label": "Trending topic: frontier",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «frontier» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI will get cheaper to use, and pricier to build, in 2027 | Most frontier labs are tracking you, and you cannot stop them",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2026-12-31T19:28:27+00:00"
     }
   ],
   "owner_inputs": [],
@@ -11932,26 +11995,27 @@
   ],
   "trending": {
     "day": "2026-12-31",
-    "updated_at": "2026-12-31T11:54:40+00:00",
+    "updated_at": "2026-12-31T19:28:27+00:00",
     "topics": [
       {
-        "topic": "کرده",
-        "count": 5,
+        "topic": "labs",
+        "count": 3,
         "sources": [
-          "bbc-persian-tech"
+          "hackernews",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
-        "score": 9.0,
+        "breaking": true,
+        "score": 8.95,
         "sample_titles": [
-          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-          "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
-          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد"
+          "AI will get cheaper to use, and pricier to build, in 2027",
+          "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "Most frontier labs are tracking you, and you cannot stop them"
         ]
       },
       {
-        "topic": "آمریکا",
+        "topic": "کشته",
         "count": 4,
         "sources": [
           "bbc-persian-tech"
@@ -11961,13 +12025,29 @@
         "breaking": false,
         "score": 8.0,
         "sample_titles": [
-          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-          "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
-          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد"
+          "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
+          "سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
+          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است"
         ]
       },
       {
-        "topic": "ایران",
+        "topic": "frontier",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "AI will get cheaper to use, and pricier to build, in 2027",
+          "Most frontier labs are tracking you, and you cannot stop them"
+        ]
+      },
+      {
+        "topic": "آمریکا",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -11977,9 +12057,57 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
+          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
+        ]
+      },
+      {
+        "topic": "هایی",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
           "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
-          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
+          "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
+          "فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد"
+        ]
+      },
+      {
+        "topic": "کرد",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
+          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+          "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد"
+        ]
+      },
+      {
+        "topic": "here",
+        "count": 3,
+        "sources": [
+          "techcrunch-ai"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.95,
+        "sample_titles": [
+          "How to get the AI pop-ups in your Google Docs to go away",
+          "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "The AI graveyard: a running list of projects and startups that didn’t make it"
         ]
       },
       {
@@ -11993,70 +12121,9 @@
         "breaking": false,
         "score": 6.9,
         "sample_titles": [
-          "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
-          "I just stole $960 from the lemmy.1095. me spambots",
-          "Tell HN: Happy New Year"
-        ]
-      },
-      {
-        "topic": "security",
-        "count": 2,
-        "sources": [
-          "arstechnica-ai",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": false,
-        "breaking": false,
-        "score": 6.45,
-        "sample_titles": [
-          "2026 was the year that AI changed security forever",
-          "AI’s gift to workers in 2027 could be more security holes to patch"
-        ]
-      },
-      {
-        "topic": "آمریکا،",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
-          "مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟"
-        ]
-      },
-      {
-        "topic": "اتهام",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-          "یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟"
-        ]
-      },
-      {
-        "topic": "اتهامات",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-          "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد"
+          "Every new Democrat in the House has campaign money from people at Anthropic",
+          "Most frontier labs are tracking you, and you cannot stop them",
+          "Packages.ubuntu.com certificate expired on 12/30/2026"
         ]
       }
     ]
