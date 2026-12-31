@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-31T19:28:31+00:00",
+  "updated_at": "2026-12-31T20:32:27+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2026-12-31T13:06:40+00:00",
+  "last_publish_at": "2026-12-31T20:32:22+00:00",
   "last_collect_at": "2026-12-31T19:28:27+00:00",
-  "last_healthcheck_at": "2026-12-31T13:06:40+00:00",
+  "last_healthcheck_at": "2026-12-31T20:32:22+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -10695,7 +10695,7 @@
   "admin_offset": 810625422,
   "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 10,
+    "published": 12,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -10800,17 +10800,22 @@
       "planned": {
         "telegram": 7
       }
+    },
+    "2027-01-01": {
+      "published": {
+        "telegram": 2
+      }
     }
   },
   "platform_health": {
     "telegram": {
       "status": "ok",
       "ok": true,
-      "checked_at": "2026-12-31T13:06:40+00:00",
-      "last_ok_at": "2026-12-31T13:06:40+00:00",
+      "checked_at": "2026-12-31T20:32:22+00:00",
+      "last_ok_at": "2026-12-31T20:32:22+00:00",
       "error_kind": "",
       "message": "ok",
-      "latency_ms": 641,
+      "latency_ms": 794,
       "details": {
         "bot": "luminafa_bot",
         "chat_title": "Lumina",
@@ -11068,6 +11073,52 @@
       "published_by_day": {
         "telegram": "2026-12-31"
       }
+    },
+    {
+      "id": "p_20261231_8753dd",
+      "day": "2027-01-01",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_benchmark_scores",
+      "entities": [],
+      "title": "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
+      "text": "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم\nبنچمارک‌های استاندارد مثل GLUE یا SuperGLUE درصدهای بالایی می‌دن، اما این اعداد فقط نشان‌دهندهٔ توانایی مدل در مجموعهٔ خاصی از سوالات هستند و لزوماً کیفیت در کارهای واقعی مثل نوشتن ایمیل یا کدنویسی روزمره را تضمین نمی‌کنن.\nچرا؟ چون تست‌های عمومی معمولاً داده‌های تمیز و محدود دارند، در حالی که در پروژهٔ واقعی داده‌ها ممکنه نامنظم، کوتاه یا حوزه‌خاص باشند. همین‌طور معیارهای ارزیابی (مثلاً F1 یا Exact Match) به نحوهٔ استفادهٔ شما مرتبط نیستن.\nطراحی تست کوچک شخصی\nهدف خودتو مشخص کن: مثلاً «پاسخ‌دادن به پرسش‌های فنی در حوزهٔ وب» یا «خلاصه‌سازی متن‌های خبری»؛\nیک دیتاست ساده جمع‌آوری کن: ۱۰‑۲۰ مثال واقعی از کار روزانه‌ات؛\nمعیار موفقیت بگذار: دقت حداقل ۸۰٪ یا زمان پاسخ زیر ۲ ثانیه؛\nمدل موردنظر (مثلاً ChatGPT یا Gemini) را اجرا کن و خروجی‌ها رو با معیارها مقایسه کن؛\nنتیجه‌گیری بکن: اگر مدل توی تست شخصی بهتر از بنچمارک عمومی عمل کرد، برای کار تو مناسب‌تره.\nهر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2026-12-31T20:32:22+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "17"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
+    },
+    {
+      "id": "p_20261231_d6a22b",
+      "day": "2027-01-01",
+      "language": "en",
+      "type": "tool_of_day",
+      "angle": "en_tool_spotlight",
+      "entities": [
+        "Canva"
+      ],
+      "title": "Create a Quick Social Media Graphic with Canva’s AI Features",
+      "text": "Create a Quick Social Media Graphic with Canva’s AI Features\nCanva’s online design platform now includes AI‑powered Magic Studio, which can generate images, suggest layouts, and write copy. It’s handy for freelancers or small business owners who need a fast visual for a post without hiring a designer.\nOpen Canva and start a new Instagram post template.\nClick “Magic Write” to draft a short caption, then use “Magic Design” to let the AI suggest a background and arrange your text and images.\nDownload the finished image or share it directly to your social channel.\nA realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2026-12-31T20:32:22+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "19"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
     }
   ],
   "variety_log": {
@@ -11148,10 +11199,27 @@
         "fa": 3,
         "en": 1
       }
+    },
+    "2027-01-01": {
+      "types": {
+        "explainer": 1,
+        "tool_of_day": 1
+      },
+      "entities": {
+        "canva": 1
+      },
+      "angles": {
+        "explain_benchmark_scores": 1,
+        "en_tool_spotlight": 1
+      },
+      "languages": {
+        "fa": 1,
+        "en": 1
+      }
     }
   },
   "entity_cooldowns": {
-    "canva": "2026-12-18",
+    "canva": "2027-01-01",
     "chatgpt": "2026-12-19",
     "notion ai": "2026-12-19",
     "openrouter": "2026-12-19",
@@ -11167,7 +11235,9 @@
     "workflow_study_plan": "2026-12-31",
     "explain_ai_agents": "2026-12-31",
     "en_cv_tailor": "2026-12-31",
-    "security_ai_usage_guardrails": "2026-12-31"
+    "security_ai_usage_guardrails": "2026-12-31",
+    "explain_benchmark_scores": "2027-01-01",
+    "en_tool_spotlight": "2027-01-01"
   },
   "proposed_angles": [
     {
@@ -11758,9 +11828,9 @@
   "platform_usage": {
     "telegram": {
       "2026-12": {
-        "posts": 10,
-        "requests": 14,
-        "updated_at": "2026-12-31T13:06:40+00:00"
+        "posts": 12,
+        "requests": 17,
+        "updated_at": "2026-12-31T20:32:22+00:00"
       }
     }
   },
@@ -11775,7 +11845,9 @@
       "برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت",
       "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
       "Tailor Your CV to One Job Posting in Three Simple Steps",
-      "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم"
+      "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
+      "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
+      "Create a Quick Social Media Graphic with Canva’s AI Features"
     ],
     "closings": [
       "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید.",
@@ -11787,7 +11859,9 @@
       "تکرار و بازبینی هستهٔ یادگیری مؤثر است",
       "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است.",
       "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration.",
-      "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی."
+      "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی.",
+      "هر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی.",
+      "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks."
     ],
     "types": [
       "tool_of_day",
@@ -11799,7 +11873,9 @@
       "tutorial",
       "explainer",
       "tutorial",
-      "guide"
+      "guide",
+      "explainer",
+      "tool_of_day"
     ],
     "emoji_sets": []
   },
