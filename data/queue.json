@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T00:53:36+00:00",
+  "updated_at": "2026-12-31T05:09:24+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7400,121 +7400,6 @@
       "updated_at": "2026-12-30T11:31:06+00:00"
     },
     {
-      "id": "p_20261231_01eb9c",
-      "language": "fa",
-      "type": "explainer",
-      "angle": "explain_ai_agents",
-      "entities": [],
-      "title": "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "چت‌بات‌ها معمولاً برای پاسخ‌گویی به یک سؤال یا انجام یک کار کوتاه طراحی می‌شوند؛ شما می‌گویید «یک ایمیل بنویس» و ربات متن را تولید می‌کند. عامل هوش مصنوعی (AI agent) می‌تواند فراتر برود: نه تنها متن ایمیل را می‌نویسد، بلکه زمان ارسال، دریافت تایید، و حتی پیگیری پاسخ را برنامه‌ریزی می‌کند."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "چت‌بات: فقط متن می‌نویسد؛ کاربر باید زمان‌بندی و ارسال را خود انجام دهد.",
-            "عامل هوش مصنوعی: متن را می‌نویسد، زمان ارسال را تنظیم می‌کند، سپس پس از دریافت پاسخ، می‌تواند اقدام بعدی (مثلاً یادآوری یا ذخیره‌سازی) را انجام دهد."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "paragraph",
-          "text": "این قابلیت خودکار باعث می‌شود ریسک‌های کنترل و دسترسی مهم شوند؛ اگر عامل به تقویم یا ایمیل شما دسترسی داشته باشد، باید اطمینان حاصل کنید که فقط وظایف موردنظر را اجرا می‌کند و داده‌های حساس به‌صورت امن نگهداری می‌شود."
-        },
-        {
-          "kind": "quote",
-          "text": "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261231_01eb9c/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#هوش_مصنوعی",
-        "#عامل_هوش_مصنوعی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0047,
-          "closest": {
-            "similarity": 0.0047169811320754715,
-            "id": "p_20261230_d4e4ec",
-            "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
-            "origin": "queue"
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 121,
-        "char_count": 816,
-        "checked_at": "2026-12-31T00:52:36+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261231_01eb9c/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-31T04:30:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-31T00:52:36+00:00",
-      "updated_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
       "id": "p_20261231_5dd7d5",
       "language": "en",
       "type": "tutorial",
@@ -10557,6 +10442,129 @@
       },
       "created_at": "2026-12-30T18:59:27+00:00",
       "updated_at": "2026-12-30T23:55:12+00:00"
+    },
+    {
+      "id": "p_20261231_01eb9c",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_ai_agents",
+      "entities": [],
+      "title": "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "چت‌بات‌ها معمولاً برای پاسخ‌گویی به یک سؤال یا انجام یک کار کوتاه طراحی می‌شوند؛ شما می‌گویید «یک ایمیل بنویس» و ربات متن را تولید می‌کند. عامل هوش مصنوعی (AI agent) می‌تواند فراتر برود: نه تنها متن ایمیل را می‌نویسد، بلکه زمان ارسال، دریافت تایید، و حتی پیگیری پاسخ را برنامه‌ریزی می‌کند."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "چت‌بات: فقط متن می‌نویسد؛ کاربر باید زمان‌بندی و ارسال را خود انجام دهد.",
+            "عامل هوش مصنوعی: متن را می‌نویسد، زمان ارسال را تنظیم می‌کند، سپس پس از دریافت پاسخ، می‌تواند اقدام بعدی (مثلاً یادآوری یا ذخیره‌سازی) را انجام دهد."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "این قابلیت خودکار باعث می‌شود ریسک‌های کنترل و دسترسی مهم شوند؛ اگر عامل به تقویم یا ایمیل شما دسترسی داشته باشد، باید اطمینان حاصل کنید که فقط وظایف موردنظر را اجرا می‌کند و داده‌های حساس به‌صورت امن نگهداری می‌شود."
+        },
+        {
+          "kind": "quote",
+          "text": "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_01eb9c/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#عامل_هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0047,
+          "closest": {
+            "similarity": 0.0047169811320754715,
+            "id": "p_20261230_d4e4ec",
+            "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 121,
+        "char_count": 816,
+        "checked_at": "2026-12-31T00:52:36+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261231_01eb9c/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-31T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "12",
+          "published_at": "2026-12-31T05:09:21+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {
+            "parts": [
+              "photo"
+            ],
+            "warnings": [],
+            "message_ids": [
+              12
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-31T00:52:36+00:00",
+      "updated_at": "2026-12-31T05:09:21+00:00"
     }
   ]
 }
