@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-31T11:55:32+00:00",
+  "updated_at": "2026-12-31T13:06:47+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2026-12-31T05:09:21+00:00",
+  "last_publish_at": "2026-12-31T13:06:40+00:00",
   "last_collect_at": "2026-12-31T11:54:40+00:00",
-  "last_healthcheck_at": "2026-12-31T05:09:21+00:00",
+  "last_healthcheck_at": "2026-12-31T13:06:40+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -10633,7 +10633,7 @@
   "admin_offset": 810625422,
   "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 8,
+    "published": 10,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -10733,7 +10733,7 @@
     },
     "2026-12-31": {
       "published": {
-        "telegram": 2
+        "telegram": 4
       },
       "planned": {
         "telegram": 6
@@ -10744,11 +10744,11 @@
     "telegram": {
       "status": "ok",
       "ok": true,
-      "checked_at": "2026-12-31T05:09:21+00:00",
-      "last_ok_at": "2026-12-31T05:09:21+00:00",
+      "checked_at": "2026-12-31T13:06:40+00:00",
+      "last_ok_at": "2026-12-31T13:06:40+00:00",
       "error_kind": "",
       "message": "ok",
-      "latency_ms": 736,
+      "latency_ms": 641,
       "details": {
         "bot": "luminafa_bot",
         "chat_title": "Lumina",
@@ -10962,6 +10962,50 @@
       "published_by_day": {
         "telegram": "2026-12-31"
       }
+    },
+    {
+      "id": "p_20261231_5dd7d5",
+      "day": "2026-12-31",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_cv_tailor",
+      "entities": [],
+      "title": "Tailor Your CV to One Job Posting in Three Simple Steps",
+      "text": "Tailor Your CV to One Job Posting in Three Simple Steps\nWhen you find a job you want, the key to a strong application is matching the language of the posting without overstating your experience.\nStep‑by‑step process\nCopy the job description into a plain‑text file and highlight nouns and phrases that appear repeatedly (e.g., \"data analysis\", \"cross‑functional teamwork\").\nList your own recent projects or responsibilities. For each highlighted keyword, check if you have a concrete example that uses it. If you do, keep the keyword; if not, skip it or rephrase to a related skill you truly have.\nWrite three bullet points for your CV. Start each with the keyword, then add a brief, honest statement of what you actually did (e.g., \"Data analysis: cleaned 10 GB of sales data using Python, reducing reporting time by 20%.\")\nAfter updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2026-12-31T13:06:40+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "13"
+      },
+      "published_by_day": {
+        "telegram": "2026-12-31"
+      }
+    },
+    {
+      "id": "p_20261231_4242c9",
+      "day": "2026-12-31",
+      "language": "fa",
+      "type": "guide",
+      "angle": "security_ai_usage_guardrails",
+      "entities": [],
+      "title": "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
+      "text": "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم\nهوش مصنوعی می‌تونه کار تیمی رو سریع‌تر و خلاق‌تر کنه، ولی بدون رعایت چند نکتهٔ اساسی ممکنه خطرهای امنیتی و حریم خصوصی به وجود بیاد. در ادامه پنج قاعدهٔ واضح برای استفادهٔ امن AI در محیط کار آورده شده.\nاطلاعات محرمانه (مثل رمز عبور، اسناد مالی یا داده‌های شخصی) را هرگز در ورودی مدل‌های هوش مصنوعی وارد نکن؛ اگر نیاز به پردازش این داده‌ها داشتید، ابتدا آن‌ها را مستقیماً درون ابزارهای داخلی یا محلی خود بگیرید.\nقبل از انتشار خروجی‌های AI، متن را با دقت مرور کن؛ خطاهای factual یا نادرست می‌تونه به اعتبار تیم آسیب بزنند.\nفقط ابزارهای موردتأیید سازمان (مثلاً ابزارهایی که تیم IT بررسی و تأیید کرده) را استفاده کن؛ ابزارهای ناشناخته ممکنه داده‌ها را به سرورهای خارجی بفرستند.\nهر منبع داده‌ای که در فرآیند AI استفاده می‌کنی، به‌صورت واضح ثبت کن؛ این کار پیگیری و بازبینی را آسان می‌کند.\nپس از اتمام کار، داده‌های شخصی یا حساس را از تاریخچهٔ گفتگو یا فایل‌های موقت حذف کن تا ردپای دیجیتالی باقی نماند.\nبا رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2026-12-31T13:06:40+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "15"
+      },
+      "published_by_day": {
+        "telegram": "2026-12-31"
+      }
     }
   ],
   "variety_log": {
@@ -11027,16 +11071,20 @@
     },
     "2026-12-31": {
       "types": {
-        "tutorial": 1,
-        "explainer": 1
+        "tutorial": 2,
+        "explainer": 1,
+        "guide": 1
       },
       "entities": {},
       "angles": {
         "workflow_study_plan": 1,
-        "explain_ai_agents": 1
+        "explain_ai_agents": 1,
+        "en_cv_tailor": 1,
+        "security_ai_usage_guardrails": 1
       },
       "languages": {
-        "fa": 2
+        "fa": 3,
+        "en": 1
       }
     }
   },
@@ -11055,7 +11103,9 @@
     "news_study_explained": "2026-12-20",
     "mistake_to_fix": "2026-12-21",
     "workflow_study_plan": "2026-12-31",
-    "explain_ai_agents": "2026-12-31"
+    "explain_ai_agents": "2026-12-31",
+    "en_cv_tailor": "2026-12-31",
+    "security_ai_usage_guardrails": "2026-12-31"
   },
   "proposed_angles": [
     {
@@ -11645,9 +11695,9 @@
   "platform_usage": {
     "telegram": {
       "2026-12": {
-        "posts": 8,
-        "requests": 10,
-        "updated_at": "2026-12-31T05:09:21+00:00"
+        "posts": 10,
+        "requests": 14,
+        "updated_at": "2026-12-31T13:06:40+00:00"
       }
     }
   },
@@ -11660,7 +11710,9 @@
       "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
       "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
       "برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت",
-      "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟"
+      "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
+      "Tailor Your CV to One Job Posting in Three Simple Steps",
+      "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم"
     ],
     "closings": [
       "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید.",
@@ -11670,7 +11722,9 @@
       "نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد",
       "مثال قبل/بعد: قبل: «یک متن دربارهٔ هوش مصنوعی بنویس». بعد: «یک مقاله ۴۰۰ کلمه‌ای دربارهٔ کاربردهای هوش مصنوعی در آموزش، شامل مقدمه ۲ جمله، ۳ مثال عملی در مدارس، و نتیجه‌گیری ۲ جمله؛ لحن ساده و برای معلمین دبیرستان».",
       "تکرار و بازبینی هستهٔ یادگیری مؤثر است",
-      "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است."
+      "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است.",
+      "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration.",
+      "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی."
     ],
     "types": [
       "tool_of_day",
@@ -11680,7 +11734,9 @@
       "news",
       "tutorial",
       "tutorial",
-      "explainer"
+      "explainer",
+      "tutorial",
+      "guide"
     ],
     "emoji_sets": []
   },

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T11:55:32+00:00",
+  "updated_at": "2026-12-31T13:06:47+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7400,251 +7400,6 @@
       "updated_at": "2026-12-30T11:31:06+00:00"
     },
     {
-      "id": "p_20261231_5dd7d5",
-      "language": "en",
-      "type": "tutorial",
-      "angle": "en_cv_tailor",
-      "entities": [],
-      "title": "Tailor Your CV to One Job Posting in Three Simple Steps",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "When you find a job you want, the key to a strong application is matching the language of the posting without overstating your experience."
-        },
-        {
-          "kind": "heading",
-          "text": "Step‑by‑step process"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Copy the job description into a plain‑text file and highlight nouns and phrases that appear repeatedly (e.g., \"data analysis\", \"cross‑functional teamwork\").",
-            "List your own recent projects or responsibilities. For each highlighted keyword, check if you have a concrete example that uses it. If you do, keep the keyword; if not, skip it or rephrase to a related skill you truly have.",
-            "Write three bullet points for your CV. Start each with the keyword, then add a brief, honest statement of what you actually did (e.g., \"Data analysis: cleaned 10 GB of sales data using Python, reducing reporting time by 20%.\")"
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261231_5dd7d5/tip_card.png",
-          "template": "tip_card",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "hashtags": [
-        "#career",
-        "#jobsearch"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 124,
-        "char_count": 962,
-        "checked_at": "2026-12-31T00:52:36+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tip_card",
-          "files": [
-            "media/generated/p_20261231_5dd7d5/tip_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-31T05:20:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-31T00:52:36+00:00",
-      "updated_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
-      "id": "p_20261231_4242c9",
-      "language": "fa",
-      "type": "guide",
-      "angle": "security_ai_usage_guardrails",
-      "entities": [],
-      "title": "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "هوش مصنوعی می‌تونه کار تیمی رو سریع‌تر و خلاق‌تر کنه، ولی بدون رعایت چند نکتهٔ اساسی ممکنه خطرهای امنیتی و حریم خصوصی به وجود بیاد. در ادامه پنج قاعدهٔ واضح برای استفادهٔ امن AI در محیط کار آورده شده."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "اطلاعات محرمانه (مثل رمز عبور، اسناد مالی یا داده‌های شخصی) را هرگز در ورودی مدل‌های هوش مصنوعی وارد نکن؛ اگر نیاز به پردازش این داده‌ها داشتید، ابتدا آن‌ها را مستقیماً درون ابزارهای داخلی یا محلی خود بگیرید.",
-            "قبل از انتشار خروجی‌های AI، متن را با دقت مرور کن؛ خطاهای factual یا نادرست می‌تونه به اعتبار تیم آسیب بزنند.",
-            "فقط ابزارهای موردتأیید سازمان (مثلاً ابزارهایی که تیم IT بررسی و تأیید کرده) را استفاده کن؛ ابزارهای ناشناخته ممکنه داده‌ها را به سرورهای خارجی بفرستند.",
-            "هر منبع داده‌ای که در فرآیند AI استفاده می‌کنی، به‌صورت واضح ثبت کن؛ این کار پیگیری و بازبینی را آسان می‌کند.",
-            "پس از اتمام کار، داده‌های شخصی یا حساس را از تاریخچهٔ گفتگو یا فایل‌های موقت حذف کن تا ردپای دیجیتالی باقی نماند."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261231_4242c9/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#امنیت_هوش_مصنوعی",
-        "#کار_تیمی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 9.45,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 1.45,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [
-          {
-            "code": "banned_phrase_medium",
-            "severity": "medium",
-            "message": "phrase «هرگز» x1 (absolute)"
-          }
-        ],
-        "needs_verification": false,
-        "banned": [
-          {
-            "rule": "هرگز",
-            "kind": "phrase",
-            "category": "absolute",
-            "severity": "medium",
-            "count": 1,
-            "note": "absolute generalization"
-          }
-        ],
-        "similarity": {
-          "max": 0.0045,
-          "closest": {
-            "similarity": 0.004524886877828055,
-            "id": "p_20261229_e660d7",
-            "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
-            "origin": "queue"
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 152,
-        "char_count": 1028,
-        "checked_at": "2026-12-31T00:52:36+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261231_4242c9/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-31T06:10:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-31T00:52:36+00:00",
-      "updated_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
       "id": "p_20261231_8753dd",
       "language": "fa",
       "type": "explainer",
@@ -10792,6 +10547,271 @@
       },
       "created_at": "2026-12-30T18:59:27+00:00",
       "updated_at": "2026-12-30T23:55:12+00:00"
+    },
+    {
+      "id": "p_20261231_5dd7d5",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_cv_tailor",
+      "entities": [],
+      "title": "Tailor Your CV to One Job Posting in Three Simple Steps",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you find a job you want, the key to a strong application is matching the language of the posting without overstating your experience."
+        },
+        {
+          "kind": "heading",
+          "text": "Step‑by‑step process"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Copy the job description into a plain‑text file and highlight nouns and phrases that appear repeatedly (e.g., \"data analysis\", \"cross‑functional teamwork\").",
+            "List your own recent projects or responsibilities. For each highlighted keyword, check if you have a concrete example that uses it. If you do, keep the keyword; if not, skip it or rephrase to a related skill you truly have.",
+            "Write three bullet points for your CV. Start each with the keyword, then add a brief, honest statement of what you actually did (e.g., \"Data analysis: cleaned 10 GB of sales data using Python, reducing reporting time by 20%.\")"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_5dd7d5/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#career",
+        "#jobsearch"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 124,
+        "char_count": 962,
+        "checked_at": "2026-12-31T00:52:36+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20261231_5dd7d5/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-31T05:20:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "13",
+          "published_at": "2026-12-31T13:06:40+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {
+            "parts": [
+              "photo",
+              "text"
+            ],
+            "warnings": [],
+            "message_ids": [
+              13,
+              14
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-31T00:52:36+00:00",
+      "updated_at": "2026-12-31T13:06:40+00:00"
+    },
+    {
+      "id": "p_20261231_4242c9",
+      "language": "fa",
+      "type": "guide",
+      "angle": "security_ai_usage_guardrails",
+      "entities": [],
+      "title": "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هوش مصنوعی می‌تونه کار تیمی رو سریع‌تر و خلاق‌تر کنه، ولی بدون رعایت چند نکتهٔ اساسی ممکنه خطرهای امنیتی و حریم خصوصی به وجود بیاد. در ادامه پنج قاعدهٔ واضح برای استفادهٔ امن AI در محیط کار آورده شده."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "اطلاعات محرمانه (مثل رمز عبور، اسناد مالی یا داده‌های شخصی) را هرگز در ورودی مدل‌های هوش مصنوعی وارد نکن؛ اگر نیاز به پردازش این داده‌ها داشتید، ابتدا آن‌ها را مستقیماً درون ابزارهای داخلی یا محلی خود بگیرید.",
+            "قبل از انتشار خروجی‌های AI، متن را با دقت مرور کن؛ خطاهای factual یا نادرست می‌تونه به اعتبار تیم آسیب بزنند.",
+            "فقط ابزارهای موردتأیید سازمان (مثلاً ابزارهایی که تیم IT بررسی و تأیید کرده) را استفاده کن؛ ابزارهای ناشناخته ممکنه داده‌ها را به سرورهای خارجی بفرستند.",
+            "هر منبع داده‌ای که در فرآیند AI استفاده می‌کنی، به‌صورت واضح ثبت کن؛ این کار پیگیری و بازبینی را آسان می‌کند.",
+            "پس از اتمام کار، داده‌های شخصی یا حساس را از تاریخچهٔ گفتگو یا فایل‌های موقت حذف کن تا ردپای دیجیتالی باقی نماند."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_4242c9/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#امنیت_هوش_مصنوعی",
+        "#کار_تیمی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «هرگز» x1 (absolute)"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [
+          {
+            "rule": "هرگز",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0045,
+          "closest": {
+            "similarity": 0.004524886877828055,
+            "id": "p_20261229_e660d7",
+            "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 152,
+        "char_count": 1028,
+        "checked_at": "2026-12-31T00:52:36+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261231_4242c9/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-31T06:10:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "15",
+          "published_at": "2026-12-31T13:06:40+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {
+            "parts": [
+              "photo",
+              "text"
+            ],
+            "warnings": [],
+            "message_ids": [
+              15,
+              16
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-31T00:52:36+00:00",
+      "updated_at": "2026-12-31T13:06:40+00:00"
     },
     {
       "id": "p_20261231_01eb9c",
