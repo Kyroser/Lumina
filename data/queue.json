@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-31T05:09:24+00:00",
+  "updated_at": "2026-12-31T11:55:32+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7643,6 +7643,356 @@
       },
       "created_at": "2026-12-31T00:52:36+00:00",
       "updated_at": "2026-12-31T00:52:36+00:00"
+    },
+    {
+      "id": "p_20261231_8753dd",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_benchmark_scores",
+      "entities": [],
+      "title": "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "بنچمارک‌های استاندارد مثل GLUE یا SuperGLUE درصدهای بالایی می‌دن، اما این اعداد فقط نشان‌دهندهٔ توانایی مدل در مجموعهٔ خاصی از سوالات هستند و لزوماً کیفیت در کارهای واقعی مثل نوشتن ایمیل یا کدنویسی روزمره را تضمین نمی‌کنن."
+        },
+        {
+          "kind": "paragraph",
+          "text": "چرا؟ چون تست‌های عمومی معمولاً داده‌های تمیز و محدود دارند، در حالی که در پروژهٔ واقعی داده‌ها ممکنه نامنظم، کوتاه یا حوزه‌خاص باشند. همین‌طور معیارهای ارزیابی (مثلاً F1 یا Exact Match) به نحوهٔ استفادهٔ شما مرتبط نیستن."
+        },
+        {
+          "kind": "heading",
+          "text": "طراحی تست کوچک شخصی"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "هدف خودتو مشخص کن: مثلاً «پاسخ‌دادن به پرسش‌های فنی در حوزهٔ وب» یا «خلاصه‌سازی متن‌های خبری»؛",
+            "یک دیتاست ساده جمع‌آوری کن: ۱۰‑۲۰ مثال واقعی از کار روزانه‌ات؛",
+            "معیار موفقیت بگذار: دقت حداقل ۸۰٪ یا زمان پاسخ زیر ۲ ثانیه؛",
+            "مدل موردنظر (مثلاً ChatGPT یا Gemini) را اجرا کن و خروجی‌ها رو با معیارها مقایسه کن؛",
+            "نتیجه‌گیری بکن: اگر مدل توی تست شخصی بهتر از بنچمارک عمومی عمل کرد، برای کار تو مناسب‌تره."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "هر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_8753dd/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#ارزیابی",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 150,
+        "char_count": 951,
+        "checked_at": "2026-12-31T11:54:40+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261231_8753dd/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2026-12-31T12:10:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-31T11:54:40+00:00",
+      "updated_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "p_20261231_d6a22b",
+      "language": "en",
+      "type": "tool_of_day",
+      "angle": "en_tool_spotlight",
+      "entities": [
+        "Canva"
+      ],
+      "title": "Create a Quick Social Media Graphic with Canva’s AI Features",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Canva’s online design platform now includes AI‑powered Magic Studio, which can generate images, suggest layouts, and write copy. It’s handy for freelancers or small business owners who need a fast visual for a post without hiring a designer."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Open Canva and start a new Instagram post template.",
+            "Click “Magic Write” to draft a short caption, then use “Magic Design” to let the AI suggest a background and arrange your text and images.",
+            "Download the finished image or share it directly to your social channel."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_d6a22b/tool_of_day.png",
+          "template": "tool_of_day",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AItools",
+        "#Canva"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0187,
+          "closest": {
+            "similarity": 0.01875,
+            "id": "p_20261226_c25b78",
+            "title": "Boost Your Social Posts with Canva’s AI Magic",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 88,
+        "char_count": 643,
+        "checked_at": "2026-12-31T11:54:40+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tool_of_day",
+          "files": [
+            "media/generated/p_20261231_d6a22b/tool_of_day.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2026-12-31T12:56:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-31T11:54:40+00:00",
+      "updated_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "p_20261231_4558ea",
+      "language": "fa",
+      "type": "guide",
+      "angle": "tool_for_code_review",
+      "entities": [],
+      "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "قبل از ادغام یک PR، حتی اگر از ابزارهای هوش مصنوعی برای بررسی کد استفاده می‌کنی، بهتره یک مرور سریع شخصی انجام بدی. این چک‌لیست کمک می‌کنه تا از بروز مشکلات پایه جلوگیری کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "خوانایی: نام‌گذاری متغیرها واضح باشه و توابع کوتاه، توضیح‌نامه (docstring) داشته باشند.",
+            "خطاهای مرزی: ورودی‌های نا‌معتبر یا حدی را تست کن؛ به‌خصوص مواردی که می‌تونه منجر به استثناء یا overflow بشه.",
+            "امنیت پایه: بررسی کن که هیچ‌جا داده حساس به‌صورت سخت‌کد نشده یا از توابع خطرناک (مثل exec) استفاده نشده باشد.",
+            "تست‌ها: پوشش تست‌ها کافی باشد؛ تست‌های واحد و یکپارچه‌سازی را اجرا کن و نتایج را بررسی کن.",
+            "وابستگی‌ها: نسخه‌های کتابخانه‌ها با هم سازگار باشند و هیچ‌گونه وابستگی ناامن یا منقضی‌شده‌ای وجود نداشته باشد."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_4558ea/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#کدنویسی",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 122,
+        "char_count": 784,
+        "checked_at": "2026-12-31T11:54:40+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261231_4558ea/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2026-12-31T13:47:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2026-12-31T11:54:40+00:00",
+      "updated_at": "2026-12-31T11:54:40+00:00"
     },
     {
       "id": "p_20261218_77762d",

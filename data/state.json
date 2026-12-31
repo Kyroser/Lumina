@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-31T05:09:24+00:00",
+  "updated_at": "2026-12-31T11:55:32+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-31T05:09:21+00:00",
-  "last_collect_at": "2026-12-31T00:52:36+00:00",
+  "last_collect_at": "2026-12-31T11:54:40+00:00",
   "last_healthcheck_at": "2026-12-31T05:09:21+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -75,7 +75,7 @@
       "groq": 9
     },
     "2026-12-31": {
-      "groq": 5
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -7088,27 +7088,137 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    "b14264786f6225f76eed7318ab2e34fb1871ff66": {
+      "data": {
+        "title": "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
+        "type": "explainer",
+        "entities": [],
+        "angle": "explain_benchmark_scores",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "بنچمارک‌های استاندارد مثل GLUE یا SuperGLUE درصدهای بالایی می‌دن، اما این اعداد فقط نشان‌دهندهٔ توانایی مدل در مجموعهٔ خاصی از سوالات هستند و لزوماً کیفیت در کارهای واقعی مثل نوشتن ایمیل یا کدنویسی روزمره را تضمین نمی‌کنن."
+          },
+          {
+            "kind": "paragraph",
+            "text": "چرا؟ چون تست‌های عمومی معمولاً داده‌های تمیز و محدود دارند، در حالی که در پروژهٔ واقعی داده‌ها ممکنه نامنظم، کوتاه یا حوزه‌خاص باشند. همین‌طور معیارهای ارزیابی (مثلاً F1 یا Exact Match) به نحوهٔ استفادهٔ شما مرتبط نیستن."
+          },
+          {
+            "kind": "heading",
+            "text": "طراحی تست کوچک شخصی"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "هدف خودتو مشخص کن: مثلاً «پاسخ‌دادن به پرسش‌های فنی در حوزهٔ وب» یا «خلاصه‌سازی متن‌های خبری»؛",
+              "یک دیتاست ساده جمع‌آوری کن: ۱۰‑۲۰ مثال واقعی از کار روزانه‌ات؛",
+              "معیار موفقیت بگذار: دقت حداقل ۸۰٪ یا زمان پاسخ زیر ۲ ثانیه؛",
+              "مدل موردنظر (مثلاً ChatGPT یا Gemini) را اجرا کن و خروجی‌ها رو با معیارها مقایسه کن؛",
+              "نتیجه‌گیری بکن: اگر مدل توی تست شخصی بهتر از بنچمارک عمومی عمل کرد، برای کار تو مناسب‌تره."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "هر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#ارزیابی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم\",\"type\":\"explainer\",\"entities\":[],\"angle\":\"explain_benchmark_scores\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"بنچمارک‌های استاندارد مثل GLUE یا SuperGLUE درصدهای بالایی می‌دن، اما این اعداد فقط نشان‌دهندهٔ توانایی مدل در مجموعهٔ خاصی از سوالات هستند و لزوماً کیفیت در کارهای واقعی مثل نوشتن ایمیل یا کدنویسی روزمره را تضمین نمی‌کنن.\"},{\"kind\":\"paragraph\",\"text\":\"چرا؟ چون تست‌های عمومی معمولاً داده‌های تمیز و محدود دارند، در حالی که در پروژهٔ واقعی داده‌ها ممکنه نامنظم، کوتاه یا حوزه‌خاص باشند. همین‌طور معیارهای ارزیابی (مثلاً F1 یا Exact Match) به نحوهٔ استفادهٔ شما مرتبط نیستن.\"},{\"kind\":\"heading\",\"text\":\"طراحی تست کوچک شخصی\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"هدف خودتو مشخص کن: مثلاً «پاسخ‌دادن به پرسش‌های فنی در حوزهٔ وب» یا «خلاصه‌سازی متن‌های خبری»؛\",\"یک دیتاست ساده جمع‌آوری کن: ۱۰‑۲۰ مثال واقعی از کار روزانه‌ات؛\",\"معیار موفقیت بگذار: دقت حداقل ۸۰٪ یا زمان پاسخ زیر ۲ ثانیه؛\",\"مدل موردنظر (مثلاً ChatGPT یا Gemini) را اجرا کن و خروجی‌ها رو با معیارها مقایسه کن؛\",\"نتیجه‌گیری بکن: اگر مدل توی تست شخصی بهتر از بنچمارک عمومی عمل کرد، برای کار تو مناسب‌تره.\"]},{\"kind\":\"quote\",\"text\":\"هر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی.\"}],\"facts\":[],\"hashtags\":[\"#ارزیابی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    "ee62c7c892e329e148b17e3a447dcee6d03b1237": {
+      "data": {
+        "title": "Create a Quick Social Media Graphic with Canva’s AI Features",
+        "type": "tool_of_day",
+        "entities": [
+          "Canva"
+        ],
+        "angle": "en_tool_spotlight",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Canva’s online design platform now includes AI‑powered Magic Studio, which can generate images, suggest layouts, and write copy. It’s handy for freelancers or small business owners who need a fast visual for a post without hiring a designer."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Open Canva and start a new Instagram post template.",
+              "Click “Magic Write” to draft a short caption, then use “Magic Design” to let the AI suggest a background and arrange your text and images.",
+              "Download the finished image or share it directly to your social channel."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AItools",
+          "#Canva"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Create a Quick Social Media Graphic with Canva’s AI Features\",\"type\":\"tool_of_day\",\"entities\":[\"Canva\"],\"angle\":\"en_tool_spotlight\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Canva’s online design platform now includes AI‑powered Magic Studio, which can generate images, suggest layouts, and write copy. It’s handy for freelancers or small business owners who need a fast visual for a post without hiring a designer.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Open Canva and start a new Instagram post template.\",\"Click “Magic Write” to draft a short caption, then use “Magic Design” to let the AI suggest a background and arrange your text and images.\",\"Download the finished image or share it directly to your social channel.\"]},{\"kind\":\"paragraph\",\"text\":\"A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks.\"}],\"facts\":[],\"hashtags\":[\"#AItools\",\"#Canva\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    "dea0070fe37cd5a64c659713f275df0a81aceb55": {
+      "data": {
+        "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
+        "type": "guide",
+        "entities": [],
+        "angle": "tool_for_code_review",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "قبل از ادغام یک PR، حتی اگر از ابزارهای هوش مصنوعی برای بررسی کد استفاده می‌کنی، بهتره یک مرور سریع شخصی انجام بدی. این چک‌لیست کمک می‌کنه تا از بروز مشکلات پایه جلوگیری کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "خوانایی: نام‌گذاری متغیرها واضح باشه و توابع کوتاه، توضیح‌نامه (docstring) داشته باشند.",
+              "خطاهای مرزی: ورودی‌های نا‌معتبر یا حدی را تست کن؛ به‌خصوص مواردی که می‌تونه منجر به استثناء یا overflow بشه.",
+              "امنیت پایه: بررسی کن که هیچ‌جا داده حساس به‌صورت سخت‌کد نشده یا از توابع خطرناک (مثل exec) استفاده نشده باشد.",
+              "تست‌ها: پوشش تست‌ها کافی باشد؛ تست‌های واحد و یکپارچه‌سازی را اجرا کن و نتایج را بررسی کن.",
+              "وابستگی‌ها: نسخه‌های کتابخانه‌ها با هم سازگار باشند و هیچ‌گونه وابستگی ناامن یا منقضی‌شده‌ای وجود نداشته باشد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#کدنویسی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی\",\"type\":\"guide\",\"entities\":[],\"angle\":\"tool_for_code_review\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"قبل از ادغام یک PR، حتی اگر از ابزارهای هوش مصنوعی برای بررسی کد استفاده می‌کنی، بهتره یک مرور سریع شخصی انجام بدی. این چک‌لیست کمک می‌کنه تا از بروز مشکلات پایه جلوگیری کنی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"خوانایی: نام‌گذاری متغیرها واضح باشه و توابع کوتاه، توضیح‌نامه (docstring) داشته باشند.\",\"خطاهای مرزی: ورودی‌های نا‌معتبر یا حدی را تست کن؛ به‌خصوص مواردی که می‌تونه منجر به استثناء یا overflow بشه.\",\"امنیت پایه: بررسی کن که هیچ‌جا داده حساس به‌صورت سخت‌کد نشده یا از توابع خطرناک (مثل exec) استفاده نشده باشد.\",\"تست‌ها: پوشش تست‌ها کافی باشد؛ تست‌های واحد و یکپارچه‌سازی را اجرا کن و نتایج را بررسی کن.\",\"وابستگی‌ها: نسخه‌های کتابخانه‌ها با هم سازگار باشند و هیچ‌گونه وابستگی ناامن یا منقضی‌شده‌ای وجود نداشته باشد.\"]},{\"kind\":\"paragraph\",\"text\":\"پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀\"}],\"facts\":[],\"hashtags\":[\"#کدنویسی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2026-12-31T11:54:40+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-25T04:28:28+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T15:26:50+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T21:05:34+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-25T21:05:34+00:00",
       "kind": "ok",
@@ -7390,6 +7500,24 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T11:54:40+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T11:54:40+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2026-12-31T11:54:40+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -7397,43 +7525,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T00:52:38+00:00"
+      "checked_at": "2026-12-31T11:54:41+00:00"
     }
   },
   "sources_daily": {
@@ -8458,7 +8586,7 @@
       ]
     },
     "2026-12-31": {
-      "generated_at": "2026-12-31T00:52:36+00:00",
+      "generated_at": "2026-12-31T11:54:40+00:00",
       "posts": [
         {
           "post_id": "p_20261231_01eb9c",
@@ -8489,6 +8617,36 @@
             "telegram": "2026-12-31T06:10:00+00:00"
           },
           "score": 9.45
+        },
+        {
+          "post_id": "p_20261231_8753dd",
+          "language": "fa",
+          "angle": "explain_benchmark_scores",
+          "title": "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
+          "platforms": {
+            "telegram": "2026-12-31T12:10:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261231_d6a22b",
+          "language": "en",
+          "angle": "en_tool_spotlight",
+          "title": "Create a Quick Social Media Graphic with Canva’s AI Features",
+          "platforms": {
+            "telegram": "2026-12-31T12:56:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20261231_4558ea",
+          "language": "fa",
+          "angle": "tool_for_code_review",
+          "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
+          "platforms": {
+            "telegram": "2026-12-31T13:47:00+00:00"
+          },
+          "score": 10.0
         }
       ]
     }
@@ -10334,7 +10492,7 @@
       }
     },
     "2026-12-31": {
-      "at": "2026-12-31T00:52:36+00:00",
+      "at": "2026-12-31T11:54:40+00:00",
       "generated": [
         {
           "post_id": "p_20261231_01eb9c",
@@ -10363,6 +10521,36 @@
           "score": 9.45,
           "platforms": {
             "telegram": "2026-12-31T06:10:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20261231_8753dd",
+          "language": "fa",
+          "angle": "explain_benchmark_scores",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-31T12:10:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261231_d6a22b",
+          "language": "en",
+          "angle": "en_tool_spotlight",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-31T12:56:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20261231_4558ea",
+          "language": "fa",
+          "angle": "tool_for_code_review",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2026-12-31T13:47:00+00:00"
           },
           "needs_verification": false
         }
@@ -10449,8 +10637,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 774,
-    "generated": 86,
+    "collected": 794,
+    "generated": 89,
     "commands": 23
   },
   "daily": {
@@ -10548,7 +10736,7 @@
         "telegram": 2
       },
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -10870,178 +11058,6 @@
     "explain_ai_agents": "2026-12-31"
   },
   "proposed_angles": [
-    {
-      "id": "prop_32bde508f8",
-      "label": "زاویهٔ منبع: یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: یک سال پیش، در سوم ژانویه ۲۰۲۶، نیروهای آمریکایی نیکلاس مادورو، رئیس‌جمهور ونزوئلا، و همسرش، سیلیا فلورس، را در کاراکاس بازداشت کردند و به آمریکا بردند. یک سال بعد، مادورو در نیویورک در انتظار محاکمه به اتهام‌هایی از جمله قاچاق مواد مخدر است، اما بسیاری از هم…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqe99ne38vxko?at_medium=RSS&at_campaign=rss",
-      "source_title": "یک سال پس از دستگیری مادورو؛ ونزوئلا چه تغییری کرده و بر سر اتحادش با ایران چه آمده است؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "trend_1612c0710d",
-      "label": "موضوع داغ: ایران",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «ایران» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جنگ ناتمام؛ رویارویی آمریکا و اسرائیل با ایران در سال ۲۰۲۷ به کدام سو می‌رود؟ | روزشمار اعتراضات سراسری دی ۱۴۰۴ در ایران | سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 8.0,
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "trend_57a0ebd038",
-      "label": "موضوع داغ: داده",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «داده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد | چرا حتی قدرتمندترین حکومت‌های جهان هم ممکن است ناگهان فرو بپاشند؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "trend_4c27210176",
-      "label": "موضوع داغ: نظامی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «نظامی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: آمریکا پس از انتقاد شدید چین و روسیه در جلسه شورای امنیت، از حمله به کوبا دفاع کرد | سومین جنگ ترامپ؛ رسانه‌های آمریکا چطور حمله به کوبا را با ایران مقایسه کردند | شرط‌بندی‌ روی حمله آمریکا به کوبا در وبسایت پلی‌مارکت پرسش‌برانگیز شد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "gap_en_explainer",
-      "label": "Content gap: explainer (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "explainer",
-      "text": "No explainer post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2026-12-30T01:10:14+00:00"
-    },
-    {
-      "id": "prop_e1feb95365",
-      "label": "زاویهٔ منبع: از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: سال ۲۰۲۶ شاهد رویدادهایی بود که چهره اقتصاد جهانی را تغییر دادند؛ از جنگ ایران گرفته تا بحران‌هایی که صنعت هوش مصنوعی با آنها روبه‌رو شد و افزایش شدید قیمت نفت که به رشد چشمگیر تورم و نرخ بهره در بانک‌های مرکزی بزرگ جهان منجر شد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cr0qqwy28l0qo?at_medium=RSS&at_campaign=rss",
-      "source_title": "از جنگ ایران تا سقوط بیت‌کوین؛ سال پرآشوب اقتصاد جهان",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "prop_1f77369625",
-      "label": "زاویهٔ منبع: چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: حملات آمریکا به کوبا در ساعات اولیه بامداد دوشنبه، در ونزوئلا احساس تکرار رویدادهای گذشته را برانگیخت.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cq399vpgnym0o?at_medium=RSS&at_campaign=rss",
-      "source_title": "چرا تغییر حکومت در کوبا برای ترامپ دشوارتر از ونزوئلاست؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "prop_3c4ad5a24d",
-      "label": "زاویهٔ منبع: چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: علی زیدی، نخست‌وزیر عراق، در بحبوحه افزایش فشارهای آمریکا برای محدود کردن نفوذ تهران، دستور داده است ارتباط تیپ دوازدهم با جنبش «نجبا»، گروهی نزدیک به ایران، قطع و نیروهای آن در هیئت حشد شعبی ادغام شوند. اما این جنبش چیست، چگونه شکل گرفته و چه نقشی در عراق و…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c5n44y0jmlwko?at_medium=RSS&at_campaign=rss",
-      "source_title": "چرا دولت عراق به سراغ نجبا، گروه مسلح نزدیک به ایران، رفته است؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
-    {
-      "id": "prop_c3d5b610fc",
-      "label": "زاویهٔ منبع: گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: گوگل روز سه‌شنبه اعلام کرد هکرها در جریان حمله‌ای سایبری در تعطیلات کریسمس، کدهای دو مدل پیشرفته هوش مصنوعی این شرکت را سرقت کرده‌اند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqrllxg22r01o?at_medium=RSS&at_campaign=rss",
-      "source_title": "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T11:31:06+00:00"
-    },
     {
       "id": "prop_74363f9bcd",
       "label": "Source angle: 2026 was the year that AI changed security forever",
@@ -11449,6 +11465,180 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2026-12-31T00:52:36+00:00"
+    },
+    {
+      "id": "prop_cab1d296cb",
+      "label": "زاویهٔ منبع: اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اسنپ، شرکت مادر اسنپ‌چت، موافقت کرده است که برای حل و فصل اتهامات مربوط به طراحی عمدی پلتفرمش به گونه‌ای که برای کاربران جوان اعتیادآور باشد، تا سقف ۵۰۰ میلیون دلار بپردازد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmp33117y5k9o?at_medium=RSS&at_campaign=rss",
+      "source_title": "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "prop_90f8149ba0",
+      "label": "زاویهٔ منبع: ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: کاخ سفید اعلام کرد که دونالد ترامپ، رئیس‌جمهور آمریکا، قانونی را امضا کرده است که فروش خودروهای چینی در آمریکا را حداقل تا سال ۲۰۴۲ ممنوع می‌کند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmn00wrdwdryo?at_medium=RSS&at_campaign=rss",
+      "source_title": "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "prop_099131a410",
+      "label": "زاویهٔ منبع: تلاش نافرجام حسینه برای بازگشت و قمار سیاسی هند بر سر بنگلادش",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: بازگشت نافرجام حسینه به کشور، خطرات حمایت هند از حزب عوامی لیگ را آشکار کرده و روابط با داکا را تحت فشار قرار داده است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cklyy2396p6go?at_medium=RSS&at_campaign=rss",
+      "source_title": "تلاش نافرجام حسینه برای بازگشت و قمار سیاسی هند بر سر بنگلادش",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "prop_72a3b3b87e",
+      "label": "زاویهٔ منبع: ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در آستانه یک‌سالگی سرکوب خونین اعتراضات دی‌ماه در ایران، دوباره بحث شیوه‌های سرکوب و سلاح‌هایی که به کار گرفته شد، مطرح می‌شود، از شاتگان‌ها تا سلاح‌های جنگی و حتی تیربار که در کشتار دی‌ماه به کار گرفته شد. در سال‌های گذشته، بسیاری از معترضان با تفنگ‌های جنگی…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cr622x9l238po?at_medium=RSS&at_campaign=rss",
+      "source_title": "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "prop_01319d95f0",
+      "label": "زاویهٔ منبع: مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مارکو روبیو، فرزند مهاجران کوبایی، زمانی یکی از منتقدان اصلی دونالد ترامپ، رئیس‌جمهور آمریکا، بود. اما اکنون در مقام وزیر خارجه، مسئولیت مذاکره با کوبا به او سپرده شده است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cvrllxgj4jp4o?at_medium=RSS&at_campaign=rss",
+      "source_title": "مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "prop_f21929dc37",
+      "label": "زاویهٔ منبع: یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جریمه یک گردشگر چینی از سوی دادگاهی در روسیه به اتهام «تحریک نفرت»، به دلیل اظهارنظر در وی‌چت درباره تعلق تاریخی ولادی‌وستوک، توجه‌ها را بار دیگر به اختلافات تاریخی چین و روسیه جلب کرده است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6y88383v844o?at_medium=RSS&at_campaign=rss",
+      "source_title": "یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "trend_8a31e5bc3e",
+      "label": "موضوع داغ: آمریکا،",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آمریکا،» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد | مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "trend_7e6a51edea",
+      "label": "موضوع داغ: اتهام",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اتهام» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟ | یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-31T11:54:40+00:00"
+    },
+    {
+      "id": "trend_b5b02b542b",
+      "label": "موضوع داغ: اتهامات",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اتهامات» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟ | اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2026-12-31T11:54:40+00:00"
     }
   ],
   "owner_inputs": [],
@@ -11686,26 +11876,26 @@
   ],
   "trending": {
     "day": "2026-12-31",
-    "updated_at": "2026-12-31T00:52:36+00:00",
+    "updated_at": "2026-12-31T11:54:40+00:00",
     "topics": [
       {
-        "topic": "کرد",
-        "count": 4,
+        "topic": "کرده",
+        "count": 5,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 8.0,
+        "score": 9.0,
         "sample_titles": [
-          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-          "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
-          "عضو هیئت رئیسه مجلس: شعام باید صحت دیدار حسین مرعشی با ویتکاف را بررسی کند"
+          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+          "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
+          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد"
         ]
       },
       {
-        "topic": "کرده",
+        "topic": "آمریکا",
         "count": 4,
         "sources": [
           "bbc-persian-tech"
@@ -11716,12 +11906,12 @@
         "score": 8.0,
         "sample_titles": [
           "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-          "عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»"
+          "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
+          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد"
         ]
       },
       {
-        "topic": "اعلام",
+        "topic": "ایران",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -11731,9 +11921,9 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
-          "گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش را در کریسمس دزدیدند"
+          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+          "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
+          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
         ]
       },
       {
@@ -11747,9 +11937,9 @@
         "breaking": false,
         "score": 6.9,
         "sample_titles": [
-          "How to install Anubis on SteamOS",
-          "NIST – Cryptographic Algorithm Transitions",
-          "The Most Important Question of the Post-AI Era"
+          "Decline of Beavers Might Be Responsible for the Link Between Uralic Languages",
+          "I just stole $960 from the lemmy.1095. me spambots",
+          "Tell HN: Happy New Year"
         ]
       },
       {
@@ -11769,7 +11959,22 @@
         ]
       },
       {
-        "topic": "آمریکا",
+        "topic": "آمریکا،",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
+          "مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟"
+        ]
+      },
+      {
+        "topic": "اتهام",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -11780,11 +11985,11 @@
         "score": 6.0,
         "sample_titles": [
           "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد"
+          "یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟"
         ]
       },
       {
-        "topic": "اشاره",
+        "topic": "اتهامات",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -11794,23 +11999,8 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد",
-          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
-        ]
-      },
-      {
-        "topic": "امنیتی",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "عضو هیئت رئیسه مجلس: شعام باید صحت دیدار حسین مرعشی با ویتکاف را بررسی کند",
-          "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد"
+          "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
+          "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد"
         ]
       }
     ]
