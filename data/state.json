@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-01T17:08:20+00:00",
+  "updated_at": "2027-01-01T21:58:08+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2027-01-01T17:08:13+00:00",
-  "last_collect_at": "2027-01-01T12:07:25+00:00",
+  "last_collect_at": "2027-01-01T21:56:47+00:00",
   "last_healthcheck_at": "2027-01-01T17:08:13+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -78,6 +78,9 @@
     },
     "2027-01-01": {
       "groq": 11
+    },
+    "2027-01-02": {
+      "groq": 5
     }
   },
   "llm_cache": {
@@ -7791,39 +7794,275 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    "de1e553af8d6a70ba1be86dea9c4c4e2577597fa": {
+      "data": {
+        "title": "آیا نسخه رایگان گیت‌هاب کوپایلوت برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "GitHub Copilot"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "گیت‌هاب کوپایلوت یک دستیار کدنویسی هوش مصنوعی است که دو حالت رایگان و پرداختی داره. نسخه رایگان برای کارهای روزمره مثل تکمیل ساده کد و پیشنهادهای پایه مناسب است، ولی محدودیت‌های استفاده و قابلیت‌های پیشرفته‌اش کمتره."
+          },
+          {
+            "kind": "heading",
+            "text": "چه‌وقت نسخه رایگان کافی می‌شود؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "تو تازه‌کار یا دانشجو هستی و فقط به تکمیل خطوط کوتاه کد نیاز داری",
+              "پروژه‌های کوچک یا تک‌فایلی داری که سرعت اولیه کدنویسی مهمه",
+              "نیاز به تست سریع ایده‌ها بدون هزینهٔ اضافی داری"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "کی باید به پلن پرداختی فکر کرد؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "تو به پیشنهادهای هوشمندانه‌تر مثل refactor کامل یا تولید تست خودکار نیاز داری",
+              "در پروژه‌های بزرگ یا تیمی کار می‌کنی و محدودیت‌های استفاده رایگان مانع‌ت می‌شود",
+              "می‌خواهی از قابلیت‌های ادغام مستقیم در IDEها و دسترسی به مدل‌های پیشرفته‌تر بهره‌مند شوی"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر هنوز مطمئن نیستی، می‌تونی ابتدا نسخهٔ رایگان رو امتحان کنی؛ در صورت نیاز به قابلیت‌های پیشرفته‌تر، صفحهٔ رسمی گیت‌هاب کوپایلوت را بررسی کن تا آخرین شرایط دسترسی و قیمت رو ببینی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#کدنویسی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا نسخه رایگان گیت‌هاب کوپایلوت برای تو کافی است؟\",\"type\":\"comparison\",\"entities\":[\"GitHub Copilot\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"گیت‌هاب کوپایلوت یک دستیار کدنویسی هوش مصنوعی است که دو حالت رایگان و پرداختی داره. نسخه رایگان برای کارهای روزمره مثل تکمیل ساده کد و پیشنهادهای پایه مناسب است، ولی محدودیت‌های استفاده و قابلیت‌های پیشرفته‌اش کمتره.\"},{\"kind\":\"heading\",\"text\":\"چه‌وقت نسخه رایگان کافی می‌شود؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"تو تازه‌کار یا دانشجو هستی و فقط به تکمیل خطوط کوتاه کد نیاز داری\",\"پروژه‌های کوچک یا تک‌فایلی داری که سرعت اولیه کدنویسی مهمه\",\"نیاز به تست سریع ایده‌ها بدون هزینهٔ اضافی داری\"]},{\"kind\":\"heading\",\"text\":\"کی باید به پلن پرداختی فکر کرد؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"تو به پیشنهادهای هوشمندانه‌تر مثل refactor کامل یا تولید تست خودکار نیاز داری\",\"در پروژه‌های بزرگ یا تیمی کار می‌کنی و محدودیت‌های استفاده رایگان مانع‌ت می‌شود\",\"می‌خواهی از قابلیت‌های ادغام مستقیم در IDEها و دسترسی به مدل‌های پیشرفته‌تر بهره‌مند شوی\"]},{\"kind\":\"paragraph\",\"text\":\"اگر هنوز مطمئن نیستی، می‌تونی ابتدا نسخهٔ رایگان رو امتحان کنی؛ در صورت نیاز به قابلیت‌های پیشرفته‌تر، صفحهٔ رسمی گیت‌هاب کوپایلوت را بررسی کن تا آخرین شرایط دسترسی و قیمت رو ببینی.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#کدنویسی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    "abf21192125f7108a7c80fb0ee9e60a026bc5f69": {
+      "data": {
+        "title": "نسخهٔ رایگان گیت‌هاب کوپایلوت تا چه حد می‌تونه نیاز تو رو پوشش بده؟",
+        "type": "comparison",
+        "entities": [
+          "GitHub Copilot"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "گیت‌هاب کوپایلوت یک دستیار کدنویسی هوش مصنوعی است که به‌نظر می‌رسد نسخهٔ رایگان و نسخهٔ پرداختی داشته باشد. نسخهٔ رایگان برای تکمیل ساده کد و پیشنهادهای پایه مناسب است، ولی ممکنه در مقایسه با نسخهٔ پرداختی محدودیت‌هایی داشته باشد."
+          },
+          {
+            "kind": "heading",
+            "text": "چه‌وقت نسخهٔ رایگان کافی می‌شود؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر تازه‌کار یا دانشجو هستی و فقط به تکمیل خطوط کوتاه کد نیاز داری",
+              "در پروژه‌های کوچک یا تک‌فایلی که سرعت اولیه کدنویسی مهم است",
+              "برای تست سریع ایده‌ها بدون هزینهٔ اضافی می‌خواهی"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "کی باید به پلن پرداختی فکر کرد؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر به پیشنهادهای هوشمندانه‌تر مثل refactor کامل یا تولید تست خودکار نیاز داری",
+              "در پروژه‌های بزرگ یا تیمی کار می‌کنی و محدودیت‌های استفاده رایگان ممکن است مانع‌ت شود",
+              "اگر می‌خواهی از ادغام مستقیم در IDEها و مدل‌های پیشرفته‌تر بهره‌مند شوی"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "اگر هنوز مطمئن نیستی، می‌تونی ابتدا نسخهٔ رایگان رو امتحان کنی؛ در صورت نیاز به قابلیت‌های پیشرفته‌تر، صفحهٔ رسمی گیت‌هاب کوپایلوت را بررسی کن تا آخرین شرایط دسترسی و قیمت را ببینی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#کدنویسی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"نسخهٔ رایگان گیت‌هاب کوپایلوت تا چه حد می‌تونه نیاز تو رو پوشش بده؟\",\"type\":\"comparison\",\"entities\":[\"GitHub Copilot\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"گیت‌هاب کوپایلوت یک دستیار کدنویسی هوش مصنوعی است که به‌نظر می‌رسد نسخهٔ رایگان و نسخهٔ پرداختی داشته باشد. نسخهٔ رایگان برای تکمیل ساده کد و پیشنهادهای پایه مناسب است، ولی ممکنه در مقایسه با نسخهٔ پرداختی محدودیت‌هایی داشته باشد.\"},{\"kind\":\"heading\",\"text\":\"چه‌وقت نسخهٔ رایگان کافی می‌شود؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر تازه‌کار یا دانشجو هستی و فقط به تکمیل خطوط کوتاه کد نیاز داری\",\"در پروژه‌های کوچک یا تک‌فایلی که سرعت اولیه کدنویسی مهم است\",\"برای تست سریع ایده‌ها بدون هزینهٔ اضافی می‌خواهی\"]},{\"kind\":\"heading\",\"text\":\"کی باید به پلن پرداختی فکر کرد؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"اگر به پیشنهادهای هوشمندانه‌تر مثل refactor کامل یا تولید تست خودکار نیاز داری\",\"در پروژه‌های بزرگ یا تیمی کار می‌کنی و محدودیت‌های استفاده رایگان ممکن است مانع‌ت شود\",\"اگر می‌خواهی از ادغام مستقیم در IDEها و مدل‌های پیشرفته‌تر بهره‌مند شوی\"]},{\"kind\":\"paragraph\",\"text\":\"اگر هنوز مطمئن نیستی، می‌تونی ابتدا نسخهٔ رایگان رو امتحان کنی؛ در صورت نیاز به قابلیت‌های پیشرفته‌تر، صفحهٔ رسمی گیت‌هاب کوپایلوت را بررسی کن تا آخرین شرایط دسترسی و قیمت را ببینی.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#کدنویسی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    "9eecc5d3a1a0d175b7d2355c1d9d2d47f2434512": {
+      "data": {
+        "title": "آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟",
+        "type": "explainer",
+        "entities": [
+          "Fine-tuning",
+          "Prompt Engineering"
+        ],
+        "angle": "explain_finetuning",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "پرامپت‌نویسی خوب مثل گفت‌وگوی واضح با یک متخصص است؛ فقط کافی است سؤال‌ات را دقیق بگذاری و مثال‌های مرتبط بدهی."
+          },
+          {
+            "kind": "paragraph",
+            "text": "آموزش مجدد (Fine‑tuning) زمانی لازم می‌شود که مدل پایه نتواند به‌صورت کلی رفتارهای خاص مورد نیاز تو را یاد بگیرد، مثلاً تشخیص اسامی خاص در متن‌های فنی یا تولید خروجی‌های با قالب ثابت که پرامپت‌نویسی نمی‌تواند پوشش دهد."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "قبل از فکر کردن به Fine‑tuning، یک یا دو نمونه پرامپت تست کن و خروجی‌ها را ارزیابی کن",
+              "اگر نتایج هنوز کافی نیست، مجموعه‌ای از داده‌های مثال‌دار (مثلاً ۱۰۰ تا متن) آماده کن",
+              "در نهایت، اگر هزینه و زمان آموزش برای تو قابل‌قبول است، از سرویس‌های ارائه‌دهنده مدل‌های قابل Fine‑tune استفاده کن"
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "آموزش مجدد هزینه و پیچیدگی دارد؛ برای اکثر کارهای کوچک تنظیم پرامپت کافی است."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مدل_زبان"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟\",\"type\":\"explainer\",\"entities\":[\"Fine-tuning\",\"Prompt Engineering\"],\"angle\":\"explain_finetuning\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"پرامپت‌نویسی خوب مثل گفت‌وگوی واضح با یک متخصص است؛ فقط کافی است سؤال‌ات را دقیق بگذاری و مثال‌های مرتبط بدهی.\"},{\"kind\":\"paragraph\",\"text\":\"آموزش مجدد (Fine‑tuning) زمانی لازم می‌شود که مدل پایه نتواند به‌صورت کلی رفتارهای خاص مورد نیاز تو را یاد بگیرد، مثلاً تشخیص اسامی خاص در متن‌های فنی یا تولید خروجی‌های با قالب ثابت که پرامپت‌نویسی نمی‌تواند پوشش دهد.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"قبل از فکر کردن به Fine‑tuning، یک یا دو نمونه پرامپت تست کن و خروجی‌ها را ارزیابی کن\",\"اگر نتایج هنوز کافی نیست، مجموعه‌ای از داده‌های مثال‌دار (مثلاً ۱۰۰ تا متن) آماده کن\",\"در نهایت، اگر هزینه و زمان آموزش برای تو قابل‌قبول است، از سرویس‌های ارائه‌دهنده مدل‌های قابل Fine‑tune استفاده کن\"]},{\"kind\":\"quote\",\"text\":\"آموزش مجدد هزینه و پیچیدگی دارد؛ برای اکثر کارهای کوچک تنظیم پرامپت کافی است.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#مدل_زبان\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    "2adab35187b5337204f418e6792260bc9488ff35": {
+      "data": {
+        "title": "How to Match Your CV Keywords to a Job Posting Honestly",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "en_cv_tailor",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "When you apply for a specific role, recruiters look for the exact words they used in the posting. Aligning your CV with those keywords shows you understand the job without stretching the truth."
+          },
+          {
+            "kind": "heading",
+            "text": "Step 1: Pull the Keywords"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Copy the full job description into a plain‑text editor.",
+              "Highlight nouns and action verbs that appear at least twice (e.g., \"project management,\" \"Python,\" \"client communication\").",
+              "Create a short list of 5‑7 terms that best describe the core responsibilities."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "Step 2: Compare With Your Experience"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Take each keyword and ask yourself: have I done this before?",
+              "If the answer is yes, note a concrete example from a past role.",
+              "If not, skip it—don’t claim a skill you don’t have."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "Step 3: Rewrite Three Bullet Points"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Start each bullet with a strong verb that matches a keyword.",
+              "Mention the context (company or project) and the result briefly.",
+              "Keep it truthful: use only what you actually achieved."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "Honesty in your CV builds trust and saves time for both you and the employer.",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#career",
+          "#jobsearch"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"How to Match Your CV Keywords to a Job Posting Honestly\",\n  \"type\": \"tutorial\",\n  \"entities\": [],\n  \"angle\": \"en_cv_tailor\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"When you apply for a specific role, recruiters look for the exact words they used in the posting. Aligning your CV with those keywords shows you understand the job without stretching the truth.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"Step 1: Pull the Keywords\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": true,\n      \"items\": [\n        \"Copy the full job description into a plain‑text editor.\",\n        \"Highlight nouns and action verbs that appear at least twice (e.g., \\\"project management,\\\" \\\"Python,\\\" \\\"client communication\\\").\",\n        \"Create a short list of 5‑7 terms that best describe the core responsibilities.\"\n      ]\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"Step 2: Compare With Your Experience\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"Take each keyword and ask yourself: have I done this before?\",\n        \"If the answer is yes, note a concrete example from a past role.\",\n        \"If not, skip it—don’t claim a skill you don’t have.\"\n      ]\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"Step 3: Rewrite Three Bullet Points\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"Start each bullet with a strong verb that matches a keyword.\",\n        \"Mention the context (company or project) and the result briefly.\",\n        \"Keep it truthful: use only what you actually achieved.\"\n      ]\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"Honesty in your CV builds trust and saves time for both you and the employer.\",\n      \"attribution\": \"\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#career\", \"#jobsearch\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    "717e411f69e8687b93540a3d76e02ea19680df4b": {
+      "data": {
+        "title": "چطور یک متن را در سه سطح خلاصه کنیم؟",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "prompt_summarize_levels",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی می‌خواهی یک مقاله یا گزارش طولانی را برای مخاطبان مختلف آماده کنی، می‌تونی از هوش مصنوعی بخوای همان متن را در سه سطح متفاوت خلاصه بدهد: یک جمله کوتاه، سه نکته کلیدی به صورت بولت، و یک پاراگراف توضیحی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "یک جمله: برای توییت، پیام کوتاه یا عنوان جذاب که فقط مفهوم کلی را منتقل می‌کند؛",
+              "سه بولت: برای اسلایدهای ارائه یا فهرست نکات مهم که خواننده به سرعت می‌خواند؛",
+              "یک پاراگراف: برای ایمیل، گزارش مختصر یا توضیحی که جزئیات کافی ولی خلاصه دارد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "به سادگی درخواست کن: «متن زیر را به‌صورت یک جمله، سه بولت و یک پاراگراف خلاصه کن و بگو هر سطح برای چه موقعیتی مناسب است». سپس خروجی را طبق نیازت استفاده کن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#خلاصه_نویسی",
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چطور یک متن را در سه سطح خلاصه کنیم؟\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"prompt_summarize_levels\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی می‌خواهی یک مقاله یا گزارش طولانی را برای مخاطبان مختلف آماده کنی، می‌تونی از هوش مصنوعی بخوای همان متن را در سه سطح متفاوت خلاصه بدهد: یک جمله کوتاه، سه نکته کلیدی به صورت بولت، و یک پاراگراف توضیحی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"یک جمله: برای توییت، پیام کوتاه یا عنوان جذاب که فقط مفهوم کلی را منتقل می‌کند؛\",\"سه بولت: برای اسلایدهای ارائه یا فهرست نکات مهم که خواننده به سرعت می‌خواند؛\",\"یک پاراگراف: برای ایمیل، گزارش مختصر یا توضیحی که جزئیات کافی ولی خلاصه دارد.\"]},{\"kind\":\"paragraph\",\"text\":\"به سادگی درخواست کن: «متن زیر را به‌صورت یک جمله، سه بولت و یک پاراگراف خلاصه کن و بگو هر سطح برای چه موقعیتی مناسب است». سپس خروجی را طبق نیازت استفاده کن.\"}],\"facts\":[],\"hashtags\":[\"#خلاصه_نویسی\",\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T21:56:47+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-26T23:22:44+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T23:22:44+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-27T04:05:03+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-27T04:05:03+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-27T04:05:03+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-27T15:01:06+00:00",
       "kind": "ok",
@@ -8093,6 +8332,36 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T21:56:47+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T21:56:47+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T21:56:47+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T21:56:47+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T21:56:47+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -8100,43 +8369,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
-      "items": 8,
+      "items": 6,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T12:07:27+00:00"
+      "checked_at": "2027-01-01T21:56:49+00:00"
     }
   },
   "sources_daily": {
@@ -8787,84 +9056,59 @@
           "error": ""
         }
       ]
+    },
+    "2027-01-02": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 24,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 6,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-26": {
-      "generated_at": "2026-12-26T14:39:44+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261225_e4a42c",
-          "language": "fa",
-          "angle": "business_pricing_page_check",
-          "title": "نقد صفحهٔ قیمت‌گذاری از نگاه مشتری تازه‌وارد",
-          "platforms": {
-            "telegram": "2026-12-26T04:34:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261225_247bd9",
-          "language": "en",
-          "angle": "en_compare_free_paid",
-          "title": "Free vs Paid: When to Upgrade Your AI Tool",
-          "platforms": {
-            "telegram": "2026-12-26T05:22:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261225_a4abf9",
-          "language": "fa",
-          "angle": "english_ai_vocabulary",
-          "title": "ده اصطلاح انگلیسی هوش مصنوعی که توی آگهی‌ها می‌بینی",
-          "platforms": {
-            "telegram": "2026-12-26T06:17:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261226_0b3175",
-          "language": "fa",
-          "angle": "challenge_automate_one_task",
-          "title": "چالش هفته: یک کار تکراری روزانه را خودکار کن",
-          "platforms": {
-            "telegram": "2026-12-26T07:04:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261226_c25b78",
-          "language": "en",
-          "angle": "en_tool_spotlight",
-          "title": "Boost Your Social Posts with Canva’s AI Magic",
-          "platforms": {
-            "telegram": "2026-12-26T07:56:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261226_1e93a4",
-          "language": "fa",
-          "angle": "news_rumor_vs_fact",
-          "title": "چطور شایعات را به خبرهای معتبر تبدیل کنیم؟",
-          "platforms": {
-            "telegram": "2026-12-26T08:47:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261226_063070",
-          "language": "fa",
-          "angle": "iran_offline_use_cases",
-          "title": "کارهای آفلاین مفید وقتی اینترنت ضعیف است",
-          "platforms": {
-            "telegram": "2026-12-26T14:55:00+00:00"
-          },
-          "score": 10.0
-        }
-      ]
-    },
     "2026-12-27": {
       "generated_at": "2026-12-27T15:01:06+00:00",
       "posts": [
@@ -9274,210 +9518,44 @@
           "score": 9.45
         }
       ]
+    },
+    "2027-01-02": {
+      "generated_at": "2027-01-01T21:56:47+00:00",
+      "posts": [
+        {
+          "post_id": "p_20270101_e80123",
+          "language": "fa",
+          "angle": "explain_finetuning",
+          "title": "آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟",
+          "platforms": {
+            "telegram": "2027-01-02T04:30:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270101_394912",
+          "language": "en",
+          "angle": "en_cv_tailor",
+          "title": "How to Match Your CV Keywords to a Job Posting Honestly",
+          "platforms": {
+            "telegram": "2027-01-02T05:23:00+00:00"
+          },
+          "score": 9.3
+        },
+        {
+          "post_id": "p_20270101_0cf66d",
+          "language": "fa",
+          "angle": "prompt_summarize_levels",
+          "title": "چطور یک متن را در سه سطح خلاصه کنیم؟",
+          "platforms": {
+            "telegram": "2027-01-02T06:09:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
     }
   },
   "editor_log": {
-    "2026-12-19": {
-      "at": "2026-12-19T09:11:09+00:00",
-      "generated": [
-        {
-          "post_id": "p_20261218_865cda",
-          "language": "fa",
-          "angle": "iran_remote_work_security",
-          "score": 9.45,
-          "platforms": {
-            "telegram": "2026-12-19T04:33:00+00:00"
-          },
-          "needs_verification": true
-        },
-        {
-          "post_id": "p_20261218_1dfd83",
-          "language": "en",
-          "angle": "en_workflow_15_minutes",
-          "score": 10.0,
-          "platforms": {
-            "telegram": "2026-12-19T05:20:00+00:00"
-          },
-          "needs_verification": true
-        },
-        {
-          "post_id": "p_20261218_640997",
-          "language": "fa",
-          "angle": "weekend_practice",
-          "score": 9.85,
-          "platforms": {
-            "telegram": "2026-12-19T06:08:00+00:00"
-          },
-          "needs_verification": true
-        },
-        {
-          "post_id": "p_20261219_b10471",
-          "language": "fa",
-          "angle": "news_funding_meaning",
-          "score": 10.0,
-          "platforms": {
-            "telegram": "2026-12-19T05:22:00+00:00"
-          },
-          "needs_verification": false
-        },
-        {
-          "post_id": "p_20261219_e1ea84",
-          "language": "en",
-          "angle": "en_ai_myth",
-          "score": 10.0,
-          "platforms": {
-            "telegram": "2026-12-19T06:18:00+00:00"
-          },
-          "needs_verification": true
-        },
-        {
-          "post_id": "p_20261219_037c73",
-          "language": "fa",
-          "angle": "compare_cloud_vs_local_ai",
-          "score": 10.0,
-          "platforms": {
-            "telegram": "2026-12-19T07:08:00+00:00"
-          },
-          "needs_verification": false
-        },
-        {
-          "post_id": "p_20261219_eb3e71",
-          "language": "fa",
-          "angle": "tool_for_transcription",
-          "score": 9.85,
-          "platforms": {
-            "telegram": "2026-12-19T09:30:00+00:00"
-          },
-          "needs_verification": true
-        }
-      ],
-      "rejected": [
-        {
-          "language": "fa",
-          "angle": "free_vs_paid_verdict",
-          "score": 8.0,
-          "issue_codes": [
-            "unverified_claim"
-          ]
-        },
-        {
-          "language": "en",
-          "angle": "en_news_weekly_roundup",
-          "score": 9.6,
-          "issue_codes": [
-            "unsupported_entity"
-          ]
-        },
-        {
-          "language": "fa",
-          "angle": "free_vs_paid_verdict",
-          "score": 8.6,
-          "issue_codes": [
-            "unverified_claim"
-          ]
-        },
-        {
-          "language": "fa",
-          "angle": "news_funding_meaning",
-          "score": 9.5,
-          "issue_codes": [
-            "unsupported_quote"
-          ]
-        },
-        {
-          "language": "en",
-          "angle": "global_ai_update",
-          "score": 8.6,
-          "issue_codes": [
-            "unverified_claim"
-          ]
-        },
-        {
-          "language": "fa",
-          "angle": "free_vs_paid_verdict",
-          "score": 8.6,
-          "issue_codes": [
-            "unverified_claim"
-          ]
-        },
-        {
-          "language": "fa",
-          "angle": "news_funding_meaning",
-          "score": 9.5,
-          "issue_codes": [
-            "unsupported_quote"
-          ]
-        },
-        {
-          "language": "en",
-          "angle": "global_ai_update",
-          "score": 9.65,
-          "issue_codes": [
-            "unsupported_date"
-          ]
-        },
-        {
-          "language": "fa",
-          "angle": "free_vs_paid_verdict",
-          "score": 8.0,
-          "issue_codes": [
-            "unverified_claim"
-          ]
-        }
-      ],
-      "errors": [
-        "generation failed (fa/weekend_practice): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens per minute (TPM): Limi…",
-        "rewrite failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens pe…",
-        "generation failed (en/global_ai_update): no LLM provider has a token configured ()",
-        "generation failed (fa/free_vs_paid_verdict): no LLM provider has a token configured ()",
-        "generation failed (fa/explain_ai_agents): no LLM provider has a token configured ()",
-        "generation failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
-        "generation failed (fa/explain_ai_agents): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
-        "generation failed (fa/explain_open_vs_closed_models): all LLM providers failed or hit their limits: gemini: blocked for this run after repeated failures or rate limits; max_requests_per_run (8) reached",
-        "rewrite failed (en/global_ai_update): all LLM providers failed or hit their limits: groq: HTTP 429: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma4rj63jeepvryg7fpn7nmrv` service tier `on_demand` on tokens pe…",
-        "generation failed (en/en_news_weekly_roundup): all LLM providers failed or hit their limits: groq: blocked for this run after repeated failures or rate limits; gemini: blocked for this run after repeated failures or rate limits",
-        "generation failed (fa/explain_ai_agents): all LLM providers failed or hit their limits: groq: blocked for this run after repeated failures or rate limits; gemini: blocked for this run after repeated failures or rate limits",
-        "generation failed (fa/explain_open_vs_closed_models): all LLM providers failed or hit their limits: groq: blocked for this run after repeated failures or rate limits; gemini: blocked for this run after repeated failures or rate limits"
-      ],
-      "sources": {
-        "feeds": 4,
-        "ok": 4,
-        "failed": 0,
-        "blocked": 0,
-        "items": 20,
-        "new_items": 12,
-        "results": [
-          {
-            "source": "openai",
-            "status": "ok",
-            "items": 8,
-            "error": "",
-            "url": "https://openai.com/news/rss.xml"
-          },
-          {
-            "source": "deepmind",
-            "status": "ok",
-            "items": 2,
-            "error": "",
-            "url": "https://deepmind.google/blog/rss.xml"
-          },
-          {
-            "source": "huggingface",
-            "status": "ok",
-            "items": 7,
-            "error": "",
-            "url": "https://huggingface.co/blog/feed.xml"
-          },
-          {
-            "source": "techcrunch-ai",
-            "status": "ok",
-            "items": 8,
-            "error": "",
-            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-          }
-        ]
-      }
-    },
     "2026-12-20": {
       "at": "2026-12-20T09:53:49+00:00",
       "generated": [
@@ -11325,6 +11403,112 @@
           }
         ]
       }
+    },
+    "2027-01-02": {
+      "at": "2027-01-01T21:56:47+00:00",
+      "generated": [
+        {
+          "post_id": "p_20270101_e80123",
+          "language": "fa",
+          "angle": "explain_finetuning",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-02T04:30:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20270101_394912",
+          "language": "en",
+          "angle": "en_cv_tailor",
+          "score": 9.3,
+          "platforms": {
+            "telegram": "2027-01-02T05:23:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20270101_0cf66d",
+          "language": "fa",
+          "angle": "prompt_summarize_levels",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-02T06:09:00+00:00"
+          },
+          "needs_verification": false
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "hedged_unverified_claim",
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 19,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 6,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -11337,8 +11521,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 854,
-    "generated": 96,
+    "collected": 873,
+    "generated": 99,
     "commands": 23
   },
   "daily": {
@@ -11445,6 +11629,11 @@
       },
       "planned": {
         "telegram": 6
+      }
+    },
+    "2027-01-02": {
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -12009,199 +12198,6 @@
   },
   "proposed_angles": [
     {
-      "id": "prop_f4184efb13",
-      "label": "زاویهٔ منبع: سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: براثر واژگون شدن یک اتوبوس مسافربری در شرق ترکیه دست‌کم ۲۳ نفر کشته و ۲۵ نفر دیگر زخمی شدند. مقام‌های محلی می‌گویند این اتوبوس گردشگری در جاده‌ای کوهستانی و یخ‌زده از مسیر منحرف شد و پس از سقوط از شیبی به ارتفاع حدود ۵۰ متر، به دره افتاد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cre33vz59322o?at_medium=RSS&at_campaign=rss",
-      "source_title": "سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "prop_378b84b2d3",
-      "label": "زاویهٔ منبع: عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: عباس عراقچی، وزیر خارجه ایران روز پنجشنبه ۱۰ دی، در مراسم یادبود کشته‌شدگان حمله آمریکا به مدرسه شجره طیبه صحبت کرد. وزیر خارجه ایران همچنین از آمادگی نیروهای مسلح برای مقابله با حملات احتمالی آمریکا خبر داد و گفت که هرگونه حمله مجدد آمریکا به ایران می‌تواند…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c9drrgn42nyzo?at_medium=RSS&at_campaign=rss",
-      "source_title": "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "prop_76d2e97c23",
-      "label": "زاویهٔ منبع: فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: محسن هاشمی، فرزند اکبر هاشمی رفسنجانی، رئیس جمهور پیشین ایران، اصالت خاطراتی را که اخیرا یک کانال تلگرامی از پدرش منتشر کرده، تایید کرد. بخش‌هایی از این خاطرات که در کانال تلگرامی جدیدی به نام «رسانه ثلث» منتشرشده، حاوی جزییاتی تازه پایان جنگ با عراق، انتخابا…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cxyvvq142jq0o?at_medium=RSS&at_campaign=rss",
-      "source_title": "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "prop_5b95687666",
-      "label": "زاویهٔ منبع: فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: الجزیره می‌گوید یکی از فیلمبرداران این شبکه خبری در حمله پهپادی در سودان، در نزدیکی مرز اتیوپی، کشته شده است. طیب حسن در حمله به هتل «الربوه» در شهر قضارف کشته شد. همزمان گزارش‌هایی از وقوع چندین انفجار در نقاط مختلف این شهر منتشر شده است.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmgqqve9y8kjo?at_medium=RSS&at_campaign=rss",
-      "source_title": "فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "prop_039691c146",
-      "label": "زاویهٔ منبع: کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: پس از حملات هوایی آمریکا به کوبا، مردم این کشور نگران اتفاقاتی هستند که ممکن است در انتظارشان باشد. عده‌ای از کوبایی‌ها در هاوانا به بی‌بی‌سی گفتند خواهان بهبود شرایط زندگی خود هستند، اما تردید دارند که حملات آمریکا کمکی به تحقق این خواسته کند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqwyy0vjvrzlo?at_medium=RSS&at_campaign=rss",
-      "source_title": "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "prop_5137f49297",
-      "label": "Source angle: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "tags": [
-        "source",
-        "huggingface"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "huggingface",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "prop_42e441f14a",
-      "label": "Source angle: AI is coming up with math that even experts find strange",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source_title": "AI is coming up with math that even experts find strange",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "trend_6fcc73bfac",
-      "label": "Trending topic: labs",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «labs» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI will get cheaper to use, and pricier to build, in 2027 | Nvidia’s biggest startup bets since 2023, from AI labs to robots | Most frontier labs are tracking you, and you cannot stop them",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 8.95,
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "trend_64ca0a4f3f",
-      "label": "موضوع داغ: کشته",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کشته» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران | سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی | عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 8.0,
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
-      "id": "trend_83e434a3d1",
-      "label": "Trending topic: frontier",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «frontier» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI will get cheaper to use, and pricier to build, in 2027 | Most frontier labs are tracking you, and you cannot stop them",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-31T19:28:27+00:00"
-    },
-    {
       "id": "prop_63739abd2b",
       "label": "زاویهٔ منبع: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
       "lang": "fa",
@@ -12584,6 +12580,202 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "prop_2a17b89ff2",
+      "label": "زاویهٔ منبع: رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک ک…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: رائول کاسترو، رئیس‌جمهور پیشین کوبا، در نخستین اظهارات خود پس از حمله نظامی آمریکا در اوایل هفته جاری گفت کشورش «بر همه موانع غلبه خواهد کرد». دونالد ترامپ، رئیس‌جمهور آمریکا، پنجشنبه شب در گفت‌وگو با خبرنگاران گفت که خانواده کاسترو می‌توانند «کوبا را ترک کنن…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ck1ee6lnv1vlo?at_medium=RSS&at_campaign=rss",
+      "source_title": "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "prop_ced8933985",
+      "label": "زاویهٔ منبع: طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: شبکه ۱۲ تلویزیون اسرائیل در گفتگو با داوید برنع، رئیس پیشین موساد، به طرح این دستگاه اطلاعاتی-امنیتی برای سرگونی حکومت ایران در سال گذشته میلادی پرداخته است. در این مصاحبه، رئیس پیشین موساد گفت که طرح او پیش‌تر پذیرفته شده بود اما سرانجام با موانعی رو به رو ش…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c6y44klxp29zo?at_medium=RSS&at_campaign=rss",
+      "source_title": "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "prop_e01a1078e5",
+      "label": "زاویهٔ منبع: ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: بریتانیا به دومین کشور جهان تبدیل شده است که قانون «ممنوعیت نسلی دخانیات» را اجرا می‌کند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ckj009q7038po?at_medium=RSS&at_campaign=rss",
+      "source_title": "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "prop_85ccc692cf",
+      "label": "زاویهٔ منبع: گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچن…",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: همزمان با گزارش‌ها از افزایش تلاش‌ها برای جلوگیری دور تازه‌ای از درگیری‌ها، اسماعیل بقائی، سخنگوی وزارت خارجه ایران از برگزاری نشست وزیران خارجه پنج کشور منطقه در تهران در روزهای آینده خبر داده و انور قرقاش، مشاور رئیس دولت امارات متحده عربی در پیامی به مناسب…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cmp33q13l5v4o?at_medium=RSS&at_campaign=rss",
+      "source_title": "گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "trend_0c51f781c7",
+      "label": "موضوع داغ: رئیس",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «رئیس» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند | روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸ | طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 8.0,
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "trend_3d18f52136",
+      "label": "Trending topic: math",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «math» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI is coming up with math that even experts find strange | Math Skill Trees",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "trend_d666112d81",
+      "label": "Trending topic: work",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «work» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Physical AI’s big year came with warning signs of a possible slowdown | How to regain control of your feed if you’re sticking with social media",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "trend_d8986b101e",
+      "label": "Trending topic: comments",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Detecting speech without AI in just 18 KiB of C | Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking | Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews",
+      "breaking": false,
+      "score": 7.9,
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "trend_22efdfb55e",
+      "label": "موضوع داغ: کشور",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «کشور» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند | ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا | گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "trend_1808e76b50",
+      "label": "موضوع داغ: گفت",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «گفت» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند | طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید | پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2027-01-01T21:56:47+00:00"
     }
   ],
   "owner_inputs": [],
@@ -12846,11 +13038,27 @@
     }
   ],
   "trending": {
-    "day": "2027-01-01",
-    "updated_at": "2027-01-01T12:07:25+00:00",
+    "day": "2027-01-02",
+    "updated_at": "2027-01-01T21:56:47+00:00",
     "topics": [
       {
-        "topic": "down",
+        "topic": "رئیس",
+        "count": 4,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 8.0,
+        "sample_titles": [
+          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
+          "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
+          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید"
+        ]
+      },
+      {
+        "topic": "math",
         "count": 2,
         "sources": [
           "hackernews",
@@ -12861,12 +13069,12 @@
         "breaking": true,
         "score": 7.95,
         "sample_titles": [
-          "The AI graveyard: a running list of projects and startups that didn’t make it",
-          "How bad a disaster will it take to slow down AI development?"
+          "AI is coming up with math that even experts find strange",
+          "Math Skill Trees"
         ]
       },
       {
-        "topic": "robotics",
+        "topic": "work",
         "count": 2,
         "sources": [
           "arstechnica-ai",
@@ -12878,97 +13086,87 @@
         "score": 7.95,
         "sample_titles": [
           "Physical AI’s big year came with warning signs of a possible slowdown",
-          "XPeng CEO says humanoid robots could become more profitable than its cars"
+          "How to regain control of your feed if you’re sticking with social media"
         ]
       },
       {
-        "topic": "آتش",
-        "count": 2,
+        "topic": "comments",
+        "count": 4,
         "sources": [
-          "bbc-persian-tech"
+          "hackernews"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 6.0,
+        "score": 7.9,
         "sample_titles": [
-          "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
-          "راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟"
-        ]
-      },
-      {
-        "topic": "آمریکا",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
-          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
-        ]
-      },
-      {
-        "topic": "انتخابات",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
-          "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد"
-        ]
-      },
-      {
-        "topic": "بازی",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
-          "راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟"
-        ]
-      },
-      {
-        "topic": "باشد",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
-          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
+          "Detecting speech without AI in just 18 KiB of C",
+          "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+          "Helios (YC F26) Is Hiring a Founding Engineer in Boston"
         ]
       },
       {
         "topic": "تبدیل",
-        "count": 2,
+        "count": 3,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 6.0,
+        "score": 7.0,
         "sample_titles": [
           "عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
+          "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
           "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟"
+        ]
+      },
+      {
+        "topic": "کشور",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
+          "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
+          "گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است"
+        ]
+      },
+      {
+        "topic": "گفت",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
+          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+          "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟"
+        ]
+      },
+      {
+        "topic": "گوید",
+        "count": 3,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 7.0,
+        "sample_titles": [
+          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
+          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+          "گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است"
         ]
       }
     ]

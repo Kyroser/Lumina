@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T17:08:20+00:00",
+  "updated_at": "2027-01-01T21:58:08+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7809,6 +7809,385 @@
       },
       "created_at": "2027-01-01T12:07:25+00:00",
       "updated_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "p_20270101_e80123",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_finetuning",
+      "entities": [
+        "Fine-tuning",
+        "Prompt Engineering"
+      ],
+      "title": "آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "پرامپت‌نویسی خوب مثل گفت‌وگوی واضح با یک متخصص است؛ فقط کافی است سؤال‌ات را دقیق بگذاری و مثال‌های مرتبط بدهی."
+        },
+        {
+          "kind": "paragraph",
+          "text": "آموزش مجدد (Fine‑tuning) زمانی لازم می‌شود که مدل پایه نتواند به‌صورت کلی رفتارهای خاص مورد نیاز تو را یاد بگیرد، مثلاً تشخیص اسامی خاص در متن‌های فنی یا تولید خروجی‌های با قالب ثابت که پرامپت‌نویسی نمی‌تواند پوشش دهد."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "قبل از فکر کردن به Fine‑tuning، یک یا دو نمونه پرامپت تست کن و خروجی‌ها را ارزیابی کن",
+            "اگر نتایج هنوز کافی نیست، مجموعه‌ای از داده‌های مثال‌دار (مثلاً ۱۰۰ تا متن) آماده کن",
+            "در نهایت، اگر هزینه و زمان آموزش برای تو قابل‌قبول است، از سرویس‌های ارائه‌دهنده مدل‌های قابل Fine‑tune استفاده کن"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "آموزش مجدد هزینه و پیچیدگی دارد؛ برای اکثر کارهای کوچک تنظیم پرامپت کافی است."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_e80123/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#مدل_زبان"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 113,
+        "char_count": 693,
+        "checked_at": "2027-01-01T21:56:47+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270101_e80123/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T04:30:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-01T21:56:47+00:00",
+      "updated_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "p_20270101_394912",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_cv_tailor",
+      "entities": [],
+      "title": "How to Match Your CV Keywords to a Job Posting Honestly",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you apply for a specific role, recruiters look for the exact words they used in the posting. Aligning your CV with those keywords shows you understand the job without stretching the truth."
+        },
+        {
+          "kind": "heading",
+          "text": "Step 1: Pull the Keywords"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Copy the full job description into a plain‑text editor.",
+            "Highlight nouns and action verbs that appear at least twice (e.g., \"project management,\" \"Python,\" \"client communication\").",
+            "Create a short list of 5‑7 terms that best describe the core responsibilities."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "heading",
+          "text": "Step 2: Compare With Your Experience"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Take each keyword and ask yourself: have I done this before?",
+            "If the answer is yes, note a concrete example from a past role.",
+            "If not, skip it—don’t claim a skill you don’t have."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "Step 3: Rewrite Three Bullet Points"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Start each bullet with a strong verb that matches a keyword.",
+            "Mention the context (company or project) and the result briefly.",
+            "Keep it truthful: use only what you actually achieved."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "quote",
+          "text": "Honesty in your CV builds trust and saves time for both you and the employer."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_394912/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#career",
+        "#jobsearch"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.3,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 0.8
+        },
+        "issues": [
+          {
+            "code": "angle_cooldown",
+            "severity": "medium",
+            "message": "angle en_cv_tailor was used within 30 days"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 129,
+        "char_count": 987,
+        "checked_at": "2027-01-01T21:56:47+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20270101_394912/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T05:23:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-01T21:56:47+00:00",
+      "updated_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "p_20270101_0cf66d",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "prompt_summarize_levels",
+      "entities": [],
+      "title": "چطور یک متن را در سه سطح خلاصه کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "وقتی می‌خواهی یک مقاله یا گزارش طولانی را برای مخاطبان مختلف آماده کنی، می‌تونی از هوش مصنوعی بخوای همان متن را در سه سطح متفاوت خلاصه بدهد: یک جمله کوتاه، سه نکته کلیدی به صورت بولت، و یک پاراگراف توضیحی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "یک جمله: برای توییت، پیام کوتاه یا عنوان جذاب که فقط مفهوم کلی را منتقل می‌کند؛",
+            "سه بولت: برای اسلایدهای ارائه یا فهرست نکات مهم که خواننده به سرعت می‌خواند؛",
+            "یک پاراگراف: برای ایمیل، گزارش مختصر یا توضیحی که جزئیات کافی ولی خلاصه دارد."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "به سادگی درخواست کن: «متن زیر را به‌صورت یک جمله، سه بولت و یک پاراگراف خلاصه کن و بگو هر سطح برای چه موقعیتی مناسب است». سپس خروجی را طبق نیازت استفاده کن."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_0cf66d/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#خلاصه_نویسی",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0055,
+          "closest": {
+            "similarity": 0.0055248618784530384,
+            "id": "p_20261230_d4e4ec",
+            "title": "چگونه کلمات کلیدی واقعی آگهی شغلی را استخراج کنیم و در رزومه بکار ببریم",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 88,
+        "char_count": 597,
+        "checked_at": "2027-01-01T21:56:47+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20270101_0cf66d/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T06:09:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-01T21:56:47+00:00",
+      "updated_at": "2027-01-01T21:56:47+00:00"
     },
     {
       "id": "p_20261218_77762d",
