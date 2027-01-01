@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-01T08:55:24+00:00",
+  "updated_at": "2027-01-01T12:08:31+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2027-01-01T08:55:20+00:00",
-  "last_collect_at": "2027-01-01T01:10:35+00:00",
+  "last_collect_at": "2027-01-01T12:07:25+00:00",
   "last_healthcheck_at": "2027-01-01T08:55:20+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -50,7 +50,9 @@
     "bbc-persian-tech:bea6b09849": "2026-12-26T04:26:33+00:00",
     "url:bea6b09849": "2026-12-26T04:26:33+00:00",
     "bbc-persian-tech:e3f6b4f635": "2026-12-28T18:29:53+00:00",
-    "url:e3f6b4f635": "2026-12-28T18:29:53+00:00"
+    "url:e3f6b4f635": "2026-12-28T18:29:53+00:00",
+    "techcrunch-ai:41d836294a": "2027-01-01T12:07:25+00:00",
+    "url:41d836294a": "2027-01-01T12:07:25+00:00"
   },
   "quota": {
     "2026-12-25": {
@@ -75,7 +77,7 @@
       "groq": 9
     },
     "2027-01-01": {
-      "groq": 7
+      "groq": 11
     }
   },
   "llm_cache": {
@@ -7569,33 +7571,229 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "7b147c63a34dcc2a4a17259bc5a6a20343504bf5": {
+      "data": {
+        "title": "مدل‌های متن‌باز vs بسته: چه‌وقت کدوم را انتخاب کنیم؟",
+        "type": "explainer",
+        "entities": [
+          "OpenAI",
+          "Google",
+          "Hugging Face"
+        ],
+        "angle": "explain_open_vs_closed_models",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "مدل‌های هوش مصنوعی دو دسته اصلی دارند: مدل‌های باز (متن‌باز) که کد و وزنشون در دسترس عموم است و مدل‌های بسته که توسط شرکت‌ها مالکیت دارند و فقط از طریق API یا سرویس خاص قابل استفاده‌اند."
+          },
+          {
+            "kind": "heading",
+            "text": "حریم خصوصی"
+          },
+          {
+            "kind": "paragraph",
+            "text": "در مدل‌های باز، می‌تونی کد و داده‌ها رو روی سرورهای خودت اجرا کنی، پس کنترل کامل روی اطلاعات ورودی داری و ریسک ارسال داده به سرویس‌های خارجی کمتر می‌شود. مدل‌های بسته معمولاً داده‌ها را به سرورهای شرکت می‌فرستند؛ اگر حریم خصوصی برای تو مهمه، بهتره شرایط استفاده و سیاست‌گذاری آن‌ها را دقیق بخونی."
+          },
+          {
+            "kind": "heading",
+            "text": "هزینه"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "مدل‌های باز: اکثر زمان‌ها رایگان یا با هزینهٔ سرورهای خودت (مثلاً هزینهٔ پردازش در ابر) هستند؛ هزینهٔ مستقیم لایسنس معمولاً ندارند.",
+              "مدل‌های بسته: برخی سرویس‌ها پلن رایگان محدود دارند، ولی برای استفادهٔ جدی ممکن است هزینهٔ اشتراک یا پرداخت به‑صورت مصرف‑پایه داشته باشند."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "دسترس‌پذیری"
+          },
+          {
+            "kind": "paragraph",
+            "text": "مدل‌های باز می‌تونن حتی بدون اینترنت (اگر وزن‌ها دانلود شده باشند) اجرا بشن؛ برای مناطق با محدودیت شبکه یا فیلتر مناسب‌اند. مدل‌های بسته به اتصال اینترنت و گاهی به موقعیت جغرافیایی کاربر وابسته‌اند؛ ممکنه در ایران نیاز به فیلترشکن داشته باشی."
+          },
+          {
+            "kind": "paragraph",
+            "text": "به‌جای دنبال کردن یک برچسب «بهترین»، معیار انتخاب خودتو بر پایهٔ نیازهای حریم خصوصی، بودجه و شرایط دسترسی تنظیم کن. اگر می‌خوای داده‌هات رو داخل شرکت نگه داری و هزینهٔ سرور کم داشته باشی، مدل باز گزینهٔ منطقیه؛ اگر سرعت و به‌روزرسانی‌های خودکار برای تو مهمه، سرویس‌های بسته می‌تونن راحت‌تر باشن."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مدل_متن_باز"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"مدل‌های متن‌باز vs بسته: چه‌وقت کدوم را انتخاب کنیم؟\",\"type\":\"explainer\",\"entities\":[\"OpenAI\",\"Google\",\"Hugging Face\"],\"angle\":\"explain_open_vs_closed_models\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"مدل‌های هوش مصنوعی دو دسته اصلی دارند: مدل‌های باز (متن‌باز) که کد و وزنشون در دسترس عموم است و مدل‌های بسته که توسط شرکت‌ها مالکیت دارند و فقط از طریق API یا سرویس خاص قابل استفاده‌اند.\"},{\"kind\":\"heading\",\"text\":\"حریم خصوصی\"},{\"kind\":\"paragraph\",\"text\":\"در مدل‌های باز، می‌تونی کد و داده‌ها رو روی سرورهای خودت اجرا کنی، پس کنترل کامل روی اطلاعات ورودی داری و ریسک ارسال داده به سرویس‌های خارجی کمتر می‌شود. مدل‌های بسته معمولاً داده‌ها را به سرورهای شرکت می‌فرستند؛ اگر حریم خصوصی برای تو مهمه، بهتره شرایط استفاده و سیاست‌گذاری آن‌ها را دقیق بخونی.\"},{\"kind\":\"heading\",\"text\":\"هزینه\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"مدل‌های باز: اکثر زمان‌ها رایگان یا با هزینهٔ سرورهای خودت (مثلاً هزینهٔ پردازش در ابر) هستند؛ هزینهٔ مستقیم لایسنس معمولاً ندارند.\",\"مدل‌های بسته: برخی سرویس‌ها پلن رایگان محدود دارند، ولی برای استفادهٔ جدی ممکن است هزینهٔ اشتراک یا پرداخت به‑صورت مصرف‑پایه داشته باشند.\"]},{\"kind\":\"heading\",\"text\":\"دسترس‌پذیری\"},{\"kind\":\"paragraph\",\"text\":\"مدل‌های باز می‌تونن حتی بدون اینترنت (اگر وزن‌ها دانلود شده باشند) اجرا بشن؛ برای مناطق با محدودیت شبکه یا فیلتر مناسب‌اند. مدل‌های بسته به اتصال اینترنت و گاهی به موقعیت جغرافیایی کاربر وابسته‌اند؛ ممکنه در ایران نیاز به فیلترشکن داشته باشی.\"},{\"kind\":\"paragraph\",\"text\":\"به‌جای دنبال کردن یک برچسب «بهترین»، معیار انتخاب خودتو بر پایهٔ نیازهای حریم خصوصی، بودجه و شرایط دسترسی تنظیم کن. اگر می‌خوای داده‌هات رو داخل شرکت نگه داری و هزینهٔ سرور کم داشته باشی، مدل باز گزینهٔ منطقیه؛ اگر سرعت و به‌روزرسانی‌های خودکار برای تو مهمه، سرویس‌های بسته می‌تونن راحت‌تر باشن.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#مدل_متن_باز\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    "ab915c568066e6aacfe85550a06f52afb976628a": {
+      "data": {
+        "title": "This week in AI: 3 project setbacks to note",
+        "type": "news",
+        "entities": [
+          "Apple",
+          "OpenAI"
+        ],
+        "angle": "en_news_weekly_roundup",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Apple’s Siri has faced repeated delays, pushing back new features and keeping the assistant behind competitors."
+          },
+          {
+            "kind": "paragraph",
+            "text": "OpenAI’s attempt at a “super app” stumbled, with the launch missing expectations and raising questions about its roadmap."
+          },
+          {
+            "kind": "paragraph",
+            "text": "Overall, several AI startups and projects have either shut down or failed to meet their goals, highlighting the fast‑moving and risky nature of the field."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Review the roadmap of any AI tool before committing resources",
+              "Follow reliable tech news sources for updates on project health",
+              "Consider fallback options if a critical AI service becomes unavailable"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Apple’s Siri has faced repeated delays",
+            "source": "source"
+          },
+          {
+            "claim": "OpenAI’s “super app” launch missed expectations",
+            "source": "source"
+          },
+          {
+            "claim": "Various AI projects and startups have shut down or missed expectations",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AInews",
+          "#TechUpdates"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"This week in AI: 3 project setbacks to note\",\"type\":\"news\",\"entities\":[\"Apple\",\"OpenAI\"],\"angle\":\"en_news_weekly_roundup\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Apple’s Siri has faced repeated delays, pushing back new features and keeping the assistant behind competitors.\"},{\"kind\":\"paragraph\",\"text\":\"OpenAI’s attempt at a “super app” stumbled, with the launch missing expectations and raising questions about its roadmap.\"},{\"kind\":\"paragraph\",\"text\":\"Overall, several AI startups and projects have either shut down or failed to meet their goals, highlighting the fast‑moving and risky nature of the field.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Review the roadmap of any AI tool before committing resources\",\"Follow reliable tech news sources for updates on project health\",\"Consider fallback options if a critical AI service becomes unavailable\"]}],\"facts\":[{\"claim\":\"Apple’s Siri has faced repeated delays\",\"source\":\"source\"},{\"claim\":\"OpenAI’s “super app” launch missed expectations\",\"source\":\"source\"},{\"claim\":\"Various AI projects and startups have shut down or missed expectations\",\"source\":\"source\"}],\"hashtags\":[\"#AInews\",\"#TechUpdates\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    "6d250599135c770066ae8faea8d9b356b2a55fbb": {
+      "data": {
+        "title": "AI projects that stumbled this week",
+        "type": "news",
+        "entities": [
+          "Apple",
+          "OpenAI"
+        ],
+        "angle": "en_news_weekly_roundup",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Apple’s Siri has been delayed repeatedly, leaving the assistant lagging behind competitors."
+          },
+          {
+            "kind": "paragraph",
+            "text": "OpenAI’s attempt at a “super app” fell short of expectations, raising questions about its future direction."
+          },
+          {
+            "kind": "paragraph",
+            "text": "These setbacks illustrate how quickly AI initiatives can lose momentum or shut down."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Check the development roadmap of any AI service before relying on it",
+              "Follow trusted tech news sources for early warnings on project health",
+              "Plan backup tools in case a critical AI service becomes unavailable"
+            ]
+          }
+        ],
+        "facts": [
+          {
+            "claim": "Apple’s Siri has been delayed repeatedly",
+            "source": "source"
+          },
+          {
+            "claim": "OpenAI’s “super app” fell short of expectations",
+            "source": "source"
+          },
+          {
+            "claim": "Several AI projects and startups have shut down or missed expectations",
+            "source": "source"
+          }
+        ],
+        "hashtags": [
+          "#AInews"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"AI projects that stumbled this week\",\"type\":\"news\",\"entities\":[\"Apple\",\"OpenAI\"],\"angle\":\"en_news_weekly_roundup\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Apple’s Siri has been delayed repeatedly, leaving the assistant lagging behind competitors.\"},{\"kind\":\"paragraph\",\"text\":\"OpenAI’s attempt at a “super app” fell short of expectations, raising questions about its future direction.\"},{\"kind\":\"paragraph\",\"text\":\"These setbacks illustrate how quickly AI initiatives can lose momentum or shut down.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Check the development roadmap of any AI service before relying on it\",\"Follow trusted tech news sources for early warnings on project health\",\"Plan backup tools in case a critical AI service becomes unavailable\"]}] ,\"facts\":[{\"claim\":\"Apple’s Siri has been delayed repeatedly\",\"source\":\"source\"},{\"claim\":\"OpenAI’s “super app” fell short of expectations\",\"source\":\"source\"},{\"claim\":\"Several AI projects and startups have shut down or missed expectations\",\"source\":\"source\"}],\"hashtags\":[\"#AInews\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    "09c718c9e17d3028561330056cccd83274cd68f1": {
+      "data": {
+        "title": "چرا قبل از استفاده از سرویس‌ها شرایط استفاده را بخوان؟",
+        "type": "guide",
+        "entities": [],
+        "angle": "iran_legal_and_tos_caution",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "بعضی سرویس‌ها به‌صورت موقت رایگان یا با امکانات محدود ارائه می‌شن، اما شرایط استفاده (TOS) می‌تونه شامل بندهایی باشه که در آینده دسترسی یا داده‌های تو را محدود یا قطع کنه."
+          },
+          {
+            "kind": "heading",
+            "text": "چگونه ریسک قطع دسترسی یا از دست رفتن داده را کم کنیم؟"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "بخش «قوانین استفاده» یا «Terms of Service» را حداقل یک بار بخوان؛ به‌خصوص بخش‌های مربوط به «تغییرات سرویس» و «حفظ داده‌ها».",
+              "اگر سرویس امکان «Export» یا «Download» داده‌ها را می‌دهد، به‌صورت منظم یک نسخهٔ پشتیبان بگیر؛ حتی اگر امروز رایگان باشد.",
+              "به‌جای روش‌های «غیررسمی» یا VPNهای ناشناخته، از راه‌حل‌های رسمی یا نسخهٔ محلی سرویس استفاده کن؛ این کار احتمال مسدود شدن یا تغییر ناگهانی را کاهش می‌ده.",
+              "در صورتی که سرویس تغییر شرایط می‌کنه، اعلان‌های ایمیلی یا پیام‌های داخل‌اپلیکیشن را دنبال کن و در صورت نیاز به سرویس جایگزین فکر کن."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "«همیشه شرایط استفاده را بخوان؛ این بهترین راه برای جلوگیری از شگفتی‌های ناخواسته است»",
+            "attribution": "internal"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#قوانین_سرویس",
+          "#دیتا_امنیت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چرا قبل از استفاده از سرویس‌ها شرایط استفاده را بخوان؟\",\"type\":\"guide\",\"entities\":[],\"angle\":\"iran_legal_and_tos_caution\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"بعضی سرویس‌ها به‌صورت موقت رایگان یا با امکانات محدود ارائه می‌شن، اما شرایط استفاده (TOS) می‌تونه شامل بندهایی باشه که در آینده دسترسی یا داده‌های تو را محدود یا قطع کنه.\"},{\"kind\":\"heading\",\"text\":\"چگونه ریسک قطع دسترسی یا از دست رفتن داده را کم کنیم؟\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"بخش «قوانین استفاده» یا «Terms of Service» را حداقل یک بار بخوان؛ به‌خصوص بخش‌های مربوط به «تغییرات سرویس» و «حفظ داده‌ها».\",\"اگر سرویس امکان «Export» یا «Download» داده‌ها را می‌دهد، به‌صورت منظم یک نسخهٔ پشتیبان بگیر؛ حتی اگر امروز رایگان باشد.\" ,\"به‌جای روش‌های «غیررسمی» یا VPNهای ناشناخته، از راه‌حل‌های رسمی یا نسخهٔ محلی سرویس استفاده کن؛ این کار احتمال مسدود شدن یا تغییر ناگهانی را کاهش می‌ده.\" ,\"در صورتی که سرویس تغییر شرایط می‌کنه، اعلان‌های ایمیلی یا پیام‌های داخل‌اپلیکیشن را دنبال کن و در صورت نیاز به سرویس جایگزین فکر کن.\"]},{\"kind\":\"quote\",\"text\":\"«همیشه شرایط استفاده را بخوان؛ این بهترین راه برای جلوگیری از شگفتی‌های ناخواسته است»\",\"attribution\":\"internal\"}],\"facts\":[],\"hashtags\":[\"#قوانین_سرویس\",\"#دیتا_امنیت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T12:07:25+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-26T14:39:44+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T23:22:44+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T23:22:44+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T23:22:44+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-26T23:22:44+00:00",
       "kind": "ok",
@@ -7871,6 +8069,30 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T12:07:25+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T12:07:25+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T12:07:25+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T12:07:25+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -7878,43 +8100,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
-      "items": 0,
+      "items": 1,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T01:10:37+00:00"
+      "checked_at": "2027-01-01T12:07:27+00:00"
     }
   },
   "sources_daily": {
@@ -8520,7 +8742,7 @@
       "worked": 7,
       "failed": 0,
       "blocked": 0,
-      "items": 25,
+      "items": 26,
       "details": [
         {
           "source": "openai",
@@ -8549,7 +8771,7 @@
         {
           "source": "arstechnica-ai",
           "status": "ok",
-          "items": 0,
+          "items": 1,
           "error": ""
         },
         {
@@ -8989,7 +9211,7 @@
       ]
     },
     "2027-01-01": {
-      "generated_at": "2027-01-01T01:10:35+00:00",
+      "generated_at": "2027-01-01T12:07:25+00:00",
       "posts": [
         {
           "post_id": "p_20270101_fa7c6d",
@@ -9020,6 +9242,36 @@
             "telegram": "2027-01-01T07:02:00+00:00"
           },
           "score": 10.0
+        },
+        {
+          "post_id": "p_20270101_766378",
+          "language": "fa",
+          "angle": "explain_open_vs_closed_models",
+          "title": "مدل‌های متن‌باز vs بسته: چه‌وقت کدوم را انتخاب کنیم؟",
+          "platforms": {
+            "telegram": "2027-01-01T12:27:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270101_3532bd",
+          "language": "en",
+          "angle": "en_news_weekly_roundup",
+          "title": "AI projects that stumbled this week",
+          "platforms": {
+            "telegram": "2027-01-01T13:18:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270101_da96ad",
+          "language": "fa",
+          "angle": "iran_legal_and_tos_caution",
+          "title": "چرا قبل از استفاده از سرویس‌ها شرایط استفاده را بخوان؟",
+          "platforms": {
+            "telegram": "2027-01-01T14:13:00+00:00"
+          },
+          "score": 9.45
         }
       ]
     }
@@ -10931,7 +11183,7 @@
       }
     },
     "2027-01-01": {
-      "at": "2027-01-01T01:10:35+00:00",
+      "at": "2027-01-01T12:07:25+00:00",
       "generated": [
         {
           "post_id": "p_20270101_fa7c6d",
@@ -10962,6 +11214,36 @@
             "telegram": "2027-01-01T07:02:00+00:00"
           },
           "needs_verification": true
+        },
+        {
+          "post_id": "p_20270101_766378",
+          "language": "fa",
+          "angle": "explain_open_vs_closed_models",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-01T12:27:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20270101_3532bd",
+          "language": "en",
+          "angle": "en_news_weekly_roundup",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-01T13:18:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20270101_da96ad",
+          "language": "fa",
+          "angle": "iran_legal_and_tos_caution",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2027-01-01T14:13:00+00:00"
+          },
+          "needs_verification": false
         }
       ],
       "rejected": [
@@ -11023,7 +11305,7 @@
           {
             "source": "arstechnica-ai",
             "status": "ok",
-            "items": 0,
+            "items": 1,
             "error": "",
             "url": "https://arstechnica.com/ai/feed/"
           },
@@ -11055,8 +11337,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 834,
-    "generated": 93,
+    "collected": 854,
+    "generated": 96,
     "commands": 23
   },
   "daily": {
@@ -11162,7 +11444,7 @@
         "telegram": 5
       },
       "planned": {
-        "telegram": 3
+        "telegram": 6
       }
     }
   },
@@ -11674,200 +11956,6 @@
   },
   "proposed_angles": [
     {
-      "id": "trend_b3ac2e59a3",
-      "label": "موضوع داغ: امنیتی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «امنیتی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عضو هیئت رئیسه مجلس: شعام باید صحت دیدار حسین مرعشی با ویتکاف را بررسی کند | هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
-      "id": "prop_cab1d296cb",
-      "label": "زاویهٔ منبع: اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اسنپ، شرکت مادر اسنپ‌چت، موافقت کرده است که برای حل و فصل اتهامات مربوط به طراحی عمدی پلتفرمش به گونه‌ای که برای کاربران جوان اعتیادآور باشد، تا سقف ۵۰۰ میلیون دلار بپردازد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmp33117y5k9o?at_medium=RSS&at_campaign=rss",
-      "source_title": "اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "prop_90f8149ba0",
-      "label": "زاویهٔ منبع: ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: کاخ سفید اعلام کرد که دونالد ترامپ، رئیس‌جمهور آمریکا، قانونی را امضا کرده است که فروش خودروهای چینی در آمریکا را حداقل تا سال ۲۰۴۲ ممنوع می‌کند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cmn00wrdwdryo?at_medium=RSS&at_campaign=rss",
-      "source_title": "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "prop_099131a410",
-      "label": "زاویهٔ منبع: تلاش نافرجام حسینه برای بازگشت و قمار سیاسی هند بر سر بنگلادش",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: بازگشت نافرجام حسینه به کشور، خطرات حمایت هند از حزب عوامی لیگ را آشکار کرده و روابط با داکا را تحت فشار قرار داده است.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cklyy2396p6go?at_medium=RSS&at_campaign=rss",
-      "source_title": "تلاش نافرجام حسینه برای بازگشت و قمار سیاسی هند بر سر بنگلادش",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "prop_72a3b3b87e",
-      "label": "زاویهٔ منبع: ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: در آستانه یک‌سالگی سرکوب خونین اعتراضات دی‌ماه در ایران، دوباره بحث شیوه‌های سرکوب و سلاح‌هایی که به کار گرفته شد، مطرح می‌شود، از شاتگان‌ها تا سلاح‌های جنگی و حتی تیربار که در کشتار دی‌ماه به کار گرفته شد. در سال‌های گذشته، بسیاری از معترضان با تفنگ‌های جنگی…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cr622x9l238po?at_medium=RSS&at_campaign=rss",
-      "source_title": "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "prop_01319d95f0",
-      "label": "زاویهٔ منبع: مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مارکو روبیو، فرزند مهاجران کوبایی، زمانی یکی از منتقدان اصلی دونالد ترامپ، رئیس‌جمهور آمریکا، بود. اما اکنون در مقام وزیر خارجه، مسئولیت مذاکره با کوبا به او سپرده شده است.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cvrllxgj4jp4o?at_medium=RSS&at_campaign=rss",
-      "source_title": "مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "prop_f21929dc37",
-      "label": "زاویهٔ منبع: یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جریمه یک گردشگر چینی از سوی دادگاهی در روسیه به اتهام «تحریک نفرت»، به دلیل اظهارنظر در وی‌چت درباره تعلق تاریخی ولادی‌وستوک، توجه‌ها را بار دیگر به اختلافات تاریخی چین و روسیه جلب کرده است.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c6y88383v844o?at_medium=RSS&at_campaign=rss",
-      "source_title": "یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "trend_8a31e5bc3e",
-      "label": "موضوع داغ: آمریکا،",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آمریکا،» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد | مارکو روبیو کیست و چه نقشی در حمله آمریکا به کوبا دارد؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "trend_7e6a51edea",
-      "label": "موضوع داغ: اتهام",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «اتهام» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟ | یک شهر و دو روایت؛ چرا گذشته ولادی‌وستوک همچنان میان چین و روسیه حساسیت‌برانگیز است؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
-      "id": "trend_b5b02b542b",
-      "label": "موضوع داغ: اتهامات",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «اتهامات» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟ | اسنپ‌چت به پرداخت ۵۰۰ میلیون دلار برای حل و فصل پرونده مربوط به امنیت کودکان در آمریکا موافقت کرد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
       "id": "prop_f4184efb13",
       "label": "زاویهٔ منبع: سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
       "lang": "fa",
@@ -12253,6 +12341,196 @@
       "origin": "gap",
       "source_url": "",
       "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "prop_81d9a2e87b",
+      "label": "زاویهٔ منبع: روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مارکو روبیو، وزیر خارجه آمریکا، هنگامی که دونالد ترامپ، رئیس‌جمهور این کشور، تصمیم آمریکا برای حمله به کوبا را توضیح می‌داد و از آن دفاع می‌کرد، حضوری چشمگیر در کنار او داشت. در نشست خبری مارالاگو، پیت هگست، وزیر دفاع، و دو مقام ارشد اطلاعاتی نیز در کنار ترام…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cvgllx8358e9o?at_medium=RSS&at_campaign=rss",
+      "source_title": "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "prop_0f4ba95796",
+      "label": "زاویهٔ منبع: سقوط مرگبار بهمن در کشمیر هند؛ بیش از ۶۰ نفر کشته شدند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: براساس گزارش‌ها دست‌کم ۶۰ نفر در پی وقوع بهمن عظیمی در روستایی دورافتاده در کشمیر تحت کنترل جان خود را از دست دادند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqrkkxkl0ryzo?at_medium=RSS&at_campaign=rss",
+      "source_title": "سقوط مرگبار بهمن در کشمیر هند؛ بیش از ۶۰ نفر کشته شدند",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "prop_434af82d00",
+      "label": "زاویهٔ منبع: پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: می‌توان گفت سال ۲۰۲۶ سالی بود که نگرانی از وقوع فاجعه و پایان جهان به موضوعی فراگیر تبدیل شد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c32llzp2x4dlo?at_medium=RSS&at_campaign=rss",
+      "source_title": "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "prop_8d4ebb3931",
+      "label": "Source angle: Physical AI’s big year came with warning signs of a possible slowdown",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "tags": [
+        "source",
+        "arstechnica-ai"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source_title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "arstechnica-ai",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "trend_167674026a",
+      "label": "Trending topic: down",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «down» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The AI graveyard: a running list of projects and startups that didn’t make it | How bad a disaster will it take to slow down AI development?",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "trend_f94d47af1b",
+      "label": "Trending topic: robotics",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «robotics» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Physical AI’s big year came with warning signs of a possible slowdown | XPeng CEO says humanoid robots could become more profitable than its cars",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "trend_3515a6fa8a",
+      "label": "موضوع داغ: انتخابات",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «انتخابات» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸ | فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "trend_8b23970900",
+      "label": "موضوع داغ: تبدیل",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «تبدیل» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷ | پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "gap_fa_tool_of_day",
+      "label": "شکاف محتوایی: tool_of_day (fa)",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "tool_of_day",
+      "text": "در ۳۰ پست اخیر زبان fa هیچ پست tool_of_day نبوده؛ یک ایدهٔ تازه در این قالب پیشنهاد بده.",
+      "tags": [
+        "gap",
+        "tool_of_day"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "gap_en_comparison",
+      "label": "Content gap: comparison (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "comparison",
+      "text": "No comparison post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "comparison"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2027-01-01T12:07:25+00:00"
     }
   ],
   "owner_inputs": [],
@@ -12516,54 +12794,38 @@
   ],
   "trending": {
     "day": "2027-01-01",
-    "updated_at": "2027-01-01T01:10:35+00:00",
+    "updated_at": "2027-01-01T12:07:25+00:00",
     "topics": [
       {
-        "topic": "کشته",
-        "count": 3,
+        "topic": "down",
+        "count": 2,
         "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
-          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-          "فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد"
-        ]
-      },
-      {
-        "topic": "here",
-        "count": 3,
-        "sources": [
+          "hackernews",
           "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
-        "score": 6.95,
+        "breaking": true,
+        "score": 7.95,
         "sample_titles": [
-          "How to get the AI pop-ups in your Google Docs to go away",
-          "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "The AI graveyard: a running list of projects and startups that didn’t make it"
+          "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "How bad a disaster will it take to slow down AI development?"
         ]
       },
       {
-        "topic": "comments",
-        "count": 3,
+        "topic": "robotics",
+        "count": 2,
         "sources": [
-          "hackernews"
+          "arstechnica-ai",
+          "techcrunch-ai"
         ],
-        "source_count": 1,
+        "source_count": 2,
         "fresh": true,
-        "breaking": false,
-        "score": 6.9,
+        "breaking": true,
+        "score": 7.95,
         "sample_titles": [
-          "The $25B Eigenvector [pdf]",
-          "What Do People Do All Day?",
-          "Wriston, Havelock, and the Return of Orality"
+          "Physical AI’s big year came with warning signs of a possible slowdown",
+          "XPeng CEO says humanoid robots could become more profitable than its cars"
         ]
       },
       {
@@ -12592,8 +12854,23 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+          "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
           "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
+        ]
+      },
+      {
+        "topic": "انتخابات",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
+          "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد"
         ]
       },
       {
@@ -12627,7 +12904,7 @@
         ]
       },
       {
-        "topic": "حملات",
+        "topic": "تبدیل",
         "count": 2,
         "sources": [
           "bbc-persian-tech"
@@ -12637,8 +12914,8 @@
         "breaking": false,
         "score": 6.0,
         "sample_titles": [
-          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
+          "عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
+          "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟"
         ]
       }
     ]

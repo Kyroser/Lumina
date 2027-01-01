@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T08:55:24+00:00",
+  "updated_at": "2027-01-01T12:08:31+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7648,6 +7648,417 @@
       },
       "created_at": "2027-01-01T01:10:35+00:00",
       "updated_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "p_20270101_766378",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_open_vs_closed_models",
+      "entities": [
+        "OpenAI",
+        "Google",
+        "Hugging Face"
+      ],
+      "title": "مدل‌های متن‌باز vs بسته: چه‌وقت کدوم را انتخاب کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "مدل‌های هوش مصنوعی دو دسته اصلی دارند: مدل‌های باز (متن‌باز) که کد و وزنشون در دسترس عموم است و مدل‌های بسته که توسط شرکت‌ها مالکیت دارند و فقط از طریق API یا سرویس خاص قابل استفاده‌اند."
+        },
+        {
+          "kind": "heading",
+          "text": "حریم خصوصی"
+        },
+        {
+          "kind": "paragraph",
+          "text": "در مدل‌های باز، می‌تونی کد و داده‌ها رو روی سرورهای خودت اجرا کنی، پس کنترل کامل روی اطلاعات ورودی داری و ریسک ارسال داده به سرویس‌های خارجی کمتر می‌شود. مدل‌های بسته معمولاً داده‌ها را به سرورهای شرکت می‌فرستند؛ اگر حریم خصوصی برای تو مهمه، بهتره شرایط استفاده و سیاست‌گذاری آن‌ها را دقیق بخونی."
+        },
+        {
+          "kind": "heading",
+          "text": "هزینه"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "مدل‌های باز: اکثر زمان‌ها رایگان یا با هزینهٔ سرورهای خودت (مثلاً هزینهٔ پردازش در ابر) هستند؛ هزینهٔ مستقیم لایسنس معمولاً ندارند.",
+            "مدل‌های بسته: برخی سرویس‌ها پلن رایگان محدود دارند، ولی برای استفادهٔ جدی ممکن است هزینهٔ اشتراک یا پرداخت به‑صورت مصرف‑پایه داشته باشند."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "دسترس‌پذیری"
+        },
+        {
+          "kind": "paragraph",
+          "text": "مدل‌های باز می‌تونن حتی بدون اینترنت (اگر وزن‌ها دانلود شده باشند) اجرا بشن؛ برای مناطق با محدودیت شبکه یا فیلتر مناسب‌اند. مدل‌های بسته به اتصال اینترنت و گاهی به موقعیت جغرافیایی کاربر وابسته‌اند؛ ممکنه در ایران نیاز به فیلترشکن داشته باشی."
+        },
+        {
+          "kind": "paragraph",
+          "text": "به‌جای دنبال کردن یک برچسب «بهترین»، معیار انتخاب خودتو بر پایهٔ نیازهای حریم خصوصی، بودجه و شرایط دسترسی تنظیم کن. اگر می‌خوای داده‌هات رو داخل شرکت نگه داری و هزینهٔ سرور کم داشته باشی، مدل باز گزینهٔ منطقیه؛ اگر سرعت و به‌روزرسانی‌های خودکار برای تو مهمه، سرویس‌های بسته می‌تونن راحت‌تر باشن."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_766378/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#مدل_متن_باز"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0037,
+          "closest": {
+            "similarity": 0.0037174721189591076,
+            "id": "p_20261229_e660d7",
+            "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 200,
+        "char_count": 1321,
+        "checked_at": "2027-01-01T12:07:25+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270101_766378/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-01T12:27:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-01T12:07:25+00:00",
+      "updated_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "p_20270101_3532bd",
+      "language": "en",
+      "type": "news",
+      "angle": "en_news_weekly_roundup",
+      "entities": [
+        "Apple",
+        "OpenAI"
+      ],
+      "title": "AI projects that stumbled this week",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Apple’s Siri has been delayed repeatedly, leaving the assistant lagging behind competitors."
+        },
+        {
+          "kind": "paragraph",
+          "text": "OpenAI’s attempt at a “super app” fell short of expectations, raising questions about its future direction."
+        },
+        {
+          "kind": "paragraph",
+          "text": "These setbacks illustrate how quickly AI initiatives can lose momentum or shut down."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Check the development roadmap of any AI service before relying on it",
+            "Follow trusted tech news sources for early warnings on project health",
+            "Plan backup tools in case a critical AI service becomes unavailable"
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [
+        {
+          "claim": "Apple’s Siri has been delayed repeatedly",
+          "source": "source"
+        },
+        {
+          "claim": "OpenAI’s “super app” fell short of expectations",
+          "source": "source"
+        },
+        {
+          "claim": "Several AI projects and startups have shut down or missed expectations",
+          "source": "source"
+        }
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_3532bd/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#AInews"
+      ],
+      "cta": null,
+      "source": {
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "publisher": "Techcrunch Ai",
+        "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+      },
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "publisher": "Techcrunch Ai",
+          "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+        }
+      ],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 67,
+        "char_count": 491,
+        "checked_at": "2027-01-01T12:07:25+00:00",
+        "rewritten": 1,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270101_3532bd/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-01T13:18:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-01T12:07:25+00:00",
+      "updated_at": "2027-01-01T12:07:25+00:00"
+    },
+    {
+      "id": "p_20270101_da96ad",
+      "language": "fa",
+      "type": "guide",
+      "angle": "iran_legal_and_tos_caution",
+      "entities": [],
+      "title": "چرا قبل از استفاده از سرویس‌ها شرایط استفاده را بخوان؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "بعضی سرویس‌ها به‌صورت موقت رایگان یا با امکانات محدود ارائه می‌شن، اما شرایط استفاده (TOS) می‌تونه شامل بندهایی باشه که در آینده دسترسی یا داده‌های تو را محدود یا قطع کنه."
+        },
+        {
+          "kind": "heading",
+          "text": "چگونه ریسک قطع دسترسی یا از دست رفتن داده را کم کنیم؟"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "بخش «قوانین استفاده» یا «Terms of Service» را حداقل یک بار بخوان؛ به‌خصوص بخش‌های مربوط به «تغییرات سرویس» و «حفظ داده‌ها».",
+            "اگر سرویس امکان «Export» یا «Download» داده‌ها را می‌دهد، به‌صورت منظم یک نسخهٔ پشتیبان بگیر؛ حتی اگر امروز رایگان باشد.",
+            "به‌جای روش‌های «غیررسمی» یا VPNهای ناشناخته، از راه‌حل‌های رسمی یا نسخهٔ محلی سرویس استفاده کن؛ این کار احتمال مسدود شدن یا تغییر ناگهانی را کاهش می‌ده.",
+            "در صورتی که سرویس تغییر شرایط می‌کنه، اعلان‌های ایمیلی یا پیام‌های داخل‌اپلیکیشن را دنبال کن و در صورت نیاز به سرویس جایگزین فکر کن."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "«همیشه شرایط استفاده را بخوان؛ این بهترین راه برای جلوگیری از شگفتی‌های ناخواسته است»",
+          "attribution": "internal"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_da96ad/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#قوانین_سرویس",
+        "#دیتا_امنیت"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «همیشه» x1 (absolute)"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [
+          {
+            "rule": "همیشه",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 117,
+        "char_count": 842,
+        "checked_at": "2027-01-01T12:07:25+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270101_da96ad/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-01T14:13:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-01T12:07:25+00:00",
+      "updated_at": "2027-01-01T12:07:25+00:00"
     },
     {
       "id": "p_20261218_77762d",
