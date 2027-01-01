@@ -1,9 +1,9 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-01T01:19:59+00:00",
+  "updated_at": "2027-01-01T01:41:03+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2026-12-31T20:32:22+00:00",
+  "last_publish_at": "2027-01-01T01:41:01+00:00",
   "last_collect_at": "2027-01-01T01:10:35+00:00",
   "last_healthcheck_at": "2026-12-31T20:32:22+00:00",
   "seen": {
@@ -11051,7 +11051,7 @@
   "admin_offset": 810625422,
   "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 12,
+    "published": 13,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -11159,7 +11159,7 @@
     },
     "2027-01-01": {
       "published": {
-        "telegram": 2
+        "telegram": 3
       },
       "planned": {
         "telegram": 3
@@ -11478,6 +11478,28 @@
       "published_by_day": {
         "telegram": "2027-01-01"
       }
+    },
+    {
+      "id": "p_20261231_4558ea",
+      "day": "2027-01-01",
+      "language": "fa",
+      "type": "guide",
+      "angle": "tool_for_code_review",
+      "entities": [],
+      "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
+      "text": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی\nقبل از ادغام یک PR، حتی اگر از ابزارهای هوش مصنوعی برای بررسی کد استفاده می‌کنی، بهتره یک مرور سریع شخصی انجام بدی. این چک‌لیست کمک می‌کنه تا از بروز مشکلات پایه جلوگیری کنی.\nخوانایی: نام‌گذاری متغیرها واضح باشه و توابع کوتاه، توضیح‌نامه (docstring) داشته باشند.\nخطاهای مرزی: ورودی‌های نا‌معتبر یا حدی را تست کن؛ به‌خصوص مواردی که می‌تونه منجر به استثناء یا overflow بشه.\nامنیت پایه: بررسی کن که هیچ‌جا داده حساس به‌صورت سخت‌کد نشده یا از توابع خطرناک (مثل exec) استفاده نشده باشد.\nتست‌ها: پوشش تست‌ها کافی باشد؛ تست‌های واحد و یکپارچه‌سازی را اجرا کن و نتایج را بررسی کن.\nوابستگی‌ها: نسخه‌های کتابخانه‌ها با هم سازگار باشند و هیچ‌گونه وابستگی ناامن یا منقضی‌شده‌ای وجود نداشته باشد.\nپس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-01T01:41:01+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "20"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
     }
   ],
   "variety_log": {
@@ -11562,17 +11584,19 @@
     "2027-01-01": {
       "types": {
         "explainer": 1,
-        "tool_of_day": 1
+        "tool_of_day": 1,
+        "guide": 1
       },
       "entities": {
         "canva": 1
       },
       "angles": {
         "explain_benchmark_scores": 1,
-        "en_tool_spotlight": 1
+        "en_tool_spotlight": 1,
+        "tool_for_code_review": 1
       },
       "languages": {
-        "fa": 1,
+        "fa": 2,
         "en": 1
       }
     }
@@ -11596,7 +11620,8 @@
     "en_cv_tailor": "2026-12-31",
     "security_ai_usage_guardrails": "2026-12-31",
     "explain_benchmark_scores": "2027-01-01",
-    "en_tool_spotlight": "2027-01-01"
+    "en_tool_spotlight": "2027-01-01",
+    "tool_for_code_review": "2027-01-01"
   },
   "proposed_angles": [
     {
@@ -12188,6 +12213,11 @@
         "posts": 12,
         "requests": 17,
         "updated_at": "2026-12-31T20:32:22+00:00"
+      },
+      "2027-01": {
+        "posts": 1,
+        "requests": 1,
+        "updated_at": "2027-01-01T01:41:01+00:00"
       }
     }
   },
@@ -12204,7 +12234,8 @@
       "Tailor Your CV to One Job Posting in Three Simple Steps",
       "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
       "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
-      "Create a Quick Social Media Graphic with Canva’s AI Features"
+      "Create a Quick Social Media Graphic with Canva’s AI Features",
+      "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی"
     ],
     "closings": [
       "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید.",
@@ -12218,7 +12249,8 @@
       "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration.",
       "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی.",
       "هر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی.",
-      "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks."
+      "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks.",
+      "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀"
     ],
     "types": [
       "tool_of_day",
@@ -12232,7 +12264,8 @@
       "tutorial",
       "guide",
       "explainer",
-      "tool_of_day"
+      "tool_of_day",
+      "guide"
     ],
     "emoji_sets": []
   },

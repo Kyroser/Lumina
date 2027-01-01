@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T01:13:13+00:00",
+  "updated_at": "2027-01-01T01:41:03+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7400,120 +7400,6 @@
       "updated_at": "2026-12-30T11:31:06+00:00"
     },
     {
-      "id": "p_20261231_4558ea",
-      "language": "fa",
-      "type": "guide",
-      "angle": "tool_for_code_review",
-      "entities": [],
-      "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "قبل از ادغام یک PR، حتی اگر از ابزارهای هوش مصنوعی برای بررسی کد استفاده می‌کنی، بهتره یک مرور سریع شخصی انجام بدی. این چک‌لیست کمک می‌کنه تا از بروز مشکلات پایه جلوگیری کنی."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "خوانایی: نام‌گذاری متغیرها واضح باشه و توابع کوتاه، توضیح‌نامه (docstring) داشته باشند.",
-            "خطاهای مرزی: ورودی‌های نا‌معتبر یا حدی را تست کن؛ به‌خصوص مواردی که می‌تونه منجر به استثناء یا overflow بشه.",
-            "امنیت پایه: بررسی کن که هیچ‌جا داده حساس به‌صورت سخت‌کد نشده یا از توابع خطرناک (مثل exec) استفاده نشده باشد.",
-            "تست‌ها: پوشش تست‌ها کافی باشد؛ تست‌های واحد و یکپارچه‌سازی را اجرا کن و نتایج را بررسی کن.",
-            "وابستگی‌ها: نسخه‌های کتابخانه‌ها با هم سازگار باشند و هیچ‌گونه وابستگی ناامن یا منقضی‌شده‌ای وجود نداشته باشد."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀"
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20261231_4558ea/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#کدنویسی",
-        "#هوش_مصنوعی"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 122,
-        "char_count": 784,
-        "checked_at": "2026-12-31T11:54:40+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20261231_4558ea/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2026-12-31T13:47:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2026-12-31T11:54:40+00:00",
-      "updated_at": "2026-12-31T11:54:40+00:00"
-    },
-    {
       "id": "p_20261231_724512",
       "language": "fa",
       "type": "short_tip",
@@ -11177,6 +11063,128 @@
       },
       "created_at": "2026-12-31T00:52:36+00:00",
       "updated_at": "2026-12-31T05:09:21+00:00"
+    },
+    {
+      "id": "p_20261231_4558ea",
+      "language": "fa",
+      "type": "guide",
+      "angle": "tool_for_code_review",
+      "entities": [],
+      "title": "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "قبل از ادغام یک PR، حتی اگر از ابزارهای هوش مصنوعی برای بررسی کد استفاده می‌کنی، بهتره یک مرور سریع شخصی انجام بدی. این چک‌لیست کمک می‌کنه تا از بروز مشکلات پایه جلوگیری کنی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "خوانایی: نام‌گذاری متغیرها واضح باشه و توابع کوتاه، توضیح‌نامه (docstring) داشته باشند.",
+            "خطاهای مرزی: ورودی‌های نا‌معتبر یا حدی را تست کن؛ به‌خصوص مواردی که می‌تونه منجر به استثناء یا overflow بشه.",
+            "امنیت پایه: بررسی کن که هیچ‌جا داده حساس به‌صورت سخت‌کد نشده یا از توابع خطرناک (مثل exec) استفاده نشده باشد.",
+            "تست‌ها: پوشش تست‌ها کافی باشد؛ تست‌های واحد و یکپارچه‌سازی را اجرا کن و نتایج را بررسی کن.",
+            "وابستگی‌ها: نسخه‌های کتابخانه‌ها با هم سازگار باشند و هیچ‌گونه وابستگی ناامن یا منقضی‌شده‌ای وجود نداشته باشد."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀"
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20261231_4558ea/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#کدنویسی",
+        "#هوش_مصنوعی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 122,
+        "char_count": 784,
+        "checked_at": "2026-12-31T11:54:40+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20261231_4558ea/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2026-12-31T13:47:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "20",
+          "published_at": "2027-01-01T01:41:01+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {
+            "parts": [
+              "photo"
+            ],
+            "warnings": [],
+            "message_ids": [
+              20
+            ]
+          }
+        }
+      },
+      "created_at": "2026-12-31T11:54:40+00:00",
+      "updated_at": "2027-01-01T01:41:01+00:00"
     },
     {
       "id": "p_20261231_8753dd",
