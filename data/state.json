@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2026-12-31T20:32:27+00:00",
+  "updated_at": "2027-01-01T01:13:13+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2026-12-31T20:32:22+00:00",
-  "last_collect_at": "2026-12-31T19:28:27+00:00",
+  "last_collect_at": "2027-01-01T01:10:35+00:00",
   "last_healthcheck_at": "2026-12-31T20:32:22+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -53,9 +53,6 @@
     "url:e3f6b4f635": "2026-12-28T18:29:53+00:00"
   },
   "quota": {
-    "2026-12-24": {
-      "groq": 14
-    },
     "2026-12-25": {
       "groq": 9
     },
@@ -76,6 +73,9 @@
     },
     "2026-12-31": {
       "groq": 9
+    },
+    "2027-01-01": {
+      "groq": 7
     }
   },
   "llm_cache": {
@@ -7258,51 +7258,320 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    "39983ccf4a6e05b2278c3c2d4ec929d66d510edd": {
+      "data": {
+        "title": "آیا نسخهٔ رایگان چت‌جی‌پی‌تی برای تو کافی است؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی دو حالت رایگان و پرداختی داره. نسخهٔ رایگان برای کارهای روزمره مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پاسخ به سوالات عمومی کافی است."
+          },
+          {
+            "kind": "heading",
+            "text": "چه زمانی به نسخهٔ پرداختی نیاز داری"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "اگر نیاز به تولید محتوای بزرگ‌حجم یا مداوم داری (مثلاً نوشتن مقالهٔ طولانی یا کدنویسی پیشرفته).",
+              "وقتی به سرعت بالاتر، اولویت‌دار بودن درخواست‌ها یا دسترسی به مدل‌های پیشرفته‌تر احتیاج داری.",
+              "برای استفاده در پروژه‌های تجاری که نیاز به تضمین سرویس و پشتیبانی فنی دارد."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در مجموع، اگر فقط برای یادگیری، تحقیق شخصی یا کارهای کوتاه‌مدت از چت‌جی‌پی‌تی استفاده می‌کنی، نسخهٔ رایگان می‌تونه نیازتو برآورده کنه؛ اما برای پروژه‌های جدی یا حجم کار بالا، ارتقا به پلن پرداختی می‌تونه ارزش افزوده داشته باشد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#ابزارهای_دیجیتال"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"آیا نسخهٔ رایگان چت‌جی‌پی‌تی برای تو کافی است؟\",\n  \"type\": \"comparison\",\n  \"entities\": [\"ChatGPT\"],\n  \"angle\": \"free_vs_paid_verdict\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"چت‌جی‌پی‌تی دو حالت رایگان و پرداختی داره. نسخهٔ رایگان برای کارهای روزمره مثل نوشتن متن کوتاه، ایده‌پردازی ساده یا پاسخ به سوالات عمومی کافی است.\"\n    },\n    {\n      \"kind\": \"heading\",\n      \"text\": \"چه زمانی به نسخهٔ پرداختی نیاز داری\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": false,\n      \"items\": [\n        \"اگر نیاز به تولید محتوای بزرگ‌حجم یا مداوم داری (مثلاً نوشتن مقالهٔ طولانی یا کدنویسی پیشرفته).\",\n        \"وقتی به سرعت بالاتر، اولویت‌دار بودن درخواست‌ها یا دسترسی به مدل‌های پیشرفته‌تر احتیاج داری.\",\n        \"برای استفاده در پروژه‌های تجاری که نیاز به تضمین سرویس و پشتیبانی فنی دارد.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"در مجموع، اگر فقط برای یادگیری، تحقیق شخصی یا کارهای کوتاه‌مدت از چت‌جی‌پی‌تی استفاده می‌کنی، نسخهٔ رایگان می‌تونه نیازتو برآورده کنه؛ اما برای پروژه‌های جدی یا حجم کار بالا، ارتقا به پلن پرداختی می‌تونه ارزش افزوده داشته باشد.\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#ابزارهای_دیجیتال\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "6ff808e7858a5d762d1db845e69a72931e0c4155": {
+      "data": {
+        "title": "چت‌جی‌پی‌تی: آیا نسخهٔ رایگان کافیست؟",
+        "type": "comparison",
+        "entities": [
+          "ChatGPT"
+        ],
+        "angle": "free_vs_paid_verdict",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "چت‌جی‌پی‌تی یک لایهٔ رایگان ارائه می‌دهد که برای نوشتن متن‌های کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی معمولاً کافی است؛ اگر به حجم بالاتر یا قابلیت‌های پیشرفته‌تر نیاز داشته باشی، می‌تونی به پلن پرداختی فکر کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چه موقع ممکن است به نسخهٔ پرداختی نیاز داشته باشی؟"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "کارهای بزرگ‌حجم مثل نوشتن مقالهٔ طولانی یا تولید محتوا به‌صورت مداوم.",
+              "نیاز به سرعت بالاتر، اولویت‌دار شدن درخواست‌ها یا دسترسی به مدل‌های پیشرفته‌تر.",
+              "استفاده تجاری که به تضمین سرویس و پشتیبانی فنی وابسته است."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "در نهایت تصمیم به ارتقا بستگی به میزان کاری دارد که می‌خواهی انجام بدهی؛ اگر فقط برای یادگیری یا کارهای کوتاه‌مدت است، نسخهٔ رایگان می‌تواند گزینهٔ مناسبی باشد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چت‌جی‌پی‌تی: آیا نسخهٔ رایگان کافیست؟\",\"type\":\"comparison\",\"entities\":[\"ChatGPT\"],\"angle\":\"free_vs_paid_verdict\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"چت‌جی‌پی‌تی یک لایهٔ رایگان ارائه می‌دهد که برای نوشتن متن‌های کوتاه، ایده‌پردازی ساده یا پرسش‌های عمومی معمولاً کافی است؛ اگر به حجم بالاتر یا قابلیت‌های پیشرفته‌تر نیاز داشته باشی، می‌تونی به پلن پرداختی فکر کنی.\"},{\"kind\":\"heading\",\"text\":\"چه موقع ممکن است به نسخهٔ پرداختی نیاز داشته باشی؟\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"کارهای بزرگ‌حجم مثل نوشتن مقالهٔ طولانی یا تولید محتوا به‌صورت مداوم.\",\"نیاز به سرعت بالاتر، اولویت‌دار شدن درخواست‌ها یا دسترسی به مدل‌های پیشرفته‌تر.\",\"استفاده تجاری که به تضمین سرویس و پشتیبانی فنی وابسته است.\"]},{\"kind\":\"paragraph\",\"text\":\"در نهایت تصمیم به ارتقا بستگی به میزان کاری دارد که می‌خواهی انجام بدهی؛ اگر فقط برای یادگیری یا کارهای کوتاه‌مدت است، نسخهٔ رایگان می‌تواند گزینهٔ مناسبی باشد.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "6a96e20375a3e069c42f86934ff2d0a9f3e3ed92": {
+      "data": {
+        "title": "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "prompt_critique",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "بعد از اینکه از یک مدل هوش مصنوعی (مثلاً چت‌جی‌پی‌تی) پاسخ دریافت کردید، می‌توانید با یک پرامپت ساده کیفیت پاسخ را ارتقا دهید."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "پاسخ را بخوانید و یک‌خطی بنویسید: «کدام بخش از این جواب کم‌قوت‌ترین است؟»",
+              "در همان پیام بگویید: «لطفاً آن بخش را اصلاح کنید و نسخهٔ بهترش را ارائه دهید»",
+              "پاسخ جدید را مقایسه کنید؛ اگر واضح‌تر شد، همان را استفاده کنید."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "به‌جای قبول کردن اولین جواب، خودت داور نهایی باش!",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#پرامپت"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"prompt_critique\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"بعد از اینکه از یک مدل هوش مصنوعی (مثلاً چت‌جی‌پی‌تی) پاسخ دریافت کردید، می‌توانید با یک پرامپت ساده کیفیت پاسخ را ارتقا دهید.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"پاسخ را بخوانید و یک‌خطی بنویسید: «کدام بخش از این جواب کم‌قوت‌ترین است؟»\",\"در همان پیام بگویید: «لطفاً آن بخش را اصلاح کنید و نسخهٔ بهترش را ارائه دهید»\",\"پاسخ جدید را مقایسه کنید؛ اگر واضح‌تر شد، همان را استفاده کنید.\"]},{\"kind\":\"quote\",\"text\":\"به‌جای قبول کردن اولین جواب، خودت داور نهایی باش!\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#پرامپت\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "a0232e332a31355fc701ac29da7c8d66acbb5de7": {
+      "data": {
+        "title": "How to Tailor Your CV to One Job Posting in Three Honest Steps",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "en_cv_tailor",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "When you find a job you want, the key is to match the language of the posting without stretching the truth. Start by pulling out the exact keywords the employer uses."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Copy the job description into a plain‑text file and highlight nouns and verbs that appear repeatedly (e.g., \"project management,\" \"Python,\" \"customer insights\").",
+              "List those highlighted words in a separate sheet; these are the terms you need to address in your CV.",
+              "For each term, write a short bullet that shows a real experience you have that aligns with it. Keep it concise and truthful – no invented projects."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Result: three bullet points that speak the employer's language while staying 100 % authentic. Swap them in, save the CV, and you’re ready to apply."
+          },
+          {
+            "kind": "quote",
+            "text": "Match the job, not the hype."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#career",
+          "#cvtips"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"How to Tailor Your CV to One Job Posting in Three Honest Steps\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"en_cv_tailor\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"When you find a job you want, the key is to match the language of the posting without stretching the truth. Start by pulling out the exact keywords the employer uses.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Copy the job description into a plain‑text file and highlight nouns and verbs that appear repeatedly (e.g., \\\"project management,\\\" \\\"Python,\\\" \\\"customer insights\\\").\",\"List those highlighted words in a separate sheet; these are the terms you need to address in your CV.\",\"For each term, write a short bullet that shows a real experience you have that aligns with it. Keep it concise and truthful – no invented projects.\"]},{\"kind\":\"paragraph\",\"text\":\"Result: three bullet points that speak the employer's language while staying 100 % authentic. Swap them in, save the CV, and you’re ready to apply.\"},{\"kind\":\"quote\",\"text\":\"Match the job, not the hype.\"}],\"facts\":[],\"hashtags\":[\"#career\",\"#cvtips\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "cee220fa9ce9b149848161c3cdb41acbc4b683d3": {
+      "data": {
+        "title": "چگونه برای ابزارهای مسدود، دو جایگزین هم‌رده پیدا کنیم",
+        "type": "guide",
+        "entities": [],
+        "angle": "iran_alternatives_for_tool",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اگر ابزار هوش مصنوعی یا سرویس مورد نظرت در ایران مسدود شده، نگران نباش. با یک روش ساده می‌تونی کار اصلی اون ابزار را شناسایی کنی و دو جایگزین قابل دسترس پیدا کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "کار اصلی ابزار را بنویس؛ مثلا «تولید متن کوتاه» یا «خلاصه‌سازی اسناد».",
+              "در لیست سرویس‌های مشابه، دو گزینه‌ای که توی ایران قابل دسترسی هستند یا حداقل با فیلترشکن کار می‌کنند، انتخاب کن. برای هرکدام یک محدودیت واقعی (مثلاً محدودیت روزانه یا نیاز به حساب گوگل) بنویس.",
+              "قبل از استفاده، صفحهٔ رسمی یا جامعه کاربری هر ابزار را بررسی کن تا وضعیت دسترسی امروز را تأیید کنی."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "مثال: اگر ChatGPT مسدود شده، کار اصلی‌اش «پاسخ‌گویی متنی هوشمند» است. می‌تونی از DeepSeek (مدل متن‌باز چینی) یا Perplexity (موتور جستجوی پاسخ‌محور) استفاده کنی؛ هر دو در اکثر شبکه‌ها در دسترس هستند، اما DeepSeek ممکن است به زبان انگلیسی بهتر عمل کند و Perplexity محدودیت روزانه دارد."
+          },
+          {
+            "kind": "quote",
+            "text": "هر ابزار مسدود، فرصتی برای کشف گزینه‌های جدید است",
+            "attribution": ""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#دسترسی_ایران"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه برای ابزارهای مسدود، دو جایگزین هم‌رده پیدا کنیم\",\"type\":\"guide\",\"entities\":[],\"angle\":\"iran_alternatives_for_tool\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"اگر ابزار هوش مصنوعی یا سرویس مورد نظرت در ایران مسدود شده، نگران نباش. با یک روش ساده می‌تونی کار اصلی اون ابزار را شناسایی کنی و دو جایگزین قابل دسترس پیدا کنی.\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"کار اصلی ابزار را بنویس؛ مثلا «تولید متن کوتاه» یا «خلاصه‌سازی اسناد».\",\"در لیست سرویس‌های مشابه، دو گزینه‌ای که توی ایران قابل دسترسی هستند یا حداقل با فیلترشکن کار می‌کنند، انتخاب کن. برای هرکدام یک محدودیت واقعی (مثلاً محدودیت روزانه یا نیاز به حساب گوگل) بنویس.\",\"قبل از استفاده، صفحهٔ رسمی یا جامعه کاربری هر ابزار را بررسی کن تا وضعیت دسترسی امروز را تأیید کنی.\"]},{\"kind\":\"paragraph\",\"text\":\"مثال: اگر ChatGPT مسدود شده، کار اصلی‌اش «پاسخ‌گویی متنی هوشمند» است. می‌تونی از DeepSeek (مدل متن‌باز چینی) یا Perplexity (موتور جستجوی پاسخ‌محور) استفاده کنی؛ هر دو در اکثر شبکه‌ها در دسترس هستند، اما DeepSeek ممکن است به زبان انگلیسی بهتر عمل کند و Perplexity محدودیت روزانه دارد.\"},{\"kind\":\"quote\",\"text\":\"هر ابزار مسدود، فرصتی برای کشف گزینه‌های جدید است\",\"attribution\":\"\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#دسترسی_ایران\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "a79cda2ea0274f06b78371eddb9f975ceae4ba49": {
+      "data": {
+        "title": "چگونه برای ابزارهای مسدود دو جایگزین هم‌رده پیدا کنیم",
+        "type": "guide",
+        "entities": [
+          "ChatGPT",
+          "DeepSeek",
+          "Perplexity"
+        ],
+        "angle": "iran_alternatives_for_tool",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اگر سرویس هوش مصنوعی‌ای در ایران مسدود شده، نگران نباش. با یک روش ساده می‌تونی کار اصلی اون سرویس رو شناسایی کنی و دو جایگزین قابل دسترس پیدا کنی."
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "کار اصلی ابزار را بنویس؛ مثلا «پاسخ‌گویی متنی هوشمند» یا «خلاصه‌سازی اسناد».",
+              "در لیست سرویس‌های مشابه، دو گزینه‌ای که تا به امروز در ایران یا با فیلترشکن قابل دسترسی هستند را انتخاب کن.",
+              "برای هر گزینه یک محدودیت واقعی (مانند محدودیت روزانه یا نیاز به حساب گوگل) بنویس و قبل از استفاده وضعیت دسترسی امروز را بررسی کن."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "مثال: اگر ChatGPT مسدود شده، کار اصلی‌اش «پاسخ‌گویی متنی هوشمند» است. می‌تونی به DeepSeek (مدل متن‌باز چینی) یا Perplexity (موتور جستجوی پاسخ‌محور) نگاه کنی؛ هر دو گزینه‌ای هستند که کاربران ایرانی قبلاً ازشون استفاده کرده‌اند، ولی بهتره قبل از شروع وضعیت دسترسی فعلی‌شون رو در صفحه رسمی یا انجمن‌ها چک کنی."
+          },
+          {
+            "kind": "quote",
+            "text": "هر ابزار مسدود، فرصتی برای کشف گزینه‌های جدید است"
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#دسترسی_ایران"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\n  \"title\": \"چگونه برای ابزارهای مسدود دو جایگزین هم‌رده پیدا کنیم\",\n  \"type\": \"guide\",\n  \"entities\": [\"ChatGPT\", \"DeepSeek\", \"Perplexity\"],\n  \"angle\": \"iran_alternatives_for_tool\",\n  \"body_blocks\": [\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"اگر سرویس هوش مصنوعی‌ای در ایران مسدود شده، نگران نباش. با یک روش ساده می‌تونی کار اصلی اون سرویس رو شناسایی کنی و دو جایگزین قابل دسترس پیدا کنی.\"\n    },\n    {\n      \"kind\": \"list\",\n      \"ordered\": true,\n      \"items\": [\n        \"کار اصلی ابزار را بنویس؛ مثلا «پاسخ‌گویی متنی هوشمند» یا «خلاصه‌سازی اسناد».\",\n        \"در لیست سرویس‌های مشابه، دو گزینه‌ای که تا به امروز در ایران یا با فیلترشکن قابل دسترسی هستند را انتخاب کن.\",\n        \"برای هر گزینه یک محدودیت واقعی (مانند محدودیت روزانه یا نیاز به حساب گوگل) بنویس و قبل از استفاده وضعیت دسترسی امروز را بررسی کن.\"\n      ]\n    },\n    {\n      \"kind\": \"paragraph\",\n      \"text\": \"مثال: اگر ChatGPT مسدود شده، کار اصلی‌اش «پاسخ‌گویی متنی هوشمند» است. می‌تونی به DeepSeek (مدل متن‌باز چینی) یا Perplexity (موتور جستجوی پاسخ‌محور) نگاه کنی؛ هر دو گزینه‌ای هستند که کاربران ایرانی قبلاً ازشون استفاده کرده‌اند، ولی بهتره قبل از شروع وضعیت دسترسی فعلی‌شون رو در صفحه رسمی یا انجمن‌ها چک کنی.\"\n    },\n    {\n      \"kind\": \"quote\",\n      \"text\": \"هر ابزار مسدود، فرصتی برای کشف گزینه‌های جدید است\"\n    }\n  ],\n  \"facts\": [],\n  \"hashtags\": [\"#هوش_مصنوعی\", \"#دسترسی_ایران\"],\n  \"cta\": null,\n  \"editorial_note\": \"\"\n}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    "1fbb45d8a82a439a95333a6029c74f1d3a75014e": {
+      "data": {
+        "title": "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم",
+        "type": "guide",
+        "entities": [
+          "ChatGPT",
+          "Notion AI"
+        ],
+        "angle": "career_freelance_ai_offer",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "هوش مصنوعی می‌تونه بهت کمک کنه تا سرویس‌های کوچکی بسازی که زمان مشتریان را صرفه‌جویی می‌کنه و تو هم می‌تونی به‌صورت فریلنسر درآمد داشته باشی."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "خلاصه‌سازی محتوا: با یک ابزار متنی مثل ChatGPT یا Notion AI متنی طولانی را به چند پاراگراف کوتاه تبدیل کن؛ این سرویس برای وبلاگ‌نویسان یا تولیدکنندگان محتوا مناسب است.",
+              "ساخت قالب‌های ساده: با ابزارهای طراحی هوشمند می‌تونی قالب‌های اینستاگرام یا ایمیل آماده کنی؛ مشتری فقط متن خودش را می‌گذارد و تو قالب نهایی را می‌دهی.",
+              "پاسخ‌گویی اولیه به ایمیل‌ها: با استفاده از مدل‌های زبانی می‌توان یک پیام پیش‌نویس برای پاسخ به ایمیل‌های فروش یا پشتیبانی تولید کرد؛ مشتری فقط نکات کلیدی را می‌فرستد."
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چگونه محدوده کار، زمان تحویل و قیمت را شفاف کنید"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "‌کار دقیق را بنویس: چه ورودی می‌خواهی (متن، تصویر)، چه خروجی (خلاصه، قالب، متن پیش‌نویس).",
+              "زمان تحویل را بر حسب ساعت یا روز مشخص کن؛ برای مثال «۲ روز کاری» یا «۴ ساعت».",
+              "قیمت را بر پایهٔ زمان یا مقدار کار بگذار؛ می‌تونی به صورت ثابت (مثلاً ۲۵ هزار تومان) یا به ازای هر ۱۰۰۰ کلمه/قالب تعیین کنی. در توضیح قیمت بگو «قیمت قابل مذاکره بر اساس حجم کار» تا انعطاف داشته باشی."
+            ]
+          },
+          {
+            "kind": "quote",
+            "text": "مسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#فریلنس"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم\",\"type\":\"guide\",\"entities\":[\"ChatGPT\",\"Notion AI\"],\"angle\":\"career_freelance_ai_offer\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"هوش مصنوعی می‌تونه بهت کمک کنه تا سرویس‌های کوچکی بسازی که زمان مشتریان را صرفه‌جویی می‌کنه و تو هم می‌تونی به‌صورت فریلنسر درآمد داشته باشی.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"خلاصه‌سازی محتوا: با یک ابزار متنی مثل ChatGPT یا Notion AI متنی طولانی را به چند پاراگراف کوتاه تبدیل کن؛ این سرویس برای وبلاگ‌نویسان یا تولیدکنندگان محتوا مناسب است.\",\"ساخت قالب‌های ساده: با ابزارهای طراحی هوشمند می‌تونی قالب‌های اینستاگرام یا ایمیل آماده کنی؛ مشتری فقط متن خودش را می‌گذارد و تو قالب نهایی را می‌دهی.\",\"پاسخ‌گویی اولیه به ایمیل‌ها: با استفاده از مدل‌های زبانی می‌توان یک پیام پیش‌نویس برای پاسخ به ایمیل‌های فروش یا پشتیبانی تولید کرد؛ مشتری فقط نکات کلیدی را می‌فرستد.\"]},{\"kind\":\"heading\",\"text\":\"چگونه محدوده کار، زمان تحویل و قیمت را شفاف کنید\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"\\u200cکار دقیق را بنویس: چه ورودی می‌خواهی (متن، تصویر)، چه خروجی (خلاصه، قالب، متن پیش‌نویس).\",\"زمان تحویل را بر حسب ساعت یا روز مشخص کن؛ برای مثال «۲ روز کاری» یا «۴ ساعت».\",\"قیمت را بر پایهٔ زمان یا مقدار کار بگذار؛ می‌تونی به صورت ثابت (مثلاً ۲۵ هزار تومان) یا به ازای هر ۱۰۰۰ کلمه/قالب تعیین کنی. در توضیح قیمت بگو «قیمت قابل مذاکره بر اساس حجم کار» تا انعطاف داشته باشی.\"]},{\"kind\":\"quote\",\"text\":\"مسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد.\"}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#فریلنس\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-01T01:10:35+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-25T21:05:34+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T21:05:34+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-25T21:05:34+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T04:26:33+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T04:26:33+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T04:26:33+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-26T04:26:33+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-26T14:39:44+00:00",
       "kind": "ok",
@@ -7560,6 +7829,48 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-01T01:10:35+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -7567,43 +7878,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2026-12-31T19:28:29+00:00"
+      "checked_at": "2027-01-01T01:10:37+00:00"
     }
   },
   "sources_daily": {
@@ -8204,84 +8515,59 @@
           "error": ""
         }
       ]
+    },
+    "2027-01-01": {
+      "worked": 7,
+      "failed": 0,
+      "blocked": 0,
+      "items": 25,
+      "details": [
+        {
+          "source": "openai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "deepmind",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "huggingface",
+          "status": "ok",
+          "items": 1,
+          "error": ""
+        },
+        {
+          "source": "techcrunch-ai",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "arstechnica-ai",
+          "status": "ok",
+          "items": 0,
+          "error": ""
+        },
+        {
+          "source": "bbc-persian-tech",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        },
+        {
+          "source": "hackernews",
+          "status": "ok",
+          "items": 8,
+          "error": ""
+        }
+      ]
     }
   },
   "plan": {
-    "2026-12-25": {
-      "generated_at": "2026-12-25T15:26:50+00:00",
-      "posts": [
-        {
-          "post_id": "p_20261224_cc3833",
-          "language": "fa",
-          "angle": "news_model_release",
-          "title": "مدل جدید هوش مصنوعی OpenAI منتشر شد: چه خبر؟",
-          "platforms": {
-            "telegram": "2026-12-25T04:34:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261224_3a0151",
-          "language": "en",
-          "angle": "en_bilingual_workflow",
-          "title": "Draft in Persian, translate to English, then verify manually",
-          "platforms": {
-            "telegram": "2026-12-25T05:24:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261224_eae029",
-          "language": "fa",
-          "angle": "challenge_teach_a_friend",
-          "title": "چالش: یک مفهوم جدید را در پنج جمله به دوستت توضیح بده",
-          "platforms": {
-            "telegram": "2026-12-25T06:09:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261225_3bb021",
-          "language": "fa",
-          "angle": "tool_for_image_editing",
-          "title": "ویرایش عکس با هوش مصنوعی: حذف پس‌زمینه، بزرگ‌کردن و تغییر اندازه",
-          "platforms": {
-            "telegram": "2026-12-25T07:00:00+00:00"
-          },
-          "score": 9.85
-        },
-        {
-          "post_id": "p_20261225_410acb",
-          "language": "en",
-          "angle": "en_news_weekly_roundup",
-          "title": "AI agents explore art and companionship over work",
-          "platforms": {
-            "telegram": "2026-12-25T07:45:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261225_43206d",
-          "language": "fa",
-          "angle": "prompt_step_by_step",
-          "title": "چرا و کی باید درخواست «مرحله‌به‌مرحله» بدهیم؟",
-          "platforms": {
-            "telegram": "2026-12-25T08:32:00+00:00"
-          },
-          "score": 10.0
-        },
-        {
-          "post_id": "p_20261225_8bea05",
-          "language": "fa",
-          "angle": "workflow_social_caption",
-          "title": "از یک ایده، سه نسخهٔ کپشن متفاوت بگیر",
-          "platforms": {
-            "telegram": "2026-12-25T15:47:00+00:00"
-          },
-          "score": 10.0
-        }
-      ]
-    },
     "2026-12-26": {
       "generated_at": "2026-12-26T14:39:44+00:00",
       "posts": [
@@ -8701,88 +8987,44 @@
           "score": 10.0
         }
       ]
+    },
+    "2027-01-01": {
+      "generated_at": "2027-01-01T01:10:35+00:00",
+      "posts": [
+        {
+          "post_id": "p_20270101_fa7c6d",
+          "language": "fa",
+          "angle": "prompt_critique",
+          "title": "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟",
+          "platforms": {
+            "telegram": "2027-01-01T05:24:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270101_946314",
+          "language": "en",
+          "angle": "en_cv_tailor",
+          "title": "How to Tailor Your CV to One Job Posting in Three Honest Steps",
+          "platforms": {
+            "telegram": "2027-01-01T06:10:00+00:00"
+          },
+          "score": 9.3
+        },
+        {
+          "post_id": "p_20270101_67a336",
+          "language": "fa",
+          "angle": "career_freelance_ai_offer",
+          "title": "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم",
+          "platforms": {
+            "telegram": "2027-01-01T07:02:00+00:00"
+          },
+          "score": 10.0
+        }
+      ]
     }
   },
   "editor_log": {
-    "2026-12-18": {
-      "at": "2026-12-18T20:18:19+00:00",
-      "generated": [
-        {
-          "post_id": "p_20261218_77762d",
-          "language": "fa",
-          "angle": "iran_persian_prompt_tips",
-          "score": 9.45,
-          "platforms": {
-            "telegram": "2026-12-18T14:56:00+00:00"
-          },
-          "needs_verification": false
-        },
-        {
-          "post_id": "p_20261218_8c6857",
-          "language": "fa",
-          "angle": "tool_spotlight",
-          "score": 10.0,
-          "platforms": {
-            "telegram": "2026-12-18T15:44:00+00:00"
-          },
-          "needs_verification": true
-        }
-      ],
-      "rejected": [],
-      "errors": [
-        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…",
-        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 404: This model models/gemini-2.0-flash is no longer available. Please update your code to use models/gemini-3.8-flash for the latest features and improvements.…",
-        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: token GROQ_API_KEY is missing",
-        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: token GROQ_API_KEY is missing",
-        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: HTTP 404: The model `llama-3.3-70b…",
-        "generation failed (fa/iran_persian_prompt_tips): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0)); groq: HTTP 404: The model…",
-        "generation failed (fa/tool_spotlight): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.; groq: HTTP 400: Failed to generate JSON.…",
-        "generation failed (fa/iran_remote_work_security): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0)); groq: HTTP 429: Rate limit…",
-        "generation failed (fa/weekend_practice): all LLM providers failed or hit their limits: gemini: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-        "generation failed (en/en_compare_free_paid): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))",
-        "generation failed (en/en_explain_concept): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))",
-        "generation failed (fa/free_vs_paid_verdict): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))",
-        "generation failed (fa/mistake_to_fix): all LLM providers failed or hit their limits: gemini: network error (ReadTimeout: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60.0))"
-      ],
-      "sources": {
-        "feeds": 4,
-        "ok": 4,
-        "failed": 0,
-        "blocked": 0,
-        "items": 20,
-        "new_items": 20,
-        "results": [
-          {
-            "source": "openai",
-            "status": "ok",
-            "items": 8,
-            "error": "",
-            "url": "https://openai.com/news/rss.xml"
-          },
-          {
-            "source": "deepmind",
-            "status": "ok",
-            "items": 2,
-            "error": "",
-            "url": "https://deepmind.google/blog/rss.xml"
-          },
-          {
-            "source": "huggingface",
-            "status": "ok",
-            "items": 8,
-            "error": "",
-            "url": "https://huggingface.co/blog/feed.xml"
-          },
-          {
-            "source": "techcrunch-ai",
-            "status": "ok",
-            "items": 8,
-            "error": "",
-            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
-          }
-        ]
-      }
-    },
     "2026-12-19": {
       "at": "2026-12-19T09:11:09+00:00",
       "generated": [
@@ -10687,6 +10929,120 @@
           }
         ]
       }
+    },
+    "2027-01-01": {
+      "at": "2027-01-01T01:10:35+00:00",
+      "generated": [
+        {
+          "post_id": "p_20270101_fa7c6d",
+          "language": "fa",
+          "angle": "prompt_critique",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-01T05:24:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20270101_946314",
+          "language": "en",
+          "angle": "en_cv_tailor",
+          "score": 9.3,
+          "platforms": {
+            "telegram": "2027-01-01T06:10:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20270101_67a336",
+          "language": "fa",
+          "angle": "career_freelance_ai_offer",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-01T07:02:00+00:00"
+          },
+          "needs_verification": true
+        }
+      ],
+      "rejected": [
+        {
+          "language": "fa",
+          "angle": "free_vs_paid_verdict",
+          "score": 8.0,
+          "issue_codes": [
+            "unverified_claim"
+          ]
+        },
+        {
+          "language": "fa",
+          "angle": "iran_alternatives_for_tool",
+          "score": 8.3,
+          "issue_codes": [
+            "hedged_unverified_claim",
+            "unverified_claim"
+          ]
+        }
+      ],
+      "errors": [],
+      "sources": {
+        "feeds": 7,
+        "ok": 7,
+        "failed": 0,
+        "blocked": 0,
+        "items": 20,
+        "new_items": 20,
+        "results": [
+          {
+            "source": "openai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://openai.com/news/rss.xml"
+          },
+          {
+            "source": "deepmind",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://deepmind.google/blog/rss.xml"
+          },
+          {
+            "source": "huggingface",
+            "status": "ok",
+            "items": 1,
+            "error": "",
+            "url": "https://huggingface.co/blog/feed.xml"
+          },
+          {
+            "source": "techcrunch-ai",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+          },
+          {
+            "source": "arstechnica-ai",
+            "status": "ok",
+            "items": 0,
+            "error": "",
+            "url": "https://arstechnica.com/ai/feed/"
+          },
+          {
+            "source": "bbc-persian-tech",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://feeds.bbci.co.uk/persian/science_and_tech/rss.xml"
+          },
+          {
+            "source": "hackernews",
+            "status": "ok",
+            "items": 8,
+            "error": "",
+            "url": "https://news.ycombinator.com/rss"
+          }
+        ]
+      }
     }
   },
   "paused": false,
@@ -10699,8 +11055,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 814,
-    "generated": 90,
+    "collected": 834,
+    "generated": 93,
     "commands": 23
   },
   "daily": {
@@ -10804,6 +11160,9 @@
     "2027-01-01": {
       "published": {
         "telegram": 2
+      },
+      "planned": {
+        "telegram": 3
       }
     }
   },
@@ -11241,202 +11600,6 @@
   },
   "proposed_angles": [
     {
-      "id": "prop_2d8615c3bd",
-      "label": "زاویهٔ منبع: محاسبه‌گر تورم مواد غذایی؛ حساب کنید قیمت گوجه‌فرنگی، پیاز و بقیه اقلام سبد خرید شما تا آذر چقدر…",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: با انتخاب محتویات سبد خرید ماهانه‌تان ببینید هزینه سبد شما چقدر نسبت به یک سال، دو سال، سه سال، چهار سال و پنج سال پیش بالا رفته و نرخ تورمی که برای خرید مواد غذایی تجربه می‌کنید، چقدر است.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c1m2dp4dgjro?at_medium=RSS&at_campaign=rss",
-      "source_title": "محاسبه‌گر تورم مواد غذایی؛ حساب کنید قیمت گوجه‌فرنگی، پیاز و بقیه اقلام سبد خرید شما تا آذر چقدر بالا رفته است",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "prop_32a5e758de",
-      "label": "زاویهٔ منبع: هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: رسانه‌های ایران هویت و عکس دومین فردی را منتشر کردند که ۱۰ روز پیش در انفجار صفادشت ملارد در غرب تهران کشته شد. همزمان ویدئویی از ورود تابوت او به فرودگاه تبریز منتشر شده است. مقام‌های ایران پس از این انفجار اعلام کردند که این حادثه امنیتی بود اما به عوامل اج…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cjn55xr460q4o?at_medium=RSS&at_campaign=rss",
-      "source_title": "هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "prop_8a9a60a97e",
-      "label": "Source angle: AI will get cheaper to use, and pricier to build, in 2027",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "tags": [
-        "source",
-        "techcrunch-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source_title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "source": "techcrunch-ai",
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "trend_ac03d1f64e",
-      "label": "Trending topic: workers",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «workers» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: AI’s gift to workers in 2027 could be more security holes to patch | IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "trend_d4b237a239",
-      "label": "موضوع داغ: اعلام",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «اعلام» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: خرید جنگنده‌ اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد | هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد | گوگل می‌گوید پیشرفته‌ترین کدهای هوش مصنوعیش در کریسمس به سرقت رفت",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 7.0,
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "trend_d8986b101e",
-      "label": "Trending topic: comments",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «comments» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: All Oru woodburning stove monitors recalled | IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave | SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews",
-      "breaking": false,
-      "score": 6.9,
-      "created_at": "2026-12-30T18:59:27+00:00"
-    },
-    {
-      "id": "prop_7aeaa1ca91",
-      "label": "زاویهٔ منبع: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: اسرائیل ایران را به تلاش برای ساخت تسلیحات شیمیایی متهم کرده و تهران این اتهام را رد می‌کند. درباره سابقه این اتهامات، ارزیابی‌های اطلاعاتی آمریکا و شواهد موجود چه می‌دانیم؟",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c87557qwvkx6o?at_medium=RSS&at_campaign=rss",
-      "source_title": "اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
-      "id": "trend_62a0239369",
-      "label": "موضوع داغ: کرده",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «کرده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: اتهامات علیه ایران درباره تسلیحات شیمیایی چه مبنایی دارد؟ | خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد | عذرخواهی رئیس گوچی از اینکه گفته بود مشتری‌های ولخرج را «می‌شود مثل گاو دوشید»",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 8.0,
-      "created_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
-      "id": "trend_69acf40502",
-      "label": "Trending topic: security",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «security» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: 2026 was the year that AI changed security forever | AI’s gift to workers in 2027 could be more security holes to patch",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": false,
-      "score": 6.45,
-      "created_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
-      "id": "trend_b3ebb209e8",
-      "label": "موضوع داغ: اشاره",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «اشاره» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: خرید اف-۳۵ از آمریکا؛ ترکیه پدافند روسی اس-۴۰۰ را از خاکش خارج کرد | هویت دومین کشته انفجار «امنیتی» ملارد اعلام شد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2026-12-31T00:52:36+00:00"
-    },
-    {
       "id": "trend_b3ac2e59a3",
       "label": "موضوع داغ: امنیتی",
       "lang": "fa",
@@ -11822,6 +11985,200 @@
       "breaking": true,
       "score": 7.95,
       "created_at": "2026-12-31T19:28:27+00:00"
+    },
+    {
+      "id": "prop_63739abd2b",
+      "label": "زاویهٔ منبع: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: از سیدنی و توکیو تا دوبی و لندن، مردم با برگزاری جشن‌ها، نمایش‌های آتش‌بازی و آیین‌های سنتی به استقبال سال ۲۰۲۷ میلادی رفته‌اند، به این امید که سال جدید با صلح و رفاه همراه باشد.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cv1jjx14g6k3o?at_medium=RSS&at_campaign=rss",
+      "source_title": "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "prop_a198c055f8",
+      "label": "زاویهٔ منبع: راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آیا می‌دانستید اگر شب سال نو مشغول تماشای آتش‌بازی باشید، در واقع دارید عملکرد جدول تناوبی عناصر را در آسمان بالای سرتان می‌بینید؟",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c3y00yv9z4rwo?at_medium=RSS&at_campaign=rss",
+      "source_title": "راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "prop_bf38f40c14",
+      "label": "زاویهٔ منبع: عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: راهنمایی برای آشنایی با پنج دستگاه جدید که قرار است سال آینده عرضه شوند، همراه با برخی رونمایی‌های مهم مورد انتظار و دلایلی که ممکن است آنها را به محصولات پرطرفدار بعدی بازار تبدیل کنند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cr1een07j8plo?at_medium=RSS&at_campaign=rss",
+      "source_title": "عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "trend_b7f529b9c8",
+      "label": "Trending topic: here",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «here» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How to get the AI pop-ups in your Google Docs to go away | Nvidia’s biggest startup bets since 2023, from AI labs to robots | The AI graveyard: a running list of projects and startups that didn’t make it",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:techcrunch-ai",
+      "breaking": false,
+      "score": 6.95,
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "trend_843432933f",
+      "label": "موضوع داغ: آتش",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آتش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود | راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "trend_4d07b60e0d",
+      "label": "موضوع داغ: آمریکا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است | کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "trend_63c19e8dd4",
+      "label": "موضوع داغ: بازی",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «بازی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود | راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "trend_791b8ea0cc",
+      "label": "موضوع داغ: باشد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «باشد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود | کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "trend_7d373a0f7a",
+      "label": "موضوع داغ: حملات",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «حملات» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است | کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-01T01:10:35+00:00"
+    },
+    {
+      "id": "gap_en_explainer",
+      "label": "Content gap: explainer (en)",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "explainer",
+      "text": "No explainer post appeared in the last 30 en posts; propose a fresh idea in this format.",
+      "tags": [
+        "gap",
+        "explainer"
+      ],
+      "needs_source": false,
+      "media_hint": "quote_card",
+      "origin": "gap",
+      "source_url": "",
+      "created_at": "2027-01-01T01:10:35+00:00"
     }
   ],
   "owner_inputs": [],
@@ -12070,104 +12427,23 @@
     }
   ],
   "trending": {
-    "day": "2026-12-31",
-    "updated_at": "2026-12-31T19:28:27+00:00",
+    "day": "2027-01-01",
+    "updated_at": "2027-01-01T01:10:35+00:00",
     "topics": [
       {
-        "topic": "labs",
-        "count": 3,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 8.95,
-        "sample_titles": [
-          "AI will get cheaper to use, and pricier to build, in 2027",
-          "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "Most frontier labs are tracking you, and you cannot stop them"
-        ]
-      },
-      {
         "topic": "کشته",
-        "count": 4,
+        "count": 3,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 8.0,
+        "score": 7.0,
         "sample_titles": [
-          "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
           "سقوط مرگبار اتوبوس گردشگری در ترکیه؛ ۲۳ کشته و ۲۵ زخمی",
-          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است"
-        ]
-      },
-      {
-        "topic": "frontier",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "AI will get cheaper to use, and pricier to build, in 2027",
-          "Most frontier labs are tracking you, and you cannot stop them"
-        ]
-      },
-      {
-        "topic": "آمریکا",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
           "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
-        ]
-      },
-      {
-        "topic": "هایی",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ردپای یک ساچمه؛ از بدن یک معترض تا خارج از ایران",
-          "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
           "فیلمبردار شبکه الجزیره در حمله پهپادی به هتلی در سودان کشته شد"
-        ]
-      },
-      {
-        "topic": "کرد",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "ترامپ قانونی را برای ممنوعیت ورود خودروهای چینی به بازار آمریکا امضا کرد",
-          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
-          "فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد"
         ]
       },
       {
@@ -12197,9 +12473,84 @@
         "breaking": false,
         "score": 6.9,
         "sample_titles": [
-          "Every new Democrat in the House has campaign money from people at Anthropic",
-          "Most frontier labs are tracking you, and you cannot stop them",
-          "Packages.ubuntu.com certificate expired on 12/30/2026"
+          "The $25B Eigenvector [pdf]",
+          "What Do People Do All Day?",
+          "Wriston, Havelock, and the Return of Orality"
+        ]
+      },
+      {
+        "topic": "آتش",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
+          "راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟"
+        ]
+      },
+      {
+        "topic": "آمریکا",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
+        ]
+      },
+      {
+        "topic": "بازی",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
+          "راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟"
+        ]
+      },
+      {
+        "topic": "باشد",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
+          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
+        ]
+      },
+      {
+        "topic": "حملات",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است",
+          "کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند"
         ]
       }
     ]
