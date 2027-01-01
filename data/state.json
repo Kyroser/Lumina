@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-01T01:41:03+00:00",
+  "updated_at": "2027-01-01T08:55:24+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2027-01-01T01:41:01+00:00",
+  "last_publish_at": "2027-01-01T08:55:20+00:00",
   "last_collect_at": "2027-01-01T01:10:35+00:00",
-  "last_healthcheck_at": "2026-12-31T20:32:22+00:00",
+  "last_healthcheck_at": "2027-01-01T08:55:20+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -11051,7 +11051,7 @@
   "admin_offset": 810625422,
   "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 13,
+    "published": 15,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -11159,7 +11159,7 @@
     },
     "2027-01-01": {
       "published": {
-        "telegram": 3
+        "telegram": 5
       },
       "planned": {
         "telegram": 3
@@ -11170,11 +11170,11 @@
     "telegram": {
       "status": "ok",
       "ok": true,
-      "checked_at": "2026-12-31T20:32:22+00:00",
-      "last_ok_at": "2026-12-31T20:32:22+00:00",
+      "checked_at": "2027-01-01T08:55:20+00:00",
+      "last_ok_at": "2027-01-01T08:55:20+00:00",
       "error_kind": "",
       "message": "ok",
-      "latency_ms": 794,
+      "latency_ms": 781,
       "details": {
         "bot": "luminafa_bot",
         "chat_title": "Lumina",
@@ -11500,6 +11500,50 @@
       "published_by_day": {
         "telegram": "2027-01-01"
       }
+    },
+    {
+      "id": "p_20261231_724512",
+      "day": "2027-01-01",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "english_work_email_phrases",
+      "entities": [],
+      "title": "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید",
+      "text": "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید\nتو توی ایمیل کاری معمولاً باید پیگیری، درخواست مهلت یا تشکر رو به‌صورت واضح بیان کنی. چند نمونهٔ کوتاه که می‌تونی فوراً استفاده کنی:\nI’m following up on my previous email regarding…\nCould you please let me know the deadline for…?\nThank you for your assistance on this matter.\nبرای بهبود این جملات می‌تونی متن رو در چت‌جی‌پی‌تی یا هر دستیار هوش مصنوعی دیگه‌ای وارد کنی و بپرس: «لطفاً این جمله را برای ایمیل رسمی بازنویسی کن» یا «به من مثال‌های مشابه بده». اینطوری هم سبک نوشتارت قوی می‌شه و هم تمرین می‌کنی.\nPractice makes perfect – especially when you rewrite with AI.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-01T08:55:20+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "21"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
+    },
+    {
+      "id": "p_20270101_fa7c6d",
+      "day": "2027-01-01",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "prompt_critique",
+      "entities": [],
+      "title": "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟",
+      "text": "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟\nبعد از اینکه از یک مدل هوش مصنوعی (مثلاً چت‌جی‌پی‌تی) پاسخ دریافت کردید، می‌توانید با یک پرامپت ساده کیفیت پاسخ را ارتقا دهید.\nپاسخ را بخوانید و یک‌خطی بنویسید: «کدام بخش از این جواب کم‌قوت‌ترین است؟»\nدر همان پیام بگویید: «لطفاً آن بخش را اصلاح کنید و نسخهٔ بهترش را ارائه دهید»\nپاسخ جدید را مقایسه کنید؛ اگر واضح‌تر شد، همان را استفاده کنید.\nبه‌جای قبول کردن اولین جواب، خودت داور نهایی باش!",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-01T08:55:20+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "22"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
     }
   ],
   "variety_log": {
@@ -11585,7 +11629,8 @@
       "types": {
         "explainer": 1,
         "tool_of_day": 1,
-        "guide": 1
+        "guide": 1,
+        "short_tip": 2
       },
       "entities": {
         "canva": 1
@@ -11593,10 +11638,12 @@
       "angles": {
         "explain_benchmark_scores": 1,
         "en_tool_spotlight": 1,
-        "tool_for_code_review": 1
+        "tool_for_code_review": 1,
+        "english_work_email_phrases": 1,
+        "prompt_critique": 1
       },
       "languages": {
-        "fa": 2,
+        "fa": 4,
         "en": 1
       }
     }
@@ -11621,7 +11668,9 @@
     "security_ai_usage_guardrails": "2026-12-31",
     "explain_benchmark_scores": "2027-01-01",
     "en_tool_spotlight": "2027-01-01",
-    "tool_for_code_review": "2027-01-01"
+    "tool_for_code_review": "2027-01-01",
+    "english_work_email_phrases": "2027-01-01",
+    "prompt_critique": "2027-01-01"
   },
   "proposed_angles": [
     {
@@ -12215,9 +12264,9 @@
         "updated_at": "2026-12-31T20:32:22+00:00"
       },
       "2027-01": {
-        "posts": 1,
-        "requests": 1,
-        "updated_at": "2027-01-01T01:41:01+00:00"
+        "posts": 3,
+        "requests": 3,
+        "updated_at": "2027-01-01T08:55:20+00:00"
       }
     }
   },
@@ -12235,7 +12284,9 @@
       "پنج قاعدهٔ ساده برای استفادهٔ ایمن هوش مصنوعی در تیم",
       "چگونه بنچمارک‌های مدل‌ها را بخوانیم و برای خود تست شخصی بسازیم",
       "Create a Quick Social Media Graphic with Canva’s AI Features",
-      "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی"
+      "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
+      "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید",
+      "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟"
     ],
     "closings": [
       "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید.",
@@ -12250,7 +12301,9 @@
       "با رعایت این پنج قاعده، می‌تونی از هوش مصنوعی به‌صورت مؤثر و ایمن در پروژه‌های تیمی بهره‌مند شی و خطرهای امنیتی رو به حداقل برسونی.",
       "هر مدل‌ای می‌تونه در یک حوزه خاص بهتر از بنچمارک‌های عمومی باشه، مهم اینه که تو خودت تست کنی.",
       "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks.",
-      "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀"
+      "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀",
+      "Practice makes perfect – especially when you rewrite with AI.",
+      "به‌جای قبول کردن اولین جواب، خودت داور نهایی باش!"
     ],
     "types": [
       "tool_of_day",
@@ -12265,7 +12318,9 @@
       "guide",
       "explainer",
       "tool_of_day",
-      "guide"
+      "guide",
+      "short_tip",
+      "short_tip"
     ],
     "emoji_sets": []
   },
