@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-01T12:08:31+00:00",
+  "updated_at": "2027-01-01T17:08:20+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2027-01-01T08:55:20+00:00",
+  "last_publish_at": "2027-01-01T17:08:13+00:00",
   "last_collect_at": "2027-01-01T12:07:25+00:00",
-  "last_healthcheck_at": "2027-01-01T08:55:20+00:00",
+  "last_healthcheck_at": "2027-01-01T17:08:13+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -11333,7 +11333,7 @@
   "admin_offset": 810625422,
   "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 15,
+    "published": 17,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -11441,7 +11441,7 @@
     },
     "2027-01-01": {
       "published": {
-        "telegram": 5
+        "telegram": 7
       },
       "planned": {
         "telegram": 6
@@ -11452,11 +11452,11 @@
     "telegram": {
       "status": "ok",
       "ok": true,
-      "checked_at": "2027-01-01T08:55:20+00:00",
-      "last_ok_at": "2027-01-01T08:55:20+00:00",
+      "checked_at": "2027-01-01T17:08:13+00:00",
+      "last_ok_at": "2027-01-01T17:08:13+00:00",
       "error_kind": "",
       "message": "ok",
-      "latency_ms": 781,
+      "latency_ms": 1019,
       "details": {
         "bot": "luminafa_bot",
         "chat_title": "Lumina",
@@ -11826,6 +11826,53 @@
       "published_by_day": {
         "telegram": "2027-01-01"
       }
+    },
+    {
+      "id": "p_20270101_946314",
+      "day": "2027-01-01",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_cv_tailor",
+      "entities": [],
+      "title": "How to Tailor Your CV to One Job Posting in Three Honest Steps",
+      "text": "How to Tailor Your CV to One Job Posting in Three Honest Steps\nWhen you find a job you want, the key is to match the language of the posting without stretching the truth. Start by pulling out the exact keywords the employer uses.\nCopy the job description into a plain‑text file and highlight nouns and verbs that appear repeatedly (e.g., \"project management,\" \"Python,\" \"customer insights\").\nList those highlighted words in a separate sheet; these are the terms you need to address in your CV.\nFor each term, write a short bullet that shows a real experience you have that aligns with it. Keep it concise and truthful – no invented projects.\nResult: three bullet points that speak the employer's language while staying 100 % authentic. Swap them in, save the CV, and you’re ready to apply.\nMatch the job, not the hype.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-01T17:08:13+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "23"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
+    },
+    {
+      "id": "p_20270101_67a336",
+      "day": "2027-01-01",
+      "language": "fa",
+      "type": "guide",
+      "angle": "career_freelance_ai_offer",
+      "entities": [
+        "ChatGPT",
+        "Notion AI"
+      ],
+      "title": "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم",
+      "text": "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم\nهوش مصنوعی می‌تونه بهت کمک کنه تا سرویس‌های کوچکی بسازی که زمان مشتریان را صرفه‌جویی می‌کنه و تو هم می‌تونی به‌صورت فریلنسر درآمد داشته باشی.\nخلاصه‌سازی محتوا: با یک ابزار متنی مثل ChatGPT یا Notion AI متنی طولانی را به چند پاراگراف کوتاه تبدیل کن؛ این سرویس برای وبلاگ‌نویسان یا تولیدکنندگان محتوا مناسب است.\nساخت قالب‌های ساده: با ابزارهای طراحی هوشمند می‌تونی قالب‌های اینستاگرام یا ایمیل آماده کنی؛ مشتری فقط متن خودش را می‌گذارد و تو قالب نهایی را می‌دهی.\nپاسخ‌گویی اولیه به ایمیل‌ها: با استفاده از مدل‌های زبانی می‌توان یک پیام پیش‌نویس برای پاسخ به ایمیل‌های فروش یا پشتیبانی تولید کرد؛ مشتری فقط نکات کلیدی را می‌فرستد.\nچگونه محدوده کار، زمان تحویل و قیمت را شفاف کنید\n‌کار دقیق را بنویس: چه ورودی می‌خواهی (متن، تصویر)، چه خروجی (خلاصه، قالب، متن پیش‌نویس).\nزمان تحویل را بر حسب ساعت یا روز مشخص کن؛ برای مثال «۲ روز کاری» یا «۴ ساعت».\nقیمت را بر پایهٔ زمان یا مقدار کار بگذار؛ می‌تونی به صورت ثابت (مثلاً ۲۵ هزار تومان) یا به ازای هر ۱۰۰۰ کلمه/قالب تعیین کنی. در توضیح قیمت بگو «قیمت قابل مذاکره بر اساس حجم کار» تا انعطاف داشته باشی.\nمسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-01T17:08:13+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "24"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-01"
+      }
     }
   ],
   "variety_log": {
@@ -11911,29 +11958,34 @@
       "types": {
         "explainer": 1,
         "tool_of_day": 1,
-        "guide": 1,
-        "short_tip": 2
+        "guide": 2,
+        "short_tip": 2,
+        "tutorial": 1
       },
       "entities": {
-        "canva": 1
+        "canva": 1,
+        "chatgpt": 1,
+        "notion ai": 1
       },
       "angles": {
         "explain_benchmark_scores": 1,
         "en_tool_spotlight": 1,
         "tool_for_code_review": 1,
         "english_work_email_phrases": 1,
-        "prompt_critique": 1
+        "prompt_critique": 1,
+        "en_cv_tailor": 1,
+        "career_freelance_ai_offer": 1
       },
       "languages": {
-        "fa": 4,
-        "en": 1
+        "fa": 5,
+        "en": 2
       }
     }
   },
   "entity_cooldowns": {
     "canva": "2027-01-01",
-    "chatgpt": "2026-12-19",
-    "notion ai": "2026-12-19",
+    "chatgpt": "2027-01-01",
+    "notion ai": "2027-01-01",
     "openrouter": "2026-12-19",
     "qodo": "2026-12-20"
   },
@@ -11946,13 +11998,14 @@
     "mistake_to_fix": "2026-12-21",
     "workflow_study_plan": "2026-12-31",
     "explain_ai_agents": "2026-12-31",
-    "en_cv_tailor": "2026-12-31",
+    "en_cv_tailor": "2027-01-01",
     "security_ai_usage_guardrails": "2026-12-31",
     "explain_benchmark_scores": "2027-01-01",
     "en_tool_spotlight": "2027-01-01",
     "tool_for_code_review": "2027-01-01",
     "english_work_email_phrases": "2027-01-01",
-    "prompt_critique": "2027-01-01"
+    "prompt_critique": "2027-01-01",
+    "career_freelance_ai_offer": "2027-01-01"
   },
   "proposed_angles": [
     {
@@ -12542,16 +12595,14 @@
         "updated_at": "2026-12-31T20:32:22+00:00"
       },
       "2027-01": {
-        "posts": 3,
-        "requests": 3,
-        "updated_at": "2027-01-01T08:55:20+00:00"
+        "posts": 5,
+        "requests": 6,
+        "updated_at": "2027-01-01T17:08:13+00:00"
       }
     }
   },
   "style": {
     "openings": [
-      "کانوا (Canva) با هوش مصنوعی: طراحی سریع بنرهای تبلیغاتی",
-      "دورکاری امن: ۵ نکتهٔ ساده برای حفاظت از داده‌ها",
       "سرمایه‌گذاری در استارتاپ هوش مصنوعی: چه نکاتی بعد از جذب پول مهم است",
       "ابزار ابری یا مدل محلی؟ کدوم برای تو مناسب‌تره",
       "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
@@ -12564,11 +12615,11 @@
       "Create a Quick Social Media Graphic with Canva’s AI Features",
       "چک‌لیست پنج‌موردی برای بازبینی کد با هوش مصنوعی",
       "جملات کوتاه انگلیسی برای ایمیل کاری و چطوری با هوش مصنوعی تمرین کنید",
-      "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟"
+      "چگونه پاسخ هوش مصنوعی را خودت نقد کنی؟",
+      "How to Tailor Your CV to One Job Posting in Three Honest Steps",
+      "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم"
     ],
     "closings": [
-      "محدودیت واقعی: نسخه رایگان فقط چند بار در روز می‌تواند از هوش مصنوعی استفاده کند و برخی قالب‌های پیش‌فرض فقط در پلن پرداختی موجود هستند؛ برای پروژه‌های ساده کافی است اما اگر نیاز به تعداد بالا یا قالب‌های اختصاصی دارید، باید ارتقا بدهید.",
-      "هر هفته یک بار مرور کن که چه برنامه‌ها یا افزونه‌های هوش مصنوعی به سیستم‌ات دسترسی دارند و دسترسی‌های غیرضروری را حذف کن.",
       "کاربر عادی نیازی به عجله ندارد؛ صبر کنید تا استارتاپ بتواند این بهبودها را به‌صورت مستمر ارائه دهد.",
       "کارآفرین کوچک که می‌خواد هزینه ثابت داشته باشد: ترکیب سرویس ابری برای تست و مدل محلی برای پردازش‌های بزرگ می‌تواند بهینه باشد.",
       "نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد",
@@ -12581,11 +12632,11 @@
       "A realistic limitation: the AI suggestions work best with clear prompts, and complex branding guidelines may still require manual tweaks.",
       "پس از اینکه این موارد رو چک کردید، می‌توانید تغییرات رو با اطمینان بیشتری به شاخه اصلی ادغام کنید. 🚀",
       "Practice makes perfect – especially when you rewrite with AI.",
-      "به‌جای قبول کردن اولین جواب، خودت داور نهایی باش!"
+      "به‌جای قبول کردن اولین جواب، خودت داور نهایی باش!",
+      "Match the job, not the hype.",
+      "مسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد."
     ],
     "types": [
-      "tool_of_day",
-      "guide",
       "news",
       "comparison",
       "news",
@@ -12598,7 +12649,9 @@
       "tool_of_day",
       "guide",
       "short_tip",
-      "short_tip"
+      "short_tip",
+      "tutorial",
+      "guide"
     ],
     "emoji_sets": []
   },

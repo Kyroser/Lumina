@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T12:08:31+00:00",
+  "updated_at": "2027-01-01T17:08:20+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7400,256 +7400,6 @@
       "updated_at": "2026-12-30T11:31:06+00:00"
     },
     {
-      "id": "p_20270101_946314",
-      "language": "en",
-      "type": "tutorial",
-      "angle": "en_cv_tailor",
-      "entities": [],
-      "title": "How to Tailor Your CV to One Job Posting in Three Honest Steps",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "When you find a job you want, the key is to match the language of the posting without stretching the truth. Start by pulling out the exact keywords the employer uses."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "Copy the job description into a plain‑text file and highlight nouns and verbs that appear repeatedly (e.g., \"project management,\" \"Python,\" \"customer insights\").",
-            "List those highlighted words in a separate sheet; these are the terms you need to address in your CV.",
-            "For each term, write a short bullet that shows a real experience you have that aligns with it. Keep it concise and truthful – no invented projects."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "paragraph",
-          "text": "Result: three bullet points that speak the employer's language while staying 100 % authentic. Swap them in, save the CV, and you’re ready to apply."
-        },
-        {
-          "kind": "quote",
-          "text": "Match the job, not the hype."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20270101_946314/tip_card.png",
-          "template": "tip_card",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "hashtags": [
-        "#career",
-        "#cvtips"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 9.3,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 0.8
-        },
-        "issues": [
-          {
-            "code": "angle_cooldown",
-            "severity": "medium",
-            "message": "angle en_cv_tailor was used within 30 days"
-          }
-        ],
-        "needs_verification": false,
-        "banned": [],
-        "similarity": {
-          "max": 0.0,
-          "closest": {
-            "similarity": 0.0,
-            "id": "",
-            "title": "",
-            "origin": ""
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 96,
-        "char_count": 755,
-        "checked_at": "2027-01-01T01:10:35+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "tip_card",
-          "files": [
-            "media/generated/p_20270101_946314/tip_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2027-01-01T06:10:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2027-01-01T01:10:35+00:00",
-      "updated_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "p_20270101_67a336",
-      "language": "fa",
-      "type": "guide",
-      "angle": "career_freelance_ai_offer",
-      "entities": [
-        "ChatGPT",
-        "Notion AI"
-      ],
-      "title": "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم",
-      "body_blocks": [
-        {
-          "kind": "paragraph",
-          "text": "هوش مصنوعی می‌تونه بهت کمک کنه تا سرویس‌های کوچکی بسازی که زمان مشتریان را صرفه‌جویی می‌کنه و تو هم می‌تونی به‌صورت فریلنسر درآمد داشته باشی."
-        },
-        {
-          "kind": "list",
-          "items": [
-            "خلاصه‌سازی محتوا: با یک ابزار متنی مثل ChatGPT یا Notion AI متنی طولانی را به چند پاراگراف کوتاه تبدیل کن؛ این سرویس برای وبلاگ‌نویسان یا تولیدکنندگان محتوا مناسب است.",
-            "ساخت قالب‌های ساده: با ابزارهای طراحی هوشمند می‌تونی قالب‌های اینستاگرام یا ایمیل آماده کنی؛ مشتری فقط متن خودش را می‌گذارد و تو قالب نهایی را می‌دهی.",
-            "پاسخ‌گویی اولیه به ایمیل‌ها: با استفاده از مدل‌های زبانی می‌توان یک پیام پیش‌نویس برای پاسخ به ایمیل‌های فروش یا پشتیبانی تولید کرد؛ مشتری فقط نکات کلیدی را می‌فرستد."
-          ],
-          "ordered": false
-        },
-        {
-          "kind": "heading",
-          "text": "چگونه محدوده کار، زمان تحویل و قیمت را شفاف کنید"
-        },
-        {
-          "kind": "list",
-          "items": [
-            "‌کار دقیق را بنویس: چه ورودی می‌خواهی (متن، تصویر)، چه خروجی (خلاصه، قالب، متن پیش‌نویس).",
-            "زمان تحویل را بر حسب ساعت یا روز مشخص کن؛ برای مثال «۲ روز کاری» یا «۴ ساعت».",
-            "قیمت را بر پایهٔ زمان یا مقدار کار بگذار؛ می‌تونی به صورت ثابت (مثلاً ۲۵ هزار تومان) یا به ازای هر ۱۰۰۰ کلمه/قالب تعیین کنی. در توضیح قیمت بگو «قیمت قابل مذاکره بر اساس حجم کار» تا انعطاف داشته باشی."
-          ],
-          "ordered": true
-        },
-        {
-          "kind": "quote",
-          "text": "مسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد."
-        }
-      ],
-      "facts": [],
-      "media": [
-        {
-          "type": "photo",
-          "path": "media/generated/p_20270101_67a336/quote_card.png",
-          "template": "quote_card",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "hashtags": [
-        "#هوش_مصنوعی",
-        "#فریلنس"
-      ],
-      "cta": null,
-      "source": {},
-      "sources": [],
-      "quality": {
-        "score": 10.0,
-        "subscores": {
-          "structure": 2.5,
-          "clarity_style": 2.0,
-          "originality": 2.0,
-          "safety_claims": 2.0,
-          "diversity": 1.5
-        },
-        "issues": [],
-        "needs_verification": true,
-        "banned": [],
-        "similarity": {
-          "max": 0.0037,
-          "closest": {
-            "similarity": 0.003663003663003663,
-            "id": "p_20261228_52bc48",
-            "title": "Weekend AI Challenge: Summarize a Short Article in 20 Minutes",
-            "origin": "queue"
-          },
-          "duplicate_title": ""
-        },
-        "threshold": 0.62,
-        "hard_fail": false,
-        "passed": true,
-        "word_count": 171,
-        "char_count": 1124,
-        "checked_at": "2027-01-01T01:10:35+00:00",
-        "rewritten": 0,
-        "media": {
-          "ok": true,
-          "skipped": false,
-          "dry_run": false,
-          "template": "quote_card",
-          "files": [
-            "media/generated/p_20270101_67a336/quote_card.png"
-          ],
-          "error": ""
-        }
-      },
-      "priority": 0,
-      "breaking": false,
-      "origin": "pipeline",
-      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
-      "variants": {
-        "telegram": {
-          "platform": "telegram",
-          "status": "queued",
-          "scheduled_at": "2027-01-01T07:02:00+00:00",
-          "title": "",
-          "text": "",
-          "hashtags": null,
-          "cta": null,
-          "media": null,
-          "attempts": 0,
-          "next_attempt_at": null,
-          "last_error": "",
-          "error_kind": "",
-          "external_id": "",
-          "published_at": null,
-          "published_url": "",
-          "assisted_pack_id": "",
-          "approved_by": "",
-          "meta": {}
-        }
-      },
-      "created_at": "2027-01-01T01:10:35+00:00",
-      "updated_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
       "id": "p_20270101_766378",
       "language": "fa",
       "type": "explainer",
@@ -11746,6 +11496,274 @@
       },
       "created_at": "2026-12-31T19:28:27+00:00",
       "updated_at": "2027-01-01T08:55:20+00:00"
+    },
+    {
+      "id": "p_20270101_946314",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_cv_tailor",
+      "entities": [],
+      "title": "How to Tailor Your CV to One Job Posting in Three Honest Steps",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "When you find a job you want, the key is to match the language of the posting without stretching the truth. Start by pulling out the exact keywords the employer uses."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Copy the job description into a plain‑text file and highlight nouns and verbs that appear repeatedly (e.g., \"project management,\" \"Python,\" \"customer insights\").",
+            "List those highlighted words in a separate sheet; these are the terms you need to address in your CV.",
+            "For each term, write a short bullet that shows a real experience you have that aligns with it. Keep it concise and truthful – no invented projects."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Result: three bullet points that speak the employer's language while staying 100 % authentic. Swap them in, save the CV, and you’re ready to apply."
+        },
+        {
+          "kind": "quote",
+          "text": "Match the job, not the hype."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_946314/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#career",
+        "#cvtips"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.3,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 0.8
+        },
+        "issues": [
+          {
+            "code": "angle_cooldown",
+            "severity": "medium",
+            "message": "angle en_cv_tailor was used within 30 days"
+          }
+        ],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0,
+          "closest": {
+            "similarity": 0.0,
+            "id": "",
+            "title": "",
+            "origin": ""
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 96,
+        "char_count": 755,
+        "checked_at": "2027-01-01T01:10:35+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20270101_946314/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2027-01-01T06:10:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "23",
+          "published_at": "2027-01-01T17:08:13+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {
+            "parts": [
+              "photo"
+            ],
+            "warnings": [],
+            "message_ids": [
+              23
+            ]
+          }
+        }
+      },
+      "created_at": "2027-01-01T01:10:35+00:00",
+      "updated_at": "2027-01-01T17:08:13+00:00"
+    },
+    {
+      "id": "p_20270101_67a336",
+      "language": "fa",
+      "type": "guide",
+      "angle": "career_freelance_ai_offer",
+      "entities": [
+        "ChatGPT",
+        "Notion AI"
+      ],
+      "title": "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "هوش مصنوعی می‌تونه بهت کمک کنه تا سرویس‌های کوچکی بسازی که زمان مشتریان را صرفه‌جویی می‌کنه و تو هم می‌تونی به‌صورت فریلنسر درآمد داشته باشی."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "خلاصه‌سازی محتوا: با یک ابزار متنی مثل ChatGPT یا Notion AI متنی طولانی را به چند پاراگراف کوتاه تبدیل کن؛ این سرویس برای وبلاگ‌نویسان یا تولیدکنندگان محتوا مناسب است.",
+            "ساخت قالب‌های ساده: با ابزارهای طراحی هوشمند می‌تونی قالب‌های اینستاگرام یا ایمیل آماده کنی؛ مشتری فقط متن خودش را می‌گذارد و تو قالب نهایی را می‌دهی.",
+            "پاسخ‌گویی اولیه به ایمیل‌ها: با استفاده از مدل‌های زبانی می‌توان یک پیام پیش‌نویس برای پاسخ به ایمیل‌های فروش یا پشتیبانی تولید کرد؛ مشتری فقط نکات کلیدی را می‌فرستد."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "چگونه محدوده کار، زمان تحویل و قیمت را شفاف کنید"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "‌کار دقیق را بنویس: چه ورودی می‌خواهی (متن، تصویر)، چه خروجی (خلاصه، قالب، متن پیش‌نویس).",
+            "زمان تحویل را بر حسب ساعت یا روز مشخص کن؛ برای مثال «۲ روز کاری» یا «۴ ساعت».",
+            "قیمت را بر پایهٔ زمان یا مقدار کار بگذار؛ می‌تونی به صورت ثابت (مثلاً ۲۵ هزار تومان) یا به ازای هر ۱۰۰۰ کلمه/قالب تعیین کنی. در توضیح قیمت بگو «قیمت قابل مذاکره بر اساس حجم کار» تا انعطاف داشته باشی."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "quote",
+          "text": "مسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270101_67a336/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#فریلنس"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0037,
+          "closest": {
+            "similarity": 0.003663003663003663,
+            "id": "p_20261228_52bc48",
+            "title": "Weekend AI Challenge: Summarize a Short Article in 20 Minutes",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 171,
+        "char_count": 1124,
+        "checked_at": "2027-01-01T01:10:35+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270101_67a336/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "published",
+          "scheduled_at": "2027-01-01T07:02:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "24",
+          "published_at": "2027-01-01T17:08:13+00:00",
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {
+            "parts": [
+              "photo",
+              "text"
+            ],
+            "warnings": [],
+            "message_ids": [
+              24,
+              25
+            ]
+          }
+        }
+      },
+      "created_at": "2027-01-01T01:10:35+00:00",
+      "updated_at": "2027-01-01T17:08:13+00:00"
     },
     {
       "id": "p_20270101_fa7c6d",
