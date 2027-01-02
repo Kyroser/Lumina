@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-02T10:22:47+00:00",
+  "updated_at": "2027-01-02T15:02:03+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2027-01-02T10:22:42+00:00",
-  "last_collect_at": "2027-01-02T04:42:45+00:00",
+  "last_collect_at": "2027-01-02T15:01:58+00:00",
   "last_healthcheck_at": "2027-01-02T10:22:42+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -77,7 +77,7 @@
       "groq": 11
     },
     "2027-01-02": {
-      "groq": 8
+      "groq": 9
     }
   },
   "llm_cache": {
@@ -8189,15 +8189,63 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    "1e7f5368d17d2b3ac9169cb967d58664bfbff49c": {
+      "data": {
+        "title": "چگونه مدل هوش مصنوعی محلی روی کامپیوتر شخصی راه‌اندازی کنیم؟",
+        "type": "guide",
+        "entities": [
+          "Local Model"
+        ],
+        "angle": "iran_self_hosted_options",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "اگر می‌خواهی بدون وابستگی به سرویس‌های ابری، مدل زبانی یا تصویری را روی دستگاه خود اجرا کنی، اولین قدم اینه که تشخیص بدهی چه کاری نیاز داری: تولید متن کوتاه، ترجمه یا پردازش تصویر ساده."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "**سخت‌افزار حداقل**: پردازنده چند هسته‌ای (مثلاً i5 یا معادل AMD)، ۸ GB رم برای مدل‌های کوچک (تا ۲‑۳ GB وزن)، و کارت گرافیک با حداقل ۴ GB VRAM اگر می‌خواهی مدل‌های بزرگتر را تسریع کنی؛",
+              "**فضای ذخیره‌سازی**: حدود ۱۰‑۲۰ GB برای دانلود مدل و کتابخانه‌های مرتبط؛",
+              "**نرم‌افزارهای لازم**: Python 3.9+، pip، و کتابخانه‌های PyTorch یا TensorFlow بسته به مدل مورد نظر."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "محدودیت‌های اصلی شامل سرعت پردازش (مدل‌های بزرگ ممکنه چند ثانیه برای یک خروجی طولانی نیاز داشته باشند) و مصرف برق (GPUهای قوی می‌تونند به‌صورت مداوم چند صد وات مصرف کنند) است. برای کارهای روزانه مثل نوشتن متن یا چک‌کردن کد، مدل‌های ۱‑۲ GB وزن کافی‌اند و نیازی به GPU پیشرفته ندارید."
+          },
+          {
+            "kind": "heading",
+            "text": "چند قدم ساده برای شروع"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "محیط مجازی (virtual environment) ایجاد کن: `python -m venv venv` و فعالش کنید؛",
+              "مدل مورد نظر را از مخازن معتبر مثل Hugging Face دانلود کنید؛",
+              "با یک اسکریپت کوتاه تست کنید، مثلاً `from transformers import pipeline; generator = pipeline('text-generation', model='...'); print(generator('سلام'))`؛",
+              "اگر نیاز به بهینه‌سازی دارید، می‌توانید از ابزارهای quantization مثل `bitsandbytes` استفاده کنید تا حافظه مصرفی نصف شود."
+            ]
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#هوش_مصنوعی",
+          "#مدل_محلی"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"چگونه مدل هوش مصنوعی محلی روی کامپیوتر شخصی راه‌اندازی کنیم؟\",\"type\":\"guide\",\"entities\":[\"Local Model\"],\"angle\":\"iran_self_hosted_options\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"اگر می‌خواهی بدون وابستگی به سرویس‌های ابری، مدل زبانی یا تصویری را روی دستگاه خود اجرا کنی، اولین قدم اینه که تشخیص بدهی چه کاری نیاز داری: تولید متن کوتاه، ترجمه یا پردازش تصویر ساده.\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"**سخت‌افزار حداقل**: پردازنده چند هسته‌ای (مثلاً i5 یا معادل AMD)، ۸ GB رم برای مدل‌های کوچک (تا ۲‑۳ GB وزن)، و کارت گرافیک با حداقل ۴ GB VRAM اگر می‌خواهی مدل‌های بزرگتر را تسریع کنی؛\",\"**فضای ذخیره‌سازی**: حدود ۱۰‑۲۰ GB برای دانلود مدل و کتابخانه‌های مرتبط؛\",\"**نرم‌افزارهای لازم**: Python 3.9+، pip، و کتابخانه‌های PyTorch یا TensorFlow بسته به مدل مورد نظر.\"]},{\"kind\":\"paragraph\",\"text\":\"محدودیت‌های اصلی شامل سرعت پردازش (مدل‌های بزرگ ممکنه چند ثانیه برای یک خروجی طولانی نیاز داشته باشند) و مصرف برق (GPUهای قوی می‌تونند به‌صورت مداوم چند صد وات مصرف کنند) است. برای کارهای روزانه مثل نوشتن متن یا چک‌کردن کد، مدل‌های ۱‑۲ GB وزن کافی‌اند و نیازی به GPU پیشرفته ندارید.\"},{\"kind\":\"heading\",\"text\":\"چند قدم ساده برای شروع\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"محیط مجازی (virtual environment) ایجاد کن: `python -m venv venv` و فعالش کنید؛\",\"مدل مورد نظر را از مخازن معتبر مثل Hugging Face دانلود کنید؛\",\"با یک اسکریپت کوتاه تست کنید، مثلاً `from transformers import pipeline; generator = pipeline('text-generation', model='...'); print(generator('سلام'))`؛\",\"اگر نیاز به بهینه‌سازی دارید، می‌توانید از ابزارهای quantization مثل `bitsandbytes` استفاده کنید تا حافظه مصرفی نصف شود.\"]}],\"facts\":[],\"hashtags\":[\"#هوش_مصنوعی\",\"#مدل_محلی\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-02T15:01:58+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-28T04:34:45+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-28T04:34:45+00:00",
       "kind": "ok",
@@ -8491,6 +8539,12 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-02T15:01:58+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -8498,43 +8552,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
       "items": 4,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-02T04:42:48+00:00"
+      "checked_at": "2027-01-02T15:02:00+00:00"
     }
   },
   "sources_daily": {
@@ -9649,7 +9703,7 @@
       ]
     },
     "2027-01-02": {
-      "generated_at": "2027-01-02T04:42:45+00:00",
+      "generated_at": "2027-01-02T15:01:58+00:00",
       "posts": [
         {
           "post_id": "p_20270101_e80123",
@@ -9708,6 +9762,16 @@
           "title": "یک یا دو مثال بده تا مدل دقیق‌تر عمل کند",
           "platforms": {
             "telegram": "2027-01-02T08:37:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270102_30c45d",
+          "language": "fa",
+          "angle": "iran_self_hosted_options",
+          "title": "چگونه مدل هوش مصنوعی محلی روی کامپیوتر شخصی راه‌اندازی کنیم؟",
+          "platforms": {
+            "telegram": "2027-01-02T15:21:00+00:00"
           },
           "score": 10.0
         }
@@ -11564,7 +11628,7 @@
       }
     },
     "2027-01-02": {
-      "at": "2027-01-02T04:42:45+00:00",
+      "at": "2027-01-02T15:01:58+00:00",
       "generated": [
         {
           "post_id": "p_20270101_e80123",
@@ -11625,6 +11689,16 @@
             "telegram": "2027-01-02T08:37:00+00:00"
           },
           "needs_verification": false
+        },
+        {
+          "post_id": "p_20270102_30c45d",
+          "language": "fa",
+          "angle": "iran_self_hosted_options",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-02T15:21:00+00:00"
+          },
+          "needs_verification": true
         }
       ],
       "rejected": [
@@ -11710,8 +11784,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 892,
-    "generated": 102,
+    "collected": 911,
+    "generated": 103,
     "commands": 23
   },
   "daily": {
@@ -11822,7 +11896,7 @@
     },
     "2027-01-02": {
       "planned": {
-        "telegram": 6
+        "telegram": 7
       },
       "published": {
         "telegram": 4
@@ -12531,179 +12605,6 @@
   },
   "proposed_angles": [
     {
-      "id": "gap_en_explainer",
-      "label": "Content gap: explainer (en)",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "explainer",
-      "text": "No explainer post appeared in the last 30 en posts; propose a fresh idea in this format.",
-      "tags": [
-        "gap",
-        "explainer"
-      ],
-      "needs_source": false,
-      "media_hint": "quote_card",
-      "origin": "gap",
-      "source_url": "",
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "prop_81d9a2e87b",
-      "label": "زاویهٔ منبع: روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: مارکو روبیو، وزیر خارجه آمریکا، هنگامی که دونالد ترامپ، رئیس‌جمهور این کشور، تصمیم آمریکا برای حمله به کوبا را توضیح می‌داد و از آن دفاع می‌کرد، حضوری چشمگیر در کنار او داشت. در نشست خبری مارالاگو، پیت هگست، وزیر دفاع، و دو مقام ارشد اطلاعاتی نیز در کنار ترام…",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cvgllx8358e9o?at_medium=RSS&at_campaign=rss",
-      "source_title": "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
-      "source": "bbc-persian-tech",
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "prop_0f4ba95796",
-      "label": "زاویهٔ منبع: سقوط مرگبار بهمن در کشمیر هند؛ بیش از ۶۰ نفر کشته شدند",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: براساس گزارش‌ها دست‌کم ۶۰ نفر در پی وقوع بهمن عظیمی در روستایی دورافتاده در کشمیر تحت کنترل جان خود را از دست دادند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cqrkkxkl0ryzo?at_medium=RSS&at_campaign=rss",
-      "source_title": "سقوط مرگبار بهمن در کشمیر هند؛ بیش از ۶۰ نفر کشته شدند",
-      "source": "bbc-persian-tech",
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "prop_434af82d00",
-      "label": "زاویهٔ منبع: پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: می‌توان گفت سال ۲۰۲۶ سالی بود که نگرانی از وقوع فاجعه و پایان جهان به موضوعی فراگیر تبدیل شد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c32llzp2x4dlo?at_medium=RSS&at_campaign=rss",
-      "source_title": "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "prop_8d4ebb3931",
-      "label": "Source angle: Physical AI’s big year came with warning signs of a possible slowdown",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "Turn this fresh source into one practical, source-grounded takeaway: Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-      "tags": [
-        "source",
-        "arstechnica-ai"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "source_title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "source": "arstechnica-ai",
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "trend_167674026a",
-      "label": "Trending topic: down",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «down» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: The AI graveyard: a running list of projects and startups that didn’t make it | How bad a disaster will it take to slow down AI development?",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:hackernews,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "trend_f94d47af1b",
-      "label": "Trending topic: robotics",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «robotics» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Physical AI’s big year came with warning signs of a possible slowdown | XPeng CEO says humanoid robots could become more profitable than its cars",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:arstechnica-ai,techcrunch-ai",
-      "breaking": true,
-      "score": 7.95,
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "trend_3515a6fa8a",
-      "label": "موضوع داغ: انتخابات",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «انتخابات» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸ | فرزند هاشمی رفسنجانی اصالت خاطرات تازه‌منتشرشده از او را تایید کرد",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
-      "id": "trend_8b23970900",
-      "label": "موضوع داغ: تبدیل",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «تبدیل» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷ | پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T12:07:25+00:00"
-    },
-    {
       "id": "gap_fa_tool_of_day",
       "label": "شکاف محتوایی: tool_of_day (fa)",
       "lang": "fa",
@@ -13107,6 +13008,183 @@
       "breaking": false,
       "score": 6.0,
       "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "prop_18f2492a25",
+      "label": "زاویهٔ منبع: جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آمریکا و اسرائیل جنگ خود علیه ایران را از سر گرفته‌اند. اما هدف این درگیری چیست؟",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cwkgg47m5rx6o?at_medium=RSS&at_campaign=rss",
+      "source_title": "جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "prop_35d7365928",
+      "label": "زاویهٔ منبع: جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: جزیره فارسی، از دوران جنگ نفتکش‌ها تاکنون، از کانون‌های رویارویی نظامی ایران و آمریکا بوده است؛ جزیره‌ای کوچک اما راهبردی که گزارش‌ها حاکی از حمله آمریکا به آن است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cqx22j10e783o?at_medium=RSS&at_campaign=rss",
+      "source_title": "جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "prop_5f0681721e",
+      "label": "زاویهٔ منبع: نت‌بلاکس از «قطع تقریبا کامل اینترنت» در ایران خبر داد",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: نت بلاکس، نهاد ناظر بر وضعیت اینترنت اعلام کرد که داده‌های این نهاد نشان‌دهنده «قطعی تقریباً کامل اینترنت» در ایران است. شرایطی که بخش عمده جمعیت کشور را از ارتباط با جهان خارج محروم می‌کند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c9rkk2r74jgno?at_medium=RSS&at_campaign=rss",
+      "source_title": "نت‌بلاکس از «قطع تقریبا کامل اینترنت» در ایران خبر داد",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "trend_4d07b60e0d",
+      "label": "موضوع داغ: آمریکا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟ | از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟ | بسکتبالیستی که تمام قبیله تماشایش می‌کنند",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 10.0,
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "trend_478d381f18",
+      "label": "Trending topic: media",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «media» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How to regain control of your feed if you’re sticking with social media | Greece becomes first EU country to ban social media for children under 15",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "trend_5510a5c44e",
+      "label": "Trending topic: physical",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «physical» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: Physical AI’s big year came with warning signs of a possible slowdown | CP/M 2.2 on Physical Hardware",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:arstechnica-ai,hackernews",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "trend_c38289482e",
+      "label": "Trending topic: social",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "news",
+      "text": "موضوع «social» در 2 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How to regain control of your feed if you’re sticking with social media | Greece becomes first EU country to ban social media for children under 15",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:hackernews,techcrunch-ai",
+      "breaking": true,
+      "score": 7.95,
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "trend_16bf084cdc",
+      "label": "موضوع داغ: اسرائیل",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اسرائیل» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد | سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟ | طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2027-01-02T15:01:58+00:00"
+    },
+    {
+      "id": "trend_451c51a792",
+      "label": "موضوع داغ: جنگ",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «جنگ» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟ | جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد | جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2027-01-02T15:01:58+00:00"
     }
   ],
   "owner_inputs": [],
@@ -13370,8 +13448,40 @@
   ],
   "trending": {
     "day": "2027-01-02",
-    "updated_at": "2027-01-02T04:42:45+00:00",
+    "updated_at": "2027-01-02T15:01:58+00:00",
     "topics": [
+      {
+        "topic": "آمریکا",
+        "count": 6,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 10.0,
+        "sample_titles": [
+          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
+          "بسکتبالیستی که تمام قبیله تماشایش می‌کنند"
+        ]
+      },
+      {
+        "topic": "ایران",
+        "count": 6,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 10.0,
+        "sample_titles": [
+          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+          "جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد",
+          "جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»"
+        ]
+      },
       {
         "topic": "comments",
         "count": 6,
@@ -13383,32 +13493,16 @@
         "breaking": false,
         "score": 9.9,
         "sample_titles": [
-          "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-          "2026 in LLMs: The year of tools in a loop",
-          "Is there anything left in the dream of cold fusion?"
+          "3D cutaway of the USS Enterprise (NCC-1701-D)",
+          "CP/M 2.2 on Physical Hardware",
+          "CoMaps release 2026.12.27 – Indoor maps"
         ]
       },
       {
-        "topic": "آمریکا",
-        "count": 5,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 9.0,
-        "sample_titles": [
-          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
-          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
-          "بسکتبالیستی که تمام قبیله تماشایش می‌کنند"
-        ]
-      },
-      {
-        "topic": "work",
+        "topic": "media",
         "count": 2,
         "sources": [
-          "arstechnica-ai",
+          "hackernews",
           "techcrunch-ai"
         ],
         "source_count": 2,
@@ -13416,12 +13510,44 @@
         "breaking": true,
         "score": 7.95,
         "sample_titles": [
-          "Physical AI’s big year came with warning signs of a possible slowdown",
-          "How to regain control of your feed if you’re sticking with social media"
+          "How to regain control of your feed if you’re sticking with social media",
+          "Greece becomes first EU country to ban social media for children under 15"
         ]
       },
       {
-        "topic": "ایران",
+        "topic": "physical",
+        "count": 2,
+        "sources": [
+          "arstechnica-ai",
+          "hackernews"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "Physical AI’s big year came with warning signs of a possible slowdown",
+          "CP/M 2.2 on Physical Hardware"
+        ]
+      },
+      {
+        "topic": "social",
+        "count": 2,
+        "sources": [
+          "hackernews",
+          "techcrunch-ai"
+        ],
+        "source_count": 2,
+        "fresh": true,
+        "breaking": true,
+        "score": 7.95,
+        "sample_titles": [
+          "How to regain control of your feed if you’re sticking with social media",
+          "Greece becomes first EU country to ban social media for children under 15"
+        ]
+      },
+      {
+        "topic": "اسرائیل",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -13431,13 +13557,13 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+          "جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد",
           "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
           "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید"
         ]
       },
       {
-        "topic": "گفت",
+        "topic": "جنگ",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -13446,56 +13572,10 @@
         "fresh": true,
         "breaking": false,
         "score": 7.0,
-        "sample_titles": [
-          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
-          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
-          "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟"
-        ]
-      },
-      {
-        "topic": "گوید",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
-          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
-          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید"
-        ]
-      },
-      {
-        "topic": "اجرا",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
-        "sample_titles": [
-          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
-          "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا"
-        ]
-      },
-      {
-        "topic": "استفاده",
-        "count": 2,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 6.0,
         "sample_titles": [
           "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
-          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟"
+          "جرمی بوئن: جنگ‌های موفق اهداف راهبردی روشنی دارند؛ جنگ با ایران چنین اهدافی ندارد",
+          "جزیره فارسی؛ از جنگ نفتکش‌ها تا «مادر همه بمب‌ها»"
         ]
       }
     ]

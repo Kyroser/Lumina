@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T10:22:47+00:00",
+  "updated_at": "2027-01-02T15:02:03+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7879,6 +7879,134 @@
       },
       "created_at": "2027-01-02T04:42:45+00:00",
       "updated_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "p_20270102_30c45d",
+      "language": "fa",
+      "type": "guide",
+      "angle": "iran_self_hosted_options",
+      "entities": [
+        "Local Model"
+      ],
+      "title": "چگونه مدل هوش مصنوعی محلی روی کامپیوتر شخصی راه‌اندازی کنیم؟",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "اگر می‌خواهی بدون وابستگی به سرویس‌های ابری، مدل زبانی یا تصویری را روی دستگاه خود اجرا کنی، اولین قدم اینه که تشخیص بدهی چه کاری نیاز داری: تولید متن کوتاه، ترجمه یا پردازش تصویر ساده."
+        },
+        {
+          "kind": "list",
+          "items": [
+            "**سخت‌افزار حداقل**: پردازنده چند هسته‌ای (مثلاً i5 یا معادل AMD)، ۸ GB رم برای مدل‌های کوچک (تا ۲‑۳ GB وزن)، و کارت گرافیک با حداقل ۴ GB VRAM اگر می‌خواهی مدل‌های بزرگتر را تسریع کنی؛",
+            "**فضای ذخیره‌سازی**: حدود ۱۰‑۲۰ GB برای دانلود مدل و کتابخانه‌های مرتبط؛",
+            "**نرم‌افزارهای لازم**: Python 3.9+، pip، و کتابخانه‌های PyTorch یا TensorFlow بسته به مدل مورد نظر."
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "paragraph",
+          "text": "محدودیت‌های اصلی شامل سرعت پردازش (مدل‌های بزرگ ممکنه چند ثانیه برای یک خروجی طولانی نیاز داشته باشند) و مصرف برق (GPUهای قوی می‌تونند به‌صورت مداوم چند صد وات مصرف کنند) است. برای کارهای روزانه مثل نوشتن متن یا چک‌کردن کد، مدل‌های ۱‑۲ GB وزن کافی‌اند و نیازی به GPU پیشرفته ندارید."
+        },
+        {
+          "kind": "heading",
+          "text": "چند قدم ساده برای شروع"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "محیط مجازی (virtual environment) ایجاد کن: `python -m venv venv` و فعالش کنید؛",
+            "مدل مورد نظر را از مخازن معتبر مثل Hugging Face دانلود کنید؛",
+            "با یک اسکریپت کوتاه تست کنید، مثلاً `from transformers import pipeline; generator = pipeline('text-generation', model='...'); print(generator('سلام'))`؛",
+            "اگر نیاز به بهینه‌سازی دارید، می‌توانید از ابزارهای quantization مثل `bitsandbytes` استفاده کنید تا حافظه مصرفی نصف شود."
+          ],
+          "ordered": true
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270102_30c45d/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#هوش_مصنوعی",
+        "#مدل_محلی"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": true,
+        "banned": [],
+        "similarity": {
+          "max": 0.0038,
+          "closest": {
+            "similarity": 0.003787878787878788,
+            "id": "p_20261229_e660d7",
+            "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 196,
+        "char_count": 1263,
+        "checked_at": "2027-01-02T15:01:58+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270102_30c45d/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T15:21:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-02T15:01:58+00:00",
+      "updated_at": "2027-01-02T15:01:58+00:00"
     },
     {
       "id": "p_20261219_b10471",
