@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-02T03:06:06+00:00",
+  "updated_at": "2027-01-02T04:43:40+00:00",
   "posts": [
     {
       "id": "p_20261221_4e816b",
@@ -7777,6 +7777,375 @@
       },
       "created_at": "2027-01-01T21:56:47+00:00",
       "updated_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "p_20270102_7f5e42",
+      "language": "fa",
+      "type": "tutorial",
+      "angle": "business_content_calendar",
+      "entities": [],
+      "title": "تقویم دو هفته‌ای محتوا برای کسب‌وکار کوچک با هوش مصنوعی",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "با استفاده از ابزارهای هوش مصنوعی می‌تونی ایده‌های محتوا رو سریع جمع‌آوری کنی، سپس توی یک جدول دو هفته‌ای بچینی. این کار به تو کمک می‌کنه تا برنامه‌ریزی منظم داشته باشی و زمان‌ات رو بهینه‌سازی کنی."
+        },
+        {
+          "kind": "heading",
+          "text": "چهار ستون محتوایی پیشنهادی"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "آموزش: نکات، راهنما یا ترفندهای مرتبط با محصول یا خدماتت",
+            "پشت‌صحنه: نشان بده تیم، فرآیند تولید یا لحظات روزمره",
+            "پاسخ به تردید: به سوالات رایج مشتریان جواب بده و نگرانی‌هاشون رو رفع کن",
+            "معرفی محصول: ویژگی‌های کلیدی، مزایا و نحوه استفاده را به‌صورت کوتاه بیان کن"
+          ],
+          "ordered": false
+        },
+        {
+          "kind": "heading",
+          "text": "چگونه با هوش مصنوعی ایده‌ها را بچینیم؟"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "یک ابزار متن‌ساز (مثلاً چت‌جی‌پی‌تی یا کلود) را باز کن و برای هر ستون یک «موضوع محتوا» درخواست بده؛ مثال: «۱۰ ایده پست آموزشی برای فروشگاه لوازم آرایشی»",
+            "نتایج را در یک فایل‌گوگل‌شییت یا اکسل کپی کن؛ هر ردیف یک روز و هر ستون یک دسته محتوا باشد",
+            "تقویم دو هفته‌ای را مرور کن و سطرهای تکراری یا نامناسب را حذف یا ویرایش کن",
+            "با ابزارهای خلاصه‌سازی (مانند نوت‌بوک‌ال‌ام) می‌تونی توضیح کوتاهی برای هر ایده بنویسی تا زمان نوشتن پست صرفه‌جویی شود"
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "حالا فقط کافیست هر روز یک پست از تقویم انتخاب کنی، متن یا تصویر مورد نیاز رو با ابزارهای هوش مصنوعی تکمیل کنی و در شبکه‌های اجتماعی منتشر کنی. این روش ساده باعث می‌شود که همیشه یک برنامهٔ ثابت داشته باشی و نیازی به استرس برنامه‌ریزی روزانه نداشته باشی."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270102_7f5e42/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#کسب_و_کار",
+        "#محتوا"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 9.45,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 1.45,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [
+          {
+            "code": "banned_phrase_medium",
+            "severity": "medium",
+            "message": "phrase «همیشه» x1 (absolute)"
+          }
+        ],
+        "needs_verification": true,
+        "banned": [
+          {
+            "rule": "همیشه",
+            "kind": "phrase",
+            "category": "absolute",
+            "severity": "medium",
+            "count": 1,
+            "note": "absolute generalization"
+          }
+        ],
+        "similarity": {
+          "max": 0.0095,
+          "closest": {
+            "similarity": 0.00949367088607595,
+            "id": "p_20261229_5f55fc",
+            "title": "هوش مصنوعی یا قالب آماده؟ کدوم برای گزارش‌های روزانه بهتره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 196,
+        "char_count": 1210,
+        "checked_at": "2027-01-02T04:42:45+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20270102_7f5e42/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "نیاز به بررسی قیمت/دسترسی ابزار با /verify",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T06:55:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-02T04:42:45+00:00",
+      "updated_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "p_20270102_12d002",
+      "language": "en",
+      "type": "challenge",
+      "angle": "en_learning_habit",
+      "entities": [],
+      "title": "Build a 7‑day AI habit: 20 minutes a day",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Want to add a practical AI skill to your toolbox without overwhelming your schedule? Spend just 20 minutes each day for a week and you’ll finish a small, usable project."
+        },
+        {
+          "kind": "heading",
+          "text": "Your 7‑day mini plan"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Day 1–2: Read a 5‑minute intro about the AI tool you’ll use (e.g., a text‑to‑image model).",
+            "Day 3–4: Follow a 10‑minute hands‑on tutorial – generate a simple image or summary.",
+            "Day 5–6: Spend 5 minutes writing down what worked, what didn’t, and one idea to improve.",
+            "Day 7: Combine the steps: create a quick demo and note the final result."
+          ],
+          "ordered": true
+        },
+        {
+          "kind": "paragraph",
+          "text": "Keep a notebook or a digital note (Google Docs, Notion, etc.) handy for the 5‑minute note‑taking slot. A short bullet list is enough – the goal is to reinforce the learning, not to produce a perfect document."
+        },
+        {
+          "kind": "quote",
+          "text": "Consistent micro‑practice beats occasional marathon sessions."
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270102_12d002/tip_card.png",
+          "template": "tip_card",
+          "width": 1080,
+          "height": 1350
+        }
+      ],
+      "hashtags": [
+        "#AIlearning",
+        "#habit"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0046,
+          "closest": {
+            "similarity": 0.004608294930875576,
+            "id": "p_20261227_1c846e",
+            "title": "How to Choose a Backup AI Tool When Access Is Uncertain",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 120,
+        "char_count": 798,
+        "checked_at": "2027-01-02T04:42:45+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "tip_card",
+          "files": [
+            "media/generated/p_20270102_12d002/tip_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T07:46:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-02T04:42:45+00:00",
+      "updated_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "p_20270102_21bf20",
+      "language": "fa",
+      "type": "short_tip",
+      "angle": "prompt_few_shot",
+      "entities": [],
+      "title": "یک یا دو مثال بده تا مدل دقیق‌تر عمل کند",
+      "body_blocks": [
+        {
+          "kind": "paragraph",
+          "text": "وقتی می‌خوای مدل به‌صورت خاصی بنویسه، فقط دستور کلی کافی نیست؛ یک یا دو نمونه خروجی هم بده. این کار به مدل نشون می‌ده چه فرمتی، لحن و جزئیات مورد نظرت هست."
+        },
+        {
+          "kind": "code",
+          "text": "Prompt: \"یک مقالهٔ کوتاه دربارهٔ مزایای مطالعهٔ صبحانه بنویس. مثال خروجی: «صبحانهٔ سالم باعث بهبود تمرکز می‌شود؛ مصرف پروتئین در صبح انرژی طولانی‌مدت می‌دهد...»\""
+        }
+      ],
+      "facts": [],
+      "media": [
+        {
+          "type": "photo",
+          "path": "media/generated/p_20270102_21bf20/quote_card.png",
+          "template": "quote_card",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "hashtags": [
+        "#prompting"
+      ],
+      "cta": null,
+      "source": {},
+      "sources": [],
+      "quality": {
+        "score": 10.0,
+        "subscores": {
+          "structure": 2.5,
+          "clarity_style": 2.0,
+          "originality": 2.0,
+          "safety_claims": 2.0,
+          "diversity": 1.5
+        },
+        "issues": [],
+        "needs_verification": false,
+        "banned": [],
+        "similarity": {
+          "max": 0.0081,
+          "closest": {
+            "similarity": 0.008064516129032258,
+            "id": "p_20261229_e660d7",
+            "title": "چرا قالب خروجی واضح، کارایی پرامپت‌تو رو بالا می‌بره",
+            "origin": "queue"
+          },
+          "duplicate_title": ""
+        },
+        "threshold": 0.62,
+        "hard_fail": false,
+        "passed": true,
+        "word_count": 55,
+        "char_count": 317,
+        "checked_at": "2027-01-02T04:42:45+00:00",
+        "rewritten": 0,
+        "media": {
+          "ok": true,
+          "skipped": false,
+          "dry_run": false,
+          "template": "quote_card",
+          "files": [
+            "media/generated/p_20270102_21bf20/quote_card.png"
+          ],
+          "error": ""
+        }
+      },
+      "priority": 0,
+      "breaking": false,
+      "origin": "pipeline",
+      "editorial_note": "",
+      "variants": {
+        "telegram": {
+          "platform": "telegram",
+          "status": "queued",
+          "scheduled_at": "2027-01-02T08:37:00+00:00",
+          "title": "",
+          "text": "",
+          "hashtags": null,
+          "cta": null,
+          "media": null,
+          "attempts": 0,
+          "next_attempt_at": null,
+          "last_error": "",
+          "error_kind": "",
+          "external_id": "",
+          "published_at": null,
+          "published_url": "",
+          "assisted_pack_id": "",
+          "approved_by": "",
+          "meta": {}
+        }
+      },
+      "created_at": "2027-01-02T04:42:45+00:00",
+      "updated_at": "2027-01-02T04:42:45+00:00"
     },
     {
       "id": "p_20261218_865cda",

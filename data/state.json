@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-02T03:06:06+00:00",
+  "updated_at": "2027-01-02T04:43:40+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
   "last_publish_at": "2027-01-02T03:06:03+00:00",
-  "last_collect_at": "2027-01-01T21:56:47+00:00",
+  "last_collect_at": "2027-01-02T04:42:45+00:00",
   "last_healthcheck_at": "2027-01-02T03:06:03+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -77,7 +77,7 @@
       "groq": 11
     },
     "2027-01-02": {
-      "groq": 5
+      "groq": 8
     }
   },
   "llm_cache": {
@@ -8057,27 +8057,141 @@
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
       "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    "3713988d80242b6b528d7f6e5fb9e2a101d232a5": {
+      "data": {
+        "title": "تقویم دو هفته‌ای محتوا برای کسب‌وکار کوچک با هوش مصنوعی",
+        "type": "tutorial",
+        "entities": [],
+        "angle": "business_content_calendar",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "با استفاده از ابزارهای هوش مصنوعی می‌تونی ایده‌های محتوا رو سریع جمع‌آوری کنی، سپس توی یک جدول دو هفته‌ای بچینی. این کار به تو کمک می‌کنه تا برنامه‌ریزی منظم داشته باشی و زمان‌ات رو بهینه‌سازی کنی."
+          },
+          {
+            "kind": "heading",
+            "text": "چهار ستون محتوایی پیشنهادی"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "آموزش: نکات، راهنما یا ترفندهای مرتبط با محصول یا خدماتت",
+              "پشت‌صحنه: نشان بده تیم، فرآیند تولید یا لحظات روزمره",
+              "پاسخ به تردید: به سوالات رایج مشتریان جواب بده و نگرانی‌هاشون رو رفع کن",
+              "معرفی محصول: ویژگی‌های کلیدی، مزایا و نحوه استفاده را به‌صورت کوتاه بیان کن"
+            ]
+          },
+          {
+            "kind": "heading",
+            "text": "چگونه با هوش مصنوعی ایده‌ها را بچینیم؟"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "یک ابزار متن‌ساز (مثلاً چت‌جی‌پی‌تی یا کلود) را باز کن و برای هر ستون یک «موضوع محتوا» درخواست بده؛ مثال: «۱۰ ایده پست آموزشی برای فروشگاه لوازم آرایشی»",
+              "نتایج را در یک فایل‌گوگل‌شییت یا اکسل کپی کن؛ هر ردیف یک روز و هر ستون یک دسته محتوا باشد",
+              "تقویم دو هفته‌ای را مرور کن و سطرهای تکراری یا نامناسب را حذف یا ویرایش کن",
+              "با ابزارهای خلاصه‌سازی (مانند نوت‌بوک‌ال‌ام) می‌تونی توضیح کوتاهی برای هر ایده بنویسی تا زمان نوشتن پست صرفه‌جویی شود"
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "حالا فقط کافیست هر روز یک پست از تقویم انتخاب کنی، متن یا تصویر مورد نیاز رو با ابزارهای هوش مصنوعی تکمیل کنی و در شبکه‌های اجتماعی منتشر کنی. این روش ساده باعث می‌شود که همیشه یک برنامهٔ ثابت داشته باشی و نیازی به استرس برنامه‌ریزی روزانه نداشته باشی."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#کسب_و_کار",
+          "#محتوا"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"تقویم دو هفته‌ای محتوا برای کسب‌وکار کوچک با هوش مصنوعی\",\"type\":\"tutorial\",\"entities\":[],\"angle\":\"business_content_calendar\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"با استفاده از ابزارهای هوش مصنوعی می‌تونی ایده‌های محتوا رو سریع جمع‌آوری کنی، سپس توی یک جدول دو هفته‌ای بچینی. این کار به تو کمک می‌کنه تا برنامه‌ریزی منظم داشته باشی و زمان‌ات رو بهینه‌سازی کنی.\"},{\"kind\":\"heading\",\"text\":\"چهار ستون محتوایی پیشنهادی\"},{\"kind\":\"list\",\"ordered\":false,\"items\":[\"آموزش: نکات، راهنما یا ترفندهای مرتبط با محصول یا خدماتت\",\"پشت‌صحنه: نشان بده تیم، فرآیند تولید یا لحظات روزمره\",\"پاسخ به تردید: به سوالات رایج مشتریان جواب بده و نگرانی‌هاشون رو رفع کن\",\"معرفی محصول: ویژگی‌های کلیدی، مزایا و نحوه استفاده را به‌صورت کوتاه بیان کن\"]},{\"kind\":\"heading\",\"text\":\"چگونه با هوش مصنوعی ایده‌ها را بچینیم؟\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"یک ابزار متن‌ساز (مثلاً چت‌جی‌پی‌تی یا کلود) را باز کن و برای هر ستون یک «موضوع محتوا» درخواست بده؛ مثال: «۱۰ ایده پست آموزشی برای فروشگاه لوازم آرایشی»\",\"نتایج را در یک فایل‌گوگل‌شییت یا اکسل کپی کن؛ هر ردیف یک روز و هر ستون یک دسته محتوا باشد\",\"تقویم دو هفته‌ای را مرور کن و سطرهای تکراری یا نامناسب را حذف یا ویرایش کن\",\"با ابزارهای خلاصه‌سازی (مانند نوت‌بوک‌ال‌ام) می‌تونی توضیح کوتاهی برای هر ایده بنویسی تا زمان نوشتن پست صرفه‌جویی شود\"]},{\"kind\":\"paragraph\",\"text\":\"حالا فقط کافیست هر روز یک پست از تقویم انتخاب کنی، متن یا تصویر مورد نیاز رو با ابزارهای هوش مصنوعی تکمیل کنی و در شبکه‌های اجتماعی منتشر کنی. این روش ساده باعث می‌شود که همیشه یک برنامهٔ ثابت داشته باشی و نیازی به استرس برنامه‌ریزی روزانه نداشته باشی.\"}],\"facts\":[],\"hashtags\":[\"#کسب_و_کار\",\"#محتوا\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    "515de1a5078e8a6921fe25545b4b6e402db1177e": {
+      "data": {
+        "title": "Build a 7‑day AI habit: 20 minutes a day",
+        "type": "challenge",
+        "entities": [],
+        "angle": "en_learning_habit",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "Want to add a practical AI skill to your toolbox without overwhelming your schedule? Spend just 20 minutes each day for a week and you’ll finish a small, usable project."
+          },
+          {
+            "kind": "heading",
+            "text": "Your 7‑day mini plan"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Day 1–2: Read a 5‑minute intro about the AI tool you’ll use (e.g., a text‑to‑image model).",
+              "Day 3–4: Follow a 10‑minute hands‑on tutorial – generate a simple image or summary.",
+              "Day 5–6: Spend 5 minutes writing down what worked, what didn’t, and one idea to improve.",
+              "Day 7: Combine the steps: create a quick demo and note the final result."
+            ]
+          },
+          {
+            "kind": "paragraph",
+            "text": "Keep a notebook or a digital note (Google Docs, Notion, etc.) handy for the 5‑minute note‑taking slot. A short bullet list is enough – the goal is to reinforce the learning, not to produce a perfect document."
+          },
+          {
+            "kind": "quote",
+            "text": "Consistent micro‑practice beats occasional marathon sessions."
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#AIlearning",
+          "#habit"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"Build a 7‑day AI habit: 20 minutes a day\",\"type\":\"challenge\",\"entities\":[],\"angle\":\"en_learning_habit\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"Want to add a practical AI skill to your toolbox without overwhelming your schedule? Spend just 20 minutes each day for a week and you’ll finish a small, usable project.\"},{\"kind\":\"heading\",\"text\":\"Your 7‑day mini plan\"},{\"kind\":\"list\",\"ordered\":true,\"items\":[\"Day 1–2: Read a 5‑minute intro about the AI tool you’ll use (e.g., a text‑to‑image model).\",\"Day 3–4: Follow a 10‑minute hands‑on tutorial – generate a simple image or summary.\",\"Day 5–6: Spend 5 minutes writing down what worked, what didn’t, and one idea to improve.\" ,\"Day 7: Combine the steps: create a quick demo and note the final result.\"]},{\"kind\":\"paragraph\",\"text\":\"Keep a notebook or a digital note (Google Docs, Notion, etc.) handy for the 5‑minute note‑taking slot. A short bullet list is enough – the goal is to reinforce the learning, not to produce a perfect document.\"},{\"kind\":\"quote\",\"text\":\"Consistent micro‑practice beats occasional marathon sessions.\"}],\"facts\":[],\"hashtags\":[\"#AIlearning\",\"#habit\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    "58daf85cce2863b4806553ccad0816742b59eb5b": {
+      "data": {
+        "title": "یک یا دو مثال بده تا مدل دقیق‌تر عمل کند",
+        "type": "short_tip",
+        "entities": [],
+        "angle": "prompt_few_shot",
+        "body_blocks": [
+          {
+            "kind": "paragraph",
+            "text": "وقتی می‌خوای مدل به‌صورت خاصی بنویسه، فقط دستور کلی کافی نیست؛ یک یا دو نمونه خروجی هم بده. این کار به مدل نشون می‌ده چه فرمتی، لحن و جزئیات مورد نظرت هست."
+          },
+          {
+            "kind": "code",
+            "text": "Prompt:\n\"یک مقالهٔ کوتاه دربارهٔ مزایای مطالعهٔ صبحانه بنویس.\nمثال خروجی:\n«صبحانهٔ سالم باعث بهبود تمرکز می‌شود؛ مصرف پروتئین در صبح انرژی طولانی‌مدت می‌دهد...»\""
+          }
+        ],
+        "facts": [],
+        "hashtags": [
+          "#prompting"
+        ],
+        "cta": null,
+        "editorial_note": ""
+      },
+      "text": "{\"title\":\"یک یا دو مثال بده تا مدل دقیق‌تر عمل کند\",\"type\":\"short_tip\",\"entities\":[],\"angle\":\"prompt_few_shot\",\"body_blocks\":[{\"kind\":\"paragraph\",\"text\":\"وقتی می‌خوای مدل به‌صورت خاصی بنویسه، فقط دستور کلی کافی نیست؛ یک یا دو نمونه خروجی هم بده. این کار به مدل نشون می‌ده چه فرمتی، لحن و جزئیات مورد نظرت هست.\"},{\"kind\":\"code\",\"text\":\"Prompt:\\n\\\"یک مقالهٔ کوتاه دربارهٔ مزایای مطالعهٔ صبحانه بنویس.\\nمثال خروجی:\\n«صبحانهٔ سالم باعث بهبود تمرکز می‌شود؛ مصرف پروتئین در صبح انرژی طولانی‌مدت می‌دهد...»\\\"\"}],\"facts\":[],\"hashtags\":[\"#prompting\"],\"cta\":null,\"editorial_note\":\"\"}",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "created_at": "2027-01-02T04:42:45+00:00"
     }
   },
   "llm_events": [
-    {
-      "at": "2026-12-27T15:01:06+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-28T04:34:45+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
-    {
-      "at": "2026-12-28T04:34:45+00:00",
-      "kind": "ok",
-      "provider": "groq",
-      "message": "model=openai/gpt-oss-120b"
-    },
     {
       "at": "2026-12-28T04:34:45+00:00",
       "kind": "ok",
@@ -8359,6 +8473,24 @@
       "kind": "ok",
       "provider": "groq",
       "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-02T04:42:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-02T04:42:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
+    },
+    {
+      "at": "2027-01-02T04:42:45+00:00",
+      "kind": "ok",
+      "provider": "groq",
+      "message": "model=openai/gpt-oss-120b"
     }
   ],
   "sources_health": {
@@ -8366,43 +8498,43 @@
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     },
     "deepmind": {
       "status": "ok",
       "items": 0,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     },
     "huggingface": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     },
     "techcrunch-ai": {
       "status": "ok",
-      "items": 6,
+      "items": 4,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     },
     "arstechnica-ai": {
       "status": "ok",
       "items": 1,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     },
     "bbc-persian-tech": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     },
     "hackernews": {
       "status": "ok",
       "items": 8,
       "error": "",
-      "checked_at": "2027-01-01T21:56:49+00:00"
+      "checked_at": "2027-01-02T04:42:48+00:00"
     }
   },
   "sources_daily": {
@@ -9058,7 +9190,7 @@
       "worked": 7,
       "failed": 0,
       "blocked": 0,
-      "items": 24,
+      "items": 22,
       "details": [
         {
           "source": "openai",
@@ -9081,7 +9213,7 @@
         {
           "source": "techcrunch-ai",
           "status": "ok",
-          "items": 6,
+          "items": 4,
           "error": ""
         },
         {
@@ -9517,7 +9649,7 @@
       ]
     },
     "2027-01-02": {
-      "generated_at": "2027-01-01T21:56:47+00:00",
+      "generated_at": "2027-01-02T04:42:45+00:00",
       "posts": [
         {
           "post_id": "p_20270101_e80123",
@@ -9546,6 +9678,36 @@
           "title": "چطور یک متن را در سه سطح خلاصه کنیم؟",
           "platforms": {
             "telegram": "2027-01-02T06:09:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270102_7f5e42",
+          "language": "fa",
+          "angle": "business_content_calendar",
+          "title": "تقویم دو هفته‌ای محتوا برای کسب‌وکار کوچک با هوش مصنوعی",
+          "platforms": {
+            "telegram": "2027-01-02T06:55:00+00:00"
+          },
+          "score": 9.45
+        },
+        {
+          "post_id": "p_20270102_12d002",
+          "language": "en",
+          "angle": "en_learning_habit",
+          "title": "Build a 7‑day AI habit: 20 minutes a day",
+          "platforms": {
+            "telegram": "2027-01-02T07:46:00+00:00"
+          },
+          "score": 10.0
+        },
+        {
+          "post_id": "p_20270102_21bf20",
+          "language": "fa",
+          "angle": "prompt_few_shot",
+          "title": "یک یا دو مثال بده تا مدل دقیق‌تر عمل کند",
+          "platforms": {
+            "telegram": "2027-01-02T08:37:00+00:00"
           },
           "score": 10.0
         }
@@ -11402,7 +11564,7 @@
       }
     },
     "2027-01-02": {
-      "at": "2027-01-01T21:56:47+00:00",
+      "at": "2027-01-02T04:42:45+00:00",
       "generated": [
         {
           "post_id": "p_20270101_e80123",
@@ -11431,6 +11593,36 @@
           "score": 10.0,
           "platforms": {
             "telegram": "2027-01-02T06:09:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20270102_7f5e42",
+          "language": "fa",
+          "angle": "business_content_calendar",
+          "score": 9.45,
+          "platforms": {
+            "telegram": "2027-01-02T06:55:00+00:00"
+          },
+          "needs_verification": true
+        },
+        {
+          "post_id": "p_20270102_12d002",
+          "language": "en",
+          "angle": "en_learning_habit",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-02T07:46:00+00:00"
+          },
+          "needs_verification": false
+        },
+        {
+          "post_id": "p_20270102_21bf20",
+          "language": "fa",
+          "angle": "prompt_few_shot",
+          "score": 10.0,
+          "platforms": {
+            "telegram": "2027-01-02T08:37:00+00:00"
           },
           "needs_verification": false
         }
@@ -11479,7 +11671,7 @@
           {
             "source": "techcrunch-ai",
             "status": "ok",
-            "items": 6,
+            "items": 4,
             "error": "",
             "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
           },
@@ -11518,8 +11710,8 @@
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
-    "collected": 873,
-    "generated": 99,
+    "collected": 892,
+    "generated": 102,
     "commands": 23
   },
   "daily": {
@@ -11630,7 +11822,7 @@
     },
     "2027-01-02": {
       "planned": {
-        "telegram": 3
+        "telegram": 6
       },
       "published": {
         "telegram": 2
@@ -12284,183 +12476,6 @@
   },
   "proposed_angles": [
     {
-      "id": "prop_63739abd2b",
-      "label": "زاویهٔ منبع: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: از سیدنی و توکیو تا دوبی و لندن، مردم با برگزاری جشن‌ها، نمایش‌های آتش‌بازی و آیین‌های سنتی به استقبال سال ۲۰۲۷ میلادی رفته‌اند، به این امید که سال جدید با صلح و رفاه همراه باشد.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cv1jjx14g6k3o?at_medium=RSS&at_campaign=rss",
-      "source_title": "جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود",
-      "source": "bbc-persian-tech",
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "prop_a198c055f8",
-      "label": "زاویهٔ منبع: راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: آیا می‌دانستید اگر شب سال نو مشغول تماشای آتش‌بازی باشید، در واقع دارید عملکرد جدول تناوبی عناصر را در آسمان بالای سرتان می‌بینید؟",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/c3y00yv9z4rwo?at_medium=RSS&at_campaign=rss",
-      "source_title": "راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
-      "source": "bbc-persian-tech",
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "prop_bf38f40c14",
-      "label": "زاویهٔ منبع: عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: راهنمایی برای آشنایی با پنج دستگاه جدید که قرار است سال آینده عرضه شوند، همراه با برخی رونمایی‌های مهم مورد انتظار و دلایلی که ممکن است آنها را به محصولات پرطرفدار بعدی بازار تبدیل کنند.",
-      "tags": [
-        "source",
-        "bbc-persian-tech"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "source",
-      "source_url": "https://www.bbc.com/persian/articles/cr1een07j8plo?at_medium=RSS&at_campaign=rss",
-      "source_title": "عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
-      "source": "bbc-persian-tech",
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "trend_b7f529b9c8",
-      "label": "Trending topic: here",
-      "lang": "en",
-      "language": "en",
-      "type_hint": "news",
-      "text": "موضوع «here» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: How to get the AI pop-ups in your Google Docs to go away | Nvidia’s biggest startup bets since 2023, from AI labs to robots | The AI graveyard: a running list of projects and startups that didn’t make it",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:techcrunch-ai",
-      "breaking": false,
-      "score": 6.95,
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "trend_843432933f",
-      "label": "موضوع داغ: آتش",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آتش» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود | راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "trend_4d07b60e0d",
-      "label": "موضوع داغ: آمریکا",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «آمریکا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است | کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "trend_63c19e8dd4",
-      "label": "موضوع داغ: بازی",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «بازی» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود | راز رنگ‌های خیره‌کننده آتش‌بازی چیست؟",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "trend_791b8ea0cc",
-      "label": "موضوع داغ: باشد",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «باشد» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: جهان با آتش‌بازی و آرزوی صلح به استقبال سال ۲۰۲۷ می‌رود | کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
-      "id": "trend_7d373a0f7a",
-      "label": "موضوع داغ: حملات",
-      "lang": "fa",
-      "language": "fa",
-      "type_hint": "news",
-      "text": "موضوع «حملات» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: عراقچی: سیاست دولت مبتنی بر خون‌خواهی کودکان میناب است | کوبایی‌ها زندگی بهتری می‌خواهند، اما اطمینانی به تاثیر مثبت حملات آمریکا ندارند",
-      "tags": [
-        "trend",
-        "source"
-      ],
-      "needs_source": true,
-      "media_hint": "quote_card",
-      "origin": "trend",
-      "source_url": "",
-      "source": "trend:bbc-persian-tech",
-      "breaking": false,
-      "score": 6.0,
-      "created_at": "2027-01-01T01:10:35+00:00"
-    },
-    {
       "id": "gap_en_explainer",
       "label": "Content gap: explainer (en)",
       "lang": "en",
@@ -12862,6 +12877,181 @@
       "breaking": false,
       "score": 7.0,
       "created_at": "2027-01-01T21:56:47+00:00"
+    },
+    {
+      "id": "prop_30df8b219c",
+      "label": "زاویهٔ منبع: «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: فرماندهی مرکزی ارتش آمریکا (سنتکام) تایید کرده است که در حملات تازه به ایران از بمب موسوم به «مادر همه بمب‌ها» استفاده کرده است؛ سلاحی غیرهسته‌ای که پیش از این تنها یک مورد استفاده از آن در جنگ ثبت شده بود.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cwm223lrngk5o?at_medium=RSS&at_campaign=rss",
+      "source_title": "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "prop_b6be9a60a3",
+      "label": "زاویهٔ منبع: از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: وزارت دفاع آمریکا در گزارش سالانه خود از پیشرفت چشمگیر توان نظامی چین، از توسعه جنگنده‌های نسل ششم و افزایش تسلیحات هسته‌ای تا استفاده از هوش مصنوعی خبر داده است. این گزارش همچنین می‌گوید حمایت پکن از پاکستان در جریان بحران پهلگام، تلاش‌های چین برای بهبود روا…",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/cv1jj5rzk1ggo?at_medium=RSS&at_campaign=rss",
+      "source_title": "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "prop_4fe7bcf7b6",
+      "label": "زاویهٔ منبع: بسکتبالیستی که تمام قبیله تماشایش می‌کنند",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: ری‌کوان بتل اولین عضو قبیله‌اش بود که به بسکتبال دانشگاهی رسید. او حالا بازیکنی حرفه‌ای است و سعی می‌کند به بومیان دیگر آمریکا هم کمک کند تا به سطح اول ورزش برسند؛ راهی که کمتر کسی از آن‌ها رفته است.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/c64gg0zq81y0o?at_medium=RSS&at_campaign=rss",
+      "source_title": "بسکتبالیستی که تمام قبیله تماشایش می‌کنند",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "prop_8272e3f690",
+      "label": "زاویهٔ منبع: سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "بر اساس منبع تازه، یک نکتهٔ کاربردی و قابل استناد برای مخاطب بنویس: سعید جلیلی، نماینده رهبر جمهوری اسلامی ایران در شورای عالی امنیت ملی، به همراه فرزندش در حملات آمریکا و اسرائیل به ایران کشته شد. گفته شده است که همسر آقای جلیلی نیز بشدت زخمی شده است و برای درمان به یکی از بیمارستان‌ها‌ منتقل شده‌‌اند.",
+      "tags": [
+        "source",
+        "bbc-persian-tech"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://www.bbc.com/persian/articles/ck98896n6pn1o?at_medium=RSS&at_campaign=rss",
+      "source_title": "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+      "source": "bbc-persian-tech",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "prop_5137f49297",
+      "label": "Source angle: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "lang": "en",
+      "language": "en",
+      "type_hint": "short_tip",
+      "text": "Turn this fresh source into one practical, source-grounded takeaway: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "tags": [
+        "source",
+        "huggingface"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "source",
+      "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "huggingface",
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "trend_1612c0710d",
+      "label": "موضوع داغ: ایران",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «ایران» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟ | سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟ | طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "trend_33fd76bdde",
+      "label": "موضوع داغ: گوید",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «گوید» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟ | رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند | طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 7.0,
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "trend_4ee25baeb9",
+      "label": "موضوع داغ: اجرا",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «اجرا» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید | ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-02T04:42:45+00:00"
+    },
+    {
+      "id": "trend_04e9600d0a",
+      "label": "موضوع داغ: استفاده",
+      "lang": "fa",
+      "language": "fa",
+      "type_hint": "news",
+      "text": "موضوع «استفاده» در 1 منبع دیده شده است. یک جمع‌بندی کوتاه و مستند بنویس؛ نمونه‌ها: «مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟ | از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
+      "tags": [
+        "trend",
+        "source"
+      ],
+      "needs_source": true,
+      "media_hint": "quote_card",
+      "origin": "trend",
+      "source_url": "",
+      "source": "trend:bbc-persian-tech",
+      "breaking": false,
+      "score": 6.0,
+      "created_at": "2027-01-02T04:42:45+00:00"
     }
   ],
   "owner_inputs": [],
@@ -13125,38 +13315,38 @@
   ],
   "trending": {
     "day": "2027-01-02",
-    "updated_at": "2027-01-01T21:56:47+00:00",
+    "updated_at": "2027-01-02T04:42:45+00:00",
     "topics": [
       {
-        "topic": "رئیس",
-        "count": 4,
+        "topic": "comments",
+        "count": 6,
+        "sources": [
+          "hackernews"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 9.9,
+        "sample_titles": [
+          "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+          "2026 in LLMs: The year of tools in a loop",
+          "Is there anything left in the dream of cold fusion?"
+        ]
+      },
+      {
+        "topic": "آمریکا",
+        "count": 5,
         "sources": [
           "bbc-persian-tech"
         ],
         "source_count": 1,
         "fresh": true,
         "breaking": false,
-        "score": 8.0,
+        "score": 9.0,
         "sample_titles": [
-          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
-          "روبیو در کنار ترامپ، ونس در حاشیه؛ حمله به کوبا و معادلات انتخابات ۲۰۲۸",
-          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید"
-        ]
-      },
-      {
-        "topic": "math",
-        "count": 2,
-        "sources": [
-          "hackernews",
-          "techcrunch-ai"
-        ],
-        "source_count": 2,
-        "fresh": true,
-        "breaking": true,
-        "score": 7.95,
-        "sample_titles": [
-          "AI is coming up with math that even experts find strange",
-          "Math Skill Trees"
+          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
+          "بسکتبالیستی که تمام قبیله تماشایش می‌کنند"
         ]
       },
       {
@@ -13176,23 +13366,7 @@
         ]
       },
       {
-        "topic": "comments",
-        "count": 4,
-        "sources": [
-          "hackernews"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.9,
-        "sample_titles": [
-          "Detecting speech without AI in just 18 KiB of C",
-          "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
-          "Helios (YC F26) Is Hiring a Founding Engineer in Boston"
-        ]
-      },
-      {
-        "topic": "تبدیل",
+        "topic": "ایران",
         "count": 3,
         "sources": [
           "bbc-persian-tech"
@@ -13202,25 +13376,9 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
-          "عینک واقعیت مجازی، ایکس‌باکس جدید و تلویزیون ۱۱۶ اینچی؛ پنج محصول جذاب سال ۲۰۲۷",
-          "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
-          "پایان جهان؟ چرا بعضی کارشناسان نگران‌اند و بعضی دیگر نه؟"
-        ]
-      },
-      {
-        "topic": "کشور",
-        "count": 3,
-        "sources": [
-          "bbc-persian-tech"
-        ],
-        "source_count": 1,
-        "fresh": true,
-        "breaking": false,
-        "score": 7.0,
-        "sample_titles": [
-          "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
-          "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا",
-          "گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است"
+          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+          "سعید جلیلی که در حملات آمریکا و اسرائیل به ایران کشته شد، که بود؟",
+          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید"
         ]
       },
       {
@@ -13250,9 +13408,39 @@
         "breaking": false,
         "score": 7.0,
         "sample_titles": [
+          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟",
           "رائول کاسترو: کوبا بر موانع غلبه خواهد کرد؛ ترامپ می‌گوید خانواده کاسترو می‌توانند کشور را ترک کنند",
+          "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید"
+        ]
+      },
+      {
+        "topic": "اجرا",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
           "طرح «گربه چکمه‌پوش»؛ رئیس پیشین موساد از عملیات سرنگونی حکومت ایران می‌گوید",
-          "گزارش‌ها از تلاش‌های تازه برای شکستن بن‌بست مذاکرات ایران و آمریکا؛ امارات می‌گوید دیپلماسی همچنان بهترین راه است"
+          "ممنوعیت مادام‌العمر خرید سیگار برای نسل جدید در بریتانیا"
+        ]
+      },
+      {
+        "topic": "استفاده",
+        "count": 2,
+        "sources": [
+          "bbc-persian-tech"
+        ],
+        "source_count": 1,
+        "fresh": true,
+        "breaking": false,
+        "score": 6.0,
+        "sample_titles": [
+          "«مادر همه بمب‌ها» چیست که آمریکا در حمله به ایران از آن استفاده کرده است؟",
+          "از تایوان تا پاکستان و هند؛ پنتاگون درباره قدرت نظامی چین چه می‌گوید؟"
         ]
       }
     ]
