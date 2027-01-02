@@ -1,11 +1,11 @@
 {
   "schema_version": 4,
   "created_at": "2026-12-16T12:39:41+00:00",
-  "updated_at": "2027-01-02T04:43:40+00:00",
+  "updated_at": "2027-01-02T10:22:47+00:00",
   "first_run_at": "2026-12-16T12:39:41+00:00",
-  "last_publish_at": "2027-01-02T03:06:03+00:00",
+  "last_publish_at": "2027-01-02T10:22:42+00:00",
   "last_collect_at": "2027-01-02T04:42:45+00:00",
-  "last_healthcheck_at": "2027-01-02T03:06:03+00:00",
+  "last_healthcheck_at": "2027-01-02T10:22:42+00:00",
   "seen": {
     "openai:3aeade938f": "2026-12-18T20:42:50+00:00",
     "url:3aeade938f": "2026-12-18T20:42:50+00:00",
@@ -11706,7 +11706,7 @@
   "admin_offset": 810625422,
   "admin_last_update_at": "2026-12-18T18:08:19+00:00",
   "stats": {
-    "published": 19,
+    "published": 21,
     "failed": 0,
     "skipped": 0,
     "assisted": 0,
@@ -11825,7 +11825,7 @@
         "telegram": 6
       },
       "published": {
-        "telegram": 2
+        "telegram": 4
       },
       "skipped": {
         "telegram": 1
@@ -11836,11 +11836,11 @@
     "telegram": {
       "status": "ok",
       "ok": true,
-      "checked_at": "2027-01-02T03:06:03+00:00",
-      "last_ok_at": "2027-01-02T03:06:03+00:00",
+      "checked_at": "2027-01-02T10:22:42+00:00",
+      "last_ok_at": "2027-01-02T10:22:42+00:00",
       "error_kind": "",
       "message": "ok",
-      "latency_ms": 996,
+      "latency_ms": 799,
       "details": {
         "bot": "luminafa_bot",
         "chat_title": "Lumina",
@@ -12314,6 +12314,53 @@
       "published_by_day": {
         "telegram": "2027-01-02"
       }
+    },
+    {
+      "id": "p_20270101_e80123",
+      "day": "2027-01-02",
+      "language": "fa",
+      "type": "explainer",
+      "angle": "explain_finetuning",
+      "entities": [
+        "Fine-tuning",
+        "Prompt Engineering"
+      ],
+      "title": "آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟",
+      "text": "آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟\nپرامپت‌نویسی خوب مثل گفت‌وگوی واضح با یک متخصص است؛ فقط کافی است سؤال‌ات را دقیق بگذاری و مثال‌های مرتبط بدهی.\nآموزش مجدد (Fine‑tuning) زمانی لازم می‌شود که مدل پایه نتواند به‌صورت کلی رفتارهای خاص مورد نیاز تو را یاد بگیرد، مثلاً تشخیص اسامی خاص در متن‌های فنی یا تولید خروجی‌های با قالب ثابت که پرامپت‌نویسی نمی‌تواند پوشش دهد.\nقبل از فکر کردن به Fine‑tuning، یک یا دو نمونه پرامپت تست کن و خروجی‌ها را ارزیابی کن\nاگر نتایج هنوز کافی نیست، مجموعه‌ای از داده‌های مثال‌دار (مثلاً ۱۰۰ تا متن) آماده کن\nدر نهایت، اگر هزینه و زمان آموزش برای تو قابل‌قبول است، از سرویس‌های ارائه‌دهنده مدل‌های قابل Fine‑tune استفاده کن\nآموزش مجدد هزینه و پیچیدگی دارد؛ برای اکثر کارهای کوچک تنظیم پرامپت کافی است.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-02T10:22:42+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "29"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-02"
+      }
+    },
+    {
+      "id": "p_20270101_394912",
+      "day": "2027-01-02",
+      "language": "en",
+      "type": "tutorial",
+      "angle": "en_cv_tailor",
+      "entities": [],
+      "title": "How to Match Your CV Keywords to a Job Posting Honestly",
+      "text": "How to Match Your CV Keywords to a Job Posting Honestly\nWhen you apply for a specific role, recruiters look for the exact words they used in the posting. Aligning your CV with those keywords shows you understand the job without stretching the truth.\nStep 1: Pull the Keywords\nCopy the full job description into a plain‑text editor.\nHighlight nouns and action verbs that appear at least twice (e.g., \"project management,\" \"Python,\" \"client communication\").\nCreate a short list of 5‑7 terms that best describe the core responsibilities.\nStep 2: Compare With Your Experience\nTake each keyword and ask yourself: have I done this before?\nIf the answer is yes, note a concrete example from a past role.\nIf not, skip it—don’t claim a skill you don’t have.\nStep 3: Rewrite Three Bullet Points\nStart each bullet with a strong verb that matches a keyword.\nMention the context (company or project) and the result briefly.\nKeep it truthful: use only what you actually achieved.\nHonesty in your CV builds trust and saves time for both you and the employer.",
+      "source": "",
+      "platforms": [
+        "telegram"
+      ],
+      "published_at": "2027-01-02T10:22:42+00:00",
+      "links": {},
+      "external_ids": {
+        "telegram": "30"
+      },
+      "published_by_day": {
+        "telegram": "2027-01-02"
+      }
     }
   ],
   "variety_log": {
@@ -12424,22 +12471,27 @@
     },
     "2027-01-02": {
       "types": {
-        "explainer": 1,
-        "news": 1
+        "explainer": 2,
+        "news": 1,
+        "tutorial": 1
       },
       "entities": {
         "openai": 2,
         "google": 1,
         "hugging face": 1,
-        "apple": 1
+        "apple": 1,
+        "fine-tuning": 1,
+        "prompt engineering": 1
       },
       "angles": {
         "explain_open_vs_closed_models": 1,
-        "en_news_weekly_roundup": 1
+        "en_news_weekly_roundup": 1,
+        "explain_finetuning": 1,
+        "en_cv_tailor": 1
       },
       "languages": {
-        "fa": 1,
-        "en": 1
+        "fa": 2,
+        "en": 2
       }
     }
   },
@@ -12452,7 +12504,9 @@
     "openai": "2027-01-02",
     "google": "2027-01-02",
     "hugging face": "2027-01-02",
-    "apple": "2027-01-02"
+    "apple": "2027-01-02",
+    "fine-tuning": "2027-01-02",
+    "prompt engineering": "2027-01-02"
   },
   "angle_usage": {
     "tool_spotlight": "2026-12-18",
@@ -12463,7 +12517,7 @@
     "mistake_to_fix": "2026-12-21",
     "workflow_study_plan": "2026-12-31",
     "explain_ai_agents": "2026-12-31",
-    "en_cv_tailor": "2027-01-01",
+    "en_cv_tailor": "2027-01-02",
     "security_ai_usage_guardrails": "2026-12-31",
     "explain_benchmark_scores": "2027-01-01",
     "en_tool_spotlight": "2027-01-01",
@@ -12472,7 +12526,8 @@
     "prompt_critique": "2027-01-01",
     "career_freelance_ai_offer": "2027-01-01",
     "explain_open_vs_closed_models": "2027-01-02",
-    "en_news_weekly_roundup": "2027-01-02"
+    "en_news_weekly_roundup": "2027-01-02",
+    "explain_finetuning": "2027-01-02"
   },
   "proposed_angles": [
     {
@@ -13063,16 +13118,14 @@
         "updated_at": "2026-12-31T20:32:22+00:00"
       },
       "2027-01": {
-        "posts": 7,
-        "requests": 9,
-        "updated_at": "2027-01-01T22:45:13+00:00"
+        "posts": 9,
+        "requests": 12,
+        "updated_at": "2027-01-02T10:22:42+00:00"
       }
     }
   },
   "style": {
     "openings": [
-      "پژوهش جدید Qodo دربارهٔ سرعت مرور کد با مدل‌های GPT",
-      "اشتباه رایج در پرامپت: «دستورات کلی» و راه‌حل ساده",
       "برنامهٔ مطالعهٔ شخصی‌سازی‌شده برای درس سخت",
       "عامل هوش مصنوعی و چت‌بات: چه تفاوتی دارند؟",
       "Tailor Your CV to One Job Posting in Three Simple Steps",
@@ -13085,11 +13138,11 @@
       "How to Tailor Your CV to One Job Posting in Three Honest Steps",
       "چطور با هوش مصنوعی یک خدمت کوچک برای فریلنسر تعریف کنیم",
       "مدل‌های متن‌باز vs بسته: چه‌وقت کدوم را انتخاب کنیم؟",
-      "AI projects that stumbled this week"
+      "AI projects that stumbled this week",
+      "آیا برای کارهای کوچک باید مدل را آموزش مجدد کنیم؟",
+      "How to Match Your CV Keywords to a Job Posting Honestly"
     ],
     "closings": [
-      "نسخهٔ پیش‌آمدهٔ GPT‑6 نیز باعث شد تا نسبت یافتن باگ‌هایی که کاربران اقدام به رفعشان می‌کنند، ۲۰٪ افزایش یابد. محدودیت این پژوهش این است که فقط روی مجموعه‌ای از کدهای خاص آزمایش شده و ممکن است برای زبان‌ها یا پروژه‌های بزرگ‌مقیاس متفاوت باشد",
-      "مثال قبل/بعد: قبل: «یک متن دربارهٔ هوش مصنوعی بنویس». بعد: «یک مقاله ۴۰۰ کلمه‌ای دربارهٔ کاربردهای هوش مصنوعی در آموزش، شامل مقدمه ۲ جمله، ۳ مثال عملی در مدارس، و نتیجه‌گیری ۲ جمله؛ لحن ساده و برای معلمین دبیرستان».",
       "تکرار و بازبینی هستهٔ یادگیری مؤثر است",
       "دقت در تنظیم محدودیت‌های دسترسی، اولین گام برای استفاده امن از عامل‌های هوش مصنوعی است.",
       "After updating these bullets, reread the posting and make sure the same terms appear in both places. You’ll have a concise, targeted CV that speaks the recruiter’s language without exaggeration.",
@@ -13102,11 +13155,11 @@
       "Match the job, not the hype.",
       "مسئولیت نهایی بررسی و اصلاح نهایی را خودت بپذیر تا مشتری حس اطمینان داشته باشد.",
       "به‌جای دنبال کردن یک برچسب «بهترین»، معیار انتخاب خودتو بر پایهٔ نیازهای حریم خصوصی، بودجه و شرایط دسترسی تنظیم کن. اگر می‌خوای داده‌هات رو داخل شرکت نگه داری و هزینهٔ سرور کم داشته باشی، مدل باز گزینهٔ منطقیه؛ اگر سرعت و به‌روزرسانی‌های خو",
-      "Plan backup tools in case a critical AI service becomes unavailable"
+      "Plan backup tools in case a critical AI service becomes unavailable",
+      "آموزش مجدد هزینه و پیچیدگی دارد؛ برای اکثر کارهای کوچک تنظیم پرامپت کافی است.",
+      "Honesty in your CV builds trust and saves time for both you and the employer."
     ],
     "types": [
-      "news",
-      "tutorial",
       "tutorial",
       "explainer",
       "tutorial",
@@ -13119,7 +13172,9 @@
       "tutorial",
       "guide",
       "explainer",
-      "news"
+      "news",
+      "explainer",
+      "tutorial"
     ],
     "emoji_sets": []
   },
